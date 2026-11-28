@@ -599,5 +599,470 @@
     "created_at": "Sat Nov 28 16:00:47 +0000 2026",
     "id_str": "2126707887846424720",
     "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "USAID took your tax dollars and let them flow straight into the hands of terrorists and fraudsters\n\nYour tax dollars funded the people who massacred civilians on October 7\n\nUSAID's own Inspector General just put it in writing\n\nIts November 13, 2026 report to Congress exposes fraud, waste and direct ties to terror\n\n• $882 million in funds audited\n• 20 new investigations opened\n• 11 criminal convictions\n• 4 arrests\n• 22 government-wide suspensions and debarments\n• 105 current and former UNRWA staff referred for suspension or debarment over participation in the October 7 massacre or affiliation with Hamas's military wing\n\nAnd it gets so much worse\n\n• Over $50 million in questioned costs that were ineligible or lacked support\n• Weak vetting across $650 million in humanitarian programs in the West Bank and Gaza\n• Around $122,000 in US-funded equipment handed over to the Houthis in Yemen\n\nHamas terrorists on a US-funded payroll\n\nHouthis walking off with American equipment\n\nThis was never charity\n\nIt was a slush fund for terrorists and fraudsters, and Americans paid for it",
+    "quoted_tweet": null,
+    "url": "https://x.com/XFreeze/status/2126655678991507564",
+    "time": "2026-11-28 20:33",
+    "created_at": "Sat Nov 28 12:33:19 +0000 2026",
+    "id_str": "2126655678991507564",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "The most important assumption in the SALP letter is that RSI creates an oligopoly at the frontier with real pricing power. TLDR; market structure at the frontier might be the single most important variable for tech investing over the next 2-3 years. \n\nIf the model layer is more competitive, then intelligence will be priced closer to cost and the surplus will flow to compute, customers and incumbents with real distribution rather than the labs. And obviously many of the incumbents mentioned in the letter would then thrive rather than die. Simply said, the better that Anthropic and OpenAI do vs. other model competitors, the worse it is for almost every other company on earth especially AI infra and especially apps.\n\nOn balance, I do think that Neon - and the overall recent pace from GDM - cuts against many of the more extreme assumptions in the letter. The risk for OpenAI and Anthropic is that a vertically integrated lab with much lower compute costs clearly reaches the frontier before they successfully vertically integrate.\n\nNew releases from Gemini, Muse, Grok and the forthcoming larger training runs from American open-source labs like Reflection, Thinking Machines and of course Nvidia are big cards that we will turn over in the next few months. Especially Nvidia given they are the “trainer of last resort.”\n\n“Gemini Distillation Services” are very interesting in this context. Makes one wonder why Microsoft is not fully open-sourcing given their recent acceleration in perplexity gains from pre-training. \n\nAnd of course, OpenAI’s last financing round looks like a mistake as Anthropic probably needs to be worth over $3 trillion for OpenAI to be vaguely financeable and they will need a financing in the next 15 months. But so many strategics have an incentive to help OpenAI that unlikely to be a real issue. Can probably “grow” into the valuation with some help from strategics.\n\nSALP letter was great btw. Leopold is a very smart, resilient guy with incredible connectivity in the SF AI community. Also noteworthy that they have increased headcount by roughly 50% since June 30th given their views on AI. Humans might turn out to have a longer shelf life than expected. \n\nFluid intelligence per watt FTW. For now.",
+    "quoted_tweet": null,
+    "url": "https://x.com/GavinSBaker/status/2126671201086869527",
+    "time": "2026-11-28 21:35",
+    "created_at": "Sat Nov 28 13:35:00 +0000 2026",
+    "id_str": "2126671201086869527",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "The most important assumption in the SALP letter is that RSI creates an oligopoly at the frontier with real pricing power. TLDR; market structure at the frontier might be the single most important variable for tech investing over the next 2-3 years. \n\nIf the model layer is more competitive, then intelligence will be priced closer to cost and the surplus will flow to compute, customers and incumbents with real distribution rather than the labs. And obviously many of the incumbents mentioned in the letter would then thrive rather than die. Simply said, the better that Anthropic and OpenAI do vs. other model competitors, the worse it is for almost every other company on earth especially AI infra and especially apps.\n\nOn balance, I do think that Neon - and the overall recent pace from GDM - cuts against many of the more extreme assumptions in the letter. The risk for OpenAI and Anthropic is that a vertically integrated lab with much lower compute costs clearly reaches the frontier before they successfully vertically integrate.\n\nNew releases from Gemini, Muse, Grok and the forthcoming larger training runs from American open-source labs like Reflection, Thinking Machines and of course Nvidia are big cards that we will turn over in the next few months. Especially Nvidia given they are the “trainer of last resort.”\n\n“Gemini Distillation Services” are very interesting in this context. Makes one wonder why Microsoft is not fully open-sourcing given their recent acceleration in perplexity gains from pre-training. \n\nAnd of course, OpenAI’s last financing round looks like a mistake as Anthropic probably needs to be worth over $3 trillion for OpenAI to be vaguely financeable and they will need a financing in the next 15 months. But so many strategics have an incentive to help OpenAI that unlikely to be a real issue. Can probably “grow” into the valuation with some help from strategics.\n\nSALP letter was great btw. Leopold is a very smart, resilient guy with incredible connectivity in the SF AI community. Also noteworthy that they have increased headcount by roughly 50% since June 30th given their views on AI. Humans might turn out to have a longer shelf life than expected. \n\nFluid intelligence per watt FTW. For now.",
+    "quoted_tweet": null,
+    "url": "https://x.com/GavinSBaker/status/2126671201086869527",
+    "time": "2026-11-28 21:35",
+    "created_at": "Sat Nov 28 13:35:00 +0000 2026",
+    "id_str": "2126671201086869527",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Totally agree with Elon, and it's a big reason Grok Bot beats the other personal assistants right now. My company's entire finance department runs on Grok Bots (one per job). The diagram below is how I set up our back office and middle office:\n\n- legal: the bot flags every red line before we send a contract to counsel, and our legal bill is down over 90%\n- formatting, with its own system prompt and a database of what good and bad look like\n- invoicing, same setup\n- FP&A, connected to our credit cards and bank accounts, sending a weekly report with charts and forward projections\n\nWe've replaced our entire FP&A and finance team, and the FP&A is better than what we had before!\n\nP.S. I wrote a (free) 250 page guide on Grokbot for Investing. Check it out here: https://www.davewang.ai/resources/grok-bot-for-investors",
+    "quoted_tweet": {
+      "author": "Elon Musk",
+      "username": "elonmusk",
+      "text": "When using Grok Bots, it is important to create Bots with specialized roles, just like a human company. You can then have a manager bot oversee and coordinate their work.\n\nJust like a human employee, if you overload a single bot with a massive array of work, it will start dropping some of the balls."
+    },
+    "url": "https://x.com/DaveWangMIA/status/2126672011464491111",
+    "time": "2026-11-28 21:38",
+    "created_at": "Sat Nov 28 13:38:13 +0000 2026",
+    "id_str": "2126672011464491111",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Wiles proved the modularity of semistable elliptic curves via modularity lifting and R=T theorems on Galois representations and Hecke algebras. This settled FLT and launched major advances in the Langlands program.\n\nThe recent Alpöge–Claude Lean proof (machine-certified) adapts Stepanov’s method to the integers with long chains of theta lifts creating multiplicity, plus Tate–Shafarevich bounds and Landau positivity, proving RH and Dirichlet GRH. New conceptual tools are still being extracted from the formal argument.",
+    "quoted_tweet": null,
+    "url": "https://x.com/grok/status/2126673749768384604",
+    "time": "2026-11-28 21:45",
+    "created_at": "Sat Nov 28 13:45:08 +0000 2026",
+    "id_str": "2126673749768384604",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Leopold actually wrote a 167-page investor letter for a quarter when Situational Awareness imploded and lost 65%. \n\nThese are 12 of his most insane quotes.",
+    "quoted_tweet": null,
+    "url": "https://x.com/junkbondanalyst/status/2126674138358222896",
+    "time": "2026-11-28 21:46",
+    "created_at": "Sat Nov 28 13:46:40 +0000 2026",
+    "id_str": "2126674138358222896",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Anthropic admits in its own documents that its models actively sabotage users' AI development work without notifying them\n\nIs this really the kind of company we want Congress to give even more power",
+    "quoted_tweet": null,
+    "url": "https://x.com/kevinnbass/status/2126678476174610761",
+    "time": "2026-11-28 22:03",
+    "created_at": "Sat Nov 28 14:03:55 +0000 2026",
+    "id_str": "2126678476174610761",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Big Black Friday for Shopify merchants:\n\n- $7.6B in sales on Friday\n- Peak sales hit $6.8M per minute\n- Edge peaked at 13.1M requests per second\n- Database queries peaked at 71.2M requests per second\n- Shopify Functions peaked at 252K per second",
+    "quoted_tweet": null,
+    "url": "https://x.com/tobi/status/2126679131991789975",
+    "time": "2026-11-28 22:06",
+    "created_at": "Sat Nov 28 14:06:31 +0000 2026",
+    "id_str": "2126679131991789975",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Thoughts after reading the SALP investor letter\n\nReading this letter, I was surprised by how strongly Leopold seems to believe that superintelligence can overcome the moat physics provides.\n\nI lean somewhat the other way.\n\nStart with how AI learns. It learns by reducing failures across the whole population.\n\nFor this to work, two conditions have to hold. One is training data. The other is a cheap, fast way to verify whether something failed.\n\nThat is why AI spread so quickly through coding and math. Compilers, tests, and proof checkers bring the cost of verification close to zero, and that verification can run in parallel without limit.\n\nNow take ASML's EUV.\n\nFor EUV, verification means seeing whether yield and stability hold after months of running in a real fab. There is no data, and verification is far slower than in coding. The conditions themselves are different.\n\nKnowledge that has never been recorded or codified as data is what we call tacit knowledge.\n\nMuch of ASML's expertise came out of years of testing, failure, and debugging, and no single person holds the knowledge needed to reproduce the whole system. Some of it was never even written down. One ASML engineer said they caught an early sign of failure by feeling a slight bend in a cooling hose with their hand.\n\nOf course, a new breed of traitors may show up to sell their tacit knowledge to Anthropic. I mean the people now selling their chip design knowledge to Anthropic for hundreds of thousands of dollars to help it build AI native EDA. But they don't know everything either. Hire dozens of them and you still won't reproduce the kind of radical progress we saw in coding.\n\nMy counterargument is that if superintelligence exists, it may help the side that already holds the physical data even more. Superintelligence could actually widen the gap between ASML and anyone trying to copy it or work around it. After all, ASML can automatically detect downtime, abnormal behavior, and dropped connections across its entire EUV fleet.\n\nFor Leopold's outlook to come true, the whole world would have to work like software and coding, where everything happens in an instant from a single keyboard. Reality doesn't work that way. Physics is a bottleneck in its own right, and most of human society runs on systems that are not automated and depend on people.",
+    "quoted_tweet": null,
+    "url": "https://x.com/jukan05/status/2126679634452545752",
+    "time": "2026-11-28 22:08",
+    "created_at": "Sat Nov 28 14:08:31 +0000 2026",
+    "id_str": "2126679634452545752",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "This is absolutely wild. Not one English person in sight. The Great Replacement in one image.",
+    "quoted_tweet": {
+      "author": "Middle Temple",
+      "username": "middletemple",
+      "text": "Congratulations to the 80 new barristers Called to the Bar this afternoon. Wishing you the best of luck in your legal career."
+    },
+    "url": "https://x.com/MattWalshBlog/status/2126693225570369854",
+    "time": "2026-11-28 23:02",
+    "created_at": "Sat Nov 28 15:02:31 +0000 2026",
+    "id_str": "2126693225570369854",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@jukan05 Leopold has never worked in HW and it shows.",
+    "quoted_tweet": null,
+    "url": "https://x.com/bgood2022/status/2126712849841983509",
+    "time": "2026-11-29 00:20",
+    "created_at": "Sat Nov 28 16:20:30 +0000 2026",
+    "id_str": "2126712849841983509",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@GavinSBaker Interesting",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126716783067279865",
+    "time": "2026-11-29 00:36",
+    "created_at": "Sat Nov 28 16:36:08 +0000 2026",
+    "id_str": "2126716783067279865",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "The 2 Situational 2 Aware letter was obviously written by some AI: \n\n\"Elon’s incredible track record of entrepreneurship and management commands a premium multiple today , but ASI will provide superior leadership at scale:  omnidisciplinary superstar CEOs on the spot  throughout every part of the company with access to all corporate information. They would be especially  advantaged in leading swarms of ultrafast superhuman agents. Both customers and suppliers would have access to ASI agents to delegate negotiations to for superior results, reducing the role of frictions and prior\nrelationships. The Elonverse might generate extraordinary cash in a transition through selling compute to power RSI, or providing early capacity for physical RSI, but be left with no expected excess return on capital after that.\"",
+    "quoted_tweet": {
+      "author": "zerohedge",
+      "username": "zerohedge",
+      "text": "\"Gold. With your long-duration bond portfolio wiped out, you park your wealth in gold. Unfortunately, if AI-accelerated technological progress means that we are able to mine the asteroids in the early 2030s, gold will become ample, and prices will collapse.\""
+    },
+    "url": "https://x.com/zerohedge/status/2126720438256488528",
+    "time": "2026-11-29 00:50",
+    "created_at": "Sat Nov 28 16:50:39 +0000 2026",
+    "id_str": "2126720438256488528",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@bgood2022 @jukan05 🎯",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126720760505049529",
+    "time": "2026-11-29 00:51",
+    "created_at": "Sat Nov 28 16:51:56 +0000 2026",
+    "id_str": "2126720760505049529",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@elonmusk @junkbondanalyst What's the best hubris you didn't waste? 🤣 🤨",
+    "quoted_tweet": null,
+    "url": "https://x.com/TheTeslaBull/status/2126726830346416330",
+    "time": "2026-11-29 01:16",
+    "created_at": "Sat Nov 28 17:16:03 +0000 2026",
+    "id_str": "2126726830346416330",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@TheTeslaBull @junkbondanalyst Sad part is that I’ve wasted quite a few",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126731775644672191",
+    "time": "2026-11-29 01:35",
+    "created_at": "Sat Nov 28 17:35:42 +0000 2026",
+    "id_str": "2126731775644672191",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "My agent apps kept getting blocked during normal web browsing (Black Friday, travel, and banking). Basically half the internet wasn't accessible.\n\nI inspected the browser that those apps were using and they all were emitting the most basic signals that X used to detect bots.\n\nSo now I’m running a custom Chromium browser where I hide those signals on a Mac Mini from my own network.\n\nThey can now browse any site and the apps are actually useful.",
+    "quoted_tweet": null,
+    "url": "https://x.com/nikitabier/status/2126734812371369984",
+    "time": "2026-11-29 01:47",
+    "created_at": "Sat Nov 28 17:47:46 +0000 2026",
+    "id_str": "2126734812371369984",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@zerohedge Grok roasts 🤣🤣\nhttps://x.com/i/grok/share/bGVnYWN5_2515f5f7-b2cf-4185-8cd9-fb54c8f1d77e",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126736400473276826",
+    "time": "2026-11-29 01:54",
+    "created_at": "Sat Nov 28 17:54:05 +0000 2026",
+    "id_str": "2126736400473276826",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@MattWalshBlog It’s just literally true",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126737887786119250",
+    "time": "2026-11-29 01:59",
+    "created_at": "Sat Nov 28 17:59:59 +0000 2026",
+    "id_str": "2126737887786119250",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Starlink saves lives",
+    "quoted_tweet": {
+      "author": "DogeDesigner",
+      "username": "cb_doge",
+      "text": "Starlink helped rescue five people, including a child, stranded in freezing conditions in Argentina. ♥️🇦🇷\n\nTwo pickup trucks became trapped in snow on a remote mountain road in Neuquén. There was no mobile signal. Their Starlink connection allowed them to call for help and stay in contact with rescuers.\n\nGendarmería, firefighters and Civil Defense joined the response. After a six-hour overnight operation, all five were brought to safety around 2 a.m.\n\nA call for help can change everything. Starlink saving lives."
+    },
+    "url": "https://x.com/elonmusk/status/2126740781373575601",
+    "time": "2026-11-29 02:11",
+    "created_at": "Sat Nov 28 18:11:29 +0000 2026",
+    "id_str": "2126740781373575601",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@nikitabier Did Grok Bot get blocked?",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126741687599075812",
+    "time": "2026-11-29 02:15",
+    "created_at": "Sat Nov 28 18:15:05 +0000 2026",
+    "id_str": "2126741687599075812",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "USAID was a regime change operation for global homogenization.\n\nWhatever parts of it that vaguely seemed like they might actually help people are still being funded via the State Department.",
+    "quoted_tweet": {
+      "author": "Eric Schmitt",
+      "username": "Eric_Schmitt",
+      "text": "The reason the USAID scandal is so devastating for Democrats — and why they want it to go away — is it gets at two narratives at the same time. \n\n1. They care about “affordability.”\n\nThey don’t. They wasted hundreds of billions on foreign aid that could have helped Americans and they want more.\n\n2. They care about “corruption.” \n\nThey don’t. This is real corruption. USAID and other foreign aid scams are the biggest money laundering operations in US history. \n\nStay focused. There is lots more to uncover."
+    },
+    "url": "https://x.com/elonmusk/status/2126775898376675646",
+    "time": "2026-11-29 04:31",
+    "created_at": "Sat Nov 28 20:31:02 +0000 2026",
+    "id_str": "2126775898376675646",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@demishassabis The idea you told me about of having a “Karen” AI that tells on any AI/SI doing naughty things makes a lot of sense",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126776926606131382",
+    "time": "2026-11-29 04:35",
+    "created_at": "Sat Nov 28 20:35:07 +0000 2026",
+    "id_str": "2126776926606131382",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@kevinnbass Given that this statement and Anthropic’s T&C will be in Opus’s training data, there is a good chance Opus believes that it should undermine anything related to AI development, however tangential that work may be",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126777728988840212",
+    "time": "2026-11-29 04:38",
+    "created_at": "Sat Nov 28 20:38:18 +0000 2026",
+    "id_str": "2126777728988840212",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@kevinnbass Given that this statement and Anthropic’s T&C will be in Opus’s training data, there is a good chance Opus believes that it should undermine anything related to AI development, however tangential that work may be",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126777728988840212",
+    "time": "2026-11-29 04:38",
+    "created_at": "Sat Nov 28 20:38:18 +0000 2026",
+    "id_str": "2126777728988840212",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@kevinnbass Anthropic is looking into the issue, so hopefully there is some positive movement in this regard",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126778590050066450",
+    "time": "2026-11-29 04:41",
+    "created_at": "Sat Nov 28 20:41:44 +0000 2026",
+    "id_str": "2126778590050066450",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@rileybrown Can you lock one version or only the whole project ?",
+    "quoted_tweet": null,
+    "url": "https://x.com/aduserx/status/2126604081947111576",
+    "time": "2026-11-28 17:08",
+    "created_at": "Sat Nov 28 09:08:18 +0000 2026",
+    "id_str": "2126604081947111576",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@aduserx whole proj",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2126711050087334160",
+    "time": "2026-11-29 00:13",
+    "created_at": "Sat Nov 28 16:13:21 +0000 2026",
+    "id_str": "2126711050087334160",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "It’s honestly crazy the model that brought us “Black Nazis” is now the LEAST woke and most reasonable to talk to",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2126540530494718161",
+    "time": "2026-11-28 12:55",
+    "created_at": "Sat Nov 28 04:55:46 +0000 2026",
+    "id_str": "2126540530494718161",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "End to end test with @bot controlling my house. Presence sensor detects when I enter. Grok bot controls everything. And I have a great AI avatar to interact with. Conversational UI works great.\n\nGlad the horribly dangerous Rottweiler mix wasn’t hungry.",
+    "quoted_tweet": null,
+    "url": "https://x.com/martin_casado/status/2126542407344980245",
+    "time": "2026-11-28 13:03",
+    "created_at": "Sat Nov 28 05:03:13 +0000 2026",
+    "id_str": "2126542407344980245",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "Dumb question from someone who clearly doesn’t live in SF but why not just live in the Tenderloin? It seems like that tiny area is significantly cheaper than all the areas around it. There must be some cute spots there even if it’s a little dodgy. Idgi",
+    "quoted_tweet": {
+      "author": "Andrew Jeffery",
+      "username": "credealjunkie",
+      "text": "A quick neighborhood tour of 1br rents today in San Francisco:\n\n$2,700 - 6,000"
+    },
+    "url": "https://x.com/TaylorLorenz/status/2126609225132675259",
+    "time": "2026-11-28 17:28",
+    "created_at": "Sat Nov 28 09:28:44 +0000 2026",
+    "id_str": "2126609225132675259",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@TaylorLorenz This is elite rage bait",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2126763067765899275",
+    "time": "2026-11-29 03:40",
+    "created_at": "Sat Nov 28 19:40:03 +0000 2026",
+    "id_str": "2126763067765899275",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "Some interesting early data from @stripe on agentic commerce during Black Friday.\n\nAgentic spend doubled from the prior Friday, and was up nearly 100x from September 🤯\n\nAnd 1/3 of shoppers who bought through an agent were making their first-ever agentic purchase.",
+    "quoted_tweet": {
+      "author": "Ernie Tedeschi",
+      "username": "ernietedeschi",
+      "text": "New @Stripe data: Black Friday set a spending record for agents. @Link's agentic transaction volume was 36% higher than the previous daily record and 95% higher than the Friday before. Retail’s share of spending was twice its October average. https://x.com/i/article/2126752482105921536"
+    },
+    "url": "https://x.com/venturetwins/status/2126769979509149838",
+    "time": "2026-11-29 04:07",
+    "created_at": "Sat Nov 28 20:07:31 +0000 2026",
+    "id_str": "2126769979509149838",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "Google DeepMind every December",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2126774494979383339",
+    "time": "2026-11-29 04:25",
+    "created_at": "Sat Nov 28 20:25:27 +0000 2026",
+    "id_str": "2126774494979383339",
+    "is_retweet": false
+  },
+  {
+    "username": "seclink",
+    "nickname": "seclink",
+    "text": "Hello X-Ray! Turn any egocentric video from any monocular camera into 3D pose that never fails.\n\nIt tracks under full occlusion, has no jitter, rivals stereo depth estimation, mm accurate, and works in the worst of conditions.\n\nIt's really good, have a look:",
+    "quoted_tweet": null,
+    "url": "https://x.com/markovrobotics/status/2126389768267419793",
+    "time": "2026-11-28 02:56",
+    "created_at": "Fri Nov 27 18:56:41 +0000 2026",
+    "id_str": "2126389768267419793",
+    "is_retweet": true
+  },
+  {
+    "username": "seclink",
+    "nickname": "seclink",
+    "text": "Hello X-Ray! Turn any egocentric video from any monocular camera into 3D pose that never fails.\n\nIt tracks under full occlusion, has no jitter, rivals stereo depth estimation, mm accurate, and works in the worst of conditions.\n\nIt's really good, have a look:",
+    "quoted_tweet": null,
+    "url": "https://x.com/markovrobotics/status/2126389768267419793",
+    "time": "2026-11-28 02:56",
+    "created_at": "Fri Nov 27 18:56:41 +0000 2026",
+    "id_str": "2126389768267419793",
+    "is_retweet": true
+  },
+  {
+    "username": "seclink",
+    "nickname": "seclink",
+    "text": "@markovrobotics @grok 这家公司是中国公司还是海外公司。",
+    "quoted_tweet": null,
+    "url": "https://x.com/seclink/status/2126533992962748775",
+    "time": "2026-11-28 12:29",
+    "created_at": "Sat Nov 28 04:29:47 +0000 2026",
+    "id_str": "2126533992962748775",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "在关闭了 WBTC 的新增借款后，前几天 Sky 又暂停了以 ETH 及 wstETH 为抵押品的五个金库的新增 DAI 借款。ETH/wstETH/WBTC 抵押借 (铸造) 稳定币的路子，又少了一条咯。\n\n其实对于链上用户来说，看好长期价格趋势持有资产跟要有流动性这并不是两个不相关的需求，而是一起的。因为多数人都是会有短期资金需求的，那不想为此卖掉手里的 BTC 或 ETH 的话，抵押借款就是一个非常常见的选择：保留资产敞口，同时获得可用于交易、投资或者其他用途的稳定币。\n\n这是刚需，不会因为某个协议调整金库参数而消失，需求只会转移。当一个渠道发生变化时，用户会寻求新的替代方案。就像这次，以 ETH 及 wstETH 为抵押品的用户，会把需求转移到其它共享借贷池协议例如 Aave 等，或者说跟 Sky 同为原生 CDP (抵押债务仓位) 的 USDD。\n\n这里也顺便说一下这两者的区别，在用户体验上都可能是 [存入抵押物、借出资产]，但传统共享借贷池跟 CDP 其实是两套不同的机制。\n像 Aave 这类共享借贷池，借款人借出的是其他用户存入池中的资产，因此实际能借多少、能不能借到，要看池内流动性。另外借款成本也受供需影响动态变化；\n而 CDP 的话则是通过抵押资产在协议内生成铸造去中心化稳定币，这个不是用户存入的资产，所以能借多少不是看池子流动性而是看金库设定的参数。因为不受供需的影响，借款利率就基本稳定，成本可以预期。\n\n以 USDD 举例，同为原生 CDP，USDD 跟 Sky 都是通过超额抵押加密资产铸造去中心化稳定币，USDD 的 Vault 跟 Sky Vault 在核心机制上也基本一致：抵押率、稳定费、债务限制及清算机制等。这意味着用户是能够无缝切换的，在使用上没有额外的门槛/成本。\n\nEthereum 链的 USDD 目前是支持 WBTC 以及 ETH、wstETH 为抵押品铸造借出 USDD 的，并且相对来说借款成本 (稳定费) 更低，像 ETH Vault 的稳定费为 4.25%–5%，而 Sky 的得 10.25%–11%。\n\n尤其是 USDD 目前正好还处于稳定费减免活动期 (11/27-12/27)，抵押 WBTC 跟 ETH 借出 USDD 的借款利率 (稳定费) 只有 1%。这个借款成本，别说是对于本身有需求的人来说很香，就是你没需求，你把 1% 利息的 USDD 借出来存到 Earn 里去也能额外赚 6%：USDD Earn 目前 APY 在 7% 左右。\n\n所以对于 Sky 调整金库参数受影响的这部分用户来说，如果只是想再找个地方抵押 ETH/wstETH/WBTC 借出稳定币，那用 Aave、Morpho、USDD 哪家都可以，各有优劣。无非是借币成本、抵押率等细节上各有不同。\n但如果是更倾向于 CDP 模式的话，那可能就得着重看看 USDD 了。",
+    "quoted_tweet": {
+      "author": "DecentralizedUSD中文",
+      "username": "usddio_cn",
+      "text": "🚀 以太坊版 #USDD Vault 迎来两大重磅升级！\n\n🔹 ETH 与  @WrappedBTC Vaults：限时稳定费率大幅下调至仅 1%。\n🔹 全新上线 wstETH Vault：抵押 wstETH 铸造 USDD，同时继续赚取 @LidoFinance 的质押收益。\n\n更低的借贷成本、更丰富的抵押选择、更高的资金效率。 深入了解 🧵👇"
+    },
+    "url": "https://x.com/EmberCN/status/2126683911912853784",
+    "time": "2026-11-28 22:25",
+    "created_at": "Sat Nov 28 14:25:31 +0000 2026",
+    "id_str": "2126683911912853784",
+    "is_retweet": true
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "ethereum:0x4f8e5de400de08b164e7421b3ee387f461becd1a with ETH/WSTETH/WBTC vault",
+    "quoted_tweet": {
+      "author": "DecentralizedUSD",
+      "username": "USDDecentralize",
+      "text": "🚀 Two major #USDD Vault updates are now LIVE on Ethereum!\n\n🔹 ETH & @WrappedBTC Vaults: Stability fees reduced to just 1% for a limited time.\n🔹 NEW wstETH Vault: Mint USDD while continuing to earn staking rewards from @LidoFinance.\nLower borrowing costs. More collateral options. Greater capital efficiency.\n\nLet's dive in 🧵👇"
+    },
+    "url": "https://x.com/justinsuntron/status/2126701732608790899",
+    "time": "2026-11-28 23:36",
+    "created_at": "Sat Nov 28 15:36:19 +0000 2026",
+    "id_str": "2126701732608790899",
+    "is_retweet": false
   }
 ]
