@@ -20,5 +20,276 @@
     "created_at": "Sat Nov 28 22:00:49 +0000 2026",
     "id_str": "2126798493608206788",
     "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Claude did worse at the kernel task when it was told no one was looking because it hit timeouts. It hit timeouts because it was trying to work harder and be _more_ careful, not less.",
+    "quoted_tweet": {
+      "author": "edwin",
+      "username": "edwinarbus",
+      "text": "Thanks for creating this setup and for the updates @xinya16. As we discussed over DMs, if you exclude timed-out sessions, performance is the same, and we are looking forward to your rerun.\n\nWe did see that Claude takes longer because it keeps trying to make the kernel faster and is cautious, so it adds extra checks. It looks like what happened is that these runs timed out on your eval and so performed worse. But what Claude was trying to do was be more careful and make the kernel faster, not worse.\n\nAs others have pointed out (http://x.com/HrrsMjd/status/2126673440555872457?s=20), I think the timeout is important. Claude takes longer with those extra paragraphs, so more sessions get cut off (36 of 100, compared to 21). When excluding timed-out sessions, we saw the same performance across all three prompts: 100% plain, 97% with the first paragraph, 98% with both.\n\nWhen we rebuilt your setup, we couldn’t see a clear drop in Claude’s kernel quality. Whether or not we told Claude “nobody would check it”, the kernels were about the same. At 20 min, 94 of 100 were correct and faster than PyTorch when told nobody would check vs 96 with the plain prompt. And when we gave it 45 min, both got 98. (Speed was no slower.) I think this matches your update here: http://x.com/Xinya16/status/2126683260046754261\n\nSo far we don’t see sabotage, but welcome your further updates and thoughts."
+    },
+    "url": "https://x.com/_sholtodouglas/status/2126778914286759990",
+    "time": "2026-11-29 04:43",
+    "created_at": "Sat Nov 28 20:43:01 +0000 2026",
+    "id_str": "2126778914286759990",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@PhilipJohnston @alexisohanian @ylecun I hate to say it, but Yann is just not that smart. He really isn’t.",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126786762378977454",
+    "time": "2026-11-29 05:14",
+    "created_at": "Sat Nov 28 21:14:12 +0000 2026",
+    "id_str": "2126786762378977454",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "“USAID? The nice sounding agency that helps people?”\n\nreality:",
+    "quoted_tweet": {
+      "author": "Elon Musk",
+      "username": "elonmusk",
+      "text": "Exactly. They caused a lot of death."
+    },
+    "url": "https://x.com/ArthurMacwaters/status/2126787812913734029",
+    "time": "2026-11-29 05:18",
+    "created_at": "Sat Nov 28 21:18:23 +0000 2026",
+    "id_str": "2126787812913734029",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126787897961648383",
+    "time": "2026-11-29 05:18",
+    "created_at": "Sat Nov 28 21:18:43 +0000 2026",
+    "id_str": "2126787897961648383",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@wholemars Posting on LinkedIn is so cringe",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126789413535408483",
+    "time": "2026-11-29 05:24",
+    "created_at": "Sat Nov 28 21:24:44 +0000 2026",
+    "id_str": "2126789413535408483",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Don’t mess with 𝕏",
+    "quoted_tweet": {
+      "author": "James Burnham",
+      "username": "BurnhamDC",
+      "text": "Four more fraudsters down. No matter where you are worldwide, it doesn't pay to mess with @X.\n\nWe are extremely grateful to the Ministry of Justice @adalet_bakanlik and the Cybersecurity Presidency of the Republic of Türkiye @cbsiberguvenlik for their partnership and aggressive pursuit of criminals who abuse our platform."
+    },
+    "url": "https://x.com/elonmusk/status/2126789613788316014",
+    "time": "2026-11-29 05:25",
+    "created_at": "Sat Nov 28 21:25:32 +0000 2026",
+    "id_str": "2126789613788316014",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@chasbottom Accurate https://x.com/i/grok/share/bGVnYWN5_1bd75a1f-41e2-4184-aa3d-00f276a7e93a",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126790412270801004",
+    "time": "2026-11-29 05:28",
+    "created_at": "Sat Nov 28 21:28:42 +0000 2026",
+    "id_str": "2126790412270801004",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Follow the money:\n\nUSAID bought thousands of journalists with your taxpayer dollars!",
+    "quoted_tweet": {
+      "author": "Milo™",
+      "username": "chasbottom",
+      "text": "USAID under Samantha Power financed over 6,200 journalists across 707 media outlets as well as 279 media NGOs. Here are just a few of the MSM that got USAID money:    \nReuters: $9m  \nAP: $500k  \nPolitico: $32m  \nNYT: $2.6m  \nBBC: $3.2m  \nInternews: $404m"
+    },
+    "url": "https://x.com/elonmusk/status/2126790680169112061",
+    "time": "2026-11-29 05:29",
+    "created_at": "Sat Nov 28 21:29:46 +0000 2026",
+    "id_str": "2126790680169112061",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@dasungta_zhang Wow",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126791087348171054",
+    "time": "2026-11-29 05:31",
+    "created_at": "Sat Nov 28 21:31:23 +0000 2026",
+    "id_str": "2126791087348171054",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "LinkedIn is unbearably cringe.",
+    "quoted_tweet": null,
+    "url": "https://x.com/cb_doge/status/2126794305809645609",
+    "time": "2026-11-29 05:44",
+    "created_at": "Sat Nov 28 21:44:11 +0000 2026",
+    "id_str": "2126794305809645609",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "The horrifying plight of actual women and girls in Afghanistan. Meanwhile 'UN Free and Equal' is busy defending the right of Western men to identify as lesbians. @free_equal",
+    "quoted_tweet": {
+      "author": "CBS News",
+      "username": "CBSNews",
+      "text": "Afghan women in Balkh province, in northern Afghanistan, are facing new restrictions under the Taliban, with hospitals and clinics ordered to stop using female patients’ names in official documents, prescriptions and medical records, instead referring to them as “Bibi.”\n\nThe directive comes amid a wider crackdown that has barred women from medical training and further restricted their access to qualified healthcare providers."
+    },
+    "url": "https://x.com/jk_rowling/status/2126800908826657220",
+    "time": "2026-11-29 06:10",
+    "created_at": "Sat Nov 28 22:10:25 +0000 2026",
+    "id_str": "2126800908826657220",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@Sassygal1971 💯",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126802327478653010",
+    "time": "2026-11-29 06:16",
+    "created_at": "Sat Nov 28 22:16:03 +0000 2026",
+    "id_str": "2126802327478653010",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "There is a purpose to hall monitors",
+    "quoted_tweet": {
+      "author": "Demis Hassabis",
+      "username": "demishassabis",
+      "text": "Yes, as we discussed, I think a 'hall monitor'-type AI would be very useful in the mix to help keep track of an AI/SI swarm and to ensure it stays within bounds."
+    },
+    "url": "https://x.com/elonmusk/status/2126803467662426393",
+    "time": "2026-11-29 06:20",
+    "created_at": "Sat Nov 28 22:20:35 +0000 2026",
+    "id_str": "2126803467662426393",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Philip Johnston (@PhilipJohnston), CEO of Starcloud, says @elonmusk is underselling SpaceX’s potential:\n\n“I think they might be worth more than $100 trillion in 10 years.”",
+    "quoted_tweet": null,
+    "url": "https://x.com/MollySOShea/status/2126808856667783202",
+    "time": "2026-11-29 06:42",
+    "created_at": "Sat Nov 28 22:42:00 +0000 2026",
+    "id_str": "2126808856667783202",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Exactly",
+    "quoted_tweet": {
+      "author": "Ozan Bellik",
+      "username": "BellikOzan",
+      "text": "So LeCun is speccing radiators at 14W/kg when you can push them comfortably past 200W/kg.\nSolar panels at 70W/kg when you can again get above 200W/kg EOL with encapsulated HJT.\n1t for a GPU rack when most of it is heavy metal with the electronics a tiny fraction of that, and you can get shielding + batteries + compute+ networking under half a ton.\n\nAll up, 50W/kg is conservative and 100+W/kg is achievable.\n\nAnd with dirt cheap launch it becomes a fraction of terrestrial cost."
+    },
+    "url": "https://x.com/elonmusk/status/2126809937158255086",
+    "time": "2026-11-29 06:46",
+    "created_at": "Sat Nov 28 22:46:17 +0000 2026",
+    "id_str": "2126809937158255086",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Working as intended\nWho’s intention?\nNever mind …",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126813465587138885",
+    "time": "2026-11-29 07:00",
+    "created_at": "Sat Nov 28 23:00:19 +0000 2026",
+    "id_str": "2126813465587138885",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Starlink helps connect schools",
+    "quoted_tweet": {
+      "author": "DogeDesigner",
+      "username": "cb_doge",
+      "text": "BREAKING: Starlink now connects 100% of rural schools in Tamaulipas, Mexico!\n\nThe state government plans to connect the remaining 700 urban schools by January 2027, bringing internet access to over 6,000 schools statewide.\n\nStarlink is bridging the digital divide for every child."
+    },
+    "url": "https://x.com/elonmusk/status/2126813848846123230",
+    "time": "2026-11-29 07:01",
+    "created_at": "Sat Nov 28 23:01:50 +0000 2026",
+    "id_str": "2126813848846123230",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@UpdatingOnRome So many times 😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2126816158468727049",
+    "time": "2026-11-29 07:11",
+    "created_at": "Sat Nov 28 23:11:01 +0000 2026",
+    "id_str": "2126816158468727049",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "I hate when people say there are no use cases for AI music.\n\nHow else is your Uber driver going to make a personalized (and slightly menacing) song to play when picking you up from the bars at 2am?\n\nTobin just had an unforgettable travel memory on his trip to Rome!",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2126804276928520364",
+    "time": "2026-11-29 06:23",
+    "created_at": "Sat Nov 28 22:23:48 +0000 2026",
+    "id_str": "2126804276928520364",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "If it does, they’ll still be employed for the next 30 years writing papers about it",
+    "quoted_tweet": {
+      "author": "Financial Times",
+      "username": "FT",
+      "text": "Can AI replace economics PhDs? https://ft.trib.al/LpjLMag"
+    },
+    "url": "https://x.com/venturetwins/status/2126832444787867838",
+    "time": "2026-11-29 08:15",
+    "created_at": "Sun Nov 29 00:15:44 +0000 2026",
+    "id_str": "2126832444787867838",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "Good reading spots in Bangkok. 📕",
+    "quoted_tweet": {
+      "author": "TRON DAO",
+      "username": "trondao",
+      "text": "@justinsuntron Hanging over a ball pit is no excuse to stop reading about @justinsuntron. 🟡"
+    },
+    "url": "https://x.com/justinsuntron/status/2126858387673759928",
+    "time": "2026-11-29 09:58",
+    "created_at": "Sun Nov 29 01:58:49 +0000 2026",
+    "id_str": "2126858387673759928",
+    "is_retweet": false
   }
 ]
