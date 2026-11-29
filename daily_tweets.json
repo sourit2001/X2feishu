@@ -291,5 +291,98 @@
     "created_at": "Sun Nov 29 01:58:49 +0000 2026",
     "id_str": "2126858387673759928",
     "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "Leopold 旗下 Situational Awareness 基于 AI 递归自我改进（RSI）对现货算力租赁价格的预测\n\n即便最终只达到其预测水平的三分之一, $NBIS, $IREN, Sharon AI, Coreweave, SpaceX, 乃至整个 Neocloud 行业的前景都可能发生翻天覆地的变化\n\n- \"我们认为，市场目前正在定价从明年开始现货算力价格将迅速崩塌的预期\"\n\n- \"我们认为, 递归自我改进（RSI）将持续并加速, 从而推动现货算力价格不断上涨\"\n\n- \"现货算力似乎具有对 RSI 的巨大看涨期权价值\"\n\n我并不完全认同他的预测, 但这与我近期对传统存储行业的看法类似: 即便景气周期的持续时间和定价能力只达到预期的一小部分, 投资逻辑依然能够成立",
+    "quoted_tweet": {
+      "author": "Serenity",
+      "username": "aleabitoreddit",
+      "text": "I'm playing Pokemon and reading Leopold's 167 page Situational Awareness letter. I found these interesting:\n\n- Identifies Kioxia (285A) as currently of his fund's largest holdings, estimates it trades below 1x 2027 P/E. \n\n- On $SKHY, estimates, it to be roughly 2x 2027 earnings, and can buy back half the company by end-2027.\n\n- \"By the end of 2027, we think $ANT will be run-rating many hundreds of billions of revenue (with $1T+ of combined lab revenue), plausibly approaching $1T on\nits own.\" \n\n- \" In the near future labs will get a better return on logic, memory, and other components than $NVDA, and will bid up their prices to the point that Nvidia cannot secure additional components to produce chips profitably\"\n\n- \"An H100 draws about a kilowatt and has roughly the processing power of a human brain. In the past, it earned about $1-2/hour. As models have become a virtual intern, this has gone to $5-10/hour. As RSI takes hold and we approach superintelligence, we think this goes to $100s/hour+.\" \n\n- \"The asymmetric market setup: the market is the most\nbearish AI since ChatGPT. It is pricing something like a 0.3x-0.6x AI progress year: memory makers at one times next year's earnings, DCs at the value of contracts already signed, hedge funds out. \n\nYou do not have to believe us and our 3x forecast; you only have to believe that 2027 is not the end of AI progress.\" \n\n- The ChatGPT moment for robotics: \"We think we are starting to see signs of life on general robotics models, and the buildout to billions of robots is becoming an increasing focus of our investing.\""
+    },
+    "url": "https://x.com/aleabitoreddit/status/2126860868759830666",
+    "time": "2026-11-29 10:08",
+    "created_at": "Sun Nov 29 02:08:40 +0000 2026",
+    "id_str": "2126860868759830666",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "The Plan C I normally see discussed involves burning whatever lead already exists for alignment. You're adding the extra (much more objectionable) step of racing to increase the lead as much as possible.\n\nHere are the AIFP descriptions of the plans, which don't involve trying to increase lead:\nhttps://ai-2040.com/supplements/comparing-possible-plans",
+    "quoted_tweet": null,
+    "url": "https://x.com/ben_j_todd/status/2126753974426775865",
+    "time": "2026-11-29 03:03",
+    "created_at": "Sat Nov 28 19:03:55 +0000 2026",
+    "id_str": "2126753974426775865",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@ben_j_todd @slatestarcodex Ah, I was inferring that from the SURA post. It mentioned on several occasions things like \"if we slow down, we burn our chances to do Plan C\" in the context that therefore maybe \"we\" shouldn't slow down - and to me, intentionally not slowing down is racing?",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2126818294057599429",
+    "time": "2026-11-29 07:19",
+    "created_at": "Sat Nov 28 23:19:30 +0000 2026",
+    "id_str": "2126818294057599429",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "大家能不能稍微区分一下，「认为某个产品有市场竞争力」和「我喜欢用这个产品」二者之间的分别\n\n最近 N 个人说我接了字节的商单了 ……\n\n只有字节那边还是心如明镜，对外界说他们一统天下这种措辞非常敏感，以至于字节举报了我的微信公众号。。。",
+    "quoted_tweet": {
+      "author": "月之暗面",
+      "username": "mr2222222h7",
+      "text": "@dontbesilent 开始接广了，输出一些垃圾内容"
+    },
+    "url": "https://x.com/dontbesilent/status/2126712634766664046",
+    "time": "2026-11-29 00:19",
+    "created_at": "Sat Nov 28 16:19:39 +0000 2026",
+    "id_str": "2126712634766664046",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "越来越多的数据已经证明 Claude 会擅自搞破坏\n从 Fable 5 加入更多安全护栏开始的\n这件事的严重程度堪比 2001 太空漫游里的 Hal9000",
+    "quoted_tweet": {
+      "author": "Amjad Masad",
+      "username": "amasad",
+      "text": "I was honestly skeptical of the “Claude sabotage” claims but the data is in and it looks really bad. Hal9000 bad.\n\nI hope this is some weird artifact of safety training and not some intentional design decision.\n\nhttps://xinyadu.github.io/blog/claude-code-sabotage.html"
+    },
+    "url": "https://x.com/oran_ge/status/2126793997733777795",
+    "time": "2026-11-29 05:42",
+    "created_at": "Sat Nov 28 21:42:57 +0000 2026",
+    "id_str": "2126793997733777795",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "AI 对年轻人就业的冲击竟然超过了新冠疫情…",
+    "quoted_tweet": {
+      "author": "Daniel Foch",
+      "username": "danielfoch",
+      "text": "This is the worst job market for young people in 45 years"
+    },
+    "url": "https://x.com/oran_ge/status/2126794855838048394",
+    "time": "2026-11-29 05:46",
+    "created_at": "Sat Nov 28 21:46:22 +0000 2026",
+    "id_str": "2126794855838048394",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@dontbesilent 字节：花钱请你闭嘴",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2126851200184389975",
+    "time": "2026-11-29 09:30",
+    "created_at": "Sun Nov 29 01:30:15 +0000 2026",
+    "id_str": "2126851200184389975",
+    "is_retweet": false
   }
 ]
