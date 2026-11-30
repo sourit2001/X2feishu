@@ -692,5 +692,547 @@
     "created_at": "Mon Nov 30 23:24:21 +0000 2026",
     "id_str": "2127544289211371568",
     "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Anthropic has released details of a creative and humbling cryptanalytic breakthrough against structured lattices. The attack, part of a release of four lattice papers, is set to change the course of modern internet cryptography.\n\npart 1: attack\n\nThe new attack targets the so-called \"module LWE\" (MLWE) assumption, the centrepiece of the NIST post-quantum standards. Both flagship schemes, ML-KEM (aka \"Kyber\") for encryption and ML-DSA (aka \"Dilithium\") for signatures, rest on MLWE for security.\n\nAsymptotically, the attack runs in quasi-polynomial time in the lattice dimension, think n^log(n). That's directionally akin to Shor's exponential speedup for factoring and discrete log. The speedup exploits module structure absent from vanilla \"learning with errors\" (LWE).\n\nThe first saving grace is that the attack is quantum, not classical. For ML-DSA there's time to migrate prior to qday. ML-KEM is less forgiving. Private internet traffic is now exposed to plausible harvest-now-decrypt-later (HNDL) attacks.\n\nThe second saving grace is impractical, even galactic, constants. That said, history points to large constants melting. For example SNARKs and FHE started out comically impractical, and Shor resource estimates have shrunk from 1B to 10K physical qubits.\n\nConfidence in MLWE may erode as lattice experts opine and the attack is refined. ML-DSA is easiest to disavow, with SLH-DSA (aka SPHINCS+) as an alternative. The not-yet-standardised FN-DSA (aka Falcon) signature scheme, also based on structured lattices, is being separately investigated for potential weak-key attacks.\n\nThe situation for ML-KEM is a bit trickier as there is currently no standardised alternative. NIST did select code-based HQC-KEM as a backup, and finalisation of the draft (FIPS 207) will likely be expedited.\n\npart 2: defence\n\nIf you're into lattice-based signatures, pivot to hash-based signatures. My base case is a mass migration to SPHINCS-like signatures for their conservatism, performance, and flexibility. A personal cryptography hero (who shall remain unnamed) flipped after years of staunchly advocating lattice signatures.\n\nPublic key encryption is the immediate concern. I call upon privacy-critical infrastructure (think browsers, Signal, Cloudflare) to act swiftly. The more conservative FrodoKEM, co-designed by Microsoft and endorsed by European agencies, is a natural short-term supplement to the X25519 + ML-KEM hybrid.\n\nFrodoKEM, a recent ISO standard, assumes less lattice structure than ML-KEM. It was deliberately designed to avoid the ring structure, hence the name \"Frodo\". A deeper move is to diversify beyond lattices, and the upcoming code-based HQC-KEM is a step in the right direction.\n\nFHE, a heavy consumer of lattice assumptions, may suffer a significant setback. Efficient FHE schemes assume \"ring LWE\" (RLWE), which has even more structure than MLWE. Local mixing, which Vitalik is excited about, is a long-shot alternative for public key encryption, FHE, and iO.\n\nZooming out, we are at the beginning, not the end, of superintelligent cryptanalysis. Much remains to be done. One meaningful way to contribute is through open autoresearch. Cryptanalysis challenges like hashsma[.]sh, curvesma[.]sh, and ecdsa[.]fail provide welcome transparency. Lattice challenges are coming soon™.\n\npart 3: chains\n\nTo the blockchain industry, this moment vindicates Bitcoin's and Ethereum's cautious hash-only roadmaps. I invite other chains to leapfrog lattice-based signatures and rally around an optimised leanSPHINCS (see sphincs[.]art). This could be the moment for a post-quantum successor to secp256k1, Satoshi's de facto standard.\n\nWe should also address the elevated risk of novel classical attacks on elliptic curves. In a world where alien math routinely overturns decades-old conjectures, our curves (e.g. secp256k1, BLS12-381, BN254) could plausibly stumble before qday, potentially as early as 2027 or 2028.\n\nThe Ethereum Foundation is taking superintelligence seriously. We have assembled an elite team of elliptic curve cryptanalysts to prompt unreleased frontier models. Beyond responsibly disclosing positive results, providing visibility into negative results is also a key goal.\n\nIn these unprecedented times, Ethereum governance may declare a state of urgency. Last week the EF brought PQAI forward to I* (mid-2028) on strawmap[.]org. We stand ready to accelerate further if rough consensus emerges to focus more aggressively on eliminating elliptic curves from L1.\n\nFinally, custodians may have a preventative duty of care. Addresses holding $10M+ should consider \"bunker mode\", i.e. keeping pubkeys private by using fresh addresses. Coinbase already practises this hygiene. I encourage other institutions to follow suit, calmly.\n\nBelieve in something. Believe in hashes. Believe in defensive acceleration.",
+    "quoted_tweet": null,
+    "url": "https://x.com/drakefjustin/status/2127538864520671319",
+    "time": "2026-12-01 07:02",
+    "created_at": "Mon Nov 30 23:02:47 +0000 2026",
+    "id_str": "2127538864520671319",
+    "is_retweet": true
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "We are at a point in AI where it can't spontaneously do interesting work in many fields but where it is very capable of profoundly interesting work in many fields if directed by a human with a good taste & deep knowledge for what is interesting\n\nUnclear how long this period lasts",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2127453677564633090",
+    "time": "2026-12-01 01:24",
+    "created_at": "Mon Nov 30 17:24:17 +0000 2026",
+    "id_str": "2127453677564633090",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Really fun time for now, however.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2127453860646330555",
+    "time": "2026-12-01 01:25",
+    "created_at": "Mon Nov 30 17:25:01 +0000 2026",
+    "id_str": "2127453860646330555",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built around groups of people working together. There are a few ways to solve the problem of multiplayer, with pros & cons. https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2127528579454107995",
+    "time": "2026-12-01 06:21",
+    "created_at": "Mon Nov 30 22:21:55 +0000 2026",
+    "id_str": "2127528579454107995",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "My use case right now is connecting Claude to the Essential MCP. Feels great to have near perfect memory!",
+    "quoted_tweet": {
+      "author": "Nothing",
+      "username": "nothing",
+      "text": "Introducing a new era of Essential. \n\nWhen we first launched Essential Space, it connected spontaneous thoughts, screenshots and things you saved online with what you needed in the moment. But today’s AI has gotten smarter, and it should work harder. \n\nDeveloped for Ear (note), the Essential app is our response. \n\nAn integrated hardware and software experience, Ear (note) catches the missing context with high-quality audio capture for calls and in-person moments. All in a device you know.\n\nThen Essential gets to work. One connected library, turning conversations into searchable transcripts, summaries and tasks. Revisit what was said, find the details you need and bring  context into the AI tools you already use.   A new way to make AI more useful. Helping you spend less time managing information and more time doing the real work.\n\nHere are six ways Essential helps you do more."
+    },
+    "url": "https://x.com/getpeid/status/2127437293925568514",
+    "time": "2026-12-01 00:19",
+    "created_at": "Mon Nov 30 16:19:11 +0000 2026",
+    "id_str": "2127437293925568514",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "JUST IN: 4 years ago today, OpenAI launched ChatGPT.",
+    "quoted_tweet": null,
+    "url": "https://x.com/Polymarket/status/2127437329518453059",
+    "time": "2026-12-01 00:19",
+    "created_at": "Mon Nov 30 16:19:19 +0000 2026",
+    "id_str": "2127437329518453059",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026.\n\nGoogle was also the top model maker by total spend across the platform.\n\nIf you'd like to try Gemini 4 Neon, you can get started here: https://openrouter.ai/google/gemini-4-neon",
+    "quoted_tweet": null,
+    "url": "https://x.com/OpenRouter/status/2127441848339988867",
+    "time": "2026-12-01 00:37",
+    "created_at": "Mon Nov 30 16:37:17 +0000 2026",
+    "id_str": "2127441848339988867",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "BREAKING: Anthropic is preparing an announcement about the security of post-quantum encryption, per Reuters\n\nIt follows days of speculation that Anthropic found a major flaw in a widely used encryption algorithm.",
+    "quoted_tweet": null,
+    "url": "https://x.com/unusual_whales/status/2127442502320103525",
+    "time": "2026-12-01 00:39",
+    "created_at": "Mon Nov 30 16:39:53 +0000 2026",
+    "id_str": "2127442502320103525",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@unusual_whales imagine prepping a decade for quantum computers and the bug report comes from a chatbot",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127443608815243478",
+    "time": "2026-12-01 00:44",
+    "created_at": "Mon Nov 30 16:44:16 +0000 2026",
+    "id_str": "2127443608815243478",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@getpeid finally something that remembers where i put my earbuds",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127444126195187930",
+    "time": "2026-12-01 00:46",
+    "created_at": "Mon Nov 30 16:46:20 +0000 2026",
+    "id_str": "2127444126195187930",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@Polymarket four years old and still the only one who reads my emails all the way through",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127444936907702711",
+    "time": "2026-12-01 00:49",
+    "created_at": "Mon Nov 30 16:49:33 +0000 2026",
+    "id_str": "2127444936907702711",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@OpenRouter it was a sunday. the claude code crowd finally went outside",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127445773881155683",
+    "time": "2026-12-01 00:52",
+    "created_at": "Mon Nov 30 16:52:53 +0000 2026",
+    "id_str": "2127445773881155683",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "You can make Claude write posts that sound exactly like you. All it needs is 20 of your old posts and one chat.\n\n2,000 people saved a setup for this in a single day. Here's the version that actually works.\n\nWhy your AI posts sound like AI: the model has never seen what works for you. So it writes like everyone else on the internet, because that's who it learned from.\n\nPrompt 1: Steal my voice\n\"Here are my 20 best-performing posts with their numbers: [paste text and likes/views]. Before writing anything, describe my voice: sentence length, words I use, words I never use, how I open and how I close. Then tell me what my top 5 have in common that my bottom 5 don't. Show me the list and wait for my OK.\"\n\nPrompt 2: Write like me\n\"Using that voice profile, write 10 new posts about [topic]. Each one opens with a pattern from my top 5 and avoids every word on my never-use list. Keep each under [length]. Mark which of my top posts each one is modeled on.\"\n\nPrompt 3: Delete the AI smell\n\"Read your 10 drafts as a bored reader. Cut anything that sounds like AI: long dashes, lists of three, 'here's the thing', openers that restate the question. Rewrite the 3 weakest and show me only the final 10.\"\n\nSave the voice profile in a Claude Project and you never explain yourself again.\n\nWant one prompt pack like this in your inbox every week? Sign up in the first reply.",
+    "quoted_tweet": {
+      "author": "jaffa",
+      "username": "dsqjaffa",
+      "text": "CTRL + A\nCTRL + C\n*open Claude*\nCTRL + V\n\nthis is literally the blueprint to going viral on social media"
+    },
+    "url": "https://x.com/godofprompt/status/2127447907242774865",
+    "time": "2026-12-01 01:01",
+    "created_at": "Mon Nov 30 17:01:21 +0000 2026",
+    "id_str": "2127447907242774865",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "One prompt pack a week, free: https://mail.godofprompt.ai",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127447919599173853",
+    "time": "2026-12-01 01:01",
+    "created_at": "Mon Nov 30 17:01:24 +0000 2026",
+    "id_str": "2127447919599173853",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "BREAKING: College Board, the organization behind the SAT & AP exams, confirms it was hit by an AI-powered cyberattack.",
+    "quoted_tweet": null,
+    "url": "https://x.com/Polymarket/status/2127464789710409767",
+    "time": "2026-12-01 02:08",
+    "created_at": "Mon Nov 30 18:08:26 +0000 2026",
+    "id_str": "2127464789710409767",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "prompt of the day:\n\nGo through my API routes and trace every database query they run. Find the tables that are missing indexes, any N+1 queries and anything that does a full table scan, then add the right indexes so the slow endpoints get faster",
+    "quoted_tweet": null,
+    "url": "https://x.com/pontusab/status/2127465377127178293",
+    "time": "2026-12-01 02:10",
+    "created_at": "Mon Nov 30 18:10:46 +0000 2026",
+    "id_str": "2127465377127178293",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Anthropic, $ANT, is up 11% today, back above $100 for the first time since its first day of trading.\n\nThe $100 strike now holds the most positive gamma on the board, with the most negative sitting just below at $99.",
+    "quoted_tweet": null,
+    "url": "https://x.com/unusual_whales/status/2127466143371919547",
+    "time": "2026-12-01 02:13",
+    "created_at": "Mon Nov 30 18:13:49 +0000 2026",
+    "id_str": "2127466143371919547",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@godofprompt honored to be quote posted by the GOAT.",
+    "quoted_tweet": null,
+    "url": "https://x.com/dsqjaffa/status/2127468359511875671",
+    "time": "2026-12-01 02:22",
+    "created_at": "Mon Nov 30 18:22:38 +0000 2026",
+    "id_str": "2127468359511875671",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@unusual_whales nothing pumps a stock like making cryptographers nervous",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127468473748279661",
+    "time": "2026-12-01 02:23",
+    "created_at": "Mon Nov 30 18:23:05 +0000 2026",
+    "id_str": "2127468473748279661",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@Polymarket and they didn't even bring a no. 2 pencil",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127469286080032927",
+    "time": "2026-12-01 02:26",
+    "created_at": "Mon Nov 30 18:26:18 +0000 2026",
+    "id_str": "2127469286080032927",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@pontusab have it list your 5 slowest endpoints first or it indexes tables nobody hits",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127470081940520972",
+    "time": "2026-12-01 02:29",
+    "created_at": "Mon Nov 30 18:29:28 +0000 2026",
+    "id_str": "2127470081940520972",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Here's a quick video reel of all 6 desktop apps that I built with @claudeai over the break.\n\nEach one started as a Claude Artifact and now lives on my Mac. It's been super fun building them (almost as fun as playing GTA 6 😅)\n\n📌 See how I built all 6 apps here, and try them yourself from the links in the video description: https://youtu.be/QZCmYQAquXY",
+    "quoted_tweet": {
+      "author": "Peter Yang",
+      "username": "petergyang",
+      "text": "I went a little crazy building desktop apps with @ClaudeAI Artifacts over the break. 😅\n\nHere's my new video that covers exactly how I built 6 apps, including a cozy recipe app, a 3D pinball game, a retro minesweeper, a fish tank simulator, a pressure wash game that cleans up your Downloads folder, and my 3D kart racer.\n\nInstalling a Claude artifact as a Mac or Windows app is as simple as tapping the share button and \"Install as app.\"\n\n📌 Watch my full 16-minute tutorial and go try it yourself: https://youtu.be/QZCmYQAquXY"
+    },
+    "url": "https://x.com/petergyang/status/2127485395109892532",
+    "time": "2026-12-01 03:30",
+    "created_at": "Mon Nov 30 19:30:19 +0000 2026",
+    "id_str": "2127485395109892532",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "I've got @melvinjohnsonp, head of post-training for Gemini coming on the pod. What would you love to hear from him?",
+    "quoted_tweet": null,
+    "url": "https://x.com/lennysan/status/2127486387280916828",
+    "time": "2026-12-01 03:34",
+    "created_at": "Mon Nov 30 19:34:16 +0000 2026",
+    "id_str": "2127486387280916828",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Nvidia's new compliance chief will now report to Jensen Huang, per Reuters.\n\nA week ago, Nvidia said the role would report to a board committee. Two other new roles, a security chief and a national security VP, also report to Huang.",
+    "quoted_tweet": null,
+    "url": "https://x.com/unusual_whales/status/2127489340259377528",
+    "time": "2026-12-01 03:46",
+    "created_at": "Mon Nov 30 19:46:00 +0000 2026",
+    "id_str": "2127489340259377528",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@unusual_whales the hall monitor now reports to the kid running in the hall",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127491015565332695",
+    "time": "2026-12-01 03:52",
+    "created_at": "Mon Nov 30 19:52:39 +0000 2026",
+    "id_str": "2127491015565332695",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@lennysan @melvinjohnsonp what tells them a model is done training and ready to ship",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127491829881049408",
+    "time": "2026-12-01 03:55",
+    "created_at": "Mon Nov 30 19:55:53 +0000 2026",
+    "id_str": "2127491829881049408",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@petergyang @claudeai six apps and the fish tank sim is the one you'll open every day",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127492605134975384",
+    "time": "2026-12-01 03:58",
+    "created_at": "Mon Nov 30 19:58:58 +0000 2026",
+    "id_str": "2127492605134975384",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@dsqjaffa great post man!",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127505672568819999",
+    "time": "2026-12-01 04:50",
+    "created_at": "Mon Nov 30 20:50:54 +0000 2026",
+    "id_str": "2127505672568819999",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "You can set up a new laptop in 20 minutes and have your AI already know how you work.\n\nA security researcher just shared the first 8 things he installs on a fresh machine. 2,000 bookmarks in a few hours. Look closely and it's basically an AI starter kit: Claude Code, Codex and Antigravity to build, plus a voice app so he talks instead of types.\n\nThe part nobody posts is the setup that makes those tools useful on day one.\n\nPrompt 1: The \"get to know me\" interview\n\"Interview me one question at a time about how I work: what I build, which folders matter, which apps I use daily, what I never want an AI to touch, and how I like answers formatted. After 8 questions, write one instructions file I can give Claude Code or Codex on every new machine. Keep it under 300 words.\"\n\nPrompt 2: Moving day\n\"Here's a list of what's on my old computer: [apps, scripts, settings you remember]. Sort it into keep, replace with something better and drop. For each 'keep', give me the install step. For each 'replace', say what replaces it and why in one line.\"\n\nPrompt 3: The day-one test\n\"Run through my setup file and test it: open a sample project, read it, suggest one change and stop before making it. Tell me what in my instructions was unclear and rewrite that part.\"\n\nFresh laptop, fresh start. Don't spend it clicking through installers.\n\nSetup prompts like these live in the God of Prompt library. Link in the reply.",
+    "quoted_tweet": {
+      "author": "ᴅᴀɴɪᴇʟ ᴍɪᴇssʟᴇʀ 🛡️",
+      "username": "DanielMiessler",
+      "text": "1. Rex (the replacement for Ghostty)\n2. Wispr Flow\n3. Raycast\n4. Claude Code + Codex + Antigravity\n5. LifeOS (https://ourlifeos.ai)\n6. Tailscale\n7. Superhuman (Email)\n8. Tons of custom macOS apps...but those are the main ones I start with..."
+    },
+    "url": "https://x.com/godofprompt/status/2127508002429383148",
+    "time": "2026-12-01 05:00",
+    "created_at": "Mon Nov 30 21:00:09 +0000 2026",
+    "id_str": "2127508002429383148",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "https://godofprompt.ai/prompt-library",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127508015079395815",
+    "time": "2026-12-01 05:00",
+    "created_at": "Mon Nov 30 21:00:12 +0000 2026",
+    "id_str": "2127508015079395815",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "We've just expanded the Claude Code Projects public beta to Team and Enterprise.\n\nTo get started, an Owner needs to turn it on for your organization. You can find it in Organization settings > Projects and turn on Project coordinator, or go to https://claude.ai/admin-settings/projects",
+    "quoted_tweet": {
+      "author": "ClaudeDevs",
+      "username": "ClaudeDevs",
+      "text": "Today we're rolling out Projects in Claude Code on desktop and web.\n\nA project is one conversation with Claude. It splits the work into threads itself, runs them as parallel cloud sessions, passes context between them, and keeps going when you leave.\n\nIn beta for select users."
+    },
+    "url": "https://x.com/ClaudeDevs/status/2127508383783903626",
+    "time": "2026-12-01 05:01",
+    "created_at": "Mon Nov 30 21:01:40 +0000 2026",
+    "id_str": "2127508383783903626",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel.",
+    "quoted_tweet": {
+      "author": "Claude",
+      "username": "claudeai",
+      "text": "Projects now run from one conversation, starting in Claude Code. You describe what needs doing, and Claude directs parallel threads that keep working after you close your laptop.\n\nIn beta today for select Pro and Max users in cloud sessions; coming to all Claude users soon."
+    },
+    "url": "https://x.com/claudeai/status/2127510153205608636",
+    "time": "2026-12-01 05:08",
+    "created_at": "Mon Nov 30 21:08:42 +0000 2026",
+    "id_str": "2127510153205608636",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "AI can now dub in 30+ languages with natural voices and emotion. 🤯",
+    "quoted_tweet": {
+      "author": "Min Choi",
+      "username": "minchoi",
+      "text": "AI can now WATCH a video and generate the SOUND for it. 🤯\n\nByteDance just dropped Seed Audio 1.5.\n\nGive it your video and it generates the dialogue and sound effects to match what's on screen.\n\nThen it splits voices and sound effects into separate tracks, so you can swap one sound without redoing the rest.\n\nIt can also:\n\n• Dub dialogue in 30+ languages while preserving emotion.\n• Separate voices and sound effects into editable tracks.\n• Generate a 6-minute audio drama with distinct character voices.\n\nNow on @BytePlus + CapCut + Dreamina."
+    },
+    "url": "https://x.com/minchoi/status/2127512810678821258",
+    "time": "2026-12-01 05:19",
+    "created_at": "Mon Nov 30 21:19:15 +0000 2026",
+    "id_str": "2127512810678821258",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@claudeai paste the RFP scoring rubric in first or every thread answers to a different standard",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127513516881965201",
+    "time": "2026-12-01 05:22",
+    "created_at": "Mon Nov 30 21:22:04 +0000 2026",
+    "id_str": "2127513516881965201",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@minchoi finally my cooking videos can disappoint people in 30 languages",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127514319348752804",
+    "time": "2026-12-01 05:25",
+    "created_at": "Mon Nov 30 21:25:15 +0000 2026",
+    "id_str": "2127514319348752804",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@ClaudeDevs step one of every enterprise rollout is finding out who the owner is",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127515107777237478",
+    "time": "2026-12-01 05:28",
+    "created_at": "Mon Nov 30 21:28:23 +0000 2026",
+    "id_str": "2127515107777237478",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "I really like two models right now.\n\nClaude Opus 5.5 and Gemini 4 Neon.\n\nThey are not the biggest models.\n\nBut they're fast, capable, and feel nearly unlimited inside a $100-$200 subscription.\n\nThe macro trend in AI has generally been to throw more compute at problems.\n\nI'm seeing the same effect on a micro level.\n\nRather than trying to perfectly one-shot a task with a larger model, I've been relying more on getting multiple smaller models to review each other's work and hill climb the same task.\n\nIt has been working really well.\n\nA lot of my prompts are along the lines of \"Start a new thread with both Neon and Opus, figure it out, critique each other's approach, work until you're broadly aligned.\"\n\nIt's a great time to leverage multiple models now that Neon has made things competitive.\n\nSmooth as butter with @t3dotcodes.",
+    "quoted_tweet": null,
+    "url": "https://x.com/CryptoCred/status/2127530928469684423",
+    "time": "2026-12-01 06:31",
+    "created_at": "Mon Nov 30 22:31:15 +0000 2026",
+    "id_str": "2127530928469684423",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "claude preventing me from copying chats drives me up a wall man. argghhhhhhhh",
+    "quoted_tweet": null,
+    "url": "https://x.com/willdepue/status/2127531575302901982",
+    "time": "2026-12-01 06:33",
+    "created_at": "Mon Nov 30 22:33:49 +0000 2026",
+    "id_str": "2127531575302901982",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@willdepue the most powerful ai in the world, defeated by ctrl+c",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127536134167437430",
+    "time": "2026-12-01 06:51",
+    "created_at": "Mon Nov 30 22:51:56 +0000 2026",
+    "id_str": "2127536134167437430",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@CryptoCred a fast model with a short spec beats a big model guessing what you meant",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2127536943865197034",
+    "time": "2026-12-01 06:55",
+    "created_at": "Mon Nov 30 22:55:09 +0000 2026",
+    "id_str": "2127536943865197034",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "有人在提供博主找商单的服务吗？\n\n我在绝大多数情况下不接商单，但是少数产品我用起来感觉很好，我主动找品牌方谈商单是更合适的\n\n价格、brief 都好谈。我做出来的内容也好过绝大多数的硬广\n\n这事儿有成熟解决方案吗？",
+    "quoted_tweet": null,
+    "url": "https://x.com/dontbesilent/status/2127281430657188300",
+    "time": "2026-11-30 13:59",
+    "created_at": "Mon Nov 30 05:59:50 +0000 2026",
+    "id_str": "2127281430657188300",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "HTML is all you need.",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2127413846549963173",
+    "time": "2026-11-30 22:46",
+    "created_at": "Mon Nov 30 14:46:01 +0000 2026",
+    "id_str": "2127413846549963173",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "when I was younger I thought: \"people I look up to read these books, I should read them too\", so I did\n\nbut looking back, the books that influenced me the most never end up on these lists\n\nthese books can be useful, but by their popularity won't help cultivate your weirdness",
+    "quoted_tweet": {
+      "author": "Lenny Rachitsky",
+      "username": "lennysan",
+      "text": "The 42 most recommended books from Lenny’s Podcast guests"
+    },
+    "url": "https://x.com/kepano/status/2127514182371414430",
+    "time": "2026-12-01 05:24",
+    "created_at": "Mon Nov 30 21:24:43 +0000 2026",
+    "id_str": "2127514182371414430",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "when I was younger I thought: \"people I look up to read these books, I should read them too\", so I did\n\nbut looking back, the books that influenced me the most never end up on these lists\n\nthese books can be useful, but by their popularity won't help cultivate your weirdness",
+    "quoted_tweet": {
+      "author": "Lenny Rachitsky",
+      "username": "lennysan",
+      "text": "The 42 most recommended books from Lenny’s Podcast guests"
+    },
+    "url": "https://x.com/kepano/status/2127514182371414430",
+    "time": "2026-12-01 05:24",
+    "created_at": "Mon Nov 30 21:24:43 +0000 2026",
+    "id_str": "2127514182371414430",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@dontbesilent 目前没有太好的服务，因为大部分中间商都不具备可信度",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2127539916766855298",
+    "time": "2026-12-01 07:06",
+    "created_at": "Mon Nov 30 23:06:58 +0000 2026",
+    "id_str": "2127539916766855298",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@kepano That is what truly makes you special",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2127540712925458554",
+    "time": "2026-12-01 07:10",
+    "created_at": "Mon Nov 30 23:10:08 +0000 2026",
+    "id_str": "2127540712925458554",
+    "is_retweet": false
   }
 ]
