@@ -983,5 +983,194 @@
     "created_at": "Sun Nov 29 18:07:20 +0000 2026",
     "id_str": "2127102121376194685",
     "is_retweet": false
+  },
+  {
+    "username": "seclink",
+    "nickname": "seclink",
+    "text": "Harness Engineering in 5 pages",
+    "quoted_tweet": null,
+    "url": "https://x.com/vineerpasam/status/2127110215455985751",
+    "time": "2026-11-30 02:39",
+    "created_at": "Sun Nov 29 18:39:29 +0000 2026",
+    "id_str": "2127110215455985751",
+    "is_retweet": true
+  },
+  {
+    "username": "seclink",
+    "nickname": "seclink",
+    "text": "Reinforcement Learning Can Be Recovered From Its Own Rollouts\n\nFitting a base model to its archived rollouts using maximum likelihood recovers online RL performance, suggesting RL compute mostly goes into discovering an improved sampling distribution.\n\nhttps://arxivb.org/abs/2611.33102",
+    "quoted_tweet": null,
+    "url": "https://x.com/arXivBangers/status/2127118187108184462",
+    "time": "2026-11-30 03:11",
+    "created_at": "Sun Nov 29 19:11:10 +0000 2026",
+    "id_str": "2127118187108184462",
+    "is_retweet": true
+  },
+  {
+    "username": "seclink",
+    "nickname": "seclink",
+    "text": "手环这么用的",
+    "quoted_tweet": {
+      "author": "jlcjak",
+      "username": "jlcjak",
+      "text": "I built an EMG wristband and fully open sourced it!\n\nThis is an authentic video, you can scroll and type with it just like i'm doing.\n\nI'm giving away 7! \nhere is how i built it and more details 🧵"
+    },
+    "url": "https://x.com/seclink/status/2127195166419173752",
+    "time": "2026-11-30 08:17",
+    "created_at": "Mon Nov 30 00:17:03 +0000 2026",
+    "id_str": "2127195166419173752",
+    "is_retweet": false
+  },
+  {
+    "username": "seclink",
+    "nickname": "seclink",
+    "text": "分享干货.",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "最近要处理很多 GitHub PR 或 Issue，摸索出来一套 AI 处理流程：\n\n1. 先分析这个 PR 或者 Issue 要解决什么问题\n\n2. 这个问题是不是值得解决？如果不值得就直接拒绝\n\n3. 如果值得解决或者部分值得解决，你（AI）来做会怎么做？\n\n4. 对照你的方案和 PR 的修改，评估 PR 和处理方案\n\nA) 可以直接合并：质量很好，比 AI 给的方案效果更好或者差不多，可以直接合并\n\nB) 先合并再 Followup：PR 本身没大问题，但有些细节不够好，这种情况下先在一个 WorkTree 合并 PR，然后添加 followup，最后合并 main\n\nC) 不采用 PR，自己实现，但是加 co-author：问题确实存在，但是 PR 思路不一样或者有其他问题，不如自己实现，这种情况下关闭 PR，自己实现，但是把作者加为 co-author，以尊重作者劳动\n\n5. 要本地验证和给证据\n\n合并前要本地验证一下，给出 PR 合并前和合并后的对比截图或者报告。"
+    },
+    "url": "https://x.com/seclink/status/2127198894505550170",
+    "time": "2026-11-30 08:31",
+    "created_at": "Mon Nov 30 00:31:52 +0000 2026",
+    "id_str": "2127198894505550170",
+    "is_retweet": false
+  },
+  {
+    "username": "seclink",
+    "nickname": "seclink",
+    "text": "11. DDC 2026 首届地瓜机器人黑客松「48H 和真实世界碰一碰」【今日截止报名】\n状态：报名中（今日 23:59 关闭，审核制）\n主办：地瓜机器人 D-Robotics；与 DDC2026 开发者大会同期\n形式 / 地点：线下 48 小时连续开发，上海张江科学会堂；可个人报名，录取后组 2–4 人队；硬件、软件、产品、设计背景均可\n赛道 / 硬件：人形机器人（萝博派对人形机器人、宇树机器人）、机器狗、移动机器人（相机 / 雷达 / 机械臂导航与抓取）、相机与视觉；使用地瓜 RDK 硬件\n关键时间（北京时间）：报名截止 2026-11-30 23:59；比赛 12-05 15:00 开场 → 12-07 12:00 作品提交 → 12-07 18:00 决赛演示问答 → 20:30 颁奖闭幕\n奖金：现金奖池 ¥300,000（9 个等级奖 + 1 个人奖）\n入口：https://modelscope.cn/events/416 ；官网 https://hackathon.d-robotics.cc/",
+    "quoted_tweet": null,
+    "url": "https://x.com/seclink/status/2127230678404358490",
+    "time": "2026-11-30 10:38",
+    "created_at": "Mon Nov 30 02:38:10 +0000 2026",
+    "id_str": "2127230678404358490",
+    "is_retweet": false
+  },
+  {
+    "username": "seclink",
+    "nickname": "seclink",
+    "text": "9. Firebase AI Logic 混合推理在线黑客松【今日截止，临期】\n状态：即将截止 / 今日关闭\n形式：线上；on-device + cloud 混合推理 AI 应用\n截止：2026-11-30 14:00 PT（北京时间 12-01 06:00 前后）\n备注：规则与评分标准来自聚合议程，以 Firebase / Devpost 官方页面为准\n参考：https://www.jekardah.com/agenda",
+    "quoted_tweet": null,
+    "url": "https://x.com/seclink/status/2127231260602909107",
+    "time": "2026-11-30 10:40",
+    "created_at": "Mon Nov 30 02:40:29 +0000 2026",
+    "id_str": "2127231260602909107",
+    "is_retweet": false
+  },
+  {
+    "username": "seclink",
+    "nickname": "seclink",
+    "text": "10. AMD × 魔搭社区开发者激励计划 2.0【激励活动，非竞赛】\n状态：进行中\n形式：体验魔搭热门大模型、分享实践赢 GPU 算力；非黑客松，列此备查\n截止：2026-12-31 23:59\n入口：https://www.modelscope.cn/events/247/works",
+    "quoted_tweet": null,
+    "url": "https://x.com/seclink/status/2127231304638853447",
+    "time": "2026-11-30 10:40",
+    "created_at": "Mon Nov 30 02:40:39 +0000 2026",
+    "id_str": "2127231304638853447",
+    "is_retweet": false
+  },
+  {
+    "username": "seclink",
+    "nickname": "seclink",
+    "text": "FiatLux\n\nVideo Relighting with Lightgrams and Reciprocal Illumination Learning\n\npaper: https://huggingface.co/papers/2611.35735",
+    "quoted_tweet": null,
+    "url": "https://x.com/_akhaliq/status/2127282105625571386",
+    "time": "2026-11-30 14:02",
+    "created_at": "Mon Nov 30 06:02:31 +0000 2026",
+    "id_str": "2127282105625571386",
+    "is_retweet": true
+  },
+  {
+    "username": "seclink",
+    "nickname": "seclink",
+    "text": "@grok 说中文， 这个有啥有意思的。",
+    "quoted_tweet": {
+      "author": "CNX Software",
+      "username": "cnxsoft",
+      "text": ".@RadxaComputer  Dragon Q8B is the highest-performance Arm SBC we've reviewed so far.\nhttps://www.cnx-software.com/2026/11/30/radxa-dragon-q8b-review-a-qualcomm-snapdragon-8cx-gen-3-sbc-tested-with-armbian-ubuntu-26-04/\n\nBased on a @Qualcomm Snapdragon 8cx Gen 3, it's two to three times faster than the Raspberry Pi 5 for multi-core and GPU workloads, while selling for less in the tested 16GB RAM configuration.\n\nWe reviewed the board with @armbian 26.11 (Ubuntu 26.04 + Linux 7.0), and all features worked as expected, except for the NPU, which currently requires the official Radxa OS image."
+    },
+    "url": "https://x.com/seclink/status/2127319636811354572",
+    "time": "2026-11-30 16:31",
+    "created_at": "Mon Nov 30 08:31:39 +0000 2026",
+    "id_str": "2127319636811354572",
+    "is_retweet": false
+  },
+  {
+    "username": "seclink",
+    "nickname": "seclink",
+    "text": "@arXivBangers @grok 这篇文章有啥新观点。",
+    "quoted_tweet": null,
+    "url": "https://x.com/seclink/status/2127333011826131084",
+    "time": "2026-11-30 17:24",
+    "created_at": "Mon Nov 30 09:24:48 +0000 2026",
+    "id_str": "2127333011826131084",
+    "is_retweet": false
+  },
+  {
+    "username": "seclink",
+    "nickname": "seclink",
+    "text": "@vineerpasam @grok 用什么数据？",
+    "quoted_tweet": null,
+    "url": "https://x.com/seclink/status/2127362280421802153",
+    "time": "2026-11-30 19:21",
+    "created_at": "Mon Nov 30 11:21:06 +0000 2026",
+    "id_str": "2127362280421802153",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "教你用WBTC在USDD拿6.72%的APY\n \n前几天我刚发完，Sky停止了WBTC和五类ETH铸造DAI，USDD就刚好推出了稳定费减免和wstETH铸造。其中wstETH的金库相当于扩展了双方的生态。对wstETH用户来说，可以保持原有资产的基础上进一步享受更好的收益和流动性。\n\nWBTC和ETH的铸造稳定费直接减免到了1%，相当于用你的WBTC和ETH铸造USDD，可以直接参加USDD的活动，拿到7.72%的APY，减去1%的稳定费就是6.72%。\n \nWBTC和ETH如何参与USDD铸造和收益\n \n1/ 在币安钱包打开USDD官网，切换到Ethereum网络\n \n2/ 打开Vault，可以看到WBTC、ETH、wstETH\n \n3/ 使用WBTC和ETH参与Mint，获取USDD\n \n4/ 打开币安钱包理财活动USDD，直接申购参与\n\n在许多DeFi协议收紧通道的当下，这种“低成本解锁+多资产覆盖+收益叠加”的设计，进一步强化了USDD作为去中心化稳定币基础设施的定位，也为ETH/BTC持有者提供了更灵活、可持续的DeFi资金利用方案。",
+    "quoted_tweet": {
+      "author": "DecentralizedUSD中文",
+      "username": "usddio_cn",
+      "text": "🚀 以太坊版 #USDD Vault 迎来两大重磅升级！\n\n🔹 ETH 与  @WrappedBTC Vaults：限时稳定费率大幅下调至仅 1%。\n🔹 全新上线 wstETH Vault：抵押 wstETH 铸造 USDD，同时继续赚取 @LidoFinance 的质押收益。\n\n更低的借贷成本、更丰富的抵押选择、更高的资金效率。 深入了解 🧵👇"
+    },
+    "url": "https://x.com/0xMoon/status/2127245578879041713",
+    "time": "2026-11-30 11:37",
+    "created_at": "Mon Nov 30 03:37:22 +0000 2026",
+    "id_str": "2127245578879041713",
+    "is_retweet": true
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "Campaign Upgraded: More Rewards of the $1.5M rewards rush starts soon!\n\nDeFi TRON Carnival Season 4 with @trondao @DeFi_JUST @OfficialSUNio and @USDDecentralize will go live on 2026-12-03 00:00:00 UTC. \n\n💰 Subscribe into the TRON-promoted pools and share $1,500,000 worth of TRX and USDD rewards. Rewards are loading, get ready with #Binance Wallet .\n\nHave participated in Season 3? Hold your position and roll over in Season 4 automatically.\n\nView more:\nhttps://www.binance.com/events/defi-tron-2026",
+    "quoted_tweet": null,
+    "url": "https://x.com/BinanceWallet/status/2127261553166823579",
+    "time": "2026-11-30 12:40",
+    "created_at": "Mon Nov 30 04:40:51 +0000 2026",
+    "id_str": "2127261553166823579",
+    "is_retweet": true
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "小 TRX 来了",
+    "quoted_tweet": {
+      "author": "May",
+      "username": "0xMayyy",
+      "text": "“小 TRX” 继续爬坡，JST 再刷近5年新高\n\nJST 目前价格已经来到了 0.155\n\n• 近24小时上涨 4.45%\n• 近一个月上涨 15%\n• 近一年上涨 293%\n\n这走势越来越有 TRX 那味了\n不吵不闹 回头一看已经涨了这么多\n\n“小 TRX”这个称号 当之无愧\n\n@justinsuntron @DeFi_JUST #TRONEcoStar"
+    },
+    "url": "https://x.com/justinsuntron/status/2127306507369021840",
+    "time": "2026-11-30 15:39",
+    "created_at": "Mon Nov 30 07:39:29 +0000 2026",
+    "id_str": "2127306507369021840",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "What a week in Bangkok. Thank you to everyone who made it happen. 🇹🇭",
+    "quoted_tweet": {
+      "author": "TRON DAO",
+      "username": "trondao",
+      "text": "#TRON was proud to be a Platinum Sponsor of #BinanceBlockchainWeek 2026.\n\nGreat connecting with the community and industry leaders. TRON continues building for the future of onchain finance. 🔻"
+    },
+    "url": "https://x.com/justinsuntron/status/2127338634923970696",
+    "time": "2026-11-30 17:47",
+    "created_at": "Mon Nov 30 09:47:09 +0000 2026",
+    "id_str": "2127338634923970696",
+    "is_retweet": false
   }
 ]
