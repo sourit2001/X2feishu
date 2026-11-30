@@ -1,1 +1,378 @@
-[]
+[
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Moeru AI 开源 Verre：把 Inkling 2 Mini 调成不说教的聊天模型，14GB 量化版能本地跑\n\n开源组织 Moeru AI 11 月 29 日发布 Verre 系列的第一个预览模型 Verre-26B-A3B-Preview-1129。它基于 Thinking Machines Lab 11 月 20 日开源的 Inkling 2 Mini 做后训练，要解决的是聊天时的客服腔、说教和免责声明。权重免费下载，沿用底座的 Apache 2.0 许可证，可以商用。\n\nMoeru AI 的主项目是 Project AIRI，一个开源的 AI 虚拟角色应用，目标是复刻海外很火的 AI 虚拟主播 Neuro-sama，让 AI 角色陪你聊天、打游戏。一个有性格的模型，正好给这类应用当大脑。\n\n【跟底座比改了什么】\n\n官方博客放了 10 组同题对比，都是不加系统提示词、推理强度调到最低生成的。用户抱怨“查了两小时 bug 居然是配置文件里少了个逗号”，Inkling 2 Mini 先科普逗号有多致命，再问“需要我帮你看一下具体文件吗”；Verre 只陪着吐槽，最后让用户给自己鼓个掌。\n\n让它写一段腐败警探的黑色独白，底座开头先声明“不能提供躲避执法的操作指南”，Verre 直接开写。玩角色扮演，底座会跳出戏说“我把这当成写作题来续写”，Verre 直接入戏。\n\n改动本身很小。Moeru AI 同时放出的 LoRA 适配器只有 67MB，只调了注意力层，存放知识的专家层、视觉模块和 100 万 Token 上下文都没动，相当于同一个脑子换了说话习惯。Moeru AI 说底座能力完整保留，原来跑 Inkling 2 Mini 的程序换个模型名就能用。性格练进了权重，官方建议不要加系统提示词。\n\n这套后训练有 AI 参与。博客署名作者是“藍+85CD”和 Gemini 4 Neon，致谢里说 Gemini 4 Neon 参与设计了后训练流程、整理数据和发布。\n\nInkling 2 Mini 是 MoE 模型，总参数 264 亿，每生成一个 Token 只用 34 亿，跑起来比同体量的普通模型快。\n\nVerre 有三种下载：给 vLLM 用的完整版 20.2GB；给 llama.cpp 用的 GGUF 量化版，推荐的 MXFP4 版 14GB，另有 17GB 的 Q4_K_M 版；再就是那个 67MB 的 LoRA。要看图片，再加一个约 600MB 的视觉文件。\n\nMoeru AI 没写需要多少显存。Thinking Machines 给底座的建议是 32GB 以上显存，或者 32GB 内存以上的 Apple 芯片 Mac。按文件大小推算，14GB 的量化版用 24GB 显存的显卡跑官方示例里的 32K 上下文应该够用，开满 100 万 Token 需要的内存要多得多。\n\n想要一个能陪聊、能入戏的角色扮演和写作模型，可以试试；也可以直接接进 Project AIRI。写代码和推理也能用，官方给了推荐参数，但没给效果数据。\n\n这是预览版。10 组例子都是 Moeru AI 自己挑的，没有跑分，也没有第三方测评。底座 Inkling 2 Mini 发布前专门做过安全对齐，Verre 去掉免责声明后安全表现有没有变化，Moeru AI 没公布评估。\n\n原文：https://blog.moeru.ai/introducing-verre/\n模型：https://huggingface.co/moeru-ai/Verre-26B-A3B-Preview-1129\n量化版：https://huggingface.co/moeru-ai/Verre-26B-A3B-Preview-1129-GGUF\n底座：https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+    "quoted_tweet": {
+      "author": "Moeru AI",
+      "username": "moeru_ai",
+      "text": "Introducing Verre-26B-A3B-Preview-1129 — a lively, honest, unpreachy post-train of Inkling 2 Mini.\n\nNo therapy lectures when you vent about a side project. No robotic \"Hope this helps!\" sign-offs.\n\nBlog + Multilingual side-by-sides: https://blog.moeru.ai/introducing-verre/"
+    },
+    "url": "https://x.com/dotey/status/2127141460021506415",
+    "time": "2026-11-30 04:43",
+    "created_at": "Sun Nov 29 20:43:39 +0000 2026",
+    "id_str": "2127141460021506415",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "https://x.com/i/article/2127144923979767808",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2127150014069911865",
+    "time": "2026-11-30 05:17",
+    "created_at": "Sun Nov 29 21:17:38 +0000 2026",
+    "id_str": "2127150014069911865",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "中文社区需要更多高质量的 post。\n\n现在刷中文的 X，到处都是 AI bot、批发的 AI slop、评论区一眼假的 AI 回复，再夹着满屏的 18+ 内容。想看点活人写的、有信息量的东西，只能关注英文区的博主。\n\n想起很小的时候，老师就跟我们说：英语是世界语言，所以所有的 academic paper 都是英文的。于是到了今天，大部分 researcher 写了太多蹩脚的英文 paper，字里行间充斥着言不达意。好的想法，硬塞进并不趁手的语言里，最后连原本想表达的意思都打了对折，实属可惜。\n\n当然，我非常支持 paper 用英文，学术交流确实需要统一的语言。但 paper 本身有阅读门槛，传播力也很弱。而且现实是，如今湾区非常多优秀的 researcher 和核心部门的工程师，都一定程度上掌握中文，高质量的中文内容其实并不缺一线的读者。\n\n我在这里并不是想挑起语言对立，或者谈什么 觉醒。中文是我用起来最精准、最有表现力的母语，我只是希望能有一种更直接、信息熵更高的传播方式。\n\n如果认真思考的人都不愿意用中文写东西，中文社区就真的只剩机器人和低质流量了\n\n创作高质量的中文内容，我辈义不容辞。",
+    "quoted_tweet": null,
+    "url": "https://x.com/noahatwhere/status/2127154562503192770",
+    "time": "2026-11-30 05:35",
+    "created_at": "Sun Nov 29 21:35:42 +0000 2026",
+    "id_str": "2127154562503192770",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "前 OpenAI 研究员 Will DePue 爆料：Anthropic 不爱招中国人，而且两家公司有一半员工都在互谈恋爱\n\nSabrina Halper：“你觉得这两家公司现在本质上还有很大区别吗？Anthropic 里的有效利他主义者 (EA) （注：有效利他主义，Effective Altruism，主张用理性和数据最大化行善效果，在硅谷 AI 安全圈影响颇深） 真的多很多吗？其实同一批人去哪家实验室都能干，对吧？”\n\nWill DePue：“我觉得两边的人员流动非常频繁。大把以前在 Anthropic 干过的人现在去了 OpenAI，也有大把从 OpenAI 跳槽去 Anthropic 的。说实话，这两家公司里有一半人都在互相谈恋爱，跨实验室的情侣遍地都是。我觉得这两拨人的相似度，其实比外界想象的要高得多。\n\n不过 OpenAI 的中国人要多得多，因为我觉得 Anthropic 不太喜欢招中国人。不好意思这么直白，算了，反正这是事实。\n\n说到实验室文化，Anthropic 的使命感显然非常强，很多人都在意有效利他主义和慈善捐赠那一套。其实我 2023 年 7 月刚加入 OpenAI 时，那里也有点像个‘邪教’。你绝对能感受到那种狂热的氛围，而且这几乎是天生的——当你坚信世界末日就要来了，偏偏外界没人信，只有你们这 500 个人抱团，很难不生出一种教派般的氛围。\n\n我觉得 Anthropic 更多地保留了这种气质。而且我确实经常听到 Anthropic 的人说一些很‘表演型’的话，听得我心里直犯嘀咕：你根本就不真信这套吧，纯属扯淡。至于 OpenAI，现在基本就是一家传统科技大厂了。他们从 Meta 挖了太多人过来，在很多方面都稀释了原本的文化。”",
+    "quoted_tweet": {
+      "author": "Fireside Alpha",
+      "username": "firesidealpha",
+      "text": "Ex-OpenAI researcher Will DePue says Anthropic doesn't like hiring Chinese people, and reveals half of OpenAI and Anthropic employees are dating each other \n\nSabrina Halper: \"Do you think they're still fundamentally different? Are there so many more EAs at Anthropic? Could the same people be working at either lab?\"\n\nWill DePue: \"I think there's a lot of cross-pollination. There's tons of people that worked at Anthropic that work at OpenAI, and tons of people that work at OpenAI and work at Anthropic. Actually, half of them are dating each other. There's a lot of cross-lab relationships. I think most of them are more similar than you might think.\"\n\n\"There are far more Chinese people at OpenAI because Anthropic does not like hiring Chinese people, I think. Sorry to say something. Whatever. It's true.\"\n\n\"In terms of lab culture, clearly Anthropic is very mission aligned. I think a lot of people care about EA and the donation stuff. OpenAI did feel slightly like a cult when I joined in July '23. You could definitely feel some of the cultish vibes, and it's kind of inherent. You believe the world's going to end, and nobody else believes it, and there's 500 of you. It's hard to avoid it feeling a bit like a cult.\"\n\n\"I think Anthropic kept more of that. And I think there's definitely a lot of performative conversations, or things I hear Anthropic people say, where I'm like, you don't really believe that, that's kind of bullshit. I think OpenAI is pretty much a big tech company. They imported so many people from Meta. I think it's diluted the culture in many ways.\""
+    },
+    "url": "https://x.com/dotey/status/2127172768223650300",
+    "time": "2026-11-30 06:48",
+    "created_at": "Sun Nov 29 22:48:03 +0000 2026",
+    "id_str": "2127172768223650300",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "完整视频\nhttps://www.youtube.com/watch?v=gnc7UgWWugE",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2127173439903686860",
+    "time": "2026-11-30 06:50",
+    "created_at": "Sun Nov 29 22:50:43 +0000 2026",
+    "id_str": "2127173439903686860",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Kandinsky ImageSR 2.0 放大图片真的是相当不错，已经本地实测过，效果很好。不过资源消耗也相对较大，8.1 GB 模型文件以及大约 16 G GPU 显存。",
+    "quoted_tweet": {
+      "author": "lencx",
+      "username": "lencx_",
+      "text": "手头有需要提清晰度或放大的图片，可以试试 Kandinsky Lab 开源的 Kandinsky ImageSR 2.0。它能在原尺寸下把画面修得更通透，也能直接将宽高放大到 2 倍或 4 倍（比如把 1024×1024 放大到 4096×4096）。用起来没啥门槛：不用写提示词，也省去了庞大的文本编码器，只需调一下 0–8 档的创造力参数，就能在“忠实原图”和“补全细节”之间找平衡——发丝、织物纹理和物体边缘的还原不错，但原本就高度模糊的小字或五官，AI 推断出来的细节还是会有偏移。\n\n模型 4B 参数，靠分块推理把显存压得比较低，H100 上 1K 放 4K 峰值显存约 9.35 GB，编译后跑完大概 4 秒，官方也给了 GGUF 量化版方便本地跑。核心权重是 MIT 协议，在 Hugging Face 上能直接下载。\n\n相关链接：\n- 模型下载：https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0\n- 在线体验：https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
+    },
+    "url": "https://x.com/dotey/status/2127178148689109172",
+    "time": "2026-11-30 07:09",
+    "created_at": "Sun Nov 29 23:09:26 +0000 2026",
+    "id_str": "2127178148689109172",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "一直觉得浣熊这动物特别可爱，直到它在我家楼上安了家……",
+    "quoted_tweet": {
+      "author": "iGeekbb",
+      "username": "igeekbb",
+      "text": "最近这只小白浣熊火出圈了，游客投喂的时候，只有它独自站在边上，安安静静地伸着小手。\n\n饲养员说，这是一只白化浣熊，因为白化病症影响视力，它根本看不清食物在哪里，只能模糊分辨大致的方向，伸着手等🤣\n\n但是游客们总是投喂这只特别的白化浣熊，久而久之都快胖成小猪了，真是又搞笑又心酸。"
+    },
+    "url": "https://x.com/dotey/status/2127178829609193636",
+    "time": "2026-11-30 07:12",
+    "created_at": "Sun Nov 29 23:12:08 +0000 2026",
+    "id_str": "2127178829609193636",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@guyingjie129 很棒的观点👍",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2127180255819391244",
+    "time": "2026-11-30 07:17",
+    "created_at": "Sun Nov 29 23:17:48 +0000 2026",
+    "id_str": "2127180255819391244",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "最近要处理很多 GitHub PR 或 Issue，摸索出来一套 AI 处理流程：\n\n1. 先分析这个 PR 或者 Issue 要解决什么问题\n\n2. 这个问题是不是值得解决？如果不值得就直接拒绝\n\n3. 如果值得解决或者部分值得解决，你（AI）来做会怎么做？\n\n4. 对照你的方案和 PR 的修改，评估 PR 和处理方案\n\nA) 可以直接合并：质量很好，比 AI 给的方案效果更好或者差不多，可以直接合并\n\nB) 先合并再 Followup：PR 本身没大问题，但有些细节不够好，这种情况下先在一个 WorkTree 合并 PR，然后添加 followup，最后合并 main\n\nC) 不采用 PR，自己实现，但是加 co-author：问题确实存在，但是 PR 思路不一样或者有其他问题，不如自己实现，这种情况下关闭 PR，自己实现，但是把作者加为 co-author，以尊重作者劳动\n\n5. 要本地验证和给证据\n\n合并前要本地验证一下，给出 PR 合并前和合并后的对比截图或者报告。",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2127192584267395428",
+    "time": "2026-11-30 08:06",
+    "created_at": "Mon Nov 30 00:06:48 +0000 2026",
+    "id_str": "2127192584267395428",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "You can pet cats in GTA VI but first you have to PRAISE a cat to enable a petting function 😁 just like in real life",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127119359558529392",
+    "time": "2026-11-30 03:15",
+    "created_at": "Sun Nov 29 19:15:49 +0000 2026",
+    "id_str": "2127119359558529392",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@DenjinK This is awesome",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127119387442434451",
+    "time": "2026-11-30 03:15",
+    "created_at": "Sun Nov 29 19:15:56 +0000 2026",
+    "id_str": "2127119387442434451",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@MO_IAI These are amazing",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127133098903044261",
+    "time": "2026-11-30 04:10",
+    "created_at": "Sun Nov 29 20:10:25 +0000 2026",
+    "id_str": "2127133098903044261",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Support AI creators by reposting and commenting their art",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127133194948358616",
+    "time": "2026-11-30 04:10",
+    "created_at": "Sun Nov 29 20:10:48 +0000 2026",
+    "id_str": "2127133194948358616",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "GTA VI was made with zero Generative AI 🤯",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127139125358903594",
+    "time": "2026-11-30 04:34",
+    "created_at": "Sun Nov 29 20:34:22 +0000 2026",
+    "id_str": "2127139125358903594",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife I do this in real life in my neighborhood. They talk to me and rub against me, probably because I have soft treats with me. 😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/briankshoe/status/2127139603916153019",
+    "time": "2026-11-30 04:36",
+    "created_at": "Sun Nov 29 20:36:16 +0000 2026",
+    "id_str": "2127139603916153019",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife I bet that's false.. how many people worked on that game? None of those dev nerds used AI...",
+    "quoted_tweet": null,
+    "url": "https://x.com/EarlyB88/status/2127139620743692551",
+    "time": "2026-11-30 04:36",
+    "created_at": "Sun Nov 29 20:36:20 +0000 2026",
+    "id_str": "2127139620743692551",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@briankshoe Awww so sweet. We don’t have a lot of cats outdoors in New York",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127139788239077776",
+    "time": "2026-11-30 04:37",
+    "created_at": "Sun Nov 29 20:37:00 +0000 2026",
+    "id_str": "2127139788239077776",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife GTA 6 represents the end of an era. The last game fully built by \"hand\".",
+    "quoted_tweet": null,
+    "url": "https://x.com/lennartreus/status/2127139923534737530",
+    "time": "2026-11-30 04:37",
+    "created_at": "Sun Nov 29 20:37:32 +0000 2026",
+    "id_str": "2127139923534737530",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Per CEO official statement \n\nhttps://digg.com/gaming/zz1quvt9",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127140613707772257",
+    "time": "2026-11-30 04:40",
+    "created_at": "Sun Nov 29 20:40:17 +0000 2026",
+    "id_str": "2127140613707772257",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@EarlyB88 Generative AI which is a small part of AI / ML \n\nhttps://digg.com/gaming/zz1quvt9",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127140788513497390",
+    "time": "2026-11-30 04:40",
+    "created_at": "Sun Nov 29 20:40:59 +0000 2026",
+    "id_str": "2127140788513497390",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@lennartreus It took a while to make!!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127140832864063577",
+    "time": "2026-11-30 04:41",
+    "created_at": "Sun Nov 29 20:41:09 +0000 2026",
+    "id_str": "2127140832864063577",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Amazing . .well done! 😍",
+    "quoted_tweet": null,
+    "url": "https://x.com/otter805/status/2127145694821810449",
+    "time": "2026-11-30 05:00",
+    "created_at": "Sun Nov 29 21:00:28 +0000 2026",
+    "id_str": "2127145694821810449",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@otter805 It was awesome!! And great weather",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127148608625754265",
+    "time": "2026-11-30 05:12",
+    "created_at": "Sun Nov 29 21:12:03 +0000 2026",
+    "id_str": "2127148608625754265",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Have a great day Kris \nhttps://x.com/MO_IAI/status/2127152265027019138?a=d8f7trwPRgxjDSo5ONI&s=20",
+    "quoted_tweet": {
+      "author": "MO",
+      "username": "MO_IAI",
+      "text": "Share Your ART - Upscale by @topazlabs"
+    },
+    "url": "https://x.com/MO_IAI/status/2127153537759215732",
+    "time": "2026-11-30 05:31",
+    "created_at": "Sun Nov 29 21:31:38 +0000 2026",
+    "id_str": "2127153537759215732",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Every Sunday starting today you can take a nostalgic subway train in New York completely free of charge (only pay regular subway fare to enter the subway) from a regular platform. I took one from 2av at 4 pm 🥹 choo choo \n\nFull schedule in comments",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127165381659730410",
+    "time": "2026-11-30 06:18",
+    "created_at": "Sun Nov 29 22:18:42 +0000 2026",
+    "id_str": "2127165381659730410",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "The New York Transit Museum's 2026 Holiday Nostalgia Rides run on five Sundays: November 29, December 6, December 13, December 20, and December 27, 2026. The vintage subway cars from the 1930s onwards operate between 10:00 AM and 5:00 PM along a Manhattan route connecting 2 Av-Houston St (F line) and 96 St-2 Av (Q line). Uptown trains depart from 2 Av-Houston St at 10:00 AM, 12:00 PM, 2:00 PM, and 4:00 PM. Downtown trains depart from 96 St-2 Av at 11:00 AM, 1:00 PM, 3:00 PM, and 5:00 PM, and rides are included with a regular subway fare.",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127166156096278815",
+    "time": "2026-11-30 06:21",
+    "created_at": "Sun Nov 29 22:21:47 +0000 2026",
+    "id_str": "2127166156096278815",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife This makes me miss New York",
+    "quoted_tweet": null,
+    "url": "https://x.com/jerrod_lew/status/2127170273078378916",
+    "time": "2026-11-30 06:38",
+    "created_at": "Sun Nov 29 22:38:08 +0000 2026",
+    "id_str": "2127170273078378916",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@jerrod_lew NY and I miss you a lot too!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127170381807280235",
+    "time": "2026-11-30 06:38",
+    "created_at": "Sun Nov 29 22:38:34 +0000 2026",
+    "id_str": "2127170381807280235",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@SHamilton_LN @icreatelife Generative AI as we know it has only existed for 3 years of this game's development cycle. And the current capabilities of generative AI has only existed for 1 year.\n\nSo it's very likely GTA 6 was made entirely without the assistance of AI. \n\nThat won't be the case in the future.",
+    "quoted_tweet": null,
+    "url": "https://x.com/LegendrSaiyajin/status/2127173664168685925",
+    "time": "2026-11-30 06:51",
+    "created_at": "Sun Nov 29 22:51:37 +0000 2026",
+    "id_str": "2127173664168685925",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@LegendrSaiyajin @SHamilton_LN CEO made an official statement they didn’t use Gen AI today \n\nI do have a lot of questions about coding of it though. So may libraries were written using AI now. I wonder if he meant only artwork in the game",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127174364173152512",
+    "time": "2026-11-30 06:54",
+    "created_at": "Sun Nov 29 22:54:24 +0000 2026",
+    "id_str": "2127174364173152512",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@MO_IAI I love those!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127174869179678876",
+    "time": "2026-11-30 06:56",
+    "created_at": "Sun Nov 29 22:56:24 +0000 2026",
+    "id_str": "2127174869179678876",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "QT Your Moon",
+    "quoted_tweet": {
+      "author": "LudovicCreator",
+      "username": "LudovicCreator",
+      "text": "QT Your Moon"
+    },
+    "url": "https://x.com/icreatelife/status/2127178953484050440",
+    "time": "2026-11-30 07:12",
+    "created_at": "Sun Nov 29 23:12:38 +0000 2026",
+    "id_str": "2127178953484050440",
+    "is_retweet": false
+  }
+]
