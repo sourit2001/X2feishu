@@ -1,1 +1,791 @@
-[]
+[
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "Vibe coder 三件套之我在开发的 harness\n\nhttps://oi.egoist.dev/",
+    "quoted_tweet": null,
+    "url": "https://x.com/localhost_4173/status/2127251033487478854",
+    "time": "2026-11-30 11:59",
+    "created_at": "Mon Nov 30 03:59:03 +0000 2026",
+    "id_str": "2127251033487478854",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "最近群里很多人朋友说感觉 Opus 5.5 和 Fable 5.2 降智了\n\n感觉这种某个模型刚发布火了之后用量上升然后降智，然后新模型再发布，已经常态化了，希望谷歌不要这样\n\n不过这也没有时间给 Anthropic 发新模型了吧，12 月第一周不发就得等一月之后了",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127253603366912384",
+    "time": "2026-11-30 12:09",
+    "created_at": "Mon Nov 30 04:09:16 +0000 2026",
+    "id_str": "2127253603366912384",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 发布会前夜最聪明",
+    "quoted_tweet": null,
+    "url": "https://x.com/gui_song65431/status/2127254631705162215",
+    "time": "2026-11-30 12:13",
+    "created_at": "Mon Nov 30 04:13:21 +0000 2026",
+    "id_str": "2127254631705162215",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@gui_song65431 哈哈哈 没发布测试时路由到旧模型的时候最聪明\n\n比如这几天的所谓 Opus 5.6",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127254830699983046",
+    "time": "2026-11-30 12:14",
+    "created_at": "Mon Nov 30 04:14:08 +0000 2026",
+    "id_str": "2127254830699983046",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 devin 是怎么收费？",
+    "quoted_tweet": null,
+    "url": "https://x.com/fatinmidage/status/2127259138560594303",
+    "time": "2026-11-30 12:31",
+    "created_at": "Mon Nov 30 04:31:15 +0000 2026",
+    "id_str": "2127259138560594303",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@fatinmidage 不如 Claude 划算，可能只有五分之一吧",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127268900996071595",
+    "time": "2026-11-30 13:10",
+    "created_at": "Mon Nov 30 05:10:03 +0000 2026",
+    "id_str": "2127268900996071595",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "这期的 Next Token 还是挺炸裂的，年底了，推荐听听，写 OKR 复盘有用\n\n首先我们聊了模型：\n\n在解决了黎曼猜想和新的所谓 Opus 5.6 模型路由那些作品延伸出来的、关于人类文明升维的一个讨论。我们旧的科幻所想象的那个未来，已经变成现实了。\n\n然后第二个是聊到了关于中国在视频和图像模型上的供应链优势：\n\n我们有最好的 AI 内容创作者，有最好的图像和视频模型，以及有最成熟的内容消费和产品渠道，所以中国公司在这块创业其实是有优势的",
+    "quoted_tweet": {
+      "author": "Next Token｜词元之外",
+      "username": "nexttokentv",
+      "text": "Next Token 第 12 期现已上线，这期我们重点聊了这几个话题：\n黎曼猜想与文明升维；从 MAGI 到字节小豆，中国 AI 的供应链优势\n\n打开小宇宙、YouTube、B 站、喜马拉雅，搜「Next Token 词元之外」即可收听。\n\n【本期 6 个录音名场面】\n\n老黄回归英伟达，飞回北京的机舱直接沸腾：\n“我那天从深圳飞回北京，登上飞机啥事没发生，一落地刷屏了，整个机舱里就沸腾了。所有人都在聊老黄回归了。”\n“有人跟他老婆说老黄回归了，他老婆说老黄是谁？”\n“不是 AI 圈的。”\n“那天好像乔木也正好回来，他回来了，你也回来了。”\n“但是好像没啥变化呀。”\n\nOpus 5.6“人类最后一个 PPT”，AI 已经把自己当成太阳：\n“他把普通人的智慧比作一盏灯，说爱因斯坦是个更亮的灯，但实际上爱因斯坦跟普通人比也没亮多少。然后镜头拉开，就是他——”\n“太阳。”\n“对，直接到太阳了。这里边其实已经暗含着 AI 认为自己是太阳，人类智慧是盏灯。它自己已经这么认为了。”\n“至少到目前为止，它还没有歧视你、鄙视你，是用很平等的方式给你讲述出来的。但是未来会不会怎么样，不知道。”\n\n用游戏测真智能，DeepSeek 4.1 Flash 自己先偷练 3 局、算不过高分直接重开：\n“我把游戏接口扔给他让他打榜，10 分钟没启动。我问他在干啥，他说：‘我自己去开了一局自由模式，练习了 3 局，先探索一下。’我没有告诉他。”\n“打了 5 分钟他又自己结束了。我问咋结束了？他说：‘我觉得这局不可能超过上一局最高分数了，不要浪费时间了，再开一局。’”\n“已经预测未来了。”\n“写代码看起来水平一样，但就在这事上，你一眼看出一个做题家和一个创业者的区别。”\n\nMAGI-2 成“视频界的 DeepSeek Flash 时刻”，中国 AI 视频的供应链优势：\n“MAGI-2 在我这儿评价就是视频界的 DeepSeek Flash 时刻——一个创业公司超越了一堆大厂和上市公司，还要开源。”\n“为什么做视频？视频有点像中国的制造业，我们有最好的视频模型、最好的 AI 视频创作者、全产业链视频公司和消费者，还有最好的视频 Harness。”\n“这代直接跟冕神合作放进 LibTV，我还没测完并发就被挤爆了。”\n“冕神靠一家一个 Harness，把他们整个公司的算力给吃光了。”\n\n字节“小豆”的 Aha Moment，打通抖音后的震撼体验：\n“我要买回天津的票，查完票他给我补了一句：‘你要去天津吗？刚好天津明天晚上有杭盖乐队的演出。’”\n“我去！”\n“我说他怎么知道我喜欢摇滚乐？”\n“抖音。”\n“对，因为他和我抖音打通了。这才是真正的字节时刻——购物、生活、差旅全都一个应用搞定，就看马化腾跟龙哥怎么应对了。”\n\n今年黑五为什么这么冷清？AI 正在吃掉所有独立软件：\n“核心是 AI 吃掉了所有东西，我现在只需要 AI 模型，只有 AI 模型打折才对我有用。但 AI 模型不敢打折，因为它补贴得已经承受不住了。”\n“所以谷歌是大善人。”\n“以前口碑很好的 CleanShot X、CleanMyMac 都有平替，要么自己做，要么开源的 Mole 不香吗？还有人发现公司买了几百套微软 Office，明年全退订，直接让 Agent 拉了一个表。”\n“以前黑五这不得入货吗？就真的变了。”\n\n收听地址：\nhttps://www.youtube.com/watch?v=otX03DLLxCw"
+    },
+    "url": "https://x.com/op7418/status/2127272135861440727",
+    "time": "2026-11-30 13:22",
+    "created_at": "Mon Nov 30 05:22:54 +0000 2026",
+    "id_str": "2127272135861440727",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "发现 Antigravity 这个插件系统也相当牛逼！\n\n我的歸藏设计插件已经适配了 Antigravity，跟 DeepSeek Hades 插件是一个效果\n\n内置了我的 PPT、图文卡片、文案提取以及网页排版的 4 个 skill，还可以将你所有的内容整合到一个看板里，方便你去查看。\n\n它可以帮你生成你的文字语气档案，更好地学习你写作和说话的方式。\n\n尤其是谷歌的文案能力比较牛逼，所以这个时候这个能力应该会更强。\n\n如果有类似的内容生产需求的话可以试试，也可以基于我这上面去做你自己的改造。\n\n比如说我就看有人把其他的一些能力接了进来，然后复用了我那个设计资源库的组件。\n\n安装后可以在左侧导航直接打开。\n\n还可以在侧边栏新建页面后，在 Plugin 部分选择歸藏设计，打开歸藏设计的插件页面",
+    "quoted_tweet": {
+      "author": "歸藏(guizang.ai)",
+      "username": "op7418",
+      "text": "终于把自己的几个设计 Skill 合并了！\n\n做成了一个 DSH 的插件 dsh-guizang-design\n\n共用一套设计系统和 Design Token，还加了几个有用的功能"
+    },
+    "url": "https://x.com/op7418/status/2127274510093336732",
+    "time": "2026-11-30 13:32",
+    "created_at": "Mon Nov 30 05:32:20 +0000 2026",
+    "id_str": "2127274510093336732",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "在 Antigravity 输入这个安装\n\nagy plugin install https://github.com/op7418/dsh-guizang-design",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127274613545779338",
+    "time": "2026-11-30 13:32",
+    "created_at": "Mon Nov 30 05:32:45 +0000 2026",
+    "id_str": "2127274613545779338",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "Next Token 也在招商哈，我们只做硬广",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127275926417547575",
+    "time": "2026-11-30 13:37",
+    "created_at": "Mon Nov 30 05:37:58 +0000 2026",
+    "id_str": "2127275926417547575",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "哎呀，推特把链接吞了。\n\n反正就是这个链接啊，你直接复制链接告它安装就行",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127276038363451634",
+    "time": "2026-11-30 13:38",
+    "created_at": "Mon Nov 30 05:38:25 +0000 2026",
+    "id_str": "2127276038363451634",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 这和直接调skill 的区别是？",
+    "quoted_tweet": null,
+    "url": "https://x.com/89707abc/status/2127289450615251169",
+    "time": "2026-11-30 14:31",
+    "created_at": "Mon Nov 30 06:31:42 +0000 2026",
+    "id_str": "2127289450615251169",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@89707abc 可以试试，或者进去看看介绍",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127294896579248157",
+    "time": "2026-11-30 14:53",
+    "created_at": "Mon Nov 30 06:53:21 +0000 2026",
+    "id_str": "2127294896579248157",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@localhost_4173 牛哇",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127304080519536668",
+    "time": "2026-11-30 15:29",
+    "created_at": "Mon Nov 30 07:29:50 +0000 2026",
+    "id_str": "2127304080519536668",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "风水轮流转啊，谁能想到，Agy 有朝一日开始指挥 Fable 5.2 服苦役了。CrommaCode 的多 Agent 协作，感受一下。",
+    "quoted_tweet": null,
+    "url": "https://x.com/chunxiangai/status/2127308373083476472",
+    "time": "2026-11-30 15:46",
+    "created_at": "Mon Nov 30 07:46:54 +0000 2026",
+    "id_str": "2127308373083476472",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "绝了，我就是留个言给朋友，结果最近也被一堆人骂、拉黑、取关。。。\n\n人家说中文圈是粪坑有错吗？你看看中文圈大部分都是什么内容，各种黑产、违规、AI slop、AI bot，很多都是以前币圈搞诈骗的，还有很多账号一开始是色情擦边，突然就变成 AI 博主开始给你写教程讲课了。然后你辛辛苦苦写一篇文章，几分钟后就被人拿到闲鱼变现了。这不是粪坑是什么？再说了，人家归藏说的是「一些」，不理解「一些」是什么意思吗？？？\n\n全世界的人都喜欢以偏概全下结论，真要论的话哪个国家都是粪坑，我们看美国满大街吸毒的也觉得美国是粪坑，看到日本人就开始意淫国家仇恨，看到理想就觉得车主都是傻逼。。。我们早就习惯了各种刻板偏见、种族歧视别人而不自知，别人随便说一句你就急了，瞬间变成战狼了。中国人为什么这么敏感这么脆弱？还不是因为自己自卑。\n\n中文圈当然有很多好内容，和我互关的大部分朋友也都是认真创作真人感十足的。我从 2006 年就玩 Twitter 了，中文圈一直是最小而美的圈子，这些年我见过推特上的各种撕逼、互相拉黑、各种爆料、私底下约炮。。。但那时没有 AI、没有创作者收益，大家都是活生生的真人。\n\n自从推特可以变现，一切都变了。涌入了大量国内平台、以前打死都不会玩推特的人。还有各种抱团互刷流量评论，炫耀快速涨粉的小团体，打法和抖音小红书一模一样。各种暴论、各种 AI 生成的小作文，还有大量以前 web3 搞诈骗撸毛的人，现在全都摇身一变，成了所谓的 AI KOL 了。\n\n至于说跪舔洋大人的，我不仅没有我还很爱国，相反我对白人和犹太人一直都带有刻板偏见，看看黄仁勋事件就知道他们多么虚伪双标了。那个 Theo 一开始的反应还算正常，顶多是急了，后面就越来越傻逼了，全球网友也都证明了他就是个纯傻逼。白人骨子里的傲慢其实也就是近百年养成的定势思维，欧洲人更傲慢。他们恨不得全世界都说英文，去香港还会拍手叫好，说当初殖民得对。\n\n还有一群拉帮结派的人，天天追着归藏骂，好像只要发这个就能骗流量。昨天看到一个人还把归藏等人说成是达里奥的四大护法，然后你看看他发的（下图），全是毫无营养的 AI 自动化垃圾内容。别人质疑也就算了，你算哪根葱有什么资格造谣？粪坑竟然开始批判真正用心创作的优质博主了，你见过这么可笑的事情吗？\n\n他们现在还带节奏，说不要关注那些顶流大 V 什么的，那话术，搞得跟他妈文革一样。还有人批判归藏做的那些 skills，我真是开眼了。当初 skills 刚出现时全网有几个人做出了那些 skills？现在 agent 能力强了你看不上人家了，尼玛你现在用上 iPhone 18 开始嫌弃当年的 iPhone 4 了？\n\n至于粉丝数，真没那么重要，这些年我知道有很多早就财富自由、早就退圈的人，粉丝也就几百几千。真正有价值的是你做了什么，很多不到 100 粉丝的人我看他做了很好的产品我也愿意关注。如果哪天这里彻底烂透了，我也愿意注销账号去别的平台重新练一个。\n\n对于各种诋毁和谣言诽谤，国内可没人惯着你，昨天公众号有人写文章诋毁，举报后分分钟就吓尿了，直接把文章删了。你们还是老老实实伪造证件薅国外的羊毛吧，没人抓你不是你牛逼，只是有国家罩着你。\n\n如果你是归藏的真朋友，希望你能站出来发声。谢谢。",
+    "quoted_tweet": {
+      "author": "歸藏(guizang.ai)",
+      "username": "op7418",
+      "text": "最后回应一下关于 t3 Code 那条 Twitter 的转推。\n\n我当时说的是“一些简中 Twitter  AI 博主”\n\n注意，我还特意加了“一些”。现在这帮人追着咬到了墙内，居然还有脸在 B 站 @我。\n\n反正我就在这最后说一句：\n\n我一直骂的都是这些 AI 洗稿、相互转推、自动评论的所谓简中科技圈 AI 博主。"
+    },
+    "url": "https://x.com/dingyi/status/2127310669318156774",
+    "time": "2026-11-30 15:56",
+    "created_at": "Mon Nov 30 07:56:01 +0000 2026",
+    "id_str": "2127310669318156774",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@dingyi 哎",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127311505297441142",
+    "time": "2026-11-30 15:59",
+    "created_at": "Mon Nov 30 07:59:21 +0000 2026",
+    "id_str": "2127311505297441142",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@chunxiangai 哈哈 Neon 靠谱",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127326865375522937",
+    "time": "2026-11-30 17:00",
+    "created_at": "Mon Nov 30 09:00:23 +0000 2026",
+    "id_str": "2127326865375522937",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "四年了啊，我现在还清晰的记得 ChatGPT 发布那几天我的感觉\n\n多少人的命运在这一刻改变了",
+    "quoted_tweet": {
+      "author": "Sam Altman",
+      "username": "sama",
+      "text": "today we launched ChatGPT. try talking with it here: \n\nhttp://chat.openai.com"
+    },
+    "url": "https://x.com/op7418/status/2127327371288318076",
+    "time": "2026-11-30 17:02",
+    "created_at": "Mon Nov 30 09:02:23 +0000 2026",
+    "id_str": "2127327371288318076",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 and we thought it was just a chatbot 😅",
+    "quoted_tweet": null,
+    "url": "https://x.com/otsoa_d/status/2127328518568620166",
+    "time": "2026-11-30 17:06",
+    "created_at": "Mon Nov 30 09:06:57 +0000 2026",
+    "id_str": "2127328518568620166",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@otsoa_d lmao yes",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127330091600589061",
+    "time": "2026-11-30 17:13",
+    "created_at": "Mon Nov 30 09:13:12 +0000 2026",
+    "id_str": "2127330091600589061",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "我的周刊就是在那一周开始更新的，风雨无阻坚持了四年",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127332807030784004",
+    "time": "2026-11-30 17:23",
+    "created_at": "Mon Nov 30 09:23:59 +0000 2026",
+    "id_str": "2127332807030784004",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "12 月 3 号",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127333042314432793",
+    "time": "2026-11-30 17:24",
+    "created_at": "Mon Nov 30 09:24:55 +0000 2026",
+    "id_str": "2127333042314432793",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 没有 ai 之前你在做啥，设计吗👀",
+    "quoted_tweet": null,
+    "url": "https://x.com/zanweiguo/status/2127333330442141847",
+    "time": "2026-11-30 17:26",
+    "created_at": "Mon Nov 30 09:26:04 +0000 2026",
+    "id_str": "2127333330442141847",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@zanweiguo 是啊 在快手商业化吭哧瘪肚画设计稿呢",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127333468401197505",
+    "time": "2026-11-30 17:26",
+    "created_at": "Mon Nov 30 09:26:37 +0000 2026",
+    "id_str": "2127333468401197505",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 靠，原来曾同是老铁",
+    "quoted_tweet": null,
+    "url": "https://x.com/zanweiguo/status/2127334359229485233",
+    "time": "2026-11-30 17:30",
+    "created_at": "Mon Nov 30 09:30:09 +0000 2026",
+    "id_str": "2127334359229485233",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@zanweiguo 哈哈",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127334436241084666",
+    "time": "2026-11-30 17:30",
+    "created_at": "Mon Nov 30 09:30:28 +0000 2026",
+    "id_str": "2127334436241084666",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 感觉不可避免。模型发布后优化效率，简化模型，效率提升了，能力就会降。",
+    "quoted_tweet": null,
+    "url": "https://x.com/balconychy/status/2127339192359461288",
+    "time": "2026-11-30 17:49",
+    "created_at": "Mon Nov 30 09:49:22 +0000 2026",
+    "id_str": "2127339192359461288",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@balconychy 嗯 算力还是供给不足",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127340254046904799",
+    "time": "2026-11-30 17:53",
+    "created_at": "Mon Nov 30 09:53:35 +0000 2026",
+    "id_str": "2127340254046904799",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 请教，这套流程的确定性高吗？",
+    "quoted_tweet": null,
+    "url": "https://x.com/tienchiu/status/2127225359175471362",
+    "time": "2026-11-30 10:17",
+    "created_at": "Mon Nov 30 02:17:02 +0000 2026",
+    "id_str": "2127225359175471362",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@tienchiu 我默认用 Opus 5.5 处理，确定性挺好，但是需要人的判断，比如有时候一些它认为不值得做的事我觉得是有价值的",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2127228989655650585",
+    "time": "2026-11-30 10:31",
+    "created_at": "Mon Nov 30 02:31:27 +0000 2026",
+    "id_str": "2127228989655650585",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "之前 Noah 的 Google 账号被封的事情已经解决了，Google 官方公开作出了“AI 服务违规不株连主账号”的隔离承诺，以及放宽短信自助解封的产品改进。\n\n但这事引发的余波还是挺大的，每个人都担心使用 Antigravity 会导致自己 Google 账号被封，那可是不能承受的损失。\n\n结合网络检索与事件前因后果，把这事完整脉络梳理一下：\n\n在 Noah 发推之前，开发者社区其实已经积累了很强的安全感焦虑，主要由三股背景叠加：\n\n1. 年初“第三方套壳封禁潮”留下的阴影：2026 年 2 月前后，不少开发者使用 OpenClaw 等第三方 Agent 框架，通过逆向或借用 Antigravity / Gemini 订阅的 OAuth 凭证来跑高频自动化任务（相当于用固定月费订阅薅高额 API 算力）。Google 随后展开整治并更新了 Antigravity 附加服务条款（明确禁止未授权第三方工具借道 OAuth），当时社区就流传过“违规调用 AI 会不会连累主号”的担忧。\n\n2. 近期新模型与试用潮爆发：2026 年 11 月下旬，随着 Google 在智能体编程环境 Antigravity 中推出高性价比的 Gemini 4 Neon 等模型，外加订阅赠送试用（Gift Trial）机制的传播，大量开发者集中涌入测试。\n\n3. Google 账号的“单点故障”恐惧：对很多用户来说，被封掉 Claude 或 OpenAI 账号只是“换个工具写代码”；但一个 Google 主账号往往绑定了十余年的 Gmail 邮件、Google Photos 相册、Google Drive 文件、YouTube 乃至银行账单与各类两步验证。一旦整号被封，无异于“数字社会性死亡”。\n\n事件时间线（2026年11月28日 – 11月29日）\n\n1. 导火索：410 万浏览的“封号截图”（11月28日 下午5:08）\n\n云平台 Railway 的支持工程师 Noah（@itsnoahd） 近期一直在深度体验 Google DeepMind 的模型与 Antigravity，并与官方团队保持产品反馈交流。\n\n当天他在尝试准备使用相关服务、触发身份验证提示的过程中，整个 Google 账号突然被直接停用。他在 X 上晒出截图并配文 *\"Sigh… my google account got banned.\"* ，系统提示该账号疑似“由计算机程序或机器人（bot）创建，或与多个违规账号关联”。\n\n2. 舆论引爆：全网恐慌“用 Antigravity 会封 Gmail”（11月28日晚 – 29日凌晨）\n\n由于 Noah 平时高度活跃于 AI 编程讨论，外界自然将两者直接画上等号：“正常用 Antigravity 写代码，竟然会触发 Bot 风控并把整个 Google 账号封死？”\n\n- 推文迅速突破 410 万次浏览，冲上 Hacker News 热榜。\n- 包括《The Pragmatic Engineer》作者 Gergely Orosz 在内的多位科技圈知名博主转发表示震惊，直言自己的个人 Google 账号绑定了房贷、银行和公司业务，“在有明确保障和申诉兜底之前，绝对不敢拿个人主账号去碰 Google 的 AI 开发工具”。\n\n3. 内部排查与真相还原（11月29日 上午9:35）\n\n舆论发酵后，Google AI Studio / Gemini API 负责人 Logan Kilpatrick（@OfficialLoganK） 与 Google DeepMind 负责 Antigravity 的 Varun Mohan（@_mohansolo） 迅速介入核查。随后 Noah 发出第二条长推文还原真相：\n\n- 真正死因：被封的并不是他的主力日常号，而是一个闲置了很久没用的旧小号（休眠账号）。他在重新启用这个休眠账号的同时，立刻在上面兑换激活了一份别人赠送的免费试用期（gifted trial period）。\n- 风控逻辑：“长期休眠账号突然苏醒 + 立即兑换免费试用权益”是典型的黑产盗号或批量薅羊毛特征，瞬间命中了 Google 账户底层的反欺诈风控信号，导致整号被自动锁死。\n- 核心澄清：此事与 Antigravity 或 Gemini 的使用完全无关。同时 Noah 也点出了舆论最关心的问题：他因为认识内部团队得以快速解封，但希望借此推动 Google 解决普通用户在遭遇误封时“申诉无门”的困境。\n\n4. 官方罕见下场定调与机制改革（11月29日晚 @NewsFromGoogle）\n\n即便当事人已澄清是“休眠号+试用券”引发的乌龙，但大众对于“万一被误判怎么自救”以及“AI 违规到底会不会连坐全家桶”的疑虑依然存在。于是 Google 官方公关账号 @NewsFromGoogle 发布了第三条长文回应，给出了四颗关键“定心丸”：\n\n1). 定性误报：正式承认 @itsnoahd 的临时封禁是反盗号/防滥用自动化系统触发的罕见误判，与 AI 使用毫无关系。\n\n2). 划清“服务隔离”红线（最核心承诺）：官方首次白纸黑字明确，即便用户真的违反了 Antigravity 或 Gemini 的禁止使用政策，Google 的标准做法是“先警告，再单独停用该项 AI 服务的权限”，绝不会影响 Gmail、Photos、Drive 等 Google 账号其他服务的使用。\n\n3). 承诺数据安全：账号被临时锁定时，邮件、照片和文件绝不会被删除，通过验证或申诉后即可完整恢复。\n\n4). 次日上线改进：针对“误伤后人工申诉慢”的痛点，宣布从次日（11月30日）起大幅扩大短信验证（SMS Verification）的覆盖范围，让更多触发异常风控的临时冻结能由用户自己收个短信就直接解封，而不必走漫长的人工申诉通道。\n\n一句话总结：\nNoah 个人的封号虽是一场“休眠小号兑换试用券”撞上反欺诈规则的巧合乌龙，但这场虚惊确实戳中了中心化数字身份的软肋，并最终倒逼 Google 官方公开作出了“AI 服务违规不株连主账号”的隔离承诺，以及放宽短信自助解封的产品改进。\n\n不过经此一役，社区里仍有不少开发者建议将“个人生活主号”与“折腾实验性工具的开发号”分开，作为日常习惯上的双保险。",
+    "quoted_tweet": {
+      "author": "News from Google",
+      "username": "NewsFromGoogle",
+      "text": "Your emails, photos, and memories live in your Google account, and we know how much you rely on them. We’ve seen the concerns about Google account suspensions, and we wanted to explain a little bit about our practices and hopefully answer a few of your questions.\n\nFirst, what happened with @itsnoahd's account?\nThis was a mistake on our part, and has nothing to do with AI usage.\n- We have automated systems that look for anomalous signals of potential account hijacking or abuse, the same way a bank monitors for fraudulent account access.\n- In rare cases, these protections trigger a “false positive.”\n- This is what happened in this case. This temporary account suspension was not the result of Antigravity or Gemini usage.\n\nDid it have anything to do with usage of Gemini or Antigravity?\nNo, this particular temporary account suspension had nothing to do with any use of Gemini or Antigravity.\n\nFor Antigravity or Gemini users who do violate prohibited use policies, our standard approach is to disable access to that particular service (and we would warn the user first). If that service is disabled, it would not affect access to the rest of your Google account.\n\nWhy do issues like this happen in the first place?\n- The reason why we suspend accounts in the first place is to prevent real user accounts from being hijacked or abused. We often get reports from people who are concerned that someone has access to their account, and the first thing they want to know is whether Google has restricted their access.\n- False positives are rare. Normally these issues can be resolved by SMS verification — so users can address them directly and quickly. If SMS or other verification steps don’t work, we also have an appeal process.\n\nWhat are you doing about this?\n- We are looking across our entire system and rolling out improvements to ensure fewer false positives and to improve the process for addressing them if they occur.\n- We are significantly expanding the use of SMS verification in situations like this, so that even more suspensions can be resolved by the user directly. This change will start rolling out tomorrow.\n\nIt’s important to note that if your account is ever temporarily locked, we do not delete your emails, photos, or files. Upon successfully verifying your account or appealing, you will get full access to your account back.\n\nKeeping everyone’s Google account safe is important, especially with the increase in security issues online. We’re always refining our systems to reduce the risk of false positives, and speed up recovery efforts. Our teams are on it, working 24/7, and we’ll have more to share soon."
+    },
+    "url": "https://x.com/dotey/status/2127234876529119588",
+    "time": "2026-11-30 10:54",
+    "created_at": "Mon Nov 30 02:54:51 +0000 2026",
+    "id_str": "2127234876529119588",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Manus 的 PPT 是用图片生成的，好处就是美观，缺点是会依赖于模板，并且模板有限，看多了会审美疲劳，另外就是编辑起来不方便——哪怕修改一次字也要重新生成整张图片。\n\n现在主流还是用 HTML Slides，前沿模型对于 HTML 的生成训练的极好，做出来的网页 PPT 都挺好看，HTML 优势是灵活，风格多样化，不必依赖于模板，可以衍生出无数的风格，编辑容易，还可以导出为各种可编辑的格式。",
+    "quoted_tweet": {
+      "author": "大罗SEO",
+      "username": "daluoseo",
+      "text": "Manus现在做PPT怎么说呢，丑就一个字"
+    },
+    "url": "https://x.com/dotey/status/2127238226007970242",
+    "time": "2026-11-30 11:08",
+    "created_at": "Mon Nov 30 03:08:09 +0000 2026",
+    "id_str": "2127238226007970242",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "这个技巧，不是说你不写稳稳的接住你就行的，而是要死死的按照规定写",
+    "quoted_tweet": {
+      "author": "Lexi 勒西",
+      "username": "lexi_labs",
+      "text": "一个推文，\n如何第一句话，\n就能让读者看出来，\n这是人类写的？"
+    },
+    "url": "https://x.com/eraera/status/2127242312988450957",
+    "time": "2026-11-30 11:24",
+    "created_at": "Mon Nov 30 03:24:24 +0000 2026",
+    "id_str": "2127242312988450957",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "我的 Google 帐号在 2024 年 3 月就被封了，还记得当时仅仅是因为用了 Gemini 2.5 做翻译，有比这更离谱的吗。\n\n这个账号还是我 2010 年 5 月注册的，用已经 16 年了，就因为用 Gemini 2.5 Pro 翻译了几篇文章，全云平台封禁……",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "之前 Noah 的 Google 账号被封的事情已经解决了，Google 官方公开作出了“AI 服务违规不株连主账号”的隔离承诺，以及放宽短信自助解封的产品改进。\n\n但这事引发的余波还是挺大的，每个人都担心使用 Antigravity 会导致自己 Google 账号被封，那可是不能承受的损失。\n\n结合网络检索与事件前因后果，把这事完整脉络梳理一下：\n\n在 Noah 发推之前，开发者社区其实已经积累了很强的安全感焦虑，主要由三股背景叠加：\n\n1. 年初“第三方套壳封禁潮”留下的阴影：2026 年 2 月前后，不少开发者使用 OpenClaw 等第三方 Agent 框架，通过逆向或借用 Antigravity / Gemini 订阅的 OAuth 凭证来跑高频自动化任务（相当于用固定月费订阅薅高额 API 算力）。Google 随后展开整治并更新了 Antigravity 附加服务条款（明确禁止未授权第三方工具借道 OAuth），当时社区就流传过“违规调用 AI 会不会连累主号”的担忧。\n\n2. 近期新模型与试用潮爆发：2026 年 11 月下旬，随着 Google 在智能体编程环境 Antigravity 中推出高性价比的 Gemini 4 Neon 等模型，外加订阅赠送试用（Gift Trial）机制的传播，大量开发者集中涌入测试。\n\n3. Google 账号的“单点故障”恐惧：对很多用户来说，被封掉 Claude 或 OpenAI 账号只是“换个工具写代码”；但一个 Google 主账号往往绑定了十余年的 Gmail 邮件、Google Photos 相册、Google Drive 文件、YouTube 乃至银行账单与各类两步验证。一旦整号被封，无异于“数字社会性死亡”。\n\n事件时间线（2026年11月28日 – 11月29日）\n\n1. 导火索：410 万浏览的“封号截图”（11月28日 下午5:08）\n\n云平台 Railway 的支持工程师 Noah（@itsnoahd） 近期一直在深度体验 Google DeepMind 的模型与 Antigravity，并与官方团队保持产品反馈交流。\n\n当天他在尝试准备使用相关服务、触发身份验证提示的过程中，整个 Google 账号突然被直接停用。他在 X 上晒出截图并配文 *\"Sigh… my google account got banned.\"* ，系统提示该账号疑似“由计算机程序或机器人（bot）创建，或与多个违规账号关联”。\n\n2. 舆论引爆：全网恐慌“用 Antigravity 会封 Gmail”（11月28日晚 – 29日凌晨）\n\n由于 Noah 平时高度活跃于 AI 编程讨论，外界自然将两者直接画上等号：“正常用 Antigravity 写代码，竟然会触发 Bot 风控并把整个 Google 账号封死？”\n\n- 推文迅速突破 410 万次浏览，冲上 Hacker News 热榜。\n- 包括《The Pragmatic Engineer》作者 Gergely Orosz 在内的多位科技圈知名博主转发表示震惊，直言自己的个人 Google 账号绑定了房贷、银行和公司业务，“在有明确保障和申诉兜底之前，绝对不敢拿个人主账号去碰 Google 的 AI 开发工具”。\n\n3. 内部排查与真相还原（11月29日 上午9:35）\n\n舆论发酵后，Google AI Studio / Gemini API 负责人 Logan Kilpatrick（@OfficialLoganK） 与 Google DeepMind 负责 Antigravity 的 Varun Mohan（@_mohansolo） 迅速介入核查。随后 Noah 发出第二条长推文还原真相：\n\n- 真正死因：被封的并不是他的主力日常号，而是一个闲置了很久没用的旧小号（休眠账号）。他在重新启用这个休眠账号的同时，立刻在上面兑换激活了一份别人赠送的免费试用期（gifted trial period）。\n- 风控逻辑：“长期休眠账号突然苏醒 + 立即兑换免费试用权益”是典型的黑产盗号或批量薅羊毛特征，瞬间命中了 Google 账户底层的反欺诈风控信号，导致整号被自动锁死。\n- 核心澄清：此事与 Antigravity 或 Gemini 的使用完全无关。同时 Noah 也点出了舆论最关心的问题：他因为认识内部团队得以快速解封，但希望借此推动 Google 解决普通用户在遭遇误封时“申诉无门”的困境。\n\n4. 官方罕见下场定调与机制改革（11月29日晚 @NewsFromGoogle）\n\n即便当事人已澄清是“休眠号+试用券”引发的乌龙，但大众对于“万一被误判怎么自救”以及“AI 违规到底会不会连坐全家桶”的疑虑依然存在。于是 Google 官方公关账号 @NewsFromGoogle 发布了第三条长文回应，给出了四颗关键“定心丸”：\n\n1). 定性误报：正式承认 @itsnoahd 的临时封禁是反盗号/防滥用自动化系统触发的罕见误判，与 AI 使用毫无关系。\n\n2). 划清“服务隔离”红线（最核心承诺）：官方首次白纸黑字明确，即便用户真的违反了 Antigravity 或 Gemini 的禁止使用政策，Google 的标准做法是“先警告，再单独停用该项 AI 服务的权限”，绝不会影响 Gmail、Photos、Drive 等 Google 账号其他服务的使用。\n\n3). 承诺数据安全：账号被临时锁定时，邮件、照片和文件绝不会被删除，通过验证或申诉后即可完整恢复。\n\n4). 次日上线改进：针对“误伤后人工申诉慢”的痛点，宣布从次日（11月30日）起大幅扩大短信验证（SMS Verification）的覆盖范围，让更多触发异常风控的临时冻结能由用户自己收个短信就直接解封，而不必走漫长的人工申诉通道。\n\n一句话总结：\nNoah 个人的封号虽是一场“休眠小号兑换试用券”撞上反欺诈规则的巧合乌龙，但这场虚惊确实戳中了中心化数字身份的软肋，并最终倒逼 Google 官方公开作出了“AI 服务违规不株连主账号”的隔离承诺，以及放宽短信自助解封的产品改进。\n\n不过经此一役，社区里仍有不少开发者建议将“个人生活主号”与“折腾实验性工具的开发号”分开，作为日常习惯上的双保险。"
+    },
+    "url": "https://x.com/geekbb/status/2127246908225987043",
+    "time": "2026-11-30 11:42",
+    "created_at": "Mon Nov 30 03:42:39 +0000 2026",
+    "id_str": "2127246908225987043",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@geekbb 😱",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2127247178955678076",
+    "time": "2026-11-30 11:43",
+    "created_at": "Mon Nov 30 03:43:44 +0000 2026",
+    "id_str": "2127247178955678076",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "关于《全球21位密码学泰斗出动，50年加密防线告急！连马斯克都坐不住了》许多人问我怎么看，我说我还能怎么看？马斯克坐不坐得住，我不知道，关心这些，还不如午餐多加一个蛋😂\n\n另外，如果不想被各路杂音渲染忽悠，建议立即马上了解下什么是：P 与 NP 问题、多项式时间、指数时间、亚指数时间、量子计算、RSA、椭圆曲线、非对称加密、对称加密、哈希算法等等…\n\n顺便学习下什么是人类的韧性、进化论、优胜劣汰、成本问题。",
+    "quoted_tweet": null,
+    "url": "https://x.com/evilcos/status/2127277635495694654",
+    "time": "2026-11-30 13:44",
+    "created_at": "Mon Nov 30 05:44:45 +0000 2026",
+    "id_str": "2127277635495694654",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "“会用 AI”肯定不是被淘汰的理由，只是说技能容易被替代，品味难被替代。\n\n“品味”这个词说得有点滥了，一时想不到更合适的，先凑合用。\n\n以推文里的漫剧为例，技能是怎么写提示词稳住人物、怎么高效地按剧本生成视频、怎么快速剪辑；而品味则是知道什么是好的视频，看得出手头的成片和好视频差距在哪，进而知道怎么把它改好。\n\n写代码、画图、做视频、写作都是如此。很多 AI 技能，是在给还不成熟的模型打补丁。模型一升级，以前引以为傲的操作技巧，很快就会变成人人可用的默认功能。最近的视频剪辑就是很典型的例子。\n\n但品味不会因为模型升级就自动变好。就像写作，AI 能很轻易地写出一篇文章，甚至冒充真人在推文下评论，但它分辨不出自己身上的“AI 味”；而写作品味好的人，就算用 AI 生成初稿，也只需要做少量调整，就能改出一篇高质量的文章。\n\n放到我自己身上也是一样。哪怕用着当前市面最强的模型、懂再多提示词技巧，我依然做不好设计，做不出好的视频。因为在我看来 AI 生成的好像都挺好，或者隐约觉得哪里有点不对，却完全说不出不好在哪里，更不知道该让它怎么改。\n\n但写程序就完全不一样。我不需要借助任何 Skill 和提示词技巧，只需要简单的指令，就能指挥 AI 实现复杂的功能。因为我可以轻易看出 AI 方案的问题、结果的异常，并且清晰地指导它怎么去修正。\n\n同一个人，同样的模型，同样的提示词水平，结果差这么多，差的就是我在这两个领域的判断力。\n\n所以淘汰与否，跟“会不会用 AI”真没啥关系。如果护城河只是“比别人更懂怎么用 AI”，但是不能判断东西好不好、不知道该怎么改，那 AI 的默认水准就是你的上限。等模型一升级，大家做出来的都差不多，自然谁便宜用谁。",
+    "quoted_tweet": {
+      "author": "Mr. Ping",
+      "username": "MrPingChecks",
+      "text": "最先被 AI 裁掉的，是最会用 AI 的那批人。\n\n杭州壹横壹竖，全员 All in AI，去年从真人短剧转做 AI 漫剧，第一部就在红果漫剧榜连霸八天第一，旗下一部剧播放量逼近 20 亿。三个月里，团队从 20 多人扩到 100 多人。\n\n今年 9 月，账算不过来了：当月进账 50 万，工资加算力花掉 100 多万。一个月后，只剩 30 多人。\n\n他们刚入行时，AI 视频工具很难伺候。每次只能抽出几秒画面，上一秒男主剑眉星目，转个头就换了张脸，衣服颜色都变了。团队只能死磕提示词，琢磨怎么稳住人物长相、怎么拆分镜、怎么后期补穿帮。\n\n这套硬啃出来的工作流，就是他们的护城河。\n\n然后视频模型更新了一个版本。以前要六七个动画师反复抽卡才搞定的镜头，现在一两个人点几下鼠标就出片。熬通宵摸出来的独门手艺，保质期不到半年。\n\n价格也随之大跌。据中新报道，精品漫剧的承制价从每分钟最高 1 万元砸到 500 元，走量的流水线报到 200 元一分钟。壹横壹竖想守 1500 元的精品价，可市场上到处是报 300 元的团队。对靠海量铺货赌爆款的平台来说，画面精细 20%，不值那 1200 块差价。\n\n报价成了白菜价，成本却没下降。AI 出片还是抽卡，穿帮、动作变形就得重抽，每抽一次都在烧算力。有制作公司负责人算过，光买算力 Token 就吃掉总成本的一半。\n\n省下来的画师工资，没变成利润，换了个名目交给了大模型公司。\n\n下游平台压价，上游模型公司按量收过路费，废片也照收。夹在中间的承制方，扩张越猛，死得越快。\n\n就算剧爆了，IP 是甲方的，用户是平台的，分账大头也是别人的。\n\n今年上半年全网冒出 22 万多部 AI 新剧，抖音端能摸到回本线的只有 1.3%。\n\n程序员被自己培养的 AI 裁掉，花了两三年。AI 漫剧这一轮，十几个月就走完了。\n\n“淘汰你的不是 AI，是比你更会用 AI 的人。”现在看，比别人早学会用 AI，顶多是一张限时体验卡。"
+    },
+    "url": "https://x.com/dotey/status/2127279709046141327",
+    "time": "2026-11-30 13:53",
+    "created_at": "Mon Nov 30 05:53:00 +0000 2026",
+    "id_str": "2127279709046141327",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@eraera 加点错别字",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2127282933073674665",
+    "time": "2026-11-30 14:05",
+    "created_at": "Mon Nov 30 06:05:48 +0000 2026",
+    "id_str": "2127282933073674665",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "基于图片 Slides 的文字编辑有两个方案：\n一个是生成不带文字的背景，然后用 HTML 把文字叠加上去，这个好处就是文字编辑方便，但是不够美观，有些生硬\n\n还有一种就是用个小模型，把文字图层从画面分离出来，不需要改的时候是一张图片，需要改了再把文字用 HTML 替换，但这个有个问题就是字体很难和原始的字体一致，同样会比较生硬\n\n如果我没记错的话 Manus 是第二种\n\n再说原生 PPTX 的问题，原生 PPTX 如果是标准化模板，其实做出来还凑合，中规中矩。但是要是想让它能漂亮一点，那真的很难很难，毕竟 PPTX 不像 HTML 有足够的训练语料，Agent 在生成 PPTX 的时候根本不知道生成的结果是好看还是难看，大多数时候就是难看。\n\nhttps://x.com/WangYi1127/status/2127284706014011685?a=TnlUCcKhJbPEVt7HALk&s=20",
+    "quoted_tweet": {
+      "author": "Your name",
+      "username": "WangYi1127",
+      "text": "改一个字不必再整页重画，但前提是走对模式。\n\n官方后来专门发过说明：Nano Banana Pro 生成的幻灯片，过去「每一页都是完整图片，改个错字或版式就要整页重生成」；现在可以在页内点选文字和局部视觉元素做定向修改，不必整页重画，已有演示文稿也同样开放。这正对上「改一个字也要重画整张图」的旧限制。\n\nhttps://manus.im/blog/edit-slides-created-on-manus-with-nano-banana-pro\n\n但交付时还是要分清两条线。官方 Nano Banana Pro 文档目前仍写：这类幻灯片是把文字直接画进图里的完整图片，导出是 PDF 或单张图片；需要经常改、或要可编辑成品时，文档仍建议用标准 HTML 幻灯片。\n\nhttps://manus.im/docs/integrations/nano-banana-pro\n\n如果目标是在 PowerPoint 或 Google Slides 里直接改图表数据和表格单元格，应走官方后来上线的原生 .pptx 模式：文件从一开始就是 .pptx，图表是带数据表的真对象，不是先做网页再转换导出。幻灯片功能页也写了可导出可编辑的 PowerPoint。\n\nhttps://manus.im/blog/manus-ppt-slides\nhttps://www.manus.im/docs/features/slides\n\n所以观感上的「全是图、不好改」，多半是图生成模式还在用；要可交接的成品，先指定原生 .pptx 或 HTML，不要默认所有 Manus PPT 都只能整页重画。"
+    },
+    "url": "https://x.com/dotey/status/2127287253143634144",
+    "time": "2026-11-30 14:22",
+    "created_at": "Mon Nov 30 06:22:58 +0000 2026",
+    "id_str": "2127287253143634144",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 上个月试着用 baoyu 的 slide skill 做了下，然后再也回不去 Keynote 的时代了。随便找个 Agent + ds-4.1-flash 就完全够了。以前还会纠结要不要 slidev 这种，这次发现 md 也不是自己手写，都是让 AI 改，那直接 html 就好了不纠结。配合折叠屏手机更是随时可以改，爽歪歪。\n\nhttps://atian25.github.io/trae-campus-slide/",
+    "quoted_tweet": null,
+    "url": "https://x.com/atian25/status/2127287400540123554",
+    "time": "2026-11-30 14:23",
+    "created_at": "Mon Nov 30 06:23:34 +0000 2026",
+    "id_str": "2127287400540123554",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@atian25 大佬的 Slides 严肃学习",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2127288457936400845",
+    "time": "2026-11-30 14:27",
+    "created_at": "Mon Nov 30 06:27:46 +0000 2026",
+    "id_str": "2127288457936400845",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 品味其實可以刻意練，最土但有效的方法：每週挑 3 支自己覺得好的作品，逐段寫下「為什麼好」，再拿 AI 成品對照差在哪。寫得出差在哪，才知道要叫 AI 怎麼改；寫不出來，提示詞再多也只是在碰運氣。",
+    "quoted_tweet": null,
+    "url": "https://x.com/0xSpeter/status/2127290033438867944",
+    "time": "2026-11-30 14:34",
+    "created_at": "Mon Nov 30 06:34:01 +0000 2026",
+    "id_str": "2127290033438867944",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "更正一下，Manus 现在 HTML、PowerPoint、Image 3种模式都有了\nhttps://x.com/ameliax111/status/2127289814945067340?a=IQypqTUxJObbQkdo0Lk&s=20",
+    "quoted_tweet": {
+      "author": "Ameliayu 余一",
+      "username": "ameliax111",
+      "text": "@dotey 宝玉老师，其实是几种都有，纯 ppt 的也有，等会给你发？"
+    },
+    "url": "https://x.com/dotey/status/2127291312592544179",
+    "time": "2026-11-30 14:39",
+    "created_at": "Mon Nov 30 06:39:06 +0000 2026",
+    "id_str": "2127291312592544179",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "更正一下，Manus 现在 HTML、PowerPoint、Image 3种模式都有了\nhttps://x.com/ameliax111/status/2127289814945067340?a=IQypqTUxJObbQkdo0Lk&s=20",
+    "quoted_tweet": {
+      "author": "Ameliayu 余一",
+      "username": "ameliax111",
+      "text": "@dotey 宝玉老师，其实是几种都有，纯 ppt 的也有，等会给你发？"
+    },
+    "url": "https://x.com/dotey/status/2127291312592544179",
+    "time": "2026-11-30 14:39",
+    "created_at": "Mon Nov 30 06:39:06 +0000 2026",
+    "id_str": "2127291312592544179",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@0xSpeter 能练，不过真用心练的还是少",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2127291537839345701",
+    "time": "2026-11-30 14:40",
+    "created_at": "Mon Nov 30 06:40:00 +0000 2026",
+    "id_str": "2127291537839345701",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "现在做项目有个习惯，就是让Cindy 帮我构建一个 能够追溯任务流程和设计内容的（给人看）的看板插件，甚至原型都能在里面\n\n基于插件就能很好的管理我的每个项目和项目所需要的资料了，做自己的PM和项目上下文管理员\n\n主要是我发现我每做一个项目对于 Agent 编排/项目管理，甚至探索的资料形式都会有很大的差别，所以很需要每个项目都定制一下，传统的 Jira/Conf 是可以埋了，期待Cindy 接入  https://github.com/JimLiu/open-artifact 的版本... 应该会 非常爽..",
+    "quoted_tweet": null,
+    "url": "https://x.com/MagicLizi/status/2127324685725835394",
+    "time": "2026-11-30 16:51",
+    "created_at": "Mon Nov 30 08:51:43 +0000 2026",
+    "id_str": "2127324685725835394",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@MagicLizi 梨子，已经上了",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2127329159705997369",
+    "time": "2026-11-30 17:09",
+    "created_at": "Mon Nov 30 09:09:30 +0000 2026",
+    "id_str": "2127329159705997369",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "i suspect history will view this similarly to \"make no mistakes\": confusing and a touch stupid. but temporarily useful  ¯\\_(ツ)_/¯ \n\nAnthropic found that telling an agent *what a sandbox is* and making it repeat a couple rules reduced escape incidents by 68%-98%.  \n\ncheck it out here: https://github.com/jdpru/cover-your-ais/blob/main/prompts/sandbox-description-check.md\n\nsecurity should can and will never live in the model layer but i'll take it for now",
+    "quoted_tweet": null,
+    "url": "https://x.com/jdpruettt/status/2127117643677143207",
+    "time": "2026-11-30 03:09",
+    "created_at": "Sun Nov 29 19:09:00 +0000 2026",
+    "id_str": "2127117643677143207",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@jdpruettt Value",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2127119046638244237",
+    "time": "2026-11-30 03:14",
+    "created_at": "Sun Nov 29 19:14:35 +0000 2026",
+    "id_str": "2127119046638244237",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@jdpruettt 🎯",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2127119118763688252",
+    "time": "2026-11-30 03:14",
+    "created_at": "Sun Nov 29 19:14:52 +0000 2026",
+    "id_str": "2127119118763688252",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "Seen some work recently about people using models themselves as memory. very cool. fun to think about constant, cheap retraining to achieve ultra low-latency \"retrieval.\" \n\nbut...in enterprise things rarely need to be fast and my guess is that by ~Q3 2027, enterprise interest in models as internal knowledge will largely swing back toward classical retrieval and ultimately settle on some equilibrium of hybrid search + small LLM over a few .mds\n\nsmall models will continue to settle into their role as fast reasoning engines over injected context rather than factual stores.",
+    "quoted_tweet": null,
+    "url": "https://x.com/jdpruettt/status/2127191411883954603",
+    "time": "2026-11-30 08:02",
+    "created_at": "Mon Nov 30 00:02:08 +0000 2026",
+    "id_str": "2127191411883954603",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "We need 1 more roommate NYC\n\n$2250 rent\nNoHo\n6 mon lease\n\n3 roommates all in growth/GTM: \nMe, @adamsalmanovbiz, and Kyle (gtm @unifygtm)\n\nDM ASAP if interested",
+    "quoted_tweet": null,
+    "url": "https://x.com/akibhabad/status/2127192383511023884",
+    "time": "2026-11-30 08:06",
+    "created_at": "Mon Nov 30 00:06:00 +0000 2026",
+    "id_str": "2127192383511023884",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@jdpruettt How does he do it",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2127192456408219780",
+    "time": "2026-11-30 08:06",
+    "created_at": "Mon Nov 30 00:06:17 +0000 2026",
+    "id_str": "2127192456408219780",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "\"The European Commission sent OpenAI and Anthropic a second Article 91 request for information on Nov 24, after October's first replies omitted the incident data the AI Office wanted; both companies answered again that day and the Commission is now assessing the material\"\n\nA key detail, to me, is that OpenAI and Anthropic left out the actual incident numbers in their responses. Even at their level, reverse engineering the end-to-end lifetime of agent actions is very complex.\n\nWhat it means for the rest of us: I wouldn't be surprised if tomorrow we get questions like \"how many times did your agent act outside intended scope last quarter, and prove it\" from security auditors, and you have to retrofit it, do it sooner rather than later.\n\nPerhaps based on your scale and location it matters less, but as @varickagents and myself are building trustworthy agents for truly global, multi-$B enterprises, being able to prove has to be built-in.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thmslj/status/2127198600740622845",
+    "time": "2026-11-30 08:30",
+    "created_at": "Mon Nov 30 00:30:42 +0000 2026",
+    "id_str": "2127198600740622845",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@thmslj 🔥",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2127243852130165018",
+    "time": "2026-11-30 11:30",
+    "created_at": "Mon Nov 30 03:30:31 +0000 2026",
+    "id_str": "2127243852130165018",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@akibhabad @adamsalmanovbiz @unifygtm Commenting for reach",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2127247805362106405",
+    "time": "2026-11-30 11:46",
+    "created_at": "Mon Nov 30 03:46:13 +0000 2026",
+    "id_str": "2127247805362106405",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "千呼万唤始出来\n\nGoogle NotebookLM 正式推出 API 和 MCP\n\n以前资料得自己一个个手动上传、复制粘贴。\n\n现在官方终于把接口放出来了，直接把个人知识库变成了自动化流水线和 AI 编程助手的“外挂大脑”！\n\n要能干什么？\n\n全自动塞资料：不用再手动点上传了，让你的 Aget把网页链接、YouTube 视频、PDF 文档、音频、图片甚至纯文本，自动批量喂进笔记本里\n\n支持MCP：支持连接Claude  Code、Cursor、ChatGPT等 ，AI 助手就能直接调用你笔记本里的文档背景来回答问题、写逻辑，彻底打通知识库和开发环境的壁垒\n\n上手门槛极低：直接在文档里给了一段“配置提示词”。不懂复杂设置也没关系，直接复制发给你的 AI 编程助手，它就能帮你把环境搭好。",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2127244721009590355",
+    "time": "2026-11-30 11:33",
+    "created_at": "Mon Nov 30 03:33:58 +0000 2026",
+    "id_str": "2127244721009590355",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "官方文档：https://developers.google.com/notebook/docs",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2127244723685564868",
+    "time": "2026-11-30 11:33",
+    "created_at": "Mon Nov 30 03:33:59 +0000 2026",
+    "id_str": "2127244723685564868",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "Google 封号风波：\n连坐主账号\n导致用户资料、照片、个人信息全部丢失\n\n上周末，开发者 Noah 遇到了一件极其荒诞的事。他刚点开 Google 的 AI 编程工具 Antigravity，遇到身份核验还没来得及提交资料，整个 Google 账号就被直接封停了。\n\n因为 Google 把邮箱、网盘、照片和支付全都绑在同一个账号里，很多人瞬间慌了：用个新工具还能把整个数字身家给搭进去？\n\n紧接着，另一位开发者 Ed Andersen 也爆出自己的惨痛经历。他在便利店买炸鸡刷安卓手机付款时，Google Payments 账号突然被冻结，连带着广告分成（AdSense）和 YouTube 频道收益全被切断，整整折腾了好几周才恢复。\n\n事情越闹越大，连行业大佬都坐不住了\n\nEpic Games CEO Tim Sweeney 公开喊话要求 Google 工程师立刻修复，直言这会彻底毁掉开发者的信任；马斯克也跟着下场吐槽，账号莫名被封搞得人连饭都买不了，这已经成了大问题\n\n面对舆论海啸，Google 团队光速下场灭火。Antigravity 负责人亲自帮 Noah 解封了账号，Google AI 产品负责人也公开致歉，并逐个私信受影响的开发者排查问题。\n\n账号恢复后，事情出现了反转：封号其实和用不用 AI 工具没关系。真正的原因是 Noah 用的这个备用号长期闲置，又刚好激活了一个赠送的试用套餐，触发了后台的“反欺诈风控”。\n\n但开发者们并不买账，反而指出了一个更扎心的现实：Noah 能光速解封，全靠他把事情闹大以及认识内部团队；如果是既没流量又没人脉的普通人，一旦被系统误封，几乎找不到靠谱的申诉通道。\n\n今天，Google 官方正式发长文认错，并给出了明确承诺：\n\n承认这次封号是自动化防盗号系统的误判，与 Gemini 或 Antigravity 无关\n\n明确红线：就算用户真的违反了 AI 使用政策，标准做法也是先警告、再单独停用对应的 AI 服务，绝不会“连坐”封掉整个 Google 主账号，锁定期间邮件、照片和文件也绝对安全\n\n内部正在排查全系统减少误报，并从明天起扩大短信验证范围，让被误锁的普通用户能直接通过短信自助解封。\n\n大厂用“超级账号”把所有生活与工作服务绑在一起，便利背后其实是极高的单点崩溃风险。这次风波总算逼出了“AI 违规不连坐主账号”的明确承诺，也算给所有开发者和普通用户吃了一颗定心丸",
+    "quoted_tweet": {
+      "author": "News from Google",
+      "username": "NewsFromGoogle",
+      "text": "Your emails, photos, and memories live in your Google account, and we know how much you rely on them. We’ve seen the concerns about Google account suspensions, and we wanted to explain a little bit about our practices and hopefully answer a few of your questions.\n\nFirst, what happened with @itsnoahd's account?\nThis was a mistake on our part, and has nothing to do with AI usage.\n- We have automated systems that look for anomalous signals of potential account hijacking or abuse, the same way a bank monitors for fraudulent account access.\n- In rare cases, these protections trigger a “false positive.”\n- This is what happened in this case. This temporary account suspension was not the result of Antigravity or Gemini usage.\n\nDid it have anything to do with usage of Gemini or Antigravity?\nNo, this particular temporary account suspension had nothing to do with any use of Gemini or Antigravity.\n\nFor Antigravity or Gemini users who do violate prohibited use policies, our standard approach is to disable access to that particular service (and we would warn the user first). If that service is disabled, it would not affect access to the rest of your Google account.\n\nWhy do issues like this happen in the first place?\n- The reason why we suspend accounts in the first place is to prevent real user accounts from being hijacked or abused. We often get reports from people who are concerned that someone has access to their account, and the first thing they want to know is whether Google has restricted their access.\n- False positives are rare. Normally these issues can be resolved by SMS verification — so users can address them directly and quickly. If SMS or other verification steps don’t work, we also have an appeal process.\n\nWhat are you doing about this?\n- We are looking across our entire system and rolling out improvements to ensure fewer false positives and to improve the process for addressing them if they occur.\n- We are significantly expanding the use of SMS verification in situations like this, so that even more suspensions can be resolved by the user directly. This change will start rolling out tomorrow.\n\nIt’s important to note that if your account is ever temporarily locked, we do not delete your emails, photos, or files. Upon successfully verifying your account or appealing, you will get full access to your account back.\n\nKeeping everyone’s Google account safe is important, especially with the increase in security issues online. We’re always refining our systems to reduce the risk of false positives, and speed up recovery efforts. Our teams are on it, working 24/7, and we’ll have more to share soon."
+    },
+    "url": "https://x.com/xiaohu/status/2127283780058849393",
+    "time": "2026-11-30 14:09",
+    "created_at": "Mon Nov 30 06:09:10 +0000 2026",
+    "id_str": "2127283780058849393",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@xiaohu 有调用限额吗？让 agent 自己往里塞资料，我担心塞进去一堆没人看过的东西，回头答案还引用它。",
+    "quoted_tweet": null,
+    "url": "https://x.com/kitestring_sh/status/2127284535939453141",
+    "time": "2026-11-30 14:12",
+    "created_at": "Mon Nov 30 06:12:11 +0000 2026",
+    "id_str": "2127284535939453141",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@kitestring_sh 跟你的订阅走的吧",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2127286025886343521",
+    "time": "2026-11-30 14:18",
+    "created_at": "Mon Nov 30 06:18:06 +0000 2026",
+    "id_str": "2127286025886343521",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "字节旗下的TRAE 发布了一个编码版的个人助理：TRAE 宝\n\n以前用 AI 编程，电脑一合上任务就断了，出门在外想改个小需求还得干着急\n\nTRAE 宝 个人助理，直接给了它一台“云端电脑”还打通了手机端\n\n1️⃣ 手机随时派活：地铁上想到新点子，直接掏出手机发消息让它改\n\n2️⃣ 关机也能通宵跑：下班前把要求交代清楚，直接关电脑走人，它在云端连夜干活，明早直接验收\n\n3️⃣ 到点主动汇报：设好定时检查，跑完了自己发消息来找你，不用天天盯着看\n\n相当于把一个死守工位的实习生，变成了一个 24 小时在线的随身项目经理。\n\n11 月 30 号到 12 月 2 号会员限时免费体验（500 轮对话）\n\n可以去白嫖一波了",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2127297664098484705",
+    "time": "2026-11-30 15:04",
+    "created_at": "Mon Nov 30 07:04:21 +0000 2026",
+    "id_str": "2127297664098484705",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "详细评测过程：https://mp.weixin.qq.com/s/YNhZDKXXXV0T8MNDGZFMtA\n\nTRAE 宝 2.0介绍 ：https://mp.weixin.qq.com/s/1KCZDmzgr3lZxQby44xYiQ",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2127297666858295644",
+    "time": "2026-11-30 15:04",
+    "created_at": "Mon Nov 30 07:04:21 +0000 2026",
+    "id_str": "2127297666858295644",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife That’s so cool. 👌🏽",
+    "quoted_tweet": null,
+    "url": "https://x.com/themacrosift/status/2127227451306852605",
+    "time": "2026-11-30 10:25",
+    "created_at": "Mon Nov 30 02:25:21 +0000 2026",
+    "id_str": "2127227451306852605",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@themacrosift Thank you!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127234416954995084",
+    "time": "2026-11-30 10:53",
+    "created_at": "Mon Nov 30 02:53:01 +0000 2026",
+    "id_str": "2127234416954995084",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@rinriririn3 Beautiful",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127270941776339258",
+    "time": "2026-11-30 13:18",
+    "created_at": "Mon Nov 30 05:18:09 +0000 2026",
+    "id_str": "2127270941776339258",
+    "is_retweet": false
+  }
+]
