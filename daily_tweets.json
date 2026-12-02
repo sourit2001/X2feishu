@@ -1,1 +1,1053 @@
-[]
+[
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 请问这种影音一起直出的形式，不同输出块的声音一致性是怎么保证的（比如配音里的人声）？",
+    "quoted_tweet": null,
+    "url": "https://x.com/Tz_2022/status/2127743129017036846",
+    "time": "Tue Dec 01 12:34:28 +0000 2026",
+    "created_at": "Tue Dec 01 12:34:28 +0000 2026",
+    "id_str": "2127743129017036846",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@Tz_2022 他一次性可以出最长 6 分钟，也可以垫声音 垫声音的话 声音就很像了",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127758779676856561",
+    "time": "Tue Dec 01 13:36:39 +0000 2026",
+    "created_at": "Tue Dec 01 13:36:39 +0000 2026",
+    "id_str": "2127758779676856561",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 现在声音也像垫图一样可以垫了吗。。。😳\n\n果然发展还是太快已经跟不上了。。。🙃",
+    "quoted_tweet": null,
+    "url": "https://x.com/Tz_2022/status/2127759987770282454",
+    "time": "Tue Dec 01 13:41:27 +0000 2026",
+    "created_at": "Tue Dec 01 13:41:27 +0000 2026",
+    "id_str": "2127759987770282454",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@Tz_2022 是的 哈哈 全能参考",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127760803894014225",
+    "time": "Tue Dec 01 13:44:42 +0000 2026",
+    "created_at": "Tue Dec 01 13:44:42 +0000 2026",
+    "id_str": "2127760803894014225",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@qixian08 @op7418 seedance？",
+    "quoted_tweet": null,
+    "url": "https://x.com/leonkang2046/status/2127787270623346871",
+    "time": "Tue Dec 01 15:29:52 +0000 2026",
+    "created_at": "Tue Dec 01 15:29:52 +0000 2026",
+    "id_str": "2127787270623346871",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@leonkang2046 @qixian08 Seedance，5 分钟 70 积分，那不高兴坏了？哎 这些人",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127791497752031505",
+    "time": "Tue Dec 01 15:46:40 +0000 2026",
+    "created_at": "Tue Dec 01 15:46:40 +0000 2026",
+    "id_str": "2127791497752031505",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "这个牛逼，用 Claude 和虚幻 5 一起重建了《银翼杀手》里边的场景\n\n3D 素材用的是 tripo 生成的，氛围太好了",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2127942293877608473",
+    "time": "2026-12-02 09:45",
+    "created_at": "Wed Dec 02 01:45:52 +0000 2026",
+    "id_str": "2127942293877608473",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "场景创作过程和素材分解\n\nhttps://x.com/echtzeittokyo/status/2127813220690010219?a=L6e99nKY1KimlsFdStQ&s=20",
+    "quoted_tweet": {
+      "author": "echtzeittokyo エヒトツァイト",
+      "username": "echtzeittokyo",
+      "text": "I created this Blade Runner scene in @UnrealEngine 5.8 with @claudeai (Fable 5.2 / Opus 5.5) – here's the full breakdown:"
+    },
+    "url": "https://x.com/op7418/status/2127947722334625998",
+    "time": "2026-12-02 10:07",
+    "created_at": "Wed Dec 02 02:07:27 +0000 2026",
+    "id_str": "2127947722334625998",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "补充说明\n\nhttps://x.com/rodydavis/status/2127794616963580208?a=UkrUMxtCAQI-0gHlVk8&s=20",
+    "quoted_tweet": {
+      "author": "Rody Davis",
+      "username": "rodydavis",
+      "text": "There is a lot of confusion and misinformation going around with the updated Antigravity TOS.\n\nSome important things to callout are required for using Antigravity in other tools:\n\n- Should not modify the harness or binary\n- Only use ACP or headless CLI -p method\n- Cannot use internal APIs\n- Cannot use account pooling\n\nI am happy to work with and review any tools that use the supported methods to make sure they are compliant and we can adjust things on our side if there are still false flags."
+    },
+    "url": "https://x.com/op7418/status/2127954448240845016",
+    "time": "2026-12-02 10:34",
+    "created_at": "Wed Dec 02 02:34:10 +0000 2026",
+    "id_str": "2127954448240845016",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "每次新模型发行 be like\n\n布飘零半生\n只恨未逢明主\n公若不弃布愿拜为义父",
+    "quoted_tweet": null,
+    "url": "https://x.com/hylarucoder/status/2127712058145730826",
+    "time": "Tue Dec 01 10:31:00 +0000 2026",
+    "created_at": "Tue Dec 01 10:31:00 +0000 2026",
+    "id_str": "2127712058145730826",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "回答一下这条帖子评论区的一些问题，推特中文圈平常真的没几个活人（全是各种刷流量的ai bot），我很开心大家都能发表自己的意见，大家真的都意识到了职场目前的变化。\n\n有位朋友@zhiyebanzhuan问得特别好，第一个问题：怎么在确保建立 AI native 组织的同时，确保交付不爆炸？\n\n这个问题本质上是因为现在 AI 的能力已经 ready 了，它几乎可以处理 99% 的白领工作，很多工作人去做和 AI 去做其实没有太大区别，尤其模型来到claude 5时代\\gemini 4时代之后，AI 的效率已经远远超出人类，某些 taste可能也会超出 average 水平，这是我的一个体感。\n\n所以在整个交付流程中，留给人类的空白很少，只有执行前的设计和执行后的验证两个部分，也就是AI把过去白领工作中的执行、搬砖的体力部分给挪走了(比如 coding、设计、写Prd)，留下的是真正的脑力部分（设计架构、分析数据、验证改动）。\n\n所以我们要做的是去设计一套流程，尽可能让AI全自动化工作，并且让AI出问题时的爆炸半径更小，这也是我认为新时代架构师的工作部分，如何基于组织的形态，设计一套符合组织的工作流，并给它足够多的权限去做 verification。\n\n我之前写过一篇介绍我的工作流文章，大概的构成是Worktree 隔离、计划对齐、环境级自测试、CI 严密防线、PostHog 秒切回退、部署看板日志兜底、三层文档记忆。\n\nhttps://x.com/Charles77xixi/status/2113120849368842751\n\n举几个例子：\n\n1.怎么让爆炸半径更小：之前 Claude Code 也有一篇专门工程实践讲这个，我们公司其实也采用了差不多的方法。但因为我们是 startup，不用做得太精细。本质就是设计一套工作流 + 环境自测试 + CI 验证，再配合一套秒级或分钟级的线上快速回滚机制，总之保证爆炸了之后不要太影响线上的生产环境就行。\n\n这些经验本身是可以沉淀和自迭代的。使用 AI 的过程中 AI 当然会犯错，但一旦出了问题，背后一定有上下文和原因。\n\n梳理清楚到底缺了什么，把这些可能会导致出问题的内容补回到文件里、沉淀到上下文，或者做一些 CI 方面的前置校验，很多问题就能解决掉，文档现在是最重要的代码。\n\n而且我的体感是，现在的模型越来越强，我之前在组织内搭的很多限制爆炸半径的工作流，现在都很少用发挥作用了。\n\n2.给AI足够的权限和 verification 机制：\n\n我们每次会根据 diff 文件去做回归测试和单元测试，如果你的产品是移动端，也可以做端到端测试：把手机开启权限插给 AI，让 AI 模拟用户行为，并给它后台权限直接修改各种测试账户的数据，最后出一份报告。你可能只花不到实际测试 5%的时间，就能把整个测试工作做完。\n\n平常各种接口的验证想完成端到端也很简单，直接建立一个专属的测试账号，把登录态给到AI，让它随便用这个账号进行测试。\n\n3.学会放手，学会容忍黑盒：\n\n如果你真的想用 AI 提效十倍甚至百倍，核心的一点是一定要学会放手，容忍黑盒。你想掌控得越多，提升的效率就越少，这是一把双刃剑。\n\n人类需要想清楚到底哪些东西必须攥在手里（比如端到端测试、顶层架构设计），哪些东西是不需要掌握的（比如库表设计）。我们现在的业务团队，没有人真正清楚线上环境的所有业务库表，也没有人在乎。\n\n以前觉得需要人去了解的工作内容，之后都不需要了，而且黑盒会成为常态，我之前的文章也提到过，我甚至会认为对当前项目有很高掌控度本身就是一个不够AI Native的表现。\n\nhttps://x.com/Charles77xixi/status/2065357584585154776\n\n第二个问题：资深员工从哪来，怎么筛选？\n\n这个问题也非常好，我目前也没有非常明确的答案。硬要我说的话，我比较赞同字节“只筛选不培养”的逻辑。\n\n人的认知、协作能力等软素质是没办法培养的，更多是一个人的底色，但这些软素质在面试中非常容易伪装，甚至比硬能力更容易伪装，这点我在上周六的KOSX聚会上也有提到。\n\n现在的资本市场完全成熟普及后，其实已经对每个人的经历完成了定价，专业能力很容易被考察和计算出来（比如学历情况、有没有大厂背景）。带着这些标签，面试中随便花两三个小时，就能明确知道对方的专业能力是否达标。\n\n但内核和软素质没有办法通过两三个小时的面试短时间考察出来，你可能觉得招到了一个非常符合软素质要求的员工，但加入团队后会发现完全不是这么回事。尤其是组织内部会有非常非常多不明确的、做了也不会被老板看到，但实际存在那里、确实有业务价值和优化价值的需求，愿不愿意去做，我觉得这是非常考验一个人的职业操守和自我修养的。\n\n所以目前的思路只能是先把人招进来，经过一段时间的磨合，再判断他是不是可以委以重任的顶梁柱，很多东西只有共事了一段时间，才能够完全地反映出来，这是我一些不成熟的看法，也许宽进、难转正之后也会成为就业市场的常态。\n\n第三个问题，来自@ClarkChang23：我们现在应该怎么做？\n\n我之前写过一篇程序员视角我们现在应该怎么做的帖子\n\nhttps://x.com/Charles77xixi/status/2125183648748187696\n\n大体是这几个点：\n\n- 尽量让自己接触更多的上下游：我是程序员出身，但我目前在 coding 和做需求上花的时间不超过工作时间的 30%（大部分时间在 20% 以下），但我依旧能保证在技术侧的产出是整个团队里最高的。\n- 尝试去培养在公司内部的影响力。\n- 走出执行。\n- 尝试靠自己跑通商业闭环，哪怕挣点小钱\n- 利用目前高现金流的优势去做投资（投资需谨慎）。\n\n第四个问题，来自R_alilili：AI 会在一定程度上取代部分熟练工，但更可怕的是，这批刚毕业的人没办法积累经验了。\n\n其实业界也一直在讨论这个事：在没有 AI 的“古法编程”时代，不管是工程师还是其他专业领域，都需要前面 1 到 3 年的成长期。新人先从一些边角的细微任务做起，不断培养各方面的能力，有了经验之后，再逐渐成为能独当一面的角色。现在没了这些培养和积累的时间，也没了这些小任务给他们练手，他们怎么成长为成熟的专业人士？我觉得确实有点难。\n\n我其实是比较悲观的，我觉得像古法编程时代的成长期窗口已经彻底闭合了，昨天我发了个实习生招聘的帖子，甚至都没提我们公司的背景，只是简单 po 了一个职位，一天之内就收到了超过 30 份简历。\n\n我全都看完了（纯人力，非AI），虽然其中很多方向不太匹配，但大家的履历整体都非常不错，各种实习、自己的 sideproject 内容也很扎实。\n\n但我也看到另一个趋势：现在的毕业生不仅履历更优秀，整体素质也确实很强。在 AI 的帮助下，比如我们招进来的一些学生，完全能够 cover 甚至远远超出我们预期的职责范畴。\n\n现在的压力已经给到了刚毕业的这批学生身上，能跑出来的自然能跑出来，跑不出来的确实就没办法了。现在整个就业市场对实习生、对应届生的要求，就是你能够直接作为即时战力补充到组织中。你需要主动 stand out，没有时间去培养你。\n\n就业市场的竞争真的很激烈，我的一些本科室友最近正好也在求职，我关注了一下今年的秋招市场，真的非常非常难。\n\n评论区还有一些其他留言，多是一些质疑、反问，还有一些我回答不了的问题，这些我们就暂时不处理了。\n\n但我还是想说，心态和看待问题的视角永远是最重要的。目前来说，整体的职场趋势就是这样，不管你是愤世嫉俗还是积极拥抱，整个历史进程的改变是不会以你的想法为转移的。",
+    "quoted_tweet": {
+      "author": "Charles在路上",
+      "username": "Charles77xixi",
+      "text": "我觉得现在很多人都能意识到，职场的旧秩序已经崩塌了。\n\n我们可以先回过头来看一下职场的旧秩序是什么：你加入一家公司，签合同成为正式员工。组织上会对你有一些安排，你在某个固定的组负责某一部分具体事务，会有 leader 管你。组织上至少在某种程度上会把你当成自己人去培养（而不只是让你产出），会建立绩效和晋升制度，表现好的也许会拿到更多 bonus和晋升；你的 +1 对你负有管理权，+2 对你有晋升权。在某些公司，他们可能还要定期跟你聊一下，比如每两周、每个月做一次 1-on-1，并了解你的心理需求或各方面需求。\n\n为什么过去的程序员这么值钱，是因为门槛很高，主要体现在两个方面：\n\n1.技术需要积年累月才能成熟：通常认为一个程序员在经过了为期数年专业学习之后，至少需要额外2-3年的工作经验，才算基本能够独当一面，技术成长的速度比较慢。\n\n2.业务需求与上下文的沉淀：了解并熟悉公司内部的业务需要很长的时间成本，这导致换掉一个程序员，很难立刻找到能接替他的人。产品经理也是同理，虽然可能职业技能培养周期没那么长，但他对公司和业务上下文的理解也需要消耗很长时间。\n\n但现在 AI 来了，把这些东西都抹平了：\n\n1.技能层面：现在基本上所有白领工作需要的技能 AI 都能做了，比如 coding、剪辑、写 PRD、测试、部署，没有 AI 做不了的，技能的门槛已经被彻底抹平。 \n\n2.上下文层面：如果公司有意识地沉淀上下文（比如每次开发都有对应的 PR，更新对应文档，写清楚功能为什么开发、上下文是什么、出问题踩了什么坑有没有记录下来，不断丰富代码仓库，真正做到文档即代码，甚至文档是最重要的代码），上下文的问题也被解决了。\n\n现在一家 AI-native 的公司，替换掉任何一个执行层打工人的成本都接近于零，这就是职场旧秩序崩塌的开始，既然谁来都一样，那么整个程序员群体就会逐渐逼近外卖员这个群体，因为外卖员也是一样的：平台只负责搭建整个外卖配送系统，至于接单的是哪一位骑手，没有人会关心。\n\n也就是说，打工人、一线执行的员工其实不再那么重要了，流动性也变得更大。我们能看到硅谷一些大厂和 startup 的实践都在这么做：\n\n- Super manager：一个 manager 之前可能管 6 到 10 个人，现在管超过 50 个人。Manager 不再有那么多时间去关心每个下属，不太 care 也没办法知道你具体的工作细节，你需要主动stand out并且 show up 自己的成果，不然就会很危险。\n\n= 小组机制扁平化：几个人分成一个小组(Pod)，出一个负责人，甚至都没有负责人的概念，整个小组只负责某个方向的快速迭代。\n\n这会带来什么问题？职场旧秩序其实已经崩塌了，之后不会再有那么多的正式员工，更多的是几个 founder、几个有股权和话语权来决定业务走向的老板，加上一堆不重要、随时可被替换的底层员工。\n\n我认为未来主流的职场层级大概会是这样：几个 business owner（业务老板），加上几个负责人或主观能动性比较强、能担责的员工，后面带着一群 AI，或者一群不重要、随时可替换的外包与实习生。以此快速迭代、快速奔跑，用非 AI-native 同类公司 1% 到 10% 的人力成本去干相同的事，甚至干得更好。"
+    },
+    "url": "https://x.com/Charles77xixi/status/2127722628320481553",
+    "time": "Tue Dec 01 11:13:00 +0000 2026",
+    "created_at": "Tue Dec 01 11:13:00 +0000 2026",
+    "id_str": "2127722628320481553",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "百度发布的 Unlimit-SVG 模型的 Demo 访问人数太多，于是用 Gemini 会员送的 Colab 上弄了一个。\n\n本地部署 colab-cli，然后 colab new -s l4 --gpu l4，然后告诉 Agent：\n【使用  https://github.com/ninehills/colab-unlimited-svg  技能在 colab l4 session上部署Unlimit-SVG模型，访问码为 123456】\n\n效果如下，做了个动态绘制挺有意思。",
+    "quoted_tweet": null,
+    "url": "https://x.com/9hills/status/2127725226247225590",
+    "time": "Tue Dec 01 11:23:19 +0000 2026",
+    "created_at": "Tue Dec 01 11:23:19 +0000 2026",
+    "id_str": "2127725226247225590",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "完整整理了Anthropic的Agent Infra 技术阅读路线：从 Always-on Agent 到生产级 Runtime\n\n最近在改 LofiBot 和 Bridge Anything，重新梳理了一遍 Anthropic 的 Engineering Blog、Research 和 Claude Cookbook。\n\n把相关资料整理成了一份阅读路线，主要围绕Durable Execution：任务中断后如何恢复？Context & Memory：如何跨 Session 保持信息连续性？Distributed Multi-Agent：多个 Agent 如何跨进程、跨机器协作？\nTool & Capability Infrastructure：如何动态、安全地使用外部能力？Evaluation & Observability：如何验证 Agent 的执行过程确实可靠？\n\n1/ Agent Runtime：让 Agent 长期运行\n\n首先推荐看这几篇：\n\nBuilding Always-On Agents\nhttps://claude.com/resources/articles/building-always-on-agents\nEffective harnesses for long-running agents\nhttps://www.anthropic.com/research/effective-harnesses-for-long-running-agents\n\nHarness design for long-running application development\nhttps://www.anthropic.com/research/harness-design-long-running-apps\nScaling Managed Agents\nhttps://www.anthropic.com/research/managed-agents\n\n这几篇放在一起看，基本能理解一个长期运行的 Agent Runtime 需要哪些东西：Event Inbox、Scheduler、Memory、Checkpoint、Session、Harness 和 Sandbox。\n尤其是 Always-on Agent。它并不是让 Agent 进程一直运行，而是通过事件触发、状态持久化和任务恢复，让 Agent 能够在多次 Run 之间持续完成工作。\n\n2/ Context Engineering：解决上下文膨胀\n推荐：\n\nEffective context engineering for AI agents\nhttps://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents\n\nContext engineering: memory, compaction, and tool clearing\nhttps://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools\n\nCode execution with MCP\nhttps://www.anthropic.com/engineering/code-execution-with-mcp\n\n这里有几个容易混淆的概念：\n\nCompaction 负责压缩当前上下文，Tool-result Clearing 负责清理不再需要的工具结果，Memory 负责跨 Session 保存信息。\n它们解决的是不同问题，不能简单用一个 Memory Store 全部替代。\n\n随着 MCP Tool 数量增加，如何动态发现工具、减少工具定义占用的 Token，也是成为 Context Engineering 的一部分。\n3/ Agent Memory：不只是向量数据库\n\n推荐：\nThe components of agent memory\nhttps://www.anthropic.com/engineering\n\nIntroducing Contextual Retrieval\nhttps://www.anthropic.com/engineering/contextual-retrieval\n\n长期记忆真正麻烦的地方，是信息如何形成、合并、纠错和更新。\n\nMemory Formation、Consolidation、Correction 和 Dreaming 都值得放在一起理解。\n\n另一个值得关注的方向是 Contextual Retrieval。它通过为 Chunk 补充上下文，再结合 Embedding、BM25 和 Reranking，提高长文档检索效果。\n\n4/ Multi-Agent：从任务分解到协作\n\n推荐：\n\nHow we built our multi-agent research system\nhttps://www.anthropic.com/engineering/multi-agent-research-system\nBuilding effective agents\nhttps://www.anthropic.com/engineering/building-effective-agents\n\nBuilding a C compiler with a team of parallel Claudes\nhttps://www.anthropic.com/engineering\nAnthropic 的 Multi-Agent Research System 采用 Orchestrator-Workers 架构，由主 Agent 拆解任务，子 Agent 并行执行，最后汇总结果。\n\n这里需要注意，并行不等于效率一定更高。\n\n任务拆分、上下文隔离、Agent 间通信、结果聚合和错误处理，都会带来额外成本。\n\n5/ Tool Engineering、MCP 和 Skills\n\n推荐：\n\nWriting effective tools for agents\nhttps://www.anthropic.com/engineering\n\nEquipping agents for the real world with Agent Skills\nhttps://www.anthropic.com/engineering\nCode execution with MCP\nhttps://www.anthropic.com/engineering/code-execution-with-mcp\n\nTool 和 Skill 是两种不同的抽象。\nTool 提供具体执行能力，Skill 则封装完成某类任务所需的流程、知识和资源。\n\n随着工具生态扩大，Tool Registry、Dynamic Discovery、Progressive Disclosure 和 Programmatic Tool Calling 都会变得重要。\n6/ Evaluation 和 Security：生产环境绕不开的问题\n\n推荐：\n\nDemystifying evals for AI agents\nhttps://www.anthropic.com/engineering\n\nBuilding strong safety evaluations\nhttps://www.anthropic.com/engineering\n\nBeyond permission prompts\nhttps://www.anthropic.com/engineering\n\nAgent Eval 不能只看最终答案是否正确，还需要检查执行轨迹、工具选择、任务状态变化，以及中断后能否恢复。\n\nSecurity 也不能只靠 Prompt 里的几条规则，需要落实到 Permission、Sandbox、Trust Boundary 和 Policy Enforcement。\n还有一个容易混淆的地方：Anthropic 的 Multi-Agent Research System 展示的是多 Agent 的任务分工与协作经验，并不是通用 A2A 通信协议。真正要做分布式 Agent，还需要解决消息协议、Mailbox、身份认证、状态同步和可靠投递。\n\n整理这份清单，把这些问题串起来系统学习。",
+    "quoted_tweet": null,
+    "url": "https://x.com/SuSu698822/status/2127792615206846971",
+    "time": "Tue Dec 01 15:51:06 +0000 2026",
+    "created_at": "Tue Dec 01 15:51:06 +0000 2026",
+    "id_str": "2127792615206846971",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "这种 Explainer 视频的制作流程我主要是用 BaoCut  或者 OpenArtifact，配音 Gemini TTS，模型 Gemini Neon 和 Opus 5.5 、Sonnet 5.5 都可以，相对 Opus 5.5 效果最好，但 Neon 便宜些。\n\nBaoCut：https://github.com/jimliu/baocut\nOpen Artifact：https://github.com/JimLiu/open-artifact/\n\nhttps://x.com/luzhang92/status/2127732583840780779?a=_tta8HjwvTIfLBeKjOA&s=20",
+    "quoted_tweet": {
+      "author": "Lu Zhang",
+      "username": "luzhang92",
+      "text": "@dotey 宝玉老师，方便分享一下这个视频制作的工作流吗，感觉效果很好！"
+    },
+    "url": "https://x.com/dotey/status/2127818243327029532",
+    "time": "Tue Dec 01 17:32:56 +0000 2026",
+    "created_at": "Tue Dec 01 17:32:56 +0000 2026",
+    "id_str": "2127818243327029532",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "一晚上 24 个新 PR，我这就算用 AI 辅助 Review 也 Review 不过来呀，先临时关了 PR 功能，大部分时候基于 Issue 自己实现还简单一点。",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "最近要处理很多 GitHub PR 或 Issue，摸索出来一套 AI 处理流程：\n\n1. 先分析这个 PR 或者 Issue 要解决什么问题\n\n2. 这个问题是不是值得解决？如果不值得就直接拒绝\n\n3. 如果值得解决或者部分值得解决，你（AI）来做会怎么做？\n\n4. 对照你的方案和 PR 的修改，评估 PR 和处理方案\n\nA) 可以直接合并：质量很好，比 AI 给的方案效果更好或者差不多，可以直接合并\n\nB) 先合并再 Followup：PR 本身没大问题，但有些细节不够好，这种情况下先在一个 WorkTree 合并 PR，然后添加 followup，最后合并 main\n\nC) 不采用 PR，自己实现，但是加 co-author：问题确实存在，但是 PR 思路不一样或者有其他问题，不如自己实现，这种情况下关闭 PR，自己实现，但是把作者加为 co-author，以尊重作者劳动\n\n5. 要本地验证和给证据\n\n合并前要本地验证一下，给出 PR 合并前和合并后的对比截图或者报告。"
+    },
+    "url": "https://x.com/dotey/status/2127822161507459184",
+    "time": "Tue Dec 01 17:48:30 +0000 2026",
+    "created_at": "Tue Dec 01 17:48:30 +0000 2026",
+    "id_str": "2127822161507459184",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "最近从工业聚的推文中学习到很多，这篇也是深刻的洞见： AI 做简单小事经常犯蠢，但你越敢把复杂完整的大任务交给它，它反而越靠谱。\n\n我们常听到说用 Agent 要 be more ambitious，意思就是你要野心大一点、目标定高一点。咋一听很玄乎，但你甭管它是不是有道理，真照着做，发现还真是那么回事。\n\n看一个日常常见的场景，两个同事：\n\n一个资深开发者，平时只放心让 Agent 做一些简单的工作，还要反复校验才放心，因为在他看来 AI 经常犯一些小错误，不放心让 Agent 做复杂的任务；\n\n一个是初级开发者，平时直接把一个需求完整的扔给 Agent 去，让 Agent 一次性把一个复杂任务完成，在他看来，虽然 AI 会犯一些小错误，但是它在做一个完整需求时，会自己去校验，只要目标清晰，总能通过纠错完成目标。\n\n第一种也许质量更高，但用起来会比较累，产出比较低；第二种产出会更高，如果提供了合理的外部反馈闭环，质量也不见得会低。\n\n为社么会产生这样的差别？\n\n如果把写代码换成拼图的场景：如果你把一幅巨型拼图每次只抽几块碎片扔给 AI，问它“这几块怎么拼”，一旦它看走眼拼错了，除了你没人能发现。\n\n但如果你把整张原图和所有碎片一起交给它，情况就彻底变了，哪怕它在某个角落拼错了一小块，等拼到旁边时就会发现拼不进去，再抬头对照整张大图，它自己就能把错的那块拆下来重拼。\n\n人类犯错是阶梯式的，四则混合运算都没算不好的人解不出微积分；但 AI 的犯错概率从易到难几乎是平铺的。单拎出任何一个小步骤，AI 犯傻的概率确实没变；可一旦放进复杂长程的大目标里，上下游拆解出的无数小步骤就咬合成了一张自动纠错网。\n\n顶层目标一直在给底层动作校对方向，只要 AI 没有在“大方向”和“小细节”上同时犯浑，前一步的低级失误就会在下一步跑不通时自动暴露、自动修补，最终成事的概率反而成倍增加。\n\n不过这里还是要说一个“但是”，这篇文章的结论在前沿 Agent 工程中完全成立，“但是”落地时有一个不可省略的工程前提：外部反馈闭环（Harness / 校验环境）。\n\n如果只是让纯文本 LLM“空想”一个长程任务而没有任何锚点，误差依然可能累积。\n\n“大问题指导和纠偏小问题”真正生效的条件是：\n\n1. 战略勤奋到位：人类给出的“大问题”目标足够清晰、可证伪、有明确的成功判据（Specs / 验收测试），光靠一句含糊的口号是没用的。\n\n2. 环境有客观反馈：编译器报错、测试用例、类型检查、运行日志等工具信号，配合顶层目标一起构成自纠回路。",
+    "quoted_tweet": {
+      "author": "工业聚",
+      "username": "guyingjie129",
+      "text": "个人或企业在 AI/Agent 实践上走偏，常常来自一个根深蒂固的误解——认为 LLM 的犯错分布和人类的犯错分布相似。\n\n对人类来说，简单/基础的问题里错误率低，复杂/艰深的问题里错误率高；这是一个不均匀、非对称的错误分布。\n\n然而 LLM 的错误率，从简单到复杂，从基础到艰深的光谱里，分布得比人类的更加均匀和对称。\n\n我常常听到埋怨 AI/Agent 在多么简单的问题都答错/犯错，因此感到失望的声音。\n\n特别是在团队里推行软件工厂/循环工程时，团队成员很容易在看到几个低级问题后，就认为不靠谱、东西不可用，不愿投入。\n\n这种认知带来非常严重的后果——\n\n因为不信任和不理解，导致在使用 AI 上过于保守，不敢问大问题、复杂问题、难的问题、长程的问题，或者只是在问，而没想着让 AI 据此去行动。\n\n如此难以充分发挥 AI 的潜能，在中小问题的局部纠缠中，耗费大量时间，甚至以为小问题里自己精心守护可以保质保量，往往结果是低效率、中庸质量。\n\n复杂、艰深而长程的目标和任务，其实是高质量和高效率的 AI 的催化剂，是成功使用 AI 的关键钥匙。\n\n因为任务之间是有关联关系的，长程任务在执行阶段必然被分解、派生出诸多小问题，分阶段推进。但这些小问题不是人类提出和处理的，是 AI 的内部过程。\n\nAI 在小问题/大问题的错误率相近，大问题对小问题有指导和校验作用；在这个框架下，只有 AI 在大问题/小问题里同时犯错的时候，错误才难以挽回和自纠；因此长程任务框架下，小问题的犯错率即便不变，纠错率会上升。\n\n这就是前沿 AI 实践的成功秘诀所在，不是 AI 拥有多神奇的力量，而是大目标跟其派生多个小目标所组成的行动框架，拥有更强的自纠和容错能力，比孤立推进小目标的反脆弱性更好。\n\n这个性质在人类协作中同样存在，高层正确的战略决策提供的行动框架，让执行层落实时在更少犯错、更多纠错，更能获得成功。\n\n在小问题里战术上勤奋，在大问题里战略上懒惰——低效模式。\n\n在小问题里战术上懒惰，在大问题里战略上勤奋——高效模式。"
+    },
+    "url": "https://x.com/dotey/status/2127850035110912220",
+    "time": "Tue Dec 01 19:39:16 +0000 2026",
+    "created_at": "Tue Dec 01 19:39:16 +0000 2026",
+    "id_str": "2127850035110912220",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "亚马逊发布开放权重模型 Ergo：主打写代码和跑 agent，Bedrock 上每百万 token 输入 1 美元、输出 3 美元，权重免费可商用\n\n亚马逊 12 月 1 日发布 Amazon Ergo，一个专攻写代码和跑 agent 的推理模型，权重同步放上 Hugging Face。当天就能在 AWS 的 Bedrock 平台按量调用，亚马逊自家编程工具 Kiro 的付费用户也在陆续开通。\n\n亚马逊说，在它公布的 7 项编程测试里，Ergo 在美国公司的开放权重模型里全部第一。算上中国模型，4 项第一、3 项第二，三次压过它的都是月之暗面 10 月发布的 Kimi K3.1 Pro。它卖的是便宜和快：输出单价只有 Kimi K3.1 Pro 的三成、Claude Opus 5.5 的 15%。\n\n【多少钱、多快】\n\nBedrock 上，Ergo 每百万 token 输入 1 美元、输出 3 美元，缓存命中的输入 0.03 美元。指定只在美国机房处理贵一成，是 1.1 / 3.3 美元。批量和 Flex 档同价，没有折扣。\n\n作为对比，Kimi K3.1 Pro 是 2 / 10 美元，Claude Opus 5.5 是 4 / 20 美元。\n\n亚马逊说 Ergo 在 Bedrock 上每秒输出 400 多个 token，跑在自家 Trainium3 芯片上，是同类模型的两倍多。另有限量预览的 Turbo 模式，给 Trainium3 配一块基于 SRAM（芯片上的高速存储）的专用芯片，专门分担逐个生成 token 这一步，速度到每秒 2200 个 token，价格还没公布。\n\n按任务算，亚马逊内部的真实工程任务测试 AI SWE 里，Ergo 平均每个任务 14.3 分钟、1.41 美元，Kimi K3.1 Pro 是 21.7 分钟、1.58 美元。第三方 Artificial Analysis 的综合测试里，Ergo 每个任务 1.64 美元、14.1 分钟，Kimi K3.1 Pro 3.68 美元、35 分钟，Opus 5.5 10.04 美元、25.2 分钟。\n\n【到底多强】\n\nErgo 是混合专家结构，总共 1.1 万亿参数，每个 token 只用其中 550 亿。上下文 100 万 token，单次最多输出 12.8 万。这一版只能处理文字，看不了截图；它每次都会先推理，简单问题也一样，输出 token 会多一些。\n\n和开放权重模型比，Ergo 在亚马逊自己的三项内部测试里都排第一。公开测试有输有赢：大型软件工程测试 FrontierSWE v2，Ergo 31.5，Kimi K3.1 Pro 29.3；在命令行里完成开发任务的 Terminal-Bench 4.0，Ergo 46.2%，Kimi 63.3%，差了一大截。\n\nArtificial Analysis 综合智能指数上，Ergo 38 分，在同体量开放权重模型里排第二，第一是 Kimi K3.1 Pro 的 47 分。Opus 5.5 是 59 分。\n\n和闭源模型比，亚马逊说的超过 GPT-5.5 和 Claude Opus 4.8，是在内部真实任务测试上，这两款是上一代。同一张表里的当代闭源模型仍领先很多：AI SWE 上 Ergo 65.4，Opus 5.5 85.3，GPT-6 Astra 80.8，Claude Fable 5.2 78.7。\n\n亚马逊还着重讲了训练效率。按它的估算，在代码上要达到同样的预测水平，Ergo 的基础模型只需要 Kimi K2 基础模型（2025 年发布）约二十分之一的算力，文档上约六分之一。“19.6 倍”就是这么来的，用的是亚马逊自己没公开的数据。\n\n【怎么用】\n\n调 API：开 AWS 账号，在 Bedrock 控制台生成 API key 就能用，兼容 OpenAI 的 Responses 和 Chat Completions 接口。只能走“美国”或“全球”两种跨区路由，东京、新加坡、法兰克福等地区的账号可以走全球路由。\n\n编程工具：Codex CLI 和 OpenCode 改配置就能直连 Bedrock；Claude Code 要在本地跑一个 LiteLLM 代理转换接口，AWS 文档给了现成配置。\n\nKiro 里 Ergo 是预览版，Pro、Pro+、Pro Max、Power 订阅用户和企业用户陆续开放，免费用户没有，预览期名额有限。每次调用按 1.2 倍积分扣，Claude Opus 5.5 是 2 倍。推理只在美国机房。\n\n自己部署：Hugging Face 上有三种精度，最小的 MXFP4 版下载 626GB，BF16 原版 2.22TB，SGLang 和 vLLM 首日支持。个人电脑跑不动，至少得是多卡服务器。也可以在 AWS SageMaker 上微调。\n\nBedrock 上的 Ergo 不保留数据：亚马逊不存提示词和输出，也不拿来训练模型。\n\n【许可证能不能放心商用】\n\n许可证免费，可以运行、微调、修改、再分发，也可以做进商业产品。推文只说遵守使用政策就行，许可证原文还有一条：做“模型即服务”生意，也就是通过 API 向别人提供这个模型的推理或微调，而且公司连同关联公司 12 个月总收入超过 2000 万美元，要先和亚马逊另签协议。\n\n公司内部用、做研究，或者把 Ergo 嵌进自家产品当一个功能，都不受这条限制。\n\nKimi K3.1 Pro 的许可证有同样的 2000 万美元门槛，还要求月活过 1 亿或月收入过 2000 万美元的产品在界面上标注“Kimi K3.1-Pro”，Ergo 没有这条。Ergo 的使用政策另外写明不面向 18 岁以下用户，禁止用它反推训练数据。\n\n上面的跑分大多是亚马逊自测，Ergo 自己的成绩里只有 AutomationBench 和 Briefcase 两项来自第三方公开榜单，内部真实任务测试外人没法复现。Artificial Analysis 给出的 Ergo 输出速度是每秒 164 个 token，不到官方说法的一半。Bedrock 文档写知识截止到 2026 年 5 月，Hugging Face 模型卡写 6 月。亚马逊说安全评估报告即将发布。\n\n原文：https://x.com/amazon/status/2127827093786407362\n官方博客：https://www.aboutamazon.com/amazon-ergo\n产品页：https://aws.amazon.com/ergo\nHugging Face 模型卡与许可证：https://huggingface.co/Amazon-FMR/Ergo\nhttps://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md\nBedrock 文档（价格、地区、接编程工具）：https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html\nhttps://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-coding-tools.html\nKiro 更新日志与模型说明：https://kiro.dev/changelog/\nhttps://kiro.dev/docs/models/\nArtificial Analysis：https://artificialanalysis.ai/models/amazon-ergo",
+    "quoted_tweet": {
+      "author": "Amazon",
+      "username": "amazon",
+      "text": "#AWSreInvent https://x.com/i/article/2127822401211920385"
+    },
+    "url": "https://x.com/dotey/status/2127885185647579533",
+    "time": "Tue Dec 01 21:58:57 +0000 2026",
+    "created_at": "Tue Dec 01 21:58:57 +0000 2026",
+    "id_str": "2127885185647579533",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 宝玉老师也亲身经历了😂 https://x.com/jason_young1231/status/2126520774681104537?a=V-khduTmS09JE6aipuQ&s=46",
+    "quoted_tweet": {
+      "author": "Jason Young",
+      "username": "Jason_Young1231",
+      "text": "不得不承认，AI 深刻改变了软件开发的方式，也改变了开源维护的生态。AI 让提交 PR 变得前所未有的简单，但审阅 PR 的成本却没有同比例下降。在维护 CC Switch 的过程中，我也一度动过关闭 PR的念头——因为很多时候，通过 Review 和沟通去落地一个功能，效率其实远不如自己直接写。\n\n同时大量堆积的未处理 Issue 和 PR，会给维护者带来巨大的心理负担。尤其是看到有些 PR 作者因为长时间得不到回应，最终默默关闭 PR 时，作为维护者，对这种失望感同身受。\n\n但在考虑之后，我还是决定继续接受社区的 PR。直到今天，我依然清楚地记得去年给 Cherry Studio 提人生第一个 PR 时，那种忐忑又激动的心情。这样的机会，应该对每一个想走进开源社区的人敞开。毕竟做开源最重要的是开心，如果违背了初心，整件事也就失去了意义。另外，如果旧的开源协作机制注定要终结，能亲身经历这最后一段时光，不也是一件浪漫的事吗？\n\n为了破局，我们借助更强的模型，打造了一套全新的 workflow；同时也招募了几位充满热情的小伙伴加入 Maintainer Team。效果立竿见影，堆积的 Issue 和 PR 大幅减少，提交和合并的效率成倍提升。\n\n我开始觉得，AI 时代的开源维护似乎有解了。所以，欢迎大家的 Issue 和 PR！"
+    },
+    "url": "https://x.com/Jason_Young1231/status/2127917709853888858",
+    "time": "2026-12-02 08:08",
+    "created_at": "Wed Dec 02 00:08:11 +0000 2026",
+    "id_str": "2127917709853888858",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@Jason_Young1231 哈哈，我只能表示佩服，我做不到 👍",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2127918793796292623",
+    "time": "2026-12-02 08:12",
+    "created_at": "Wed Dec 02 00:12:29 +0000 2026",
+    "id_str": "2127918793796292623",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "这条推文看着有点让人不是滋味：一个老员工的工作被 AI 一点点接管，每次推进下一步时她都很热情地配合；哪怕到后来大概已经猜到了结局，今天还是尽职尽责地陪公司把自己的最后一项工作也交给了 AI。\n\n讽刺的是，老板至今狠不下心开口。裁员邮件写了十几遍又删了十几遍，他不知道该怎么措辞，但如果连辞退她的这封信都让 AI 来写，又觉得实在太荒诞、太别扭了，只能上网求助大家该怎么办。\n\n发帖人是一位创业者。这位员工是他 2019 年最早招进来的元老之一，从远程虚拟助理（VA）做起，七年里承担了越来越多综合运营杂务。半年前公司开始做 AI 自动化（流程并非她本人搭建，主要是配合落地），其实早在两个月前，老板就已经看出来不再需要这个岗位了。\n\n推文火了之后他被网友骂惨，又出来补充背景：自己只有 50 多个粉丝，不是起号博流量；内部也找过转岗机会，但目前只缺面向客户的岗位，因为跨时区没法匹配。\n\n评论区也有人给出了暖心建议：在遣散费之外，出钱资助她做转行培训，作为补偿的一部分，他觉得这个建议很有用，但也许只是让他裁员时心里好受一点吧。",
+    "quoted_tweet": {
+      "author": "Alex Borkin",
+      "username": "alex_borkin",
+      "text": "I've had an employee I hired in 2019. One of my first hires.\n\nOver the last 6 months, we began using AI to automate a lot of what she does for us.\n\nEach time we automated a new part of her role, she was excited to help with the next part.\n\nAbout two months ago, it became clear there was no need to keep her. No role for her to move into.\n\nToday we automated the final task.\n\nI believe she knew where this would end, but she was still an incredible employee through the entire process.\n\nAnd I still haven't had the heart to let her go.\n\nI've written the email about her being laid off a dozen times, and I keep deleting it.\n\nI don't have the right words, and it feels weird to use AI to help me write this.\n\nFor those of you who have had to do this, specifically letting someone go because technology made their role redundant, please share any advice."
+    },
+    "url": "https://x.com/dotey/status/2127943411755839738",
+    "time": "2026-12-02 09:50",
+    "created_at": "Wed Dec 02 01:50:19 +0000 2026",
+    "id_str": "2127943411755839738",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Claude Code 现在默认上下文自动压缩的上限是 400k 了，主动设置才是 1M",
+    "quoted_tweet": {
+      "author": "Lydia Hallie ✨",
+      "username": "lydiahallie",
+      "text": "400k auto-compact is now rolling out as the default in Claude Code for most 1M models! This should help with your usage if you run longer sessions\n\nYou can still keep the full 1M window by running \"/autocompact 1m\" or in /config"
+    },
+    "url": "https://x.com/dotey/status/2127946475652968733",
+    "time": "2026-12-02 10:02",
+    "created_at": "Wed Dec 02 02:02:29 +0000 2026",
+    "id_str": "2127946475652968733",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "因为 Antigravity 被封号的可以私信试试",
+    "quoted_tweet": {
+      "author": "Patrick C Toulme",
+      "username": "PatrickToulme",
+      "text": "For anyone who is having account issues on @antigravity feel free to DM me. \n\nI'm working through my existing DMs right now and I promise I'll help every person no matter how big or small your account is :)."
+    },
+    "url": "https://x.com/dotey/status/2127971451253018759",
+    "time": "2026-12-02 11:41",
+    "created_at": "Wed Dec 02 03:41:44 +0000 2026",
+    "id_str": "2127971451253018759",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@hylarucoder “今夜我们都是吕布”😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2127972753345286596",
+    "time": "2026-12-02 11:46",
+    "created_at": "Wed Dec 02 03:46:54 +0000 2026",
+    "id_str": "2127972753345286596",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "继续分享一下我自己是如何配合AI来做游戏的...\n\n1. 其实我真的很少使用市面上的各种AI开发的Skill和工具，就是单纯的 Cindy + 合适的模型...主要我觉得游戏开发还是非常定制化的工程过程，里面包含了每个游戏开发者自己的品味和一些头飞的技巧\n\n2. 我会在这个过程中让 Cindy 根据我当前正在做的游戏类型配合Cindy 的插件功能去做一些自己需要的工具来辅助我制作或者设计，本质这些插件和工具是给人看的，让我来完成最后一公里的打磨工作\n\n3. 所谓的知识库和讨论内容包括上面说的插件都应该被沉淀在仓库里，这个是你所有的上下文，粗暴一点如果是团队协作，我觉得所有同事的会话都应该被上传\n\n你只要做到这三点...加上足够多的 Token ，足够好的品味...以及自己足够充足的打磨上的耐心..绝对可以做个至少自己满意的东西出来... \n\nPS： 感恩 @dotey 老师 贡献的 Open Artifact 插件。我把我这次项目的工具抽象进了 Open Artifact 中... 现在可以直接在桌面上打开了....相当于一个原生应用的体验，并且可以和Cindy直接交互，非常方便...以前的插件需要寄生在宿主里确实还是没那么方便..",
+    "quoted_tweet": null,
+    "url": "https://x.com/MagicLizi/status/2127980818849268101",
+    "time": "2026-12-02 12:18",
+    "created_at": "Wed Dec 02 04:18:57 +0000 2026",
+    "id_str": "2127980818849268101",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "继续分享一下我自己是如何配合AI来做游戏的...\n\n1. 其实我真的很少使用市面上的各种AI开发的Skill和工具，就是单纯的 Cindy + 合适的模型...主要我觉得游戏开发还是非常定制化的工程过程，里面包含了每个游戏开发者自己的品味和一些头飞的技巧\n\n2. 我会在这个过程中让 Cindy 根据我当前正在做的游戏类型配合Cindy 的插件功能去做一些自己需要的工具来辅助我制作或者设计，本质这些插件和工具是给人看的，让我来完成最后一公里的打磨工作\n\n3. 所谓的知识库和讨论内容包括上面说的插件都应该被沉淀在仓库里，这个是你所有的上下文，粗暴一点如果是团队协作，我觉得所有同事的会话都应该被上传\n\n你只要做到这三点...加上足够多的 Token ，足够好的品味...以及自己足够充足的打磨上的耐心..绝对可以做个至少自己满意的东西出来... \n\nPS： 感恩 @dotey 老师 贡献的 Open Artifact 插件。我把我这次项目的工具抽象进了 Open Artifact 中... 现在可以直接在桌面上打开了....相当于一个原生应用的体验，并且可以和Cindy直接交互，非常方便...以前的插件需要寄生在宿主里确实还是没那么方便..",
+    "quoted_tweet": null,
+    "url": "https://x.com/MagicLizi/status/2127980818849268101",
+    "time": "2026-12-02 12:18",
+    "created_at": "Wed Dec 02 04:18:57 +0000 2026",
+    "id_str": "2127980818849268101",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "注：本声明由美国众议院外交委员会首席民主党议员格雷戈里·米克斯 [Gregory W. Meeks] 在对英伟达 CEO 黄仁勋进行闭门听证问询后发布。\n\n> “黄先生在宣誓作证时承认，他现在认同部分英伟达芯片确实被转运到了中国，这与他此前矢口否认芯片转运的表态截然不同。他还透露，本届政府曾向英伟达募捐，用于白宫宴会厅的修缮；而就在英伟达捐款后不久，政府便放行了 H200 芯片对华销售。值得注意的是，黄先生表示自己有定期删除短信的习惯，这其中很可能包括他与总统之间的往来短信。我很高兴看到，黄先生已承诺今后将妥善保存他与总统及政府高级官员之间的所有短信和其他通讯记录。\n\n> “我们还了解到，白宫曾就黄先生的作证内容给出过‘指导’，其中包括提醒他在回答本委员会提问时要‘深思熟虑’。这种做法无异于赤裸裸地限制黄先生今天自由作证的空间。美国民众理应追问：白宫为何觉得有必要这么做？\n\n> “目前，我仍有诸多疑问尚未得到解答，主要集中在英伟达在遵守美国出口管制 (export controls) 方面的合规流程，以及黄先生本人和英伟达与政府沟通的具体时间点与实质内容。\n\n> “我们还必须查明，政府为何没有向英伟达通报其国家安全方面的顾虑，为何没有严格审查并驳回 H200 的出口许可申请，又为何没有出台新规来遏制芯片走私。我们同样需要搞清楚，在总统介入推动黄先生官复原职之前，总统为何声称政府已经过彻底调查、排除了黄先生的嫌疑。毕竟，黄先生在今天的问询中亲口证实，政府从未派人与他本人或英伟达员工联系过。\n\n> “今天仅仅是个开始，国会早就该对特朗普政府展开应有的监督了。随着我们对这一事件的持续深挖，我欢迎黄先生今天作出的承诺，他不仅愿意再次出席作证，还会安排英伟达的其他人员配合委员会调查。我也期待着英伟达总法律顾问 (General Counsel) 蒂姆·泰特 (Tim Teter) 明天来到国会接受质询。在接下来的几周乃至几个月里，众议院民主党人将继续紧盯事实真相，给美国人民一个交代，并确保美国的国家安全得到切实维护。”",
+    "quoted_tweet": {
+      "author": "House Foreign Affairs Committee Dems",
+      "username": "HouseForeign",
+      "text": "Statement from Ranking Member @RepGregoryMeeks after today's transcribed interview with NVIDIA CEO Jensen Huang:"
+    },
+    "url": "https://x.com/dotey/status/2127989283994661287",
+    "time": "2026-12-02 12:52",
+    "created_at": "Wed Dec 02 04:52:36 +0000 2026",
+    "id_str": "2127989283994661287",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "如果 Claude 重置卡能按百分比用多好，你看我这还剩一天不到，但手头一个任务做不完了，用一整张重置卡肯定没办法一天内用完，不用重置卡就得等一天。",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2127991700505104446",
+    "time": "2026-12-02 13:02",
+    "created_at": "Wed Dec 02 05:02:12 +0000 2026",
+    "id_str": "2127991700505104446",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "终于重置了，明天还有一次重置",
+    "quoted_tweet": {
+      "author": "Tibo",
+      "username": "thsottiaux",
+      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility."
+    },
+    "url": "https://x.com/dotey/status/2127991876347375636",
+    "time": "2026-12-02 13:02",
+    "created_at": "Wed Dec 02 05:02:54 +0000 2026",
+    "id_str": "2127991876347375636",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 你可以把一个ultra拆成5个Pro，这样他就会送你5张卡，一次就是百分之20😼",
+    "quoted_tweet": null,
+    "url": "https://x.com/linlin454136/status/2128015530842116327",
+    "time": "2026-12-02 14:36",
+    "created_at": "Wed Dec 02 06:36:53 +0000 2026",
+    "id_str": "2128015530842116327",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@linlin454136 好主意👍",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2128021765867876600",
+    "time": "2026-12-02 15:01",
+    "created_at": "Wed Dec 02 07:01:40 +0000 2026",
+    "id_str": "2128021765867876600",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@MagicLizi 你这个做的专业呀👍",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2128024337009566025",
+    "time": "2026-12-02 15:11",
+    "created_at": "Wed Dec 02 07:11:53 +0000 2026",
+    "id_str": "2128024337009566025",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "Grok bot 开了一个月快到期了也没用上\n能不能告诉我你们都拿它用来做什么了？",
+    "quoted_tweet": null,
+    "url": "https://x.com/dashiAIxz/status/2127592155690733585",
+    "time": "Tue Dec 01 02:34:33 +0000 2026",
+    "created_at": "Tue Dec 01 02:34:33 +0000 2026",
+    "id_str": "2127592155690733585",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "百度文心多模态团队发布一个专门的 SVG 模型： 文心Unlimited SVG\n\n它能把一张图，不管是照片、截图还是图纸，一笔一笔的重新画成 SVG...\n\n一个非常惊艳的案例：把一张黄昏下的央视总部大楼照片，完全还原成矢量代码⬇️\n\n它只需要 0.5B（5亿）激活参数的极小计算量，就能做到顶尖大模型才能完成的复杂图像还原...\n\n为什么非要用代码（SVG）来表达画面？\n\n过去让 AI 模型理解图片，就像教一个小朋友看图说话：给它看一张照片，让它用大白话写一段总结，比如“黄昏下有一座造型奇特的现代摩天大楼，旁边有路灯和树木”。\n\n文字会丢失细节： 文字只能大概说出“有什么”，却很难精准描述形状的弧度、精确的坐标、字体样式或色彩渐变，写完后也无法直接对比还原。\n\n而且AI 很容易学会“偷懒”和“糊弄”。因为文字是模糊的，大楼到底倾斜了多少度、玻璃幕墙上有多少个三角形网格、路灯的光晕有多大，用文字根本说不清楚，也没法拿去和原图做像素级的核对\n\nSVG 是自带“透视眼”的图纸： SVG 本质上是一串能直接渲染成高清画面的代码。把图片转成 SVG，就像给 AI 装上了一个结构化的“大脑空间”，画面里的每一根线条、每一个色块都有精确的坐标，甚至能分清图层的前后遮挡关系。而且这串代码能否精准还原原图，渲染出来一目了然，极易验证。\n\n这意味着可以将GPT-6.2 Astra / Fable 5.2 级视觉感知能力，被无限SVG将其下放至0.5B开源小模型...",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2127640519992037853",
+    "time": "Tue Dec 01 05:46:44 +0000 2026",
+    "created_at": "Tue Dec 01 05:46:44 +0000 2026",
+    "id_str": "2127640519992037853",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "如何实现的⬇️\n\nUnlimited SVG 是搭在 DeepSeek-OCR 基础上。DeepSeek-OCR 是 DeepSeek 去年开源的模型，研究的是「光学压缩」：把一大段文字排进一张图里，让模型看图读字，用到的视觉 token 比直接读文字少得多。\n\n在它的测试里，文字 token 数不超过视觉 token 的 10 倍时，认字准确率有 97%。压到 20 倍，还能认对六成左右。\n\nUnlimited SVG 借的就是这股「压得狠，还看得清」的本事，从两头省：\n\n进门先压一压：它的图像编码器（DeepEncoder）把一张 2048×2048 的大图压成 1024 个视觉 token 再交给模型读。小字、细线和准确的位置都还留着。要读的东西少了，后面每一步都轻快\n\n出门只叫一小部分人干活：模型是「混合专家」结构，里面有很多分工不同的小专家。每写一个 token 只叫醒其中几个，动用的参数约 5 亿",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2127640543450771554",
+    "time": "Tue Dec 01 05:46:49 +0000 2026",
+    "created_at": "Tue Dec 01 05:46:49 +0000 2026",
+    "id_str": "2127640543450771554",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "HuggingFace：https://huggingface.co/baidu/Unlimited-SVG\nGithub：https://github.com/baidu/Unlimited-SVG\n技术博客：https://unlimited-svg.github.io/\n在线体验：https://unlimited-svg.github.io/demo/",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2127640546445516807",
+    "time": "Tue Dec 01 05:46:50 +0000 2026",
+    "created_at": "Tue Dec 01 05:46:50 +0000 2026",
+    "id_str": "2127640546445516807",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@xiaohu @dashiAIxz 在？https://xiaohu.ai 的vip群怎么没人处理？收完年费就没下文了么？",
+    "quoted_tweet": null,
+    "url": "https://x.com/gate_get/status/2127640575067459951",
+    "time": "Tue Dec 01 05:46:57 +0000 2026",
+    "created_at": "Tue Dec 01 05:46:57 +0000 2026",
+    "id_str": "2127640575067459951",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@gate_get @dashiAIxz 怎么了我看看",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2127649285454131496",
+    "time": "Tue Dec 01 06:21:34 +0000 2026",
+    "created_at": "Tue Dec 01 06:21:34 +0000 2026",
+    "id_str": "2127649285454131496",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "这个有点牛P\n\n收录了 54 款可以生成 NSFW 图像与视频的 AI 工具\n\n而且有演示…\n\n18🈲\n\nhttps://uncensored-nsfw-ai.pages.dev",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2127658891966398537",
+    "time": "Tue Dec 01 06:59:44 +0000 2026",
+    "created_at": "Tue Dec 01 06:59:44 +0000 2026",
+    "id_str": "2127658891966398537",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "Over the past week, the Charm ordered food, shopped Black Friday deals, booked a haircut, posted an Instagram Story, handled email and gave me flight updates and scores. These are ordinary tasks, but together they cover a lot of why people reach for their phones.",
+    "quoted_tweet": {
+      "author": "Mark Gurman",
+      "username": "markgurman",
+      "text": "NEW: I've been testing Meta's $299 Muse Charm, which goes on sale today through the Muse app, for an exclusive review. It's the clearest sign yet that dedicated AI devices could eventually take over much of what we do on our phones. https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone"
+    },
+    "url": "https://x.com/markgurman/status/2127818574668685369",
+    "time": "Tue Dec 01 17:34:15 +0000 2026",
+    "created_at": "Tue Dec 01 17:34:15 +0000 2026",
+    "id_str": "2127818574668685369",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "Grok Bot 从“定时巡查”改成了“事件触发”\n\n现在能像真人一样探测到你的连接器有动静会立刻行动\n\n以前是每 10 分钟去信箱看一眼，现在是邮递员到了直接按门铃\n\n而且更省用量：\n\n以前靠 cron（定时任务）每隔一段时间触发一次模型推理，只为去 MCP（连接外部应用的接口）问一句“有没有新消息”。大部分时候答案是“没有”，这些推理就白花了。\n\n现在由事件主动推送，这部分浪费没了\n\n建议你直接让 @bot 帮你把这个配置好",
+    "quoted_tweet": {
+      "author": "Grok Bot",
+      "username": "bot",
+      "text": "Grok Bot now acts as soon as an event happens.\n\nA prospect replies, an invoice gets paid, a teammate Slacks you, and Bot starts work right away instead of checking your apps on a schedule."
+    },
+    "url": "https://x.com/xiaohu/status/2127898195640607045",
+    "time": "Tue Dec 01 22:50:38 +0000 2026",
+    "created_at": "Tue Dec 01 22:50:38 +0000 2026",
+    "id_str": "2127898195640607045",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "给你的bot发送：\"@bot update my routines\"",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2127898412528132168",
+    "time": "Tue Dec 01 22:51:30 +0000 2026",
+    "created_at": "Tue Dec 01 22:51:30 +0000 2026",
+    "id_str": "2127898412528132168",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "“股神”巴菲特逝世\n\n伯克希尔·哈撒韦公司今日宣布，公司名誉董事长沃伦·E·巴菲特（Warren E. Buffett）已于今日平静离世，享年96岁。",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2127903908580491606",
+    "time": "Tue Dec 01 23:13:21 +0000 2026",
+    "created_at": "Tue Dec 01 23:13:21 +0000 2026",
+    "id_str": "2127903908580491606",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "Anthropic 正式推出 Apple Watch 版 Claude 应用⌚️\n\n现在可以直接抬腕通过语音向 Claude 提问或继续之前的对话\n\n🔹 支持自由切换模型、音色、语言及语速\n\n🔹 授权后可读取位置、日历和提醒事项（暂不支持修改或新建）\n\n🔹 脱离 iPhone 也能独立运行（通过 Wi-Fi 或蜂窝网络，每两周需用手机重新验证一次）\n\n🔹 免费用户和付费订阅用户均可使用，需升级至 watchOS 26 及以上系统",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2127915959948341624",
+    "time": "2026-12-02 08:01",
+    "created_at": "Wed Dec 02 00:01:14 +0000 2026",
+    "id_str": "2127915959948341624",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "字节真是全面开花啊\n\n几乎覆盖了所有的领域🙃",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2127997187665834306",
+    "time": "2026-12-02 13:24",
+    "created_at": "Wed Dec 02 05:24:00 +0000 2026",
+    "id_str": "2127997187665834306",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "全新的Pico VR眼镜\n\n在硬件方面，几乎全面超越了Apple Vision\n\n重量只有264g",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2128024800690053349",
+    "time": "2026-12-02 15:13",
+    "created_at": "Wed Dec 02 07:13:43 +0000 2026",
+    "id_str": "2128024800690053349",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "全新的的Vibe Coding\n游戏开发模式\n\n魔法🪄",
+    "quoted_tweet": {
+      "author": "小互",
+      "username": "xiaohu",
+      "text": "全新的Pico VR眼镜\n\n在硬件方面，几乎全面超越了Apple Vision\n\n重量只有264g"
+    },
+    "url": "https://x.com/xiaohu/status/2128029454819832135",
+    "time": "2026-12-02 15:32",
+    "created_at": "Wed Dec 02 07:32:13 +0000 2026",
+    "id_str": "2128029454819832135",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "炸裂了\n\n字节跳动刚刚发布了\nSeedance Space VR 3D空间模型\n\n可以生成3D可交互的360度环绕世界",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2128033764140044586",
+    "time": "2026-12-02 15:49",
+    "created_at": "Wed Dec 02 07:49:20 +0000 2026",
+    "id_str": "2128033764140044586",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "可以直接生成沉静式的VR视频",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2128036134546702607",
+    "time": "2026-12-02 15:58",
+    "created_at": "Wed Dec 02 07:58:46 +0000 2026",
+    "id_str": "2128036134546702607",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "一些已经上线的视频内容",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2128041327183208739",
+    "time": "2026-12-02 16:19",
+    "created_at": "Wed Dec 02 08:19:24 +0000 2026",
+    "id_str": "2128041327183208739",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Daily AI News: NVIDIA and SpaceX just announced AI computers built for orbit. Kyber Galaxy packs 72 Rubin GPUs and 36 Vera CPUs into a system about one third the size of the ground version, powered by the sun and cooled by radiating heat into space. First launch is planned for 2027.",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127796785783406765",
+    "time": "Tue Dec 01 16:07:40 +0000 2026",
+    "created_at": "Tue Dec 01 16:07:40 +0000 2026",
+    "id_str": "2127796785783406765",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Are you still generating images with AI?",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127803359126335590",
+    "time": "Tue Dec 01 16:33:48 +0000 2026",
+    "created_at": "Tue Dec 01 16:33:48 +0000 2026",
+    "id_str": "2127803359126335590",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "So much knowledge! 📖",
+    "quoted_tweet": null,
+    "url": "https://x.com/YaojaDzn/status/2127861424709902486",
+    "time": "Tue Dec 01 20:24:32 +0000 2026",
+    "created_at": "Tue Dec 01 20:24:32 +0000 2026",
+    "id_str": "2127861424709902486",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "So much knowledge! 📖",
+    "quoted_tweet": null,
+    "url": "https://x.com/YaojaDzn/status/2127861424709902486",
+    "time": "Tue Dec 01 20:24:32 +0000 2026",
+    "created_at": "Tue Dec 01 20:24:32 +0000 2026",
+    "id_str": "2127861424709902486",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Share your best AI flop that feels kind of cool\n\nHere's mine. I was working on an animation and even though it's impect, I love it. \n\nMade with Seedance 2.5 in Firefly",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127895547340108170",
+    "time": "Tue Dec 01 22:40:07 +0000 2026",
+    "created_at": "Tue Dec 01 22:40:07 +0000 2026",
+    "id_str": "2127895547340108170",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Best office view in New York. I mostly work from home, though 😅\n\nMy day job is at Adobe, and I often have paid opportunities for creators who know the tools.\n\nWhich Adobe apps do you use? Drop your work, I'd love to follow you 👇",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127896528270344416",
+    "time": "Tue Dec 01 22:44:01 +0000 2026",
+    "created_at": "Tue Dec 01 22:44:01 +0000 2026",
+    "id_str": "2127896528270344416",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife",
+    "quoted_tweet": null,
+    "url": "https://x.com/sc_characters/status/2127910325660139967",
+    "time": "Tue Dec 01 23:38:50 +0000 2026",
+    "created_at": "Tue Dec 01 23:38:50 +0000 2026",
+    "id_str": "2127910325660139967",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife I have the best view from home but work in office often lol",
+    "quoted_tweet": null,
+    "url": "https://x.com/NYCaakash/status/2127911903074628079",
+    "time": "Tue Dec 01 23:45:07 +0000 2026",
+    "created_at": "Tue Dec 01 23:45:07 +0000 2026",
+    "id_str": "2127911903074628079",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Very beautiful!\n\nI primarily use Photoshop. It's been my go to for over two decades for both personal and at pretty much every creative job I've had.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thealphatron/status/2127915525682729287",
+    "time": "Tue Dec 01 23:59:30 +0000 2026",
+    "created_at": "Tue Dec 01 23:59:30 +0000 2026",
+    "id_str": "2127915525682729287",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@thealphatron You probably know every single part of it!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127915839059804423",
+    "time": "2026-12-02 08:00",
+    "created_at": "Wed Dec 02 00:00:45 +0000 2026",
+    "id_str": "2127915839059804423",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Support other creators and especially those who support you!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127916115666051315",
+    "time": "2026-12-02 08:01",
+    "created_at": "Wed Dec 02 00:01:51 +0000 2026",
+    "id_str": "2127916115666051315",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@sc_characters The style is really cool",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127916249468547440",
+    "time": "2026-12-02 08:02",
+    "created_at": "Wed Dec 02 00:02:23 +0000 2026",
+    "id_str": "2127916249468547440",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Ha! As of late, there is so much more Adobe has added. I don't think I've scratched the surface.😁",
+    "quoted_tweet": null,
+    "url": "https://x.com/thealphatron/status/2127916265931162007",
+    "time": "2026-12-02 08:02",
+    "created_at": "Wed Dec 02 00:02:27 +0000 2026",
+    "id_str": "2127916265931162007",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@thealphatron It's so true, especially on all the assistants side",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127916594508816811",
+    "time": "2026-12-02 08:03",
+    "created_at": "Wed Dec 02 00:03:45 +0000 2026",
+    "id_str": "2127916594508816811",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Alex is a great community builder and artist",
+    "quoted_tweet": {
+      "author": "Alex Utopia",
+      "username": "alexutopia",
+      "text": "@icreatelife every day 🫡"
+    },
+    "url": "https://x.com/icreatelife/status/2127917156201374037",
+    "time": "2026-12-02 08:05",
+    "created_at": "Wed Dec 02 00:05:59 +0000 2026",
+    "id_str": "2127917156201374037",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Yeah, that is one of my goals is to connect Claude and start using it for my comic, etc. Do more exploring of the tools as well.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thealphatron/status/2127919241127219224",
+    "time": "2026-12-02 08:14",
+    "created_at": "Wed Dec 02 00:14:16 +0000 2026",
+    "id_str": "2127919241127219224",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife many thanks Kris 🙏 hope you enjoy the Christmas month, I'm starting to get into the spirit as we speak 🎅",
+    "quoted_tweet": null,
+    "url": "https://x.com/alexutopia/status/2127919373499146269",
+    "time": "2026-12-02 08:14",
+    "created_at": "Wed Dec 02 00:14:48 +0000 2026",
+    "id_str": "2127919373499146269",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Generosity of the doubt is the best human quality anyone can develop. Most people are genuinely good and most often things are just a misunderstanding of some sort. I wish us all to become better communicators. \nAlso, let’s be kinder to each other and see what happens 🥹❤️",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127919738823102492",
+    "time": "2026-12-02 08:16",
+    "created_at": "Wed Dec 02 00:16:15 +0000 2026",
+    "id_str": "2127919738823102492",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@alexutopia I got in the spirit yesterday 😭 not even could wait for December 1.",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127919990905164268",
+    "time": "2026-12-02 08:17",
+    "created_at": "Wed Dec 02 00:17:15 +0000 2026",
+    "id_str": "2127919990905164268",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@thealphatron It’s very good at lay outs stuff",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127920051668058506",
+    "time": "2026-12-02 08:17",
+    "created_at": "Wed Dec 02 00:17:29 +0000 2026",
+    "id_str": "2127920051668058506",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife you got a Christmas tree already 🤗 that's really getting into the spirit! I started decorating yesterday, but I don't have a tree yet.",
+    "quoted_tweet": null,
+    "url": "https://x.com/alexutopia/status/2127920534092419346",
+    "time": "2026-12-02 08:19",
+    "created_at": "Wed Dec 02 00:19:24 +0000 2026",
+    "id_str": "2127920534092419346",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Yep. I used Photoshop for creating flyers, posters, and newspaper prepress layouts for years.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thealphatron/status/2127920810526679308",
+    "time": "2026-12-02 08:20",
+    "created_at": "Wed Dec 02 00:20:30 +0000 2026",
+    "id_str": "2127920810526679308",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@thealphatron Well done!!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127922564408463493",
+    "time": "2026-12-02 08:27",
+    "created_at": "Wed Dec 02 00:27:28 +0000 2026",
+    "id_str": "2127922564408463493",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@alexutopia Usually I am good and wait till at least December 15. But this year I just couldn’t. It’s set up and I already started my Home Alone re-watch spree",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127922759623696638",
+    "time": "2026-12-02 08:28",
+    "created_at": "Wed Dec 02 00:28:15 +0000 2026",
+    "id_str": "2127922759623696638",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife 😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/alexutopia/status/2127923084015386821",
+    "time": "2026-12-02 08:29",
+    "created_at": "Wed Dec 02 00:29:32 +0000 2026",
+    "id_str": "2127923084015386821",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@alexutopia Yesssss",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127923770102866207",
+    "time": "2026-12-02 08:32",
+    "created_at": "Wed Dec 02 00:32:16 +0000 2026",
+    "id_str": "2127923770102866207",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@YaojaDzn That’s so beautiful",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127923930425930236",
+    "time": "2026-12-02 08:32",
+    "created_at": "Wed Dec 02 00:32:54 +0000 2026",
+    "id_str": "2127923930425930236",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Best office view in my world is the stars ✨ Made this one in Adobe Firefly just for you, Kris. Atomique, 1950s Space Age Glamour 🚀",
+    "quoted_tweet": null,
+    "url": "https://x.com/otter805/status/2127925232140976560",
+    "time": "2026-12-02 08:38",
+    "created_at": "Wed Dec 02 00:38:04 +0000 2026",
+    "id_str": "2127925232140976560",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife This will be fascinating to witness and see how it changes things for computing capacity. Exciting times!",
+    "quoted_tweet": null,
+    "url": "https://x.com/thealphatron/status/2127926015272046846",
+    "time": "2026-12-02 08:41",
+    "created_at": "Wed Dec 02 00:41:11 +0000 2026",
+    "id_str": "2127926015272046846",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@thealphatron It really is",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127926513471258922",
+    "time": "2026-12-02 08:43",
+    "created_at": "Wed Dec 02 00:43:10 +0000 2026",
+    "id_str": "2127926513471258922",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@otter805 I seriously like her outfit",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127926627589865980",
+    "time": "2026-12-02 08:43",
+    "created_at": "Wed Dec 02 00:43:37 +0000 2026",
+    "id_str": "2127926627589865980",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Easy AI story idea: take a fairy tale everyone knows and reimagine it in  a new genre. Little Red Riding Hood as a heist movie. Cinderella as a space opera. The Three Little Pigs as a nature documentary. People get it in one second, so you only need a few shots.",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127927838204387693",
+    "time": "2026-12-02 08:48",
+    "created_at": "Wed Dec 02 00:48:26 +0000 2026",
+    "id_str": "2127927838204387693",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife 😅 any particular part?",
+    "quoted_tweet": null,
+    "url": "https://x.com/otter805/status/2127928239385673744",
+    "time": "2026-12-02 08:50",
+    "created_at": "Wed Dec 02 00:50:01 +0000 2026",
+    "id_str": "2127928239385673744",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@NYCaakash That’s beautiful and I love your plants!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127931482832617642",
+    "time": "2026-12-02 09:02",
+    "created_at": "Wed Dec 02 01:02:55 +0000 2026",
+    "id_str": "2127931482832617642",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@otter805 I like colors of the dress, the belt and shoes",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2127931608397459707",
+    "time": "2026-12-02 09:03",
+    "created_at": "Wed Dec 02 01:03:25 +0000 2026",
+    "id_str": "2127931608397459707",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Beautiful ✨️🎨❤️❄️🤩",
+    "quoted_tweet": {
+      "author": "Kris Kashtanova",
+      "username": "icreatelife",
+      "text": "Share your best AI flop that feels kind of cool\n\nHere's mine. I was working on an animation and even though it's impect, I love it. \n\nMade with Seedance 2.5 in Firefly"
+    },
+    "url": "https://x.com/Aki7Ako/status/2128032334448333024",
+    "time": "2026-12-02 15:43",
+    "created_at": "Wed Dec 02 07:43:40 +0000 2026",
+    "id_str": "2128032334448333024",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@Aki7Ako Thank you",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2128033131768742139",
+    "time": "2026-12-02 15:46",
+    "created_at": "Wed Dec 02 07:46:50 +0000 2026",
+    "id_str": "2128033131768742139",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife no :(",
+    "quoted_tweet": null,
+    "url": "https://x.com/BobMute2/status/2128044444230570288",
+    "time": "2026-12-02 16:31",
+    "created_at": "Wed Dec 02 08:31:47 +0000 2026",
+    "id_str": "2128044444230570288",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@BobMute2 How come?",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2128048120114405755",
+    "time": "2026-12-02 16:46",
+    "created_at": "Wed Dec 02 08:46:23 +0000 2026",
+    "id_str": "2128048120114405755",
+    "is_retweet": false
+  },
+  {
+    "username": "pmarca",
+    "nickname": "Marc Andreessen",
+    "text": "Sweet Christmas - an ode to the past, present and future 🎄",
+    "quoted_tweet": null,
+    "url": "https://x.com/heavypulp/status/2127797781276586197",
+    "time": "Tue Dec 01 16:11:38 +0000 2026",
+    "created_at": "Tue Dec 01 16:11:38 +0000 2026",
+    "id_str": "2127797781276586197",
+    "is_retweet": true
+  }
+]
