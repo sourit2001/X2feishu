@@ -708,5 +708,539 @@
     "created_at": "Thu Dec 03 06:25:29 +0000 2026",
     "id_str": "2128375048633213080",
     "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "有点想知道yetone到底是怎么做到给magpie全自动维护的",
+    "quoted_tweet": {
+      "author": "LinearUncle",
+      "username": "LinearUncle",
+      "text": "AI 产品竞争太激烈了！既生瑜，何生亮！两款都是好产品，但蛋糕只有一块，因此只能相互绞杀了。\n\n再看 Magpie 的回复，真是无情的 AI，一点都不\"谦虚\"。但 Magpie 的开发方式，如果你了解的话，确实堪称这个时代的典范和奇迹。\n\n目前我只留下magpie了。"
+    },
+    "url": "https://x.com/Pluvio9yte/status/2128066647843827957",
+    "time": "2026-12-02 18:00",
+    "created_at": "Wed Dec 02 10:00:01 +0000 2026",
+    "id_str": "2128066647843827957",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "欸，你还真别说。@thsottiaux 重置的策略还是有效的，我突然发现有个 Carbon 想不明白的问题，6.2 Astra 给了我不错的提示，看来现在要来回倒腾，不能单看一家了。\n\n再加上 Agy 也向 3rd harness 投降，是时候研究一下怎么外接 Magpie 了？",
+    "quoted_tweet": null,
+    "url": "https://x.com/tison1096/status/2128185294734426322",
+    "time": "2026-12-03 01:51",
+    "created_at": "Wed Dec 02 17:51:28 +0000 2026",
+    "id_str": "2128185294734426322",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "字幕翻译我做的 Baocut （https://github.com/JimLiu/baocut/）应该是处理的最好的。\n\n1. 第一步要转录词级时间戳，确保可以知道每个单词精确的时间。\n\n这一步是后续所有操作的基础，只有这样才可以在拆分后还能对得上时间轴。\n\n现在主流都是用 Whisper 转录，实际上 Whisper 是不准的，经常会出错，对齐后需要借助词对齐的模型二次对齐，这一点 Qwen-asr 和 Moss 是做的最好的。\n\n可选是识别发言人，同样推荐 Moss。\n\n2. 第二步要修正错别字和断句\n\n错别字如果不一开始纠正后续再改成本很高，会导致整个翻译都是错的；\n\n断句的目的是为了为翻译准备，多语言的翻译，句子内部顺序经常会不一样，比如中文和英文的倒装顺序是不一样的，这就意味着句子内很难按顺序对齐，但是无论什么语言，按句子是可以一一对应的。\n\n模型转录的话，断句和错别字都很难做好，必须要借助大语言模型去做校对和重新断句。现在模型能力很强，配合视频的标题、介绍可以解决绝大部分拼写问题，另外断句也很准。\n\n这个技术不难，但是控制成本是个精细活，不能完全交给模型，需要配合 diff 算法才可以成本做到最低，这点 baocut 做了大量优化，只要 flash 级别的模型和简单的提示词就可以做的非常高质量。\n\n3. 第三步要整体翻译而不是按句子翻译\n\n大部分软件做字幕翻译都是按照句子做翻译，这就会导致上下文很难统一。\n\n要做到高质量字幕翻译，就要整篇文章一起翻译。\n\n整篇文章一起翻译又会导致一个问题就是内容太长模型无法一次性处理，就需要分页。\n\n分页的话又可能会导致上下文不一致的问题，每一页都是独立的。所以还需要在翻以前先提取一下摘要和专业术语，作为上下文在每一页的时候带上，确保翻译的一致性。\n\n为了后续对齐方便，翻译还必须保证每一句都能对得上，所以翻译的时候得用结构化的格式，比如 json 或者 xml，这样才好做校验。\n\n4. 第四步是做句子内的拆分和对齐\n\n一个句子可能很长，一行放不下，所以要拆分，但是怎么拆有讲究。\n\n最理想情况下，两种语言（比如英文翻译为中文）顺序是一致的，这样情况下好拆分对齐。\n\n但是经常会遇到中英文语序不一样的情况，这样你无法对照。\n\n这种情况有两种处理方法：\n一是重新翻译，让顺序对应起来\n二是不要一一对照，就生拆\n\n其实你要是留心一下，电影的字幕翻译，拆分时并不是一一对照的，经常会对不上，所以并不是什么大的问题，只要句子翻译是准确的就够了。\n\n5. 第五步是人工校对\n\n前面都可以机器自动化，但是免不了要人工修改一点，比如重新拆分下，修改一些错别字等等\n\n这部分在以前 Agent 能力不强的时候，需要配合一个复杂的编辑器，还要有查找替换等功能。\n\n现在 Agent 能力越来越强了，基本上不太需要了，有什么翻译问题，截图标注给 Agent 改下就好了，所以后面 BaoCut 的版本我重点只是加强了 cli 的功能，让 agent 可以方便修改、查找替换，反而是  UI 做的越来越简单了，重点是让人看。\n\n6. 第六步是烧录导出\n\n双语字幕做好了后，还需要烧录导出成双语视频，最简单是导出成 ass 格式的字幕，可以有简单的样式和排版。\n\n但要想做一些字幕效果，就要自己做渲染了，所以 baocut 是自己渲染，用 rust 写了一个字幕渲染引擎，可以支持很多字幕动效。\n\n这些经验其实你让 Fable 去调研它也未必能知道，还是得人去一点点摸索迭代，才能做到一个相对比较好的效果。包括上面这些，随着模型的进化，有些步骤也可以逐渐简化合并。\n\n有兴趣可以自己去试试，或者看看代码：https://baocut.com/",
+    "quoted_tweet": {
+      "author": "向阳乔木",
+      "username": "vista8",
+      "text": "最近开发播客学习工具，有朋友会反馈翻译质量、断句、字幕时间轴对齐问题。\n\n为获得最佳字幕翻译效果，让 Fable 5.2 做了调研，耗时 40 多分钟做了调研。\n\nAI 给了很长的报告，摘录一些，同时感觉真做好字幕翻译还挺难的。\n\n共性问题\n\n所有开源工具都在用 LLM 重新断句，再把时间戳套回去。\n\n好处是翻译质量不错，缺点也很明显：时间轴错位、重叠、串行，目前好像没有特别完美的解法。\n\n点评一些工具的做法：\n\n1.  VideoCaptioner \n\n亮点：\n1. `<br>` 插入式分句（比 JSON 重写快 3 倍）\n2. 三段反思翻译（粗翻 → 反思检查 → 终翻）\n3. 时间戳用相似度 0.5 模糊匹配，比精确匹配容错高\n\n缺陷：\n1. 匹配失败时会用上一条填充\n2. 反思翻译质量用户体感提升不明显，但token 暴涨\n3. 字幕总时长超过视频\n\n2. VideoLingo \n\n亮点\n1. 分句分两步：spaCy 粗切 → LLM 细切（够 20+ 词调用）\n2. 时间戳精确子串匹配，失败直接报错\n3. 术语表可暂停编辑（terminology.json）\n\n缺陷\n1. 匹配不到直接报错，没有兜底\n2. 长停顿导致时间轴整体错位\n3. 10–20% 字幕可能漏识别\n4. LLM 返回行数不一致\n\n3. 沉浸式翻译 （闭源前版本）\n\n亮点：\n1. YAML 批量提交，用 `%%` 分隔（用不常见分隔符减少幻觉\"）\n2. 全片摘要 + 术语表注入\n3. AI 智能分句（）\n\n缺陷：\n1. 译文滞后/串到下一条\n2. 时间轴重叠\n3. 智能分句质量不佳\n\n3. llm-subtrans\n\n亮点\n1. 按场景边界拆分批次（长静音 / 镜头切换），不会把对话切断\n\n2. 这个思路被 VideoLingo 等工具忽略，但 IWSLT 2026 多个顶级系统都在用。（国际口语翻译会议）\n\n问题：\n项目已经 2 年没更新，代码质量一般\n\n常见的问题\n\n1. 译文时间戳继承源句造成配音时中文语速极快\n2. LLM 重切会造成时间戳漂移\n3. LLM 行数不一致\n4. 切太长或切太碎\n5. 反思翻译收益存疑\n\n为什么？\n\n原因：LLM 分句和时间戳映射是两个步骤\n\n1. LLM 看到的是纯文本，不知道词级时间戳\n2. 时间戳映射不容易，只能用字符串匹配\n\nIWSLT 2026 顶级系统的做法：\n\n先翻好，再对时间，最后按阅读习惯切字幕。\n\n1. 整句翻译（不按字幕块切）\n2. 用 mweralign / CTC 强制对齐回词级时间戳\n3. 再按 CPS/CPL 规则重新分块\n\nmweralign：把译文的词流，按原字幕分段切回去，对上原来的每一块。\n\nCTC 强制对齐：拿音频和文本做对齐，算出每个词从几秒说到几秒。\n\nCPS（每秒字符数）：每秒最多显示多少字，避免观众读不过来。\nCPL（每行字符数）：每行最多多少字，避免一行太长。\n\n调研发现两个被低估的翻译模型：\n\nQwen-MT：plus/flash/lite 三档，8K 输入，但不支持 system/多轮（需把术语嵌入 user 消息）\n\n混元 MT3：30B-A3B MoE（激活 3B）\nWMT25 en→zh AutoRank 第一\n\n如果在做字幕翻译产品，建议做和不建议做的事：\n\n建议：\n1. 启用 Anthropic prompt cache（500-900 token 能缓存）\n2. 利用词级时间戳做零成本分句（检测 word gap ≥0.6s）\n3. 场景感知批次拆分（长静音 / 说话人变化）\n4. 用 MetricX-24-QE 做翻译质量评估\n\n不要做\n1. 同模型自评\n2. 反思翻译（token 翻倍，收益存疑）\n3. 静默填充时间戳"
+    },
+    "url": "https://x.com/dotey/status/2128196006265164000",
+    "time": "2026-12-03 02:34",
+    "created_at": "Wed Dec 02 18:34:02 +0000 2026",
+    "id_str": "2128196006265164000",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "我现在已经不用 AI 审查代码了，只去“看”代码没啥意义。\n\nCoding Agent 之前我审查代码还是比较认真的，审查的时候先看看要解决什么问题，想想如果我要实现怎么做，再对照一下对方的实现。\n\n但我发现，无论“看”的怎么认真，很多看起来没问题的代码合并后跑到测试环境，还是会出问题，因为很多问题只有运行的时候才能发现问题。\n\n让 AI 审查代码尤其是 GitHub Copilot 那种不带运行环境的，就是有这个问题：它只能去“看”代码，所以只能提出来一些鸡毛蒜皮的小问题，除了浪费 Token 和来回拉扯的时间，没啥收益。\n\n那么我期望的好的 Code Review 结果是什么样的呢？\n\n1. 能明显指出我设计问题的 Review\n\n很多代码的问题在一开始设计就是错的，后面基于错误的设计去实现的都是屎上雕花。\n\n2. 能验证出代码问题的 Review\n\n很多代码看起来是没问题的，但是真跑一遍，就会发现导致验证的问题，尤其是在单元测试和集成测试难以覆盖的情况。\n\n显然 GitHub Copilot code review 这种代码审查工具是无法达到这样的效果的。\n\n所以现在实际开发中我是怎么做的呢？\n\n1. 在开始实现代码之前先审查设计\n\n每当我要实现一个相对复杂的功能，我都让 Agent 先写设计文档，我自己看看，必要的话让另一个模型帮我审查一下看看，确保大方向是没问题的。\n\n当然简单的功能这一步是可以省略的\n\n2. 在完成后测试验收\n\n在功能开发好了后我不找 Agent 审查代码，而是新开一个会话，把之前的功能说明和设计文档发给它，让它验收一下相关改动，在本机用 Computer Use/Browser Use 实际跑一遍，并且给我提供截图或者截屏或者报告作为证据。\n\n这样的好处是它有一个完整的环境，能实际的运行和测试结果。\n\n可选：如果发现问题就直接帮我修复。\n\n（注意：如果是跟安全、成本相关的，当然需要额外认真审查，这个另当别论）\n\n也就是说我不再用传统的 Code Review，而是拆分成设计的审查和结果的验证，只有涉及安全、成本等重要的我才会去做更细致的代码审查。",
+    "quoted_tweet": {
+      "author": "响马",
+      "username": "xicilion",
+      "text": "我举一个例子。你让 ai 审查代码它几乎总能提出一些有理有据的建议，而一旦你按照这些建议 vibe，极大概率你会得到一个臃肿而无用的实现。\n无数个正确放在一起就是谬误。ai 并不总是知道如何取舍。"
+    },
+    "url": "https://x.com/dotey/status/2128204210994925990",
+    "time": "2026-12-03 03:06",
+    "created_at": "Wed Dec 02 19:06:38 +0000 2026",
+    "id_str": "2128204210994925990",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Claude Code 和 Codex 改同一个项目，怎么不打架？\n\nClaude Code 写后端，Codex 写前端，两个 Agent 同时改一个仓库：要么抢同一个文件，要么抢同一个端口，各自改得都对，合到一起却跑不起来。上一期搭好的编排器还只是样板间。\n\nErwin 第二篇文章讲怎么把它变成能真开工的车间，分四关：编排器怎么指挥 Agent，隔离到什么程度才够，流程该定多死，权限怎么收。\n\n结论是：代码交给程序，怎么干交给模型；先做 ACP 驱动、worktree 隔离和流程关卡，沙箱等团队大了再加。",
+    "quoted_tweet": {
+      "author": "Erwin",
+      "username": "ErwinWu000",
+      "text": "Part 1 just crossed 500K views! Yet if you only wire up those basics, all you have is JUST A DEMO TOY.\n\nPart2 shows you the real engineering philosophies to take your orchestrators to REAL PRODUCTION. https://x.com/i/article/2127766374751825920"
+    },
+    "url": "https://x.com/dotey/status/2128218433359606181",
+    "time": "2026-12-03 04:03",
+    "created_at": "Wed Dec 02 20:03:09 +0000 2026",
+    "id_str": "2128218433359606181",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "前不久 OpenAI 不让 Cursor 用他们家模型，现在又可以了，毕竟现在 Cursor 改名 Grok Build 了\n\n当时的帖子，大约 3 月前：https://x.com/OpenAI/status/2093515564786540695",
+    "quoted_tweet": {
+      "author": "OpenAI",
+      "username": "OpenAI",
+      "text": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).\n\nTogether, we've made important technical progress that will allow us to keep our models available in a tool developers use everyday."
+    },
+    "url": "https://x.com/dotey/status/2128279475876164055",
+    "time": "2026-12-03 08:05",
+    "created_at": "Thu Dec 03 00:05:43 +0000 2026",
+    "id_str": "2128279475876164055",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Claude 可以装进企业自己的机房了：AWS 负责建设和运维\n\nAnthropic 12 月 2 日宣布，企业现在可以通过 AWS AI Factories，在自己的数据中心里运行 Claude 模型。机器由亚马逊云服务 AWS 来建、来管，用户发给模型的内容和模型的回答都留在企业自己的机房里。\n\n先说平时的用法。数据中心就是放服务器的大机房。大多数公司用 Claude，是通过网络把问题发到 Anthropic 或云服务商的机房，算完再把结果传回来。数据要离开公司、在别人的机房里处理，这一点让一部分企业用不了。\n\n\"本地部署\"指的是把软件放在企业自己的机房里运行。难处在于大模型需要大量专用芯片和专门的运维人员。Anthropic 说，企业自己搭这套设施需要专业团队，要花好几年，建好后还要一直维护。\n\nAWS AI Factories 的做法是分工：企业提供机房场地、电力和冷却，AWS 在里面搭一套只给这家企业用的 AI 计算设施，并负责日常运营，安全和运维标准与 AWS 自己在全球各地的云机房相同。Claude 通过亚马逊的模型服务平台 Amazon Bedrock 提供，整个计算过程都在企业机房内完成。设施上线后，可以接上企业已经在用的其他 AWS 服务和数据。\n\n【能用哪些模型】\n\nClaude 的 Opus、Sonnet、Haiku 三个系列都可以用。Claude 目前最高一档的 Fable 系列能不能用，要看企业所在的国家或地区。Anthropic 说，以后新模型在 AWS 云上发布时，也会同步进入这些本地部署，功能和接口跟 Bedrock 一样，企业不用为此另写一套程序。\n\n【给谁用】\n\nAnthropic 点名了三类用户：芯片公司要保护核心技术资料，交易公司要保护自己的交易策略，国家机构要用自己掌控的设施做网络防御。这些用户要么所在行业监管严，要么当地法律要求数据留在境内，也就是所谓的\"数据主权\"。负责运营机房的人员是什么国籍、需要什么级别的安全审查，由企业和 AWS 一起商定。\n\n官方公布了两家客户。土耳其 Akbank 银行执行副总裁 Gökhan Gökçay 说，土耳其对系统和数据必须放在哪里有本地规定，银行看好在自家数据中心用 Claude 处理客户请求和做风险管理。巴西法律行业公司 Forlex 的联合 CEO 兼 CTO Daniel Bichuetti 说，巴西律所受保密和数据保护规定约束，这种方式能让他们在不放弃数据主权的前提下，把 Claude 用在重要的法律工作上。\n\n【怎么用】\n\n这项服务面向企业，只在\"已获批准的地区\"提供。有监管、安全或数据主权需求的企业，需要联系 Anthropic 的客户团队。官方没有公布价格、开放的国家名单和所用芯片。\n\nAnthropic 在文末注明，亚马逊是 Anthropic 的投资方。\n\n原文链接：https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories\n来源：Claude 官网（http://claude.com）资源文章，2026 年 12 月 2 日",
+    "quoted_tweet": {
+      "author": "Claude",
+      "username": "claudeai",
+      "text": "Claude is now available on premises through AWS AI Factories in approved geographies.\n\nOrganizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the infrastructure."
+    },
+    "url": "https://x.com/dotey/status/2128282486488567912",
+    "time": "2026-12-03 08:17",
+    "created_at": "Thu Dec 03 00:17:41 +0000 2026",
+    "id_str": "2128282486488567912",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "确实，必要的自动化测试覆盖是基本的\n\nexecutable spec，如果人认真写当然最好，偷懒一点的话，把需求文档扔给 agent，或者说描述清楚，根据需求文档就能倒推个七七八八\nhttps://x.com/geniusvczh/status/2128282901032886674?a=al_5gSXaiKaIbunCDiY&s=20",
+    "quoted_tweet": {
+      "author": "geniusvczh",
+      "username": "geniusvczh",
+      "text": "CI里面没有足够的regression test第二步也是没有用的，没有任何agent能确保新的东西不会break了旧的。归根结底还是test automation is the single source of truth，任何文档都不如executable spec🤪"
+    },
+    "url": "https://x.com/dotey/status/2128284442796110039",
+    "time": "2026-12-03 08:25",
+    "created_at": "Thu Dec 03 00:25:27 +0000 2026",
+    "id_str": "2128284442796110039",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 宝玉老师，mac上跑moss会很慢吗？不是没有mlx",
+    "quoted_tweet": null,
+    "url": "https://x.com/hoop_viz/status/2128286244274925883",
+    "time": "2026-12-03 08:32",
+    "created_at": "Thu Dec 03 00:32:36 +0000 2026",
+    "id_str": "2128286244274925883",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Asian Americans of NYC need to organize because the same thing that happened to Asian Americans in San Francisco under Chesa Boudin is coming for NYC.\n\nWe organized, and you need to also.",
+    "quoted_tweet": {
+      "author": "Kane 謝凱堯",
+      "username": "kane",
+      "text": "Pictured is Mayor @ZohranKMamdani visiting violent felons with his PR team, but I will bet my last nickel he can’t be bothered to visit this father that was randomly beaten into a coma while riding the @MTA subway."
+    },
+    "url": "https://x.com/garrytan/status/2128295066825625763",
+    "time": "2026-12-03 09:07",
+    "created_at": "Thu Dec 03 01:07:40 +0000 2026",
+    "id_str": "2128295066825625763",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "so… if we did an @antigravity advent calendar, what would be on your wishlist? 🎁\n\n1. exciting new stuff\n2. you ask, we fix\n3. tips & workflows\n4. holiday easter eggs\n5. all of the above\n\nthrow a wish into the well👇",
+    "quoted_tweet": {
+      "author": "Logan Kilpatrick",
+      "username": "OfficialLoganK",
+      "text": "@kunchenguid December 2nd we take the first step"
+    },
+    "url": "https://x.com/eliza_huang/status/2128295393326985611",
+    "time": "2026-12-03 09:08",
+    "created_at": "Thu Dec 03 01:08:58 +0000 2026",
+    "id_str": "2128295393326985611",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey @tison1096 @thsottiaux 是Cli吗？因为我在Codex APP里面的提问回答的简直一塌糊涂.",
+    "quoted_tweet": null,
+    "url": "https://x.com/Tao100086/status/2128305863685472649",
+    "time": "2026-12-03 09:50",
+    "created_at": "Thu Dec 03 01:50:34 +0000 2026",
+    "id_str": "2128305863685472649",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@Tao100086 @tison1096 @thsottiaux 写代码没问题，让它说人话确实差点意思🥲",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2128306849631850965",
+    "time": "2026-12-03 09:54",
+    "created_at": "Thu Dec 03 01:54:29 +0000 2026",
+    "id_str": "2128306849631850965",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 有没可能你看到的结果是正确的但是中间路径是错的或者写死的，这种的怎么审查🤣",
+    "quoted_tweet": null,
+    "url": "https://x.com/0xhuizai/status/2128310907667435777",
+    "time": "2026-12-03 10:10",
+    "created_at": "Thu Dec 03 02:10:37 +0000 2026",
+    "id_str": "2128310907667435777",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@0xhuizai 当然有这种可能，但这种情况跟是不是代码审查并没有太大关系。Code Review 是一种手段，测试也是一种手段，都有盲区，根据不同情况需要选择性组合使用。",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2128312364403699759",
+    "time": "2026-12-03 10:16",
+    "created_at": "Thu Dec 03 02:16:24 +0000 2026",
+    "id_str": "2128312364403699759",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@hoop_viz 没啥问题呀，有 mlx，另外我用 rust 写了引擎，性能挺不错",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2128312760907755573",
+    "time": "2026-12-03 10:17",
+    "created_at": "Thu Dec 03 02:17:58 +0000 2026",
+    "id_str": "2128312760907755573",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@Pluvio9yte FYI\nhttps://x.com/dotey/status/2110084393255514268",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "前一段 Loop Engineering 不是很火么，不过真做好的也不多。\n\n知名开源开发者 yetone 在 X 上公开了他维护 Magpie 的工作流：用 Claude Code 加官方的 Opus 5.5 模型，同时开 3 个 /loop 循环任务，让 AI 自己盯 GitHub issue 和 PR、Discord 社区和推特反馈，修 bug、加功能、发版、回复用户。他自己每晚抽一点时间“铲铲屎”，主要处理 UI/UX 问题，“然后就没活儿了”。\n\n他自己说这套流程“没有任何的魔法，甚至还特别简陋”。\n\n【3 个循环任务分别干什么】\n\n/loop 是 Claude Code 自带的命令，让同一段提示词反复执行；不写间隔时，由模型自己决定多久跑一次。这个命令 Codex 也支持，其他的我没测试，估计也差不多。\n\nyetone 截图里的 3 段提示词都没写时间间隔，我自己去 Codex 跑了一下，默认是 1 小时。\n\n简单解释一下他这三个循环。\n\n第一个循环：管 GitHub 和 Discord。\n\n指令要求 AI 盯 GitHub issue，判断哪些值得修、值得做；修完要发版并回复提问的人，不值得做的也要回复。有一类 issue 单独规定了统一话术：如果是“中转站”来打广告，统一回复“感谢关注，日后会出相关合作方案，敬请期待”，不能直接把第三方中转站加进产品。\n\n对 PR，指令要求逐行看代码、看逻辑，再把代码拉下来实际跑一遍，确认没有 bug 才能合并，否则回复或关掉。指令里写了原因：“我怕有的人提的 PR，是无脑用 Coding Agent 乱写的，自己都没测过。”\n\n指令还要求 AI 实时盯 Magpie 的 Discord 服务器，所有频道一个不漏，有价值的反馈就去修或加功能，值得讨论就继续讨论。最后专门叮嘱：在 Discord 里要真正 @ 到人，只写名字对方收不到通知。\n\n第二个循环：管 X/推特 的用户反馈。\n\n盯推特上关于 Magpie 的反馈，有价值的建议或能复现的 bug 就去做，上线后回复那条推文。这段指令要求先用便宜的“决策模型”，比如 Jev，判断推文是不是在说 Magpie、是不是反馈，不相关的直接丢掉，别转给主模型，“不然太浪费 Token 了”。\n\n【注：Jev 是 TypeSafe AI 推出的模型，只做判断题、选择题和打分，输出概率或分数，不生成文字。官方定价是每百万输入 Token 0.042 美元，输出免费。】\n\n顺便说一下，如果你的产品名或者要关注的事比较稀有，不一定需要 Jev，他之所以加，是因为 magpie 在英文里是“喜鹊”，按关键词抓推文会抓到大量无关内容，全丢给 Opus 判断很费钱。\n\n第三个循环：清理和总结。\n\n这段指令开头写着“现在 magpie 完全是自动化更改代码和合并社区里的 PR”，要求 AI 定期清理“屎山代码”和恶意代码，防止项目变得难以维护；同时把经验教训写下来，比如哪些 PR 不该合、哪些验证不够严密，留给以后的 AI 参考，避免重复犯错；还要把总提交低质量代码的人拉进黑名单。\n\n【作者补充的两点】\n\n发完截图后，他在两条回复里补了两点。\n\n一是给 AI 真实的运行环境。他准备了一台 Mac 和一台 Windows 电脑，再在 Windows 上开一个 Linux 虚拟机，三个系统的复现环境就齐了。AI 每次都要在这三端真实复现 bug，再去修。\n\n二是 AI 怎么做出符合他心意的决策。他说靠的是 Claude Code 的记忆系统和仓库里的设计文档。开发 Magpie 之初，他和 Claude Code 讨论、头脑风暴了很多内容，这些都被记进了记忆文件。之后遇到要拍板的事，或者涉及审美偏好的设计，AI 会参考这些记录，做出跟他比较一致的选择。\n\n【总结下】\n\n他把维护项目的日常活拆成了 3 条流水线，每条只管一个入口（GitHub、推特、代码库本身），各自循环。人只留下 AI 做不好的部分，也就是 UI/UX 的审美判断。\n\n当然要跑起来得有几个前提：\n1. AI 能在真实的三端环境里跑代码，验证结果靠实际运行；\n2. AI 手里有他早期写下的偏好和设计文档，知道他会怎么选；\n3. 犯过的错被写成经验，下一轮的 AI 能读到。\n\n提示词都是大白话，篇幅主要花在边界情况上：不值得修也要回复，中转站广告怎么回，Discord 要真 @，不相关的推文别浪费 Token。\n\n有几个特别要注意的点：\n\n1. 先把验证环境搭好，再让 AI 干活。AI 改完代码说“修好了”没用，要能在出问题的那个系统上跑一遍。你的项目只跑在网页或服务器上，一个容器可能就够；要多端的，就像他一样把每一端都备齐。\n\n2. 在提示词里写清楚“遇到这种情况怎么办”。他的三段指令里，大部分字数花在例外处理上。你让 AI 自动回复用户之前，先想想会有哪些奇怪的来信，提前定好处理办法。\n\n3. 用便宜模型挡在前面。先用一个几乎不要钱的分类模型过滤一遍，只把真正的反馈交给贵模型，这个做法几乎任何监听类任务都能用。\n\n4. 让 AI 自己总结教训。第三个循环要求把“不该合的 PR”“验证不严的地方”记下来，下次的 AI 读到就会更谨慎。这相当于给 AI 建立了一个自我迭代优化的循环。\n\n5. 项目早期多花时间和 AI 聊设计。他说 AI 后来能按他的偏好做决策，依赖的是开发初期那些讨论被记进了记忆和设计文档。想让 AI 少问你，就先把你的想法写下来让它记住。\n\n仅供参考，重要的是学习思路，不必一模一样的照搬。"
+    },
+    "url": "https://x.com/dotey/status/2128313224064123186",
+    "time": "2026-12-03 10:19",
+    "created_at": "Thu Dec 03 02:19:49 +0000 2026",
+    "id_str": "2128313224064123186",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Claude Ultra 和 Google AI Ultra 月费 200 美元，按 API 价格算能用出 1 万多美元\n\n研究机构 SemiAnalysis 12 月 3 日发布测算：每月 200 美元的 Claude Ultra 和 Google AI Ultra，如果每周把用量额度全部用完，按 API 标价折算，一个月分别值 11,726 美元和 10,436 美元，是月费的 58.6 倍和 52.2 倍。\n\n同样 200 美元的 ChatGPT Pro 是 17.7 到 22.4 倍。换成各家最强的旗舰模型，这个倍数会明显下降。\n\n【先弄懂\"折算价值\"和\"补贴\"】\n\n用 AI 模型有两种付钱方式。一种是订阅：每月交固定的钱，在 ChatGPT、Claude 这类应用或编程工具里用，有用量上限，用完要等每 5 小时或每周重置。另一种是 API：开发者把模型接进自己的程序，按 Token 计费，用多少付多少。Token 是模型处理文字的计量单位，一个英文单词通常算一到两个 Token。\n\n\"按 API 标价折算价值\"，就是算一算：订阅额度里能用的 Token，如果改用 API 按公开价格付费，要花多少钱。折算出来的钱比月费高出越多，说明 AI 公司在订阅上让利越多。SemiAnalysis 把这部分差额叫作\"补贴\"，也就是用户少付、由 AI 公司承担的那部分。\n\nSemiAnalysis 的测法是：用真实的订阅账号反复发请求，看用量进度条走了多少，反推出每种 Token 占额度的比例，再按\"智能体编程\"的典型 Token 组合算总价。智能体编程指让 AI 自己读代码、改代码、运行命令，一次任务要来回调用模型很多次。\n\n【200 美元档：各家能用出多少】\n\n1. Claude Ultra：用 Opus 5.5 折合 11,726 美元，58.6 倍；用 Fable 5.2 折合 2,460 美元，12.3 倍。\n\n2. Google AI Ultra（200 美元的\"20x\"档）：用 Gemini 4 Neon 折合 10,436 美元，52.2 倍；用 Gemini 4 Carbon 折合 3,477 美元，17.4 倍。\n\n3. ChatGPT Pro 200：用 GPT-6.2 Sol 折合 4,484 美元，22.4 倍；用 GPT-6.2 Astra 折合 3,538 美元，17.7 倍。\n\n4. Kimi Code Ultra（199 美元）：用 Kimi K3.1 Pro 折合 1,284 美元，6.5 倍。\n\n【旗舰模型让利少得多】\n\n各家模型都分档。Claude 的旗舰是 Fable 5.2，API 价格为每百万 Token 输入 8 美元、输出 40 美元；次一档的 Opus 5.5 是 4 美元和 20 美元。OpenAI 的旗舰 GPT-6.2 Astra 也是 8 美元和 40 美元，次一档的 GPT-6.2 Sol 是 2 美元和 10 美元。谷歌这边，SemiAnalysis 把 Gemini 4 Carbon 当作旗舰，和次一档的 Neon 对比。\n\nSemiAnalysis 说，各家对旗舰模型的补贴都少一些。在 Claude Ultra 里，Fable 5.2 消耗额度的速度是 Opus 5.5 的 3.6 倍，而且 Fable 最多只能用掉每周额度的一半。在 Google AI Ultra 里，Carbon 消耗额度的速度是 Neon 的 4 倍，折算价值只有用 Neon 时的三分之一。\n\n只比旗舰模型，三家 200 美元套餐都在 12 到 18 倍之间：ChatGPT Pro 200 用 Astra 是 17.7 倍，Google AI Ultra 用 Carbon 是 17.4 倍，Claude Ultra 用 Fable 是 12.3 倍，Claude 最低。Claude 的优势集中在次一档的 Opus 5.5 上。\n\n【20 美元档：只有 Anthropic 不缩水】\n\nSemiAnalysis 说，Anthropic 是唯一一家便宜套餐和贵套餐补贴一样多的公司。按 Opus 5.5 算，20 美元的 Claude Pro 是 58.9 倍，100 美元的 Max 是 57.3 倍，200 美元的 Ultra 是 58.6 倍。\n\n其他公司都是套餐越便宜，补贴越少。Google AI Pro（20 美元）用 Neon 是 26.1 倍，是 200 美元 Ultra 档的一半；ChatGPT Plus（20 美元）用 GPT-6.2 Sol 是 9.3 倍，而 100、200、500 美元的各档 Pro 都在 22 倍左右；Kimi Code 从 19 美元档的 2.4 倍升到 199 美元档的 6.5 倍。\n\n换成金额，同样每月花 20 美元：Claude Pro 用 Opus 5.5 约值 1,200 美元，Google AI Pro 用 Neon 值 521 美元，ChatGPT Plus 用 GPT-6.2 Sol 值 186 美元。\n\n【OpenAI 修正计费，Pro 价值降了 25% 到 44%】\n\nSemiAnalysis 说，GPT-6.2 上线后，ChatGPT 订阅一直少算了它的用量，对用户有利。OpenAI 在 11 月 26 日修正了这个问题，各档 Pro 在 GPT-6.2 上的折算价值随之下降 25% 到 44%。以 Pro 200 为例，一个月的 GPT-6.2 Sol 从 5,980 美元降到 4,484 美元，GPT-6.2 Astra 从 5,998 美元降到 3,538 美元。\n\n【这些数字的前提】\n\n以上数字有三个前提：每周额度全部用满、按 API 公开标价计算、按典型智能体编程的 Token 组合。SemiAnalysis 说，这是订阅用户最多能拿到的价值，不是 AI 公司实际提供服务的成本。SemiAnalysis 在 10 月的方法论文章里还写到，它认为用户平均只用掉 20% 的额度更接近实际；各家也可以随时调整额度而不公开说明。完整的数据面板只对 SemiAnalysis 的付费客户开放。\n\n方法论文章：https://newsletter.semianalysis.com/p/anthropic-subscriptions-offer-5x",
+    "quoted_tweet": {
+      "author": "SemiAnalysis",
+      "username": "SemiAnalysis_",
+      "text": "Claude Ultra and Google AI Ultra are worth more than $10,000 a month at API prices.\n\nBoth plans cost $200 a month. Claude Ultra’s usage limit is worth $11,726 of Claude Opus 5.5 (58.6x the price), but only $2,460 of Claude Fable 5.2 (12.3x). Google AI Ultra’s is worth $10,436 of Gemini 4 Neon (52.2x). ChatGPT Pro 200 is worth 22.4x its price on GPT-6.2 Sol and 17.7x on GPT-6.2 Astra. (1/6)🧵"
+    },
+    "url": "https://x.com/dotey/status/2128325059513131057",
+    "time": "2026-12-03 11:06",
+    "created_at": "Thu Dec 03 03:06:51 +0000 2026",
+    "id_str": "2128325059513131057",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 宝玉老师，我还没用那么深入，但是面对这样一个问题：我和同事同事在一个仓库开发，我用codex，同事用cursor、甚至是国产workbuddy，那么哪些需要AI使用的skill，md等如何维护才能大家都可以更好的相互使用。",
+    "quoted_tweet": null,
+    "url": "https://x.com/LiutaoM927/status/2128338218764620061",
+    "time": "2026-12-03 11:59",
+    "created_at": "Thu Dec 03 03:59:08 +0000 2026",
+    "id_str": "2128338218764620061",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@LiutaoM927 重点不是 skill 和 md，还是模型。\n\n我建议把最好的模型放在两头：设计和验收\nhttps://x.com/dotey/status/2128204210994925990",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "我现在已经不用 AI 审查代码了，只去“看”代码没啥意义。\n\nCoding Agent 之前我审查代码还是比较认真的，审查的时候先看看要解决什么问题，想想如果我要实现怎么做，再对照一下对方的实现。\n\n但我发现，无论“看”的怎么认真，很多看起来没问题的代码合并后跑到测试环境，还是会出问题，因为很多问题只有运行的时候才能发现问题。\n\n让 AI 审查代码尤其是 GitHub Copilot 那种不带运行环境的，就是有这个问题：它只能去“看”代码，所以只能提出来一些鸡毛蒜皮的小问题，除了浪费 Token 和来回拉扯的时间，没啥收益。\n\n那么我期望的好的 Code Review 结果是什么样的呢？\n\n1. 能明显指出我设计问题的 Review\n\n很多代码的问题在一开始设计就是错的，后面基于错误的设计去实现的都是屎上雕花。\n\n2. 能验证出代码问题的 Review\n\n很多代码看起来是没问题的，但是真跑一遍，就会发现导致验证的问题，尤其是在单元测试和集成测试难以覆盖的情况。\n\n显然 GitHub Copilot code review 这种代码审查工具是无法达到这样的效果的。\n\n所以现在实际开发中我是怎么做的呢？\n\n1. 在开始实现代码之前先审查设计\n\n每当我要实现一个相对复杂的功能，我都让 Agent 先写设计文档，我自己看看，必要的话让另一个模型帮我审查一下看看，确保大方向是没问题的。\n\n当然简单的功能这一步是可以省略的\n\n2. 在完成后测试验收\n\n在功能开发好了后我不找 Agent 审查代码，而是新开一个会话，把之前的功能说明和设计文档发给它，让它验收一下相关改动，在本机用 Computer Use/Browser Use 实际跑一遍，并且给我提供截图或者截屏或者报告作为证据。\n\n这样的好处是它有一个完整的环境，能实际的运行和测试结果。\n\n可选：如果发现问题就直接帮我修复。\n\n（注意：如果是跟安全、成本相关的，当然需要额外认真审查，这个另当别论）\n\n也就是说我不再用传统的 Code Review，而是拆分成设计的审查和结果的验证，只有涉及安全、成本等重要的我才会去做更细致的代码审查。"
+    },
+    "url": "https://x.com/dotey/status/2128345133133496703",
+    "time": "2026-12-03 12:26",
+    "created_at": "Thu Dec 03 04:26:37 +0000 2026",
+    "id_str": "2128345133133496703",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@eliza_huang @antigravity 1. 每 3 天重置 1 次\n2. 抽奖送 重置卡",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2128348211920150892",
+    "time": "2026-12-03 12:38",
+    "created_at": "Thu Dec 03 04:38:51 +0000 2026",
+    "id_str": "2128348211920150892",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "为 Orca 写了个插件，可以让你更好的在 Orca 中做设计，写文档\n\nhttps://github.com/JimLiu/open-artifact",
+    "quoted_tweet": {
+      "author": "Jinjing Liang",
+      "username": "JinjingLiang",
+      "text": "How I use Neon to improve @orca_build's UI:\n\n1. Spot a UI bad practice (e.g., leading with a \">\" icon)\n2. Have Neon scan the codebase & propose a fix\n3. Cut an internal build and test it for 1–2 hours\n4. Code review & merge\n\nWith Neon help, Orca's UI is getting cleaner fast 💪"
+    },
+    "url": "https://x.com/dotey/status/2128349624515670442",
+    "time": "2026-12-03 12:44",
+    "created_at": "Thu Dec 03 04:44:27 +0000 2026",
+    "id_str": "2128349624515670442",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "> 在开始实现代码之前先审查设计\n\n一般而言，设计是迭代出来的，需要边实现边设计。我估计宝总是知道的，但是写出来不太是这么回事。\n\nLogforth 第一步是在旧楼内部撑起骨架，我们可以称为设计 1；然后写了一份文档，我们可以称为设计 2。随后就是在落地过程中从 2.1 滚动到 2.99，发布的时候落锤 3.0",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "我现在已经不用 AI 审查代码了，只去“看”代码没啥意义。\n\nCoding Agent 之前我审查代码还是比较认真的，审查的时候先看看要解决什么问题，想想如果我要实现怎么做，再对照一下对方的实现。\n\n但我发现，无论“看”的怎么认真，很多看起来没问题的代码合并后跑到测试环境，还是会出问题，因为很多问题只有运行的时候才能发现问题。\n\n让 AI 审查代码尤其是 GitHub Copilot 那种不带运行环境的，就是有这个问题：它只能去“看”代码，所以只能提出来一些鸡毛蒜皮的小问题，除了浪费 Token 和来回拉扯的时间，没啥收益。\n\n那么我期望的好的 Code Review 结果是什么样的呢？\n\n1. 能明显指出我设计问题的 Review\n\n很多代码的问题在一开始设计就是错的，后面基于错误的设计去实现的都是屎上雕花。\n\n2. 能验证出代码问题的 Review\n\n很多代码看起来是没问题的，但是真跑一遍，就会发现导致验证的问题，尤其是在单元测试和集成测试难以覆盖的情况。\n\n显然 GitHub Copilot code review 这种代码审查工具是无法达到这样的效果的。\n\n所以现在实际开发中我是怎么做的呢？\n\n1. 在开始实现代码之前先审查设计\n\n每当我要实现一个相对复杂的功能，我都让 Agent 先写设计文档，我自己看看，必要的话让另一个模型帮我审查一下看看，确保大方向是没问题的。\n\n当然简单的功能这一步是可以省略的\n\n2. 在完成后测试验收\n\n在功能开发好了后我不找 Agent 审查代码，而是新开一个会话，把之前的功能说明和设计文档发给它，让它验收一下相关改动，在本机用 Computer Use/Browser Use 实际跑一遍，并且给我提供截图或者截屏或者报告作为证据。\n\n这样的好处是它有一个完整的环境，能实际的运行和测试结果。\n\n可选：如果发现问题就直接帮我修复。\n\n（注意：如果是跟安全、成本相关的，当然需要额外认真审查，这个另当别论）\n\n也就是说我不再用传统的 Code Review，而是拆分成设计的审查和结果的验证，只有涉及安全、成本等重要的我才会去做更细致的代码审查。"
+    },
+    "url": "https://x.com/tison1096/status/2128354686168338588",
+    "time": "2026-12-03 13:04",
+    "created_at": "Thu Dec 03 05:04:34 +0000 2026",
+    "id_str": "2128354686168338588",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 宝哥把这个项目做到今天，几乎集成了所有 harness，真是呕心沥血。\n\n或许可以考虑做个独立客户端出圈啊，现在依附其他harness，真的很难出圈。\n\n另外artifacts 这个名字真的没有design好",
+    "quoted_tweet": null,
+    "url": "https://x.com/LinearUncle/status/2128355595917135915",
+    "time": "2026-12-03 13:08",
+    "created_at": "Thu Dec 03 05:08:11 +0000 2026",
+    "id_str": "2128355595917135915",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@tison1096 嗯，我说的设计太宽泛了，我这里指的不是整体的系统设计，指的是一个任务的设计，比如说我要新加一个功能，或者重构一个模块，在开始让 agent 之前先出个设计，避免 Agent 理解上有差异，避免方向走偏。",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2128356044879368662",
+    "time": "2026-12-03 13:09",
+    "created_at": "Thu Dec 03 05:09:58 +0000 2026",
+    "id_str": "2128356044879368662",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@LinearUncle 还是专心做插件，已经不再需要更多一个 Harness 了，而所有的 Harness 都需要 Artifacts。\n改名是因为已经不只有 design 一个了，现在集成了比较多的 artifacts",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2128356437118124367",
+    "time": "2026-12-03 13:11",
+    "created_at": "Thu Dec 03 05:11:32 +0000 2026",
+    "id_str": "2128356437118124367",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "大喜讯：Google Antigravity 正式支持香港了！\n\n我宣布 Google 是对大陆用户最友好的美国 AI 平台！\n\nhttps://antigravity.google/docs/faq/#what-is-google-antigravitys-geographical-availability",
+    "quoted_tweet": null,
+    "url": "https://x.com/tualatrix/status/2128358938873909726",
+    "time": "2026-12-03 13:21",
+    "created_at": "Thu Dec 03 05:21:28 +0000 2026",
+    "id_str": "2128358938873909726",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "美国政府和八家科技巨头同日喊话：加密要尽快换成后量子算法，AI 公司已向政府报告影响现有加密的新发现\n\n管网站、App、服务器和 VPN 的公司，得加快把加密换成“后量子”算法了。12 月 2 日（美国时间），美国国家安全局（NSA）、网络安全与基础设施安全局（CISA）和白宫国家网络总监办公室发联合声明：美国 AI 公司向政府披露了一些发现，影响“当前在用的部分密码学”的安全。\n\n北京时间 12 月 3 日上午，Amazon、Anthropic、Apple、Cloudflare、Google、微软、OpenAI 和 Oracle 八家公司发联合声明，支持政府的指引，呼吁尽快迁移。\n\n• 政府和这些公司商量后的评估是：目前不构成“立即、广泛的威胁”。发现了什么、涉及哪种算法、是哪几家公司，所有文件都没说\n\n• 没有任何证据显示 RSA 已被破解，NSA 反而把更长的 RSA 列为过渡方案\n\n• 普通人暂时不用做什么，保持浏览器、系统和 App 更新就行；要动手的是企业和开发者\n\n【加密平时在保护你什么】\n\n你登录网银、在网上付款、用 SSH 连服务器时，两台电脑要先商量出一把只有双方知道的钥匙，之后的数据都用它加密。商量钥匙这一步，今天大多靠椭圆曲线加密，少数用 RSA。它们的安全全靠一道数学题：正着算很容易，倒着解要花上亿年。\n\n密码学界早就知道，足够大的量子计算机能解开这道题。所以美国国家标准与技术研究院（NIST）2024 年定了几项新算法，统称“后量子密码”，主力是 ML-KEM（商量钥匙）和 ML-DSA（数字签名）。新版浏览器连很多网站时，已经把新旧两种算法叠在一起用。Cloudflare 12 月 1 日说，经过它网络的真人流量有 73% 已经用上后量子加密。\n\n这次的变化是，威胁可能不用等量子计算机。NSA 新闻稿说，前沿 AI 公司“负责任地披露”了近期的发现，这一威胁加上原有的量子计算担忧，对保护敏感信息的密码系统“构成重大威胁”。\n\nNSA 还提醒，对手现在就在收集加密数据，等能力到手再解密。也就是说，今天用旧算法传出去的数据，几年后可能被翻出来读。\n\n【三份文件各说了什么】\n\nCISA 挂出的那份联合声明面向公众，口气最缓。声明说美国公司的前沿模型（特朗普政府把前沿 AI 叫作“超级智能”，简称 SI）已经能解决一些数学上长期没解开的难题，这对密码系统有“实际影响”。但评估结论是不构成立即、广泛的威胁，政府和企业要合作尽快升级。\n\n这份声明提到特朗普 6 月签的 14412 号行政令《保护国家免受高级密码攻击》。联邦公报原文要求联邦机构的高价值系统 2030 年底前把商量钥匙换成后量子算法，2031 年底前换掉数字签名。声明说，随着 AI 能力推进，政府又进一步提速。\n\nNSA 自己那份面向国家安全系统和国防承包商，要求“立即加速”迁移，配了一份六步操作指引：盘点所有用到加密的系统，把 TLS 升到 1.3 并打开后量子选项，更换证书和代码签名，升级产品后不要留着旧的默认配置等。\n\n八家公司的声明只有两句，挂在 Anthropic 官网，链接指向 CISA 那份声明。Cloudflare CEO Matthew Prince 转发时写：“别忽视，别低估。是的，我们听过简报。是的，事情很大。不，细节还不能说。但把加密系统迁到后量子（也许更该叫‘后 AI’）标准很紧迫。”有人问具体是哪些系统，Prince 回：“假定任何用 RSA 或椭圆曲线密码的都算。”\n\n【“披露的发现”可能是什么】\n\n官方没说，以下是推断。\n\n大概率不是 Anthropic 11 月 30 日公布的那四篇格密码论文。那篇主论文给出的是攻击 ML-KEM、ML-DSA 的量子算法，真要跑起来，需要的资源比整个银河系能提供的还多；英国国家网络安全中心（NCSC）12 月 1 日也说它不威胁这两项标准。这次 NSA 仍然把 ML-KEM 和 ML-DSA 当作要迁去的目标。不过 NSA 说的是“公司”，复数，Anthropic 的论文算不算其中之一，没有文件说明。\n\n密码学工程师 Filippo Valsorda（曾负责 Go 语言的密码学库）12 月 2 日逐句分析了 NSA 的文件。他的解读是：256 位椭圆曲线（P-256、X25519、Ed25519）很可能被攻破，或者比以为的弱得多；RSA 和更大的 P-384 曲线可以暂时顶一顶。\n\nValsorda 的依据有三条。NSA 让企业盘点时，点名要找出 EdDSA 和 P-384、P-521 以外的椭圆曲线，却没点 RSA。指引允许用 3072 位 RSA 或 P-384 做过渡。威胁来自 AI 公司，文件又没提量子计算机有新进展，他据此判断这是一种普通计算机就能跑的攻击。\n\n这只是 Valsorda 的个人解读，NSA 没这么说。The Record 也指出，NSA 指引没说这些算法已被攻破或削弱，它们本来就不在美国国家安全系统的批准名单里。可如果推断成立，影响面很大：X25519 是今天网站加密、Signal、SSH、WireGuard 商量钥匙最常用的算法，P-256 撑着大量网站证书和通行密钥（Passkey）。\n\n【是不是 RSA 被破了】\n\n没有证据。11 月下旬 X 上传“某家 AI 实验室破解了 RSA-2048”，马斯克 11 月 29 日回帖说“听好几个人说过”，至今没人拿出实证。这次几份文件都没提 RSA 出了问题，NSA 还把 3072 位 RSA 当过渡方案。\n\ngeohot 今年 3 月写过博客，认为 AI 迟早能找到快速分解大数（破解 RSA 的关键）的算法。那是他的个人预测，和这次的事没有关联。\n\n【时间线】\n\n6 月 22 日，特朗普签 14412 号行政令，要求联邦系统加快后量子迁移。\n\n11 月 16 日，Anthropic 把格密码论文草稿发给外部密码学家小组 CIRG 和美国政府。\n\n11 月 24 日至 29 日，AI 破解 RSA 的传言在 X 上发酵，马斯克回帖。\n\n11 月 30 日，Anthropic 公布四篇格密码论文；同日 The Information 报道，OpenAI 首席研究官 Mark Chen 叫研究员别再用公司模型攻密码学难题。\n\n12 月 1 日，英国 NCSC 和 Cloudflare 都说格密码论文不影响现行标准。\n\n12 月 2 日，NSA 发紧急迁移指引，NSA、CISA 和白宫网络总监办公室发联合声明；英国 NCSC 当天跟进，要求按 2031 年时间表抓紧。\n\n12 月 3 日，八家公司联合声明，Prince 说“听过简报，事情很大”。\n\n【普通人和企业各要做什么】\n\n有人问 Prince，这对一个“发邮件、用 iPhone 的普通上班族”意味着什么，Prince 回：“希望没什么影响。”普通用户能做的，就是及时更新浏览器、手机系统和常用 App，新版会自动用上后量子加密。英国 NCSC 也说，对大多数用户和系统，先把整体安全做好，后量子迁移按部就班来。\n\n企业和开发者要先盘点哪里用了 RSA 和椭圆曲线。网站和接口的 TLS 先切到新旧叠加的 X25519MLKEM768，这是目前支持最广的方案。内部证书和签名能换 ML-DSA 就换，暂时换不了，先用 3072 位 RSA 或 P-384 顶上。\n\n最难改的是写死在硬件里的签名和信任根，设备买回来很难再升级，NSA 要求采购时就得支持后量子。Valsorda 还建议把 OpenSSH 升到 10.6，换成 ML-DSA 和 Ed25519 叠加的密钥。The Record 提到，NSA 点名要清理的算法里有加密货币常用的，但指引没说它们已被攻破。\n\n所有文件都没点名公司、算法和具体结果；NSA 新闻稿说“重大威胁”，联合声明说“不构成立即、广泛的威胁”，两者口径不一致。Prince 说 Cloudflare 会在美国时间 12 月 3 日早上公布自己的进度和时间表。\n\n八家公司联合声明：https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\nCISA 等三部门联合声明：https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\nNSA 新闻稿：https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\nPrince 推文：https://x.com/eastdakota/status/2128329678633287903\nValsorda 分析：https://words.filippo.io/nsa-advisory/",
+    "quoted_tweet": {
+      "author": "NSA Cyber",
+      "username": "NSACyber",
+      "text": "All partners & vendors should implement PQC mitigations now. Understanding cryptographic dependencies and risk of vulnerabilities in their supply chain will make the coming transition seamless. Ask questions, verify PQC readiness, update crypto mechanisms, and follow standards. Read more: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    "url": "https://x.com/dotey/status/2128360975019475091",
+    "time": "2026-12-03 13:29",
+    "created_at": "Thu Dec 03 05:29:34 +0000 2026",
+    "id_str": "2128360975019475091",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 插件超过 Orca 的安装大小或文件数量限制",
+    "quoted_tweet": null,
+    "url": "https://x.com/unintended0x/status/2128383370979869077",
+    "time": "2026-12-03 14:58",
+    "created_at": "Thu Dec 03 06:58:33 +0000 2026",
+    "id_str": "2128383370979869077",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@unintended0x 不是这个地址，这是代码库\n\norca plugin install https://github.com/JimLiu/open-artifact-orca",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2128391215771000846",
+    "time": "2026-12-03 15:29",
+    "created_at": "Thu Dec 03 07:29:44 +0000 2026",
+    "id_str": "2128391215771000846",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "今天的 Codex 重置已经完成了",
+    "quoted_tweet": {
+      "author": "Tibo",
+      "username": "thsottiaux",
+      "text": "My dot just confirmed that the reset is done"
+    },
+    "url": "https://x.com/dotey/status/2128399655436255661",
+    "time": "2026-12-03 16:03",
+    "created_at": "Thu Dec 03 08:03:16 +0000 2026",
+    "id_str": "2128399655436255661",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "😑，离职不被老婆理解\n\n上了车就干我\n本来每天就很累\n还要被说不带小孩乱七八糟\n\n哎，真的各方面都好累啊",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiangyuli/status/2128091410922721438",
+    "time": "2026-12-02 19:38",
+    "created_at": "Wed Dec 02 11:38:25 +0000 2026",
+    "id_str": "2128091410922721438",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "上周那个 HungerG 神秘模型\n原来是阶跃最新内测的 Step 5 AI模型\n\nStep 5 总规模 600B，每次干活实际只调动 27B ，堪称“小身材大能量”\n\n仅靠纯代码（零外部素材和专业建模工具），它就能将脑海里的复杂画面直接变成可交互的三维世界\n\n我测试依靠纯代码生成一个树脂微缩岛屿⬇️\n\n总体来看，审美提升不少\n一次命中概率增加，但是要想做好还需要微调\n\n本身是个轻量化“小模型”，干活消耗比以前少了一半多，API 价格也极低\n\n虽然距离顶级模型 Opus 5.5 还是有点差距，可以用来取处理一些中等难度的任务",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2128093092796580240",
+    "time": "2026-12-02 19:45",
+    "created_at": "Wed Dec 02 11:45:06 +0000 2026",
+    "id_str": "2128093092796580240",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "巨树童话村落\n\n用超长篇幅的详细指令，要求从零搭建一座宫崎骏动画风格的千年巨树村落，包含中央钟楼、飞艇港、风车、玻璃温室等十几种独立建筑，以及 60 秒自动电影运镜\n\nStep 5 写出了 28 个文件、共 7300 行代码..",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2128093100690268404",
+    "time": "2026-12-02 19:45",
+    "created_at": "Wed Dec 02 11:45:07 +0000 2026",
+    "id_str": "2128093100690268404",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "在大家还在死磕万亿参数的时候，Step 5 靠“高性能 × 极致成本 × 高级审美”似乎是杀出了一条血路...\n\n详细评测：https://mp.weixin.qq.com/s/dEF2HI5whTvLLsJyWxZe0A",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2128093103227801724",
+    "time": "2026-12-02 19:45",
+    "created_at": "Wed Dec 02 11:45:08 +0000 2026",
+    "id_str": "2128093103227801724",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@xiangyuli 车震？",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2128139666432082061",
+    "time": "2026-12-02 22:50",
+    "created_at": "Wed Dec 02 14:50:10 +0000 2026",
+    "id_str": "2128139666432082061",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "PICO Space Pro 发布会现场\n六分钟带你看完\n\n重量：264 克，比头戴耳机还轻\n\n两块 Micro OLED屏，2700多万像素，亮度最高9000尼特\n\n看片支持杜比视界和IMAX Enhanced\n\n游戏内容有900多款，电脑、游戏机DP 直连，最高4K 90HZ\n\n全新Seedance Space 沉浸式视频生成模型： 能生成180 度把你包起来的立体画面，最高双眼 16K\n\n为了解决 VR 缺内容的问题，他们还推出了个 PICO Story，一句话生成沉浸视频。说「我想要阳光沙滩」，沙滩就围过来了；用摄像头拍下自家客厅，说句话客厅变成魔法房间；还能把自己放进经典电影里和明星同框...\n\n说说我自己戴的感受：整体不错，轻是真的轻。\n\n但它是开放式的，不是全包裹，周围的光会透进来。想看电影、打游戏，得装上遮光罩（包装里带一个）。\n\n论沉浸感，比全包裹的头显差一点，换来的是轻，和随时能看见身边，漏光解决方案当你头部运动时候是可以实时渲染周边的画面",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2128322237505929393",
+    "time": "2026-12-03 10:55",
+    "created_at": "Thu Dec 03 02:55:38 +0000 2026",
+    "id_str": "2128322237505929393",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "首发！用 PICO 开发 VR 游戏\n\n我们为 PICO Space Pro 开发了一款 MR/VR 游戏《掉进客厅的兔子洞》。\n\n整个开发体验，像推开了新世界的大门，vibe coding 的一切 three.js 网页，都可以通过 PICO CLI 轻松成为 MR/VR 游戏！\n\n我们制作这个视频，详细的介绍了整个开发过程，以及我们踩的坑和经验～！\n\ncreated by: @simonxxoo and me",
+    "quoted_tweet": null,
+    "url": "https://x.com/ring_hyacinth/status/2128364695195377914",
+    "time": "2026-12-03 13:44",
+    "created_at": "Thu Dec 03 05:44:21 +0000 2026",
+    "id_str": "2128364695195377914",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "怎么这个帖子一直有人在转发\n\n虽然没怎么升级，但是这个技能依然还是很好用的\n\n再推荐下⬇️",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2128419673222086749",
+    "time": "2026-12-03 17:22",
+    "created_at": "Thu Dec 03 09:22:48 +0000 2026",
+    "id_str": "2128419673222086749",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "看来 Claude 全新的模型\n已经能破解这个世界上绝大部分的密码了\n\nAnthropic 喊话要求：各组织应当立即采用美国国家标准与技术研究院（NIST）的后量子密码学（PQC）算法来对自己的产品进行安全升级\n\n并要求尽快加快这一迁移...\n\n看来传统的加密技术要全部失效了...",
+    "quoted_tweet": {
+      "author": "Anthropic",
+      "username": "AnthropicAI",
+      "text": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:\n\nWe strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.\n\nhttps://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    "url": "https://x.com/xiaohu/status/2128427595037548819",
+    "time": "2026-12-03 17:54",
+    "created_at": "Thu Dec 03 09:54:17 +0000 2026",
+    "id_str": "2128427595037548819",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@ring_hyacinth 牛逼",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2128433153891242289",
+    "time": "2026-12-03 18:16",
+    "created_at": "Thu Dec 03 10:16:22 +0000 2026",
+    "id_str": "2128433153891242289",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "聪明人最大的盲区，是高估聪明。\n\n人总会把自己最擅长的东西当成世界运转的关键。聪明人手里最值钱的是智力，于是看什么都像一道题，觉得世界没被解开，只是因为解题的人不够聪明。\n\n那些 AGI 信徒的推演也是这样：既然 AI 无限聪明，那它什么都能拿下。\n可世界不是一道题，它更像一场谈判。\n\n理解一件事，和做成一件事，中间隔着的全是“不聪明”的东西。\n\n被拒绝一百次还敢开第一百零一次口，没人信你的时候还信自己，三年没结果也熬得住，愿意为一个看起来很蠢的目标押上全部。这些东西考试考不出来，所以聪明人常常看不起，但成事的往往就是这些。\n\n一个人如果靠聪明来定义自己，就会只去做能证明自己聪明的事，躲开那些需要脸皮、耐痛和熬时间的事，而真正的成就偏偏多半在后一类里。\n\n放到 AI 时代，这个道理会变得更锋利。当每个人都能随时调用超级智能，聪明会像识字一样，从优势变成标配。到那时，人和人之间剩下的差距，就是那些机器给不了的东西：你选了什么方向，你认识谁，你肯吃多少苦，你敢不敢不要脸。\n\n在今天也许是最好的教育：你不需要是房间里最聪明的人，你需要成为那个最肯干、最敢开口、最熬得住的人。 \n\n智力很快就不稀缺了，后面这几样会一直稀缺。\n\n决定一个人成就高低的，很大程度上是这些东西：\n•勤奋：愿意比别人多干\n•选对目标：方向比效率重要\n•人际关系：谁愿意帮你、信你\n•魅力：能不能让人跟你走\n•脸皮厚：敢开口、敢被拒绝\n•信念：在没人看好时坚持\n•吃苦耐痛：扛得住漫长的挫折",
+    "quoted_tweet": {
+      "author": "sarah guo",
+      "username": "saranormous",
+      "text": "One of the most valuable skills in the age of superintelligence will be understanding which problems are actually intelligence-bounded. A surprising number of problems in the world (most) aren’t!\n\nMy dad taught me something early in life that I think about often: most ambitions have a threshold intelligence required to achieve them, beyond which the marginal returns to intelligence fall off pretty dramatically. I was distraught upon discovering I was not, perhaps, the smartest person in the room of *really* hardcore engineers I was hanging out in. But this realization was a great gift, one I try to give my really cool but intelligence-bounded kids today. \n\nWork ethic, choice of objective, relationships, charisma, shamelessness, conviction, pain tolerance — all of these explain a great deal of the variance in human achievement.\n\nI see a lot of AGI-pilled economic analysis (see most recent SALP letter) that makes essentially the same mistake as the very smart young person who discovers the world is run by people stupider than him, those who don’t understand capability advancement, and concludes it should be easy to conquer.\n\nThe ability to design a building cheaply doesn’t get you another Manhattan. The ability to write better software than Amazon doesn’t get you Amazon. Perfect scientific judgment doesn’t get you ten years of clinical data tomorrow, or a drug through the FDA.\n\nBeing smarter than everyone in a market is not the same as having access to that market. Distribution is an accumulated asset, not an intelligence problem.\n\nThere are enormous returns to being creative about how to apply abundant intelligence to the world’s other constraints. That’s much of the entrepreneurial opportunity of our era. But you have to understand the constraints first. If you remove the limiting factor, the other factors suddenly matter so much more."
+    },
+    "url": "https://x.com/xiaohu/status/2128485459437470141",
+    "time": "2026-12-03 21:44",
+    "created_at": "Thu Dec 03 13:44:13 +0000 2026",
+    "id_str": "2128485459437470141",
+    "is_retweet": false
   }
 ]
