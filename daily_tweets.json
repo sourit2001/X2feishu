@@ -1,1 +1,712 @@
-[]
+[
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "Dots come to Plus today! And the EU.\n\nAlso a redesign of the ChatGPT app I like much better.",
+    "quoted_tweet": {
+      "author": "OpenAI",
+      "username": "OpenAI",
+      "text": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein.\n\nRolling out now in ChatGPT.\n\nhttps://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    "url": "https://x.com/sama/status/2128248766792618217",
+    "time": "2026-12-03 06:03",
+    "created_at": "Wed Dec 02 22:03:41 +0000 2026",
+    "id_str": "2128248766792618217",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "It's basically impossible to be bullish on AI and also start a company at the moment.",
+    "quoted_tweet": null,
+    "url": "https://x.com/jwblackwell/status/2127702381630468184",
+    "time": "Tue Dec 01 09:52:33 +0000 2026",
+    "created_at": "Tue Dec 01 09:52:33 +0000 2026",
+    "id_str": "2127702381630468184",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "We're giving everyone free AI for all of December to celebrate our $5M pre-seed led by @MenloVentures \n\nEvery ScaleDown Constrained Decoding Model (CDM) is built specifically for one task, with outputs constrained to the input context  \n\nIf you're using LLMs today, you can now: \n• cut your AI bill by up to 467x \n• make your agents up to 200x faster \n• get results that are 15% more consistent \n• answer correctly 13% more often\n\nhttp://scaledown.ai",
+    "quoted_tweet": null,
+    "url": "https://x.com/neal_k_patel/status/2127764874721706490",
+    "time": "Tue Dec 01 14:00:52 +0000 2026",
+    "created_at": "Tue Dec 01 14:00:52 +0000 2026",
+    "id_str": "2127764874721706490",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "The 30 highest ROI use cases where AI agents can be used in a large company, ranked in order:\n\n1. Finance & Accounting: Automate month end close (e.g., running bank recs, accruals, intercompany). Cuts close time from 20 days to 8\n\n2. Finance & Accounting: Automate Accounts Payable exceptions (600-800 exceptions per month not matching PO or receipts)\n\n3. Finance & Procurement: Automate Supplier Onboarding (Collect W9, bank account info, insurance, run sanctions screening, etc.). Cuts cycle time from 26 days to 4 days\n\n4. Finance & Accounting: Automate 3 Way Match (stops people from paying twice or paying more than the PO price - cuts that from $5.5M to $1.2M per year)\n\n5. Finance & Accounting: Automate Cash Application (Matching remittance advice to open invoices in AR - instead of people doing it in Excel)\n\n6. Finance & Accounting: Automate Collections (sends the right reminder with the right copy of the invoice before invoices go 60 days past due). Cut DSO from 58 to 28 days.\n\n7. Sales: Cut administrative work by sales reps (reps spend 38% of their time updating Salesforce - we've gotten it down to 14%)\n\n8. Sales: Automate deal desk approvals (takes 23 days to get discounts or non-standard terms approved)\n\n9. Customer Success: Route customer escalations to the right person (96.5% accuracy instead of bouncing between support & engineering)\n\n10. Supply Chain: Manage supply chain disruptions (cuts process from a week of spreadsheets and phone calls to hours)\n\n11. Supply Chain / Order Management: Manage order exceptions (orders on credit hold, bad ship to address, shorted inventory, etc)\n\n12. HR: Verify payroll changes against ATS, HRIS, and payroll system prior to running payroll (reduced payroll corrections by 90%)\n\n13. HR: Handle common employee questions (PTO, benefits, policy questions, etc.) - up to 80% of questions\n\n14. Legal: Redline first pass of contracts (NDAs, MSAs, vendor contracts, etc.) against your playbook in same day instead of 5 days\n\n15. Legal: Handle intake of contracts (who's asking for contract, what type of contract, what template to use, what lawyer to assign)\n\n16. Marketing: Reconcile media invoices against insertion orders and media that ran (8-12% of media spend is not accounted for)\n\n17. Sales / Marketing: Improve speed to lead (enrich, score, and route inbound demo requests in < 5 minutes)\n\n18. HR / IT: Handle employee Joiners, Movers, and Leavers (get access to all the right things on day 1 instead of day 4 and remove all access when they leave)\n\n19. IT: Route IT tickets to the right team (1 out of 3 tickets go to the wrong team first)\n\n20. Sales: Prepare for forecast calls (notes, stage changes, next steps, etc.)\n\n21. Finance: Audit expense reports (audit 100% of receipts against policy instead of 5%)\n\n22. Finance: Manage billing disputes and credit memos (read the contract, order, and invoice to determine what's right)\n\n23. Finance / Procurement: Manage Vendor Master Data (duplicate suppliers, stale bank details, missing tax IDs)\n\n24. Finance / Procurement / Legal: Monitor compliance (KYC, sanctions, transactions vs policy, etc. instead of quarterly sampling)\n\n25. Finance / Procurement / Legal: Gather audit evidence for quarterly audits\n\n26. Legal: Manage contract obligations (renewal dates, notice periods, auto renewals, etc. from signed contracts)\n\n27. HR: Manage employee onboarding (offer to day 1, background check, laptop, accounts, I-9, etc.)\n\n28. Sales / Marketing / Legal / IT: Respond to RFPs and security questionnaires\n\n29. IT: Manage IT change requests (from ~5 days to same day for most change requests)\n\n30. IT: Triage bugs and incidents (de-dup, reproduce, route to right team, etc.)\n\nWe build all 30 at Varick, right inside your existing systems. Work with us below:",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2127786810126275014",
+    "time": "Tue Dec 01 15:28:02 +0000 2026",
+    "created_at": "Tue Dec 01 15:28:02 +0000 2026",
+    "id_str": "2127786810126275014",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "Make your company run on AI with https://varickagents.com",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2127787141803528631",
+    "time": "Tue Dec 01 15:29:21 +0000 2026",
+    "created_at": "Tue Dec 01 15:29:21 +0000 2026",
+    "id_str": "2127787141803528631",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "it's crazy how fast http://vidlab.ai is growing...\n\nwe just hit 15k users 10 days post-launch - entirely off of a few tweets & word of mouth\n\nwe're purposefully not going hard on marketing yet, right now we're focused on making sure that the platform is perfect for our existing users\n\nVidLab V2 is in the works & will be live in the coming days, we're adding some HUGE features & a complete overhaul of the interface & API\n\ni've never had so much fun building something",
+    "quoted_tweet": null,
+    "url": "https://x.com/eptwts/status/2127787510453461317",
+    "time": "Tue Dec 01 15:30:49 +0000 2026",
+    "created_at": "Tue Dec 01 15:30:49 +0000 2026",
+    "id_str": "2127787510453461317",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "Meet Mirai, the AI assistant that lives on your Mac.\n\nSince 2024, we've had one ambition: to make computers intelligent. Intelligence built into the machine itself, so naturally you stop noticing it.\n\nToday we're putting that ambition in your hands.\n\nThis is a first glimpse of the next stage of human-computer interaction: you say what you need, and your computer knows the way.\n\nHow Mirai works:\n→ It runs fully on device, on Apple Silicon chips, macOS 27.0 and up.\n→ It uses your Mac's own operations, so there's no clicking around your screen.\n→ It works offline. On the subway or off the grid, your computer stays intelligent.\n→ It has no meter. The next request costs a little battery.\n\nThe closed beta is open for sign-ups, rough edges included. Join the closed beta via the link: http://trymirai.com\n\nStop clicking. Ask Mirai.\n\nMirai. Your Mac at your command.",
+    "quoted_tweet": null,
+    "url": "https://x.com/trymirai/status/2127795017045479852",
+    "time": "Tue Dec 01 16:00:39 +0000 2026",
+    "created_at": "Tue Dec 01 16:00:39 +0000 2026",
+    "id_str": "2127795017045479852",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "Meet Mirai, the AI assistant that lives on your Mac.\n\nSince 2024, we've had one ambition: to make computers intelligent. Intelligence built into the machine itself, so naturally you stop noticing it.\n\nToday we're putting that ambition in your hands.\n\nThis is a first glimpse of the next stage of human-computer interaction: you say what you need, and your computer knows the way.\n\nHow Mirai works:\n→ It runs fully on device, on Apple Silicon chips, macOS 27.0 and up.\n→ It uses your Mac's own operations, so there's no clicking around your screen.\n→ It works offline. On the subway or off the grid, your computer stays intelligent.\n→ It has no meter. The next request costs a little battery.\n\nThe closed beta is open for sign-ups, rough edges included. Join the closed beta via the link: http://trymirai.com\n\nStop clicking. Ask Mirai.\n\nMirai. Your Mac at your command.",
+    "quoted_tweet": null,
+    "url": "https://x.com/trymirai/status/2127795017045479852",
+    "time": "Tue Dec 01 16:00:39 +0000 2026",
+    "created_at": "Tue Dec 01 16:00:39 +0000 2026",
+    "id_str": "2127795017045479852",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@trymirai This is sick",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2127795757801771102",
+    "time": "Tue Dec 01 16:03:35 +0000 2026",
+    "created_at": "Tue Dec 01 16:03:35 +0000 2026",
+    "id_str": "2127795757801771102",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@eptwts Crushing",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2127798931019145358",
+    "time": "Tue Dec 01 16:16:12 +0000 2026",
+    "created_at": "Tue Dec 01 16:16:12 +0000 2026",
+    "id_str": "2127798931019145358",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "Varick team is at AWS re:Invent in Vegas. Who else is around? \n\nCome meet one of our forward deployed leads to learn what works for AI implementation in the enterprise.",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2127803369838546956",
+    "time": "Tue Dec 01 16:33:50 +0000 2026",
+    "created_at": "Tue Dec 01 16:33:50 +0000 2026",
+    "id_str": "2127803369838546956",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@jwblackwell This is certainly one of the takes of all time.",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2127803898320851438",
+    "time": "Tue Dec 01 16:35:56 +0000 2026",
+    "created_at": "Tue Dec 01 16:35:56 +0000 2026",
+    "id_str": "2127803898320851438",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token.\n\nFine-tune it, modify it, and build it into your commercial products. Run it on your hardware or on Bedrock. (1 of 4)",
+    "quoted_tweet": null,
+    "url": "https://x.com/JeffBezos/status/2127828099622695164",
+    "time": "Tue Dec 01 18:12:06 +0000 2026",
+    "created_at": "Tue Dec 01 18:12:06 +0000 2026",
+    "id_str": "2127828099622695164",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@JeffBezos Holy Based Jeff Bezos",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2127863275702325460",
+    "time": "Tue Dec 01 20:31:53 +0000 2026",
+    "created_at": "Tue Dec 01 20:31:53 +0000 2026",
+    "id_str": "2127863275702325460",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "BREAKING: Legendary investor Warren Buffett has sadly passed away at the age of 96",
+    "quoted_tweet": null,
+    "url": "https://x.com/tbpn/status/2127905685027668224",
+    "time": "Tue Dec 01 23:20:24 +0000 2026",
+    "created_at": "Tue Dec 01 23:20:24 +0000 2026",
+    "id_str": "2127905685027668224",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@tbpn Man. Rest in peace to a legend.",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2127906835667800294",
+    "time": "Tue Dec 01 23:24:58 +0000 2026",
+    "created_at": "Tue Dec 01 23:24:58 +0000 2026",
+    "id_str": "2127906835667800294",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "We just announced our Q3 earnings at Box, coming in at $333 million in revenue for the quarter, reaching $1.7 billion in RPO, and guiding to $1.3 billion in revenue for the year. Huge thanks to all our customers, partners, and Boxers for these results!\n\nWhat’s clear is that AI is going to transform the majority of work in the future across every industry, including legal, finance, manufacturing, life sciences, and more.\n\nDue to the model progress that we have seen over the past year, AI agents today are far better at reasoning, using computers, generating code on the fly to solve problems, and have been trained on a greater array of vertical domain expertise. And the rate of improvement is only accelerating as we've seen recent examples of recursive self-improvement showing up in AI labs, all but guaranteeing that this progress sustains. \n\nThis means that we increasingly can deploy AI agents at harder and harder problems inside of enterprises. We're moving from an era where we just chat back and forth with AI assistants to get a quick answer, to now, an era where we can deploy agents at any kind of problem in an organization.\n\nWe’ll have agent swarms targeting complex goals, and agents deployed in the background of almost every business process in an enterprise, reviewing every piece of data, conversation, document, and code to help inform better decisions, advance research, drive insights, reduce risks, or automate processes.\n\nFor agents to be effective, they need secure access to the information inside of an enterprise. A company's unique product roadmap, financial decisions that were made in a planning process, contractual terms that they signed with clients, research breakthroughs that are happening somewhere in the organization, and all of the other elements that are living inside of our enterprise data. Critically, a large portion of that information lives inside of our unstructured data, which represents 90% of the corporate data.\n\nAt Box, we're building the platform to help enterprises manage, secure, govern, and work with all of their content, connected to all their agents. And we’ve been aggressively building out the next generation of capabilities to extract insights from content, automate content-centric workflows with agents, connect content to any external AI agent, and protect data in a world where this information is accessed by vastly more agents than people.\n\nIn the early days of Box, we believed that enterprise content would be some of the most valuable data in organizations, and that we needed all new ways to work with it. It’s the core way we build products, close deals, make movies, launch marketing campaigns, onboard customers, drive supply chains, and more. But our ability to get value out of this data was always limited by a person’s ability to create, edit, and consume this information.\n\nAgents change this forever. Now, we can finally process and work through this information at machine speed, and it's clear agents will process and create 100X more data than people ever did. We’re incredibly excited about building for this future, and enabling enterprises to tap into all of this unstructured data in new ways.",
+    "quoted_tweet": null,
+    "url": "https://x.com/levie/status/2127974157589860732",
+    "time": "2026-12-02 11:52",
+    "created_at": "Wed Dec 02 03:52:29 +0000 2026",
+    "id_str": "2127974157589860732",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@levie Absolute monster. Congrats @levie!",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2127984157943111863",
+    "time": "2026-12-02 12:32",
+    "created_at": "Wed Dec 02 04:32:13 +0000 2026",
+    "id_str": "2127984157943111863",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "AI made it easy to start a business. Let's make it easier to grow one, together.\n\nIntroducing Converge AI: one AI platform to grow your business.\n\nFrom everyday office work to websites, branding, marketing and sales, your team and AI agents work from one shared business context. All in one subscription.\n\nGrow with Converge AI → https://convergeai.com/l/meetconverge",
+    "quoted_tweet": null,
+    "url": "https://x.com/ConvergeAI_X/status/2128127044416344112",
+    "time": "2026-12-02 22:00",
+    "created_at": "Wed Dec 02 14:00:00 +0000 2026",
+    "id_str": "2128127044416344112",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "I never thought I'd raise a $50,000,000 Fund.\n\nFor 10+ years, I was told I either needed a billion dollar vision or I was running a \"cute lifestyle business.\"\n\nNeither fit.\n\nSo I raised a fund in < 6 months to back other \"in between founders\"\n\nHere's the story:\n\n5 years ago, I started Gateway X to test a simple idea: Could we build valuable, profitable companies with very little capital?\n\nWe started SIX.  Of those, GrowthAssistant and Aux Insights hit eight figues in revenue in < 2.5 years.  Profitably.\n\nIt worked but it wasn't sustainable.  We made a lot of mistakes.\n\nThe most painful lesson: building companies requires more resources, and we can’t insert ourselves to muscle through it.\n\nWe put <$250K into each. Not enough to hire a real team. So Nak, Adam and I became the team for year one. Selling, ops, product.\n\nThen we’d step back, and the founders lost their team.\n\nSomething had to change.\n\nSo in 2025, we paused every new launch.  A FULL year, no new bets.  It was brutal.\n\nInstead, we helped rebuild every company around AI: agents, workflows, AEO, etc.  Within months, we were AI-pilled and it was clear AI was going to be the biggest opportunity of my lifetime.\n\nAs we learned on AI, I felt Deja Vu: I had seen this movie before:\n\nFacebook/Mobile 2010.  Entire industries were created around social and mobile.  I was building Ampush in the middle of it.  Buddy Media, Dollar Shave Club, Zynga just to name a few \"facebook era\" companies.\n\nToday, the shift will be EVEN bigger and its centered right in my sweet spot:\n\nAI Native Services and\nNew AI Distribution Channels\n\nI believe (and so do my LPs) that there thousands will be great niche, capital efficient companies built by exceptional founders who focus on profitability.\n\nThey want to control their destiny.\n\nBut here's the thing: traditional VC won't touch them.  They don't fit their \"billion dollar or bust\" business model.\n\nSo what do these founders do?\n\nBootstrapping is incredibly tough and arduous in early years. \n\nRaising traditional VC puts you on a treadmill. Capital does not equal success.\n\nI'm introducing...a Third Path. The investor and partner I wish I had at 26.\n\nWe invest up to $1-2M and then offer coaching, intros, talent, systems to get you profitable so you never have to look back.\n\nSo Jesse, how does it work?\n\n3 ways in:\n\nResidency: Still in the idea maze? Spend 1-3 months with us. You drive. We bring community, guidance, and buyers.\n\nFellowship: 12 weeks, idea to profitable. $500K for 10%, +$500K at milestones.\n\nStudio: Salary + Founder equity from Day 1.  For individuals who want to found with less risk.  1 Year of deep co-founding support with our ideas/clients.\n\nEntrepreneurs are my people.  I LIVE to support their personal and professional growth.  \n\nI tap dance to work every day and I couldn't ask for more.\n\nIf you're still reading, here's my request...help me spread the gospel.  Tag an exceptional founder who is \"in between.\"  And share this post widely!\n\nEvery founder should know there's a Third Path.\n\nRaise Once, get profitable, build forever!",
+    "quoted_tweet": null,
+    "url": "https://x.com/jspujji/status/2128137004990767304",
+    "time": "2026-12-02 22:39",
+    "created_at": "Wed Dec 02 14:39:35 +0000 2026",
+    "id_str": "2128137004990767304",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "I'm delighted to announce that @DiscoLoopAI has raised our seed round of $1.2B to help us towards our mission of accelerating science and engineering.  The round was led by @radicalvcfund and @khoslaventures, and joined by @lightspeedvp, @kleinerperkins, Doerr Capital (@johndoerr), and @Google, as well as more 200 individual investors, many of them scientists, researchers and builders we deeply admire, including @geoffreyhinton, @ylecun, John Hennessy, @DoudnaJennifer, @drfeifei, @RaquelUrtasun and Vint Cerf.\n\nWhen @OriolVinyalsML, @quocleix, @Sanjay_Ghemawat and I formed the company in August, it was just the four of us, but we've since hired an amazing team of 39 more people, including many founders of companies or important projects, experienced researchers and rising stars.   \n\nWe're making great progress on a number of fronts, and will have more to share down the road.\n\nhttps://www.discoveryloop.com/blog/our-seed-round/",
+    "quoted_tweet": null,
+    "url": "https://x.com/JeffDean/status/2128148742809497633",
+    "time": "2026-12-02 23:26",
+    "created_at": "Wed Dec 02 15:26:14 +0000 2026",
+    "id_str": "2128148742809497633",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "Introducing SubQ Savant, a big leap toward replacing Transformer-based LLMs.\n\nIt's 20x cheaper than Sonnet and has a 4M-token context window.\n\nIt sets a new Pareto frontier across cost, intelligence, latency, context, and reasoning length.\n\n- $.10 in / $.50 out, no long context premium\n- 386 tokens per second (output)\n- Time to first token: <45s at 4M tokens\n- 92.6% on RULER at 4M tokens\n- 66.4% on DeepSWE\n\nThis is the new workhorse model for developers and enterprise AI teams.\n\nStart contextmaxxing and tokenmaxxing today: http://subq.ai\n\nFirst 10K people to sign up get $15 in free tokens (150M tokens in / 30M tokens out)",
+    "quoted_tweet": null,
+    "url": "https://x.com/alex_whedon/status/2128158992551587996",
+    "time": "2026-12-03 00:06",
+    "created_at": "Wed Dec 02 16:06:57 +0000 2026",
+    "id_str": "2128158992551587996",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "Introducing SubQ Savant, a big leap toward replacing Transformer-based LLMs.\n\nIt's 20x cheaper than Sonnet and has a 4M-token context window.\n\nIt sets a new Pareto frontier across cost, intelligence, latency, context, and reasoning length.\n\n- $.10 in / $.50 out, no long context premium\n- 386 tokens per second (output)\n- Time to first token: <45s at 4M tokens\n- 92.6% on RULER at 4M tokens\n- 66.4% on DeepSWE\n\nThis is the new workhorse model for developers and enterprise AI teams.\n\nStart contextmaxxing and tokenmaxxing today: http://subq.ai\n\nFirst 10K people to sign up get $15 in free tokens (150M tokens in / 30M tokens out)",
+    "quoted_tweet": null,
+    "url": "https://x.com/alex_whedon/status/2128158992551587996",
+    "time": "2026-12-03 00:06",
+    "created_at": "Wed Dec 02 16:06:57 +0000 2026",
+    "id_str": "2128158992551587996",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@alex_whedon Guess who’s back 🔥",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2128160214604030144",
+    "time": "2026-12-03 00:11",
+    "created_at": "Wed Dec 02 16:11:49 +0000 2026",
+    "id_str": "2128160214604030144",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@JeffDean @AndrewCurran_ @DiscoLoopAI @radicalvcfund @khoslaventures @lightspeedvp @kleinerperkins Congrats!",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2128162739356901585",
+    "time": "2026-12-03 00:21",
+    "created_at": "Wed Dec 02 16:21:51 +0000 2026",
+    "id_str": "2128162739356901585",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@jspujji Congrats Jesse!",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2128185020292419870",
+    "time": "2026-12-03 01:50",
+    "created_at": "Wed Dec 02 17:50:23 +0000 2026",
+    "id_str": "2128185020292419870",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "Ask Grok which employers grew their clinical operations team fastest this year, and you get a few articles and some guesses.\n\nThat answer isn't written on any page. It has to be computed across millions of companies.\n\nToday Landbase is live inside your agent. It connects Grok and any MCP agent to 800M+ people, 40M+ companies and your own data, then hands back a ranked list you can act on.\n\nStart with 1,000 free credits: http://landbase.com/?utm_source=x&utm_medium=social&utm_campaign=ask_harder_questions&utm_content=dan_launch_post\n\nThank you to the investors who backed us:\n@sound_ventures_,@aplusk,@guyoseary,@epsteineffie,@8vc,@JTLonsdale,@AlexKolicich,@A_StarVC,@kevinhartz,@BennettSiegel @generalcatalyst ,@htaneja ,@firstminutecap,@brenthoberman,@spencer_crawley ,@inovia,@chrisarsenault,@tm22039,@thegp,@akline_SF ,@picuscap \nPlus @andrewcboos, @johnelton and @shanesabine_ \n\nAnd to our partners and friends @fivosaresti, @samfjacobs, @thejaredrobin, @itsericlay, @TonyBrophy4, @claylyn_tirrell, and @markmacleod_.\n\nBuilt for Grok. @elonmusk",
+    "quoted_tweet": null,
+    "url": "https://x.com/danielsaks/status/2128187460878569839",
+    "time": "2026-12-03 02:00",
+    "created_at": "Wed Dec 02 18:00:05 +0000 2026",
+    "id_str": "2128187460878569839",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "prolific code poster",
+    "quoted_tweet": null,
+    "url": "https://x.com/colemurray/status/2128235069630513490",
+    "time": "2026-12-03 05:09",
+    "created_at": "Wed Dec 02 21:09:15 +0000 2026",
+    "id_str": "2128235069630513490",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@colemurray Goat",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2128317971722588201",
+    "time": "Thu Dec 03 02:38:41 +0000 2026",
+    "created_at": "Thu Dec 03 02:38:41 +0000 2026",
+    "id_str": "2128317971722588201",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "You can now add work experience to your profile on X\nI just added my current job! Will you add yours?",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2128194340002337187",
+    "time": "2026-12-03 02:27",
+    "created_at": "Wed Dec 02 18:27:25 +0000 2026",
+    "id_str": "2128194340002337187",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife This must only be available in certain regions right now. I'm not seeing the option to add anything.",
+    "quoted_tweet": null,
+    "url": "https://x.com/fAIkout/status/2128195174337745154",
+    "time": "2026-12-03 02:30",
+    "created_at": "Wed Dec 02 18:30:44 +0000 2026",
+    "id_str": "2128195174337745154",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife I can't see it, probably I need to update my app.",
+    "quoted_tweet": null,
+    "url": "https://x.com/Rufuszone/status/2128211934059401530",
+    "time": "2026-12-03 03:37",
+    "created_at": "Wed Dec 02 19:37:20 +0000 2026",
+    "id_str": "2128211934059401530",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@Rufuszone It's only on the phone (not desktop) at the moment and also may be rolling out right now.",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2128212992168960260",
+    "time": "2026-12-03 03:41",
+    "created_at": "Wed Dec 02 19:41:32 +0000 2026",
+    "id_str": "2128212992168960260",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife",
+    "quoted_tweet": null,
+    "url": "https://x.com/LauraFlorey/status/2128213428858937468",
+    "time": "2026-12-03 03:43",
+    "created_at": "Wed Dec 02 19:43:16 +0000 2026",
+    "id_str": "2128213428858937468",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "How beautiful!",
+    "quoted_tweet": {
+      "author": "Laura Florey",
+      "username": "LauraFlorey",
+      "text": "@icreatelife"
+    },
+    "url": "https://x.com/icreatelife/status/2128213583251100025",
+    "time": "2026-12-03 03:43",
+    "created_at": "Wed Dec 02 19:43:53 +0000 2026",
+    "id_str": "2128213583251100025",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@LauraFlorey That's really beautiful, Laura!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2128213629711294573",
+    "time": "2026-12-03 03:44",
+    "created_at": "Wed Dec 02 19:44:04 +0000 2026",
+    "id_str": "2128213629711294573",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Happy Dragon Day.\n\nTwo years ago, on a random Wednesday, I came across a stunning piece of dragon art created by my dear friend @revelinai.\n\nI challenged Rev to share more dragon art, and we started quote-tweeting each other's creations. It was just two friends having fun, sharing their passion for art and dragons.\n\nWednesday after Wednesday, we kept the tradition alive. Every week, new artists joined us, sharing their beautiful creations and wishing each other a \"Happy Dragon Day.\"\n\nWe never imagined what it would become.\n\nToday, seeing Dragon Day trending on X, with incredible artists from all around the world coming together to celebrate creativity, friendship, and imagination, genuinely fills my heart with joy.\n\nWhat started as a simple exchange between two friends has become a beautiful weekly tradition that belongs to an entire community.\n\nIt's amazing how something so small can grow into something so meaningful when people share the same passion.\n\nThank you, Rev, for being there from the very beginning.\n\nAnd thank you to every single artist who has joined us, shared their art, supported one another, and made Wednesdays a little more magical.\n\nDragon Day is no longer just our tradition. It's yours. It's ours. It's everyone's.\n\nHere's to two incredible years and many more Wednesdays together.\n\nHappy Dragon Day, my friends! 🐉❤️",
+    "quoted_tweet": null,
+    "url": "https://x.com/MO_IAI/status/2128214165047124114",
+    "time": "2026-12-03 03:46",
+    "created_at": "Wed Dec 02 19:46:11 +0000 2026",
+    "id_str": "2128214165047124114",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Happy Dragon Day",
+    "quoted_tweet": {
+      "author": "MO",
+      "username": "MO_IAI",
+      "text": "Happy Dragon Day"
+    },
+    "url": "https://x.com/icreatelife/status/2128216572887970043",
+    "time": "2026-12-03 03:55",
+    "created_at": "Wed Dec 02 19:55:45 +0000 2026",
+    "id_str": "2128216572887970043",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@fAIkout It’s rolling out as I was told and only available on the phone at the moment",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2128219580342608293",
+    "time": "2026-12-03 04:07",
+    "created_at": "Wed Dec 02 20:07:43 +0000 2026",
+    "id_str": "2128219580342608293",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Happy Dragon Day",
+    "quoted_tweet": {
+      "author": "Kris Kashtanova",
+      "username": "icreatelife",
+      "text": "Happy Dragon Day"
+    },
+    "url": "https://x.com/jamesgrote/status/2128219783439028665",
+    "time": "2026-12-03 04:08",
+    "created_at": "Wed Dec 02 20:08:31 +0000 2026",
+    "id_str": "2128219783439028665",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@jamesgrote This is so proud, James!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2128219910748647806",
+    "time": "2026-12-03 04:09",
+    "created_at": "Wed Dec 02 20:09:01 +0000 2026",
+    "id_str": "2128219910748647806",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Congratulations to Dragon Day trending on X today! \nRead the full story how this weekly Wednesday tradition started.",
+    "quoted_tweet": {
+      "author": "MO",
+      "username": "MO_IAI",
+      "text": "Happy Dragon Day.\n\nTwo years ago, on a random Wednesday, I came across a stunning piece of dragon art created by my dear friend @revelinai.\n\nI challenged Rev to share more dragon art, and we started quote-tweeting each other's creations. It was just two friends having fun, sharing their passion for art and dragons.\n\nWednesday after Wednesday, we kept the tradition alive. Every week, new artists joined us, sharing their beautiful creations and wishing each other a \"Happy Dragon Day.\"\n\nWe never imagined what it would become.\n\nToday, seeing Dragon Day trending on X, with incredible artists from all around the world coming together to celebrate creativity, friendship, and imagination, genuinely fills my heart with joy.\n\nWhat started as a simple exchange between two friends has become a beautiful weekly tradition that belongs to an entire community.\n\nIt's amazing how something so small can grow into something so meaningful when people share the same passion.\n\nThank you, Rev, for being there from the very beginning.\n\nAnd thank you to every single artist who has joined us, shared their art, supported one another, and made Wednesdays a little more magical.\n\nDragon Day is no longer just our tradition. It's yours. It's ours. It's everyone's.\n\nHere's to two incredible years and many more Wednesdays together.\n\nHappy Dragon Day, my friends! 🐉❤️"
+    },
+    "url": "https://x.com/icreatelife/status/2128220209374994912",
+    "time": "2026-12-03 04:10",
+    "created_at": "Wed Dec 02 20:10:12 +0000 2026",
+    "id_str": "2128220209374994912",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Happy dragon day! \nFeel free to play with or animate this frame of mine of an anime series I'm currently working on",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2128225148297961650",
+    "time": "2026-12-03 04:29",
+    "created_at": "Wed Dec 02 20:29:50 +0000 2026",
+    "id_str": "2128225148297961650",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Thank you, Kris, for the kind words. 😊🙏🏼\n\nWhat’s amazing is that it started with the two of us, then as a small X Community (about 1,000 members) and somehow spread through the wider AI community here.\n\nMo and I just kicked off Dragon Day Wednesday — and I’m still genuinely surprised (and happy) that it became its own thing and that people enjoy it so much. 😃",
+    "quoted_tweet": null,
+    "url": "https://x.com/revelinai/status/2128225289125990648",
+    "time": "2026-12-03 04:30",
+    "created_at": "Wed Dec 02 20:30:24 +0000 2026",
+    "id_str": "2128225289125990648",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@revelinai @MO_IAI @barbbowman You two made an amazing job bringing together a community!!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2128225442847187199",
+    "time": "2026-12-03 04:31",
+    "created_at": "Wed Dec 02 20:31:00 +0000 2026",
+    "id_str": "2128225442847187199",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "What X really needs is pinned replies that are visible on the feed together with the post. Sometimes there're updates or clarifications that come later than one hour.",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2128225684162310265",
+    "time": "2026-12-03 04:31",
+    "created_at": "Wed Dec 02 20:31:58 +0000 2026",
+    "id_str": "2128225684162310265",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife happy dragon day!",
+    "quoted_tweet": null,
+    "url": "https://x.com/joseph_mugen/status/2128228973008314861",
+    "time": "2026-12-03 04:45",
+    "created_at": "Wed Dec 02 20:45:02 +0000 2026",
+    "id_str": "2128228973008314861",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife I’ve added Goat Farmer",
+    "quoted_tweet": null,
+    "url": "https://x.com/NotPhilSledge/status/2128229612584870227",
+    "time": "2026-12-03 04:47",
+    "created_at": "Wed Dec 02 20:47:34 +0000 2026",
+    "id_str": "2128229612584870227",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@NotPhilSledge That’s cool",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2128230428377051605",
+    "time": "2026-12-03 04:50",
+    "created_at": "Wed Dec 02 20:50:49 +0000 2026",
+    "id_str": "2128230428377051605",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@joseph_mugen Lovely",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2128230468914983101",
+    "time": "2026-12-03 04:50",
+    "created_at": "Wed Dec 02 20:50:59 +0000 2026",
+    "id_str": "2128230468914983101",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Happy Dragon Day!🐲",
+    "quoted_tweet": null,
+    "url": "https://x.com/S1K3_SIKE/status/2128232076952395920",
+    "time": "2026-12-03 04:57",
+    "created_at": "Wed Dec 02 20:57:22 +0000 2026",
+    "id_str": "2128232076952395920",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "How could I resist. Your dragon looks amazing with HDR!",
+    "quoted_tweet": {
+      "author": "Kris Kashtanova",
+      "username": "icreatelife",
+      "text": "Happy dragon day! \nFeel free to play with or animate this frame of mine of an anime series I'm currently working on"
+    },
+    "url": "https://x.com/jamesgrote/status/2128235093726732445",
+    "time": "2026-12-03 05:09",
+    "created_at": "Wed Dec 02 21:09:21 +0000 2026",
+    "id_str": "2128235093726732445",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "How could I resist. Your dragon looks amazing with HDR!",
+    "quoted_tweet": {
+      "author": "Kris Kashtanova",
+      "username": "icreatelife",
+      "text": "Happy dragon day! \nFeel free to play with or animate this frame of mine of an anime series I'm currently working on"
+    },
+    "url": "https://x.com/jamesgrote/status/2128235093726732445",
+    "time": "2026-12-03 05:09",
+    "created_at": "Wed Dec 02 21:09:21 +0000 2026",
+    "id_str": "2128235093726732445",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@jamesgrote How cool!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2128235504046952796",
+    "time": "2026-12-03 05:10",
+    "created_at": "Wed Dec 02 21:10:59 +0000 2026",
+    "id_str": "2128235504046952796",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife This frame has so much potential for animation",
+    "quoted_tweet": null,
+    "url": "https://x.com/michenotes/status/2128237317995577852",
+    "time": "2026-12-03 05:18",
+    "created_at": "Wed Dec 02 21:18:12 +0000 2026",
+    "id_str": "2128237317995577852",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@michenotes Thanks, Michelle! I thought so, that's why I decided to share it.",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2128238597396484261",
+    "time": "2026-12-03 05:23",
+    "created_at": "Wed Dec 02 21:23:17 +0000 2026",
+    "id_str": "2128238597396484261",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@S1K3_SIKE Yes!!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2128238774748676097",
+    "time": "2026-12-03 05:23",
+    "created_at": "Wed Dec 02 21:23:59 +0000 2026",
+    "id_str": "2128238774748676097",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "どんな一日になるかな☺️\n今日もがんばろ✨️",
+    "quoted_tweet": null,
+    "url": "https://x.com/rinriririn3/status/2128245165609636023",
+    "time": "2026-12-03 05:49",
+    "created_at": "Wed Dec 02 21:49:23 +0000 2026",
+    "id_str": "2128245165609636023",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Unique and beautiful 🖤💙",
+    "quoted_tweet": null,
+    "url": "https://x.com/twin_star11/status/2128250873348530344",
+    "time": "2026-12-03 06:12",
+    "created_at": "Wed Dec 02 22:12:03 +0000 2026",
+    "id_str": "2128250873348530344",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@twin_star11 Thank you",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2128252971662328107",
+    "time": "2026-12-03 06:20",
+    "created_at": "Wed Dec 02 22:20:24 +0000 2026",
+    "id_str": "2128252971662328107",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife This is gorgeous I will try to make something for this one aww such a lovely scene 🩵",
+    "quoted_tweet": null,
+    "url": "https://x.com/Stardust0024/status/2128352075033764068",
+    "time": "Thu Dec 03 04:54:12 +0000 2026",
+    "created_at": "Thu Dec 03 04:54:12 +0000 2026",
+    "id_str": "2128352075033764068",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@Stardust0024 Thank you! Looking forward to see what you make",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2128375048633213080",
+    "time": "Thu Dec 03 06:25:29 +0000 2026",
+    "created_at": "Thu Dec 03 06:25:29 +0000 2026",
+    "id_str": "2128375048633213080",
+    "is_retweet": false
+  }
+]
