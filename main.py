@@ -5,8 +5,7 @@ import time
 import re
 import base64
 import random
-from datetime import datetime, timedelta
-from bitable_sync import sync_to_bitable
+from datetime import datetime, timedelta, timezone
 
 # --- Configuration ---
 # User list to monitor (ID from their profile URL)
@@ -42,33 +41,47 @@ LAST_IDS_FILE = "last_ids.json"
 DAILY_TWEETS_FILE = "daily_tweets.json"
 WEB_FEED_DEFAULT_PATH = "data/signals.json"
 WEB_FEED_DEFAULT_LIMIT = 80
-WEB_FEED_BUILD = "fxtwitter-primary-v8"
+WEB_FEED_BUILD = "fxtwitter-primary-v9"
 MONITOR_BATCH_COUNT = 3
 FETCH_INTERVAL_MIN_SECONDS = 3
 FETCH_INTERVAL_MAX_SECONDS = 7
 FXTWITTER_BASE_URL = "https://api.fxtwitter.com"
 FXTWITTER_TIMELINE_LIMIT = 100
+FXTWITTER_MAX_RETRIES = 2
 _web_feed_disabled_reason = None
+_syndication_rate_limited = False
 
 
 class XRateLimitError(RuntimeError):
     pass
 
-def format_time(time_str):
-    """Converts Twitter's created_at to Beijing Time (UTC+8)"""
-    try:
-        # Twitter format example: "Sat Jan 31 00:00:00 +0000 2026"
-        if "T" in time_str:
-            dt = datetime.fromisoformat(time_str.replace("Z", "+00:00")).replace(tzinfo=None)
-        else:
-            dt = datetime.strptime(time_str, '%a %b %d %H:%M:%S +0000 %Y')
-        # To Beijing Time
-        beijing_dt = dt + timedelta(hours=8)
-        return beijing_dt.strftime('%Y-%m-%d %H:%M')
-    except:
-        return time_str
 
-def get_feishu_card(nickname, username, content, link, pub_time, quoted_tweet=None, bitable_url=None):
+def format_time(time_str):
+    """Converts Twitter's created_at or ISO timestamp to Beijing Time (UTC+8)."""
+    if not time_str:
+        return ""
+
+    beijing_tz = timezone(timedelta(hours=8))
+    value = str(time_str).strip()
+
+    # Try Twitter RFC-2822 format first (e.g. "Tue Dec 01 09:52:33 +0000 2026")
+    try:
+        dt = datetime.strptime(value, "%a %b %d %H:%M:%S %z %Y")
+        return dt.astimezone(beijing_tz).strftime("%Y-%m-%d %H:%M")
+    except ValueError:
+        pass
+
+    # Fallback to ISO-8601 format (e.g. "2026-12-03T06:03:00Z")
+    try:
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(beijing_tz).strftime("%Y-%m-%d %H:%M")
+    except ValueError:
+        return value
+
+
+def get_feishu_card(nickname, username, content, link, pub_time, quoted_tweet=None):
     """Builds an interactive Feishu card matching user's requested style"""
     body = f"**作者：** {nickname}\n**账号：** @{username}\n**发布时间：** {pub_time}\n\n**推文全文：**\n{content}"
 
@@ -84,19 +97,11 @@ def get_feishu_card(nickname, username, content, link, pub_time, quoted_tweet=No
         }
     ]
 
-    if bitable_url:
-        actions.append({
-            "tag": "button",
-            "text": {"tag": "plain_text", "content": "📌 标记为待办"},
-            "type": "default",
-            "url": bitable_url
-        })
-
     return {
         "msg_type": "interactive",
         "card": {
             "header": {
-                "title": {"tag": "plain_text", "content": f"🐦 X (Twitter) 监控动态"},
+                "title": {"tag": "plain_text", "content": "🐦 X (Twitter) 监控动态"},
                 "template": "orange"
             },
             "elements": [
@@ -117,6 +122,43 @@ def get_feishu_card(nickname, username, content, link, pub_time, quoted_tweet=No
             ]
         }
     }
+
+
+def send_to_feishu_webhook(webhook_url, payload):
+    """Send a tweet card to Feishu webhook and verify both HTTP and business status."""
+    for attempt in range(2):
+        try:
+            response = requests.post(webhook_url, json=payload, timeout=30)
+        except requests.RequestException as exc:
+            if attempt == 0:
+                time.sleep(2)
+                continue
+            print(f"❌ Feishu webhook request failed: {exc}")
+            return False
+
+        if response.status_code in (429, 500, 502, 503, 504) and attempt == 0:
+            time.sleep(2)
+            continue
+
+        if response.status_code != 200:
+            print(f"❌ Feishu webhook HTTP {response.status_code}: {response.text[:300]}")
+            return False
+
+        try:
+            result = response.json()
+        except ValueError:
+            print(f"❌ Feishu webhook returned non-JSON: {response.text[:300]}")
+            return False
+
+        business_code = result.get("code", result.get("StatusCode"))
+        if business_code not in (0, "0"):
+            message = result.get("msg", result.get("StatusMessage", "unknown error"))
+            print(f"❌ Feishu webhook rejected card: code={business_code}, msg={message}")
+            return False
+
+        return True
+
+    return False
 
 def get_web_feed_usernames():
     """Return usernames that should also be published to the public web feed."""
@@ -343,15 +385,46 @@ def normalize_fxtwitter_status(status, username):
     }
 
 
+def dedupe_and_sort_tweets(tweets):
+    """Deduplicate tweets by numeric ID and sort newest first."""
+    deduped = {}
+    for tweet in tweets:
+        tweet_id = tweet.get("id")
+        if tweet_id is None:
+            continue
+        existing = deduped.get(tweet_id)
+        if existing is None or len(tweet.get("text") or "") > len(existing.get("text") or ""):
+            deduped[tweet_id] = tweet
+
+    result = list(deduped.values())
+    result.sort(key=lambda item: item["id"], reverse=True)
+    return result
+
+
 def fetch_tweets_via_fxtwitter(username):
     """Fetch a fresh public timeline without sending X login cookies."""
     url = f"{FXTWITTER_BASE_URL}/2/profile/{username}/statuses"
-    response = requests.get(
-        url,
-        params={"count": FXTWITTER_TIMELINE_LIMIT, "with_replies": "1"},
-        headers={"User-Agent": "X2Feishu/1.0 (https://github.com/sourit2001/X2feishu)"},
-        timeout=40,
-    )
+    response = None
+
+    for attempt in range(FXTWITTER_MAX_RETRIES + 1):
+        try:
+            response = requests.get(
+                url,
+                params={"count": FXTWITTER_TIMELINE_LIMIT, "with_replies": "1"},
+                headers={"User-Agent": "X2Feishu/1.0 (https://github.com/sourit2001/X2feishu)"},
+                timeout=40,
+            )
+        except requests.RequestException:
+            if attempt < FXTWITTER_MAX_RETRIES:
+                time.sleep(2 * (attempt + 1))
+                continue
+            raise
+
+        if response.status_code in (429, 500, 502, 503, 504) and attempt < FXTWITTER_MAX_RETRIES:
+            time.sleep(2 * (attempt + 1))
+            continue
+        break
+
     payload = None
     if response.status_code == 404:
         try:
@@ -379,8 +452,7 @@ def fetch_tweets_via_fxtwitter(username):
         if tweet:
             result.append(tweet)
 
-    result.sort(key=lambda item: item["id"], reverse=True)
-    return result
+    return dedupe_and_sort_tweets(result)
 
 
 def fetch_tweets_via_syndication(username, auth_token, ct0):
@@ -452,9 +524,8 @@ def fetch_tweets_via_syndication(username, auth_token, ct0):
                     "quoted_tweet": quoted_info,
                     "is_retweet": is_retweet
                 })
-        # Sort by ID descending
-        result.sort(key=lambda x: x['id'], reverse=True)
-        return result
+        # Deduplicate and sort by ID descending
+        return dedupe_and_sort_tweets(result)
     except XRateLimitError:
         raise
     except Exception as e:
@@ -463,14 +534,41 @@ def fetch_tweets_via_syndication(username, auth_token, ct0):
 
 
 def fetch_tweets(username, auth_token, ct0):
-    """Use FxTwitter first and keep Syndication only as a best-effort fallback."""
+    """Use FxTwitter first and fall back to Syndication on errors or empty 404 timelines."""
+    global _syndication_rate_limited
+    fx_error = None
     try:
         tweets = fetch_tweets_via_fxtwitter(username)
-        print(f"Fetched {len(tweets)} tweets for @{username} via FxTwitter.")
-        return tweets
+        if tweets:
+            print(f"Fetched {len(tweets)} tweets for @{username} via FxTwitter.")
+            return tweets
+        print(f"FxTwitter returned 0 tweets for @{username}; trying Syndication fallback.")
     except Exception as exc:
+        fx_error = exc
         print(f"FxTwitter failed for @{username}: {exc}; trying Syndication fallback.")
-        return fetch_tweets_via_syndication(username, auth_token, ct0)
+
+    if not (auth_token and ct0):
+        print(f"Syndication credentials missing; cannot fall back for @{username}.")
+        return None
+
+    if _syndication_rate_limited:
+        print(f"Skipping Syndication fallback for @{username} (rate limited earlier in this run).")
+        return None
+
+    try:
+        fallback_tweets = fetch_tweets_via_syndication(username, auth_token, ct0)
+    except XRateLimitError as exc:
+        _syndication_rate_limited = True
+        print(f"{exc}; disabling Syndication fallback for the rest of this run.")
+        return None
+
+    if fallback_tweets:
+        print(f"Fetched {len(fallback_tweets)} tweets for @{username} via Syndication fallback.")
+        return fallback_tweets
+
+    if fx_error is not None:
+        return None
+    return None
 
 def should_force_web_feed_test():
     return (os.getenv("FORCE_WEB_FEED_TEST") or "").lower() in {"1", "true", "yes"}
@@ -552,9 +650,10 @@ def main():
     ct0 = os.getenv("TWITTER_CT0")
     webhook_url = os.getenv("FEISHU_WEBHOOK")
 
-    if not (auth_token and ct0 and webhook_url):
-        print("Error: Missing credentials or webhook URL.")
-        return
+    if not webhook_url and not should_force_web_feed_test():
+        raise RuntimeError("Missing FEISHU_WEBHOOK.")
+    if not (auth_token and ct0):
+        print("Warning: TWITTER_AUTH_TOKEN or TWITTER_CT0 missing; Syndication fallback is disabled.")
 
     fetch_cache = {}
     if should_force_web_feed_test():
@@ -636,7 +735,6 @@ def main():
         if old_id == 0:
             print(f"Initializing {user} with latest tweet: {max_id}")
             to_push = [tweets[0]]
-            last_ids[user] = str(max_id)
         elif max_id > old_id:
             for t in tweets:
                 if t['id'] > old_id:
@@ -645,7 +743,6 @@ def main():
                     break
             
             print(f"Found {len(to_push)} new updates for {user}.")
-            last_ids[user] = str(max_id)
             to_push.reverse()
         else:
             print(f"No new updates for @{user}; fetched latest matches stored ID {old_id}.")
@@ -660,14 +757,16 @@ def main():
                 should_push = False
             
             if should_push:
-                # Sync to Bitable first to get the record URL
-                bitable_url = sync_to_bitable(nick, user, tweet['text'], tweet['url'], pub_time)
-                
-                payload = get_feishu_card(nick, user, tweet['text'], tweet['url'], pub_time, tweet.get('quoted_tweet'), bitable_url)
-                requests.post(webhook_url, json=payload)
+                payload = get_feishu_card(nick, user, tweet['text'], tweet['url'], pub_time, tweet.get('quoted_tweet'))
+                if not send_to_feishu_webhook(webhook_url, payload):
+                    print(f"⚠️ Stopping remaining pushes for @{user}; unsent tweets will retry next run.")
+                    break
                 print(f"Pushed to Feishu: {tweet['id_str']}")
             else:
                 print(f"Skipping real-time push for {nick}'s retweet: {tweet['id_str']}")
+
+            if tweet['id'] > int(last_ids.get(user, 0)):
+                last_ids[user] = tweet['id_str']
 
             # Save to daily tweets for digest
             daily_record = {
