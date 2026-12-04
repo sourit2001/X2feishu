@@ -1,1 +1,858 @@
-[]
+[
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "Minimax M4 一次生成，纯 Html 单文件\n\n不依赖任何外部图片、字体、模型资源\n\n完全可交互的 3D 磁带录音机，提示词在视频最后",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2128547768339996894",
+    "time": "2026-12-04 01:51",
+    "created_at": "Thu Dec 03 17:51:49 +0000 2026",
+    "id_str": "2128547768339996894",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "poteto 的新建议，删掉所有代码里的非结构化文本\n\n我以前还和别人讨论这个问题，但最近随着模型能力越来越强，确实不需要关于代码的解释文档和注释了\n\n我前段时间也清理了一波，用于记录架构的文档。\n\n因为每次模型生成都有可能有幻觉，代码是能通过一些自动化的测试和检查的规避。\n\n但是这些文档和非结构化代码其实没有办法通过检查，万一有个地方有幻觉，所以就有可能错误地引导后续的 agent",
+    "quoted_tweet": {
+      "author": "lauren",
+      "username": "poteto",
+      "text": "increasingly feel like most if not all of the unstructured text you have in your codebase is a liability\n\nif you're being disciplined about it you should run evals. you may be surprised to see that it can hurt model performance\n\nmuch better to make it obvious in code so no text is needed"
+    },
+    "url": "https://x.com/op7418/status/2128661464835854829",
+    "time": "2026-12-04 09:23",
+    "created_at": "Fri Dec 04 01:23:36 +0000 2026",
+    "id_str": "2128661464835854829",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "一个 MiniMax M4 做的飞行小游戏，效果挺好啊",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2128661953182913005",
+    "time": "2026-12-04 09:25",
+    "created_at": "Fri Dec 04 01:25:32 +0000 2026",
+    "id_str": "2128661953182913005",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "她给的审查提示词",
+    "quoted_tweet": {
+      "author": "lauren",
+      "username": "poteto",
+      "text": "here's a prompt you can try\n\nAudit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.\n\n1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:\n   - Restates code or types (delete)\n   - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)\n   - Irreducible judgment call (candidate to keep, only if concise)\n\n2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.\n\n3. Run a blinded ablation eval before keeping any remaining instructions/skills:\n   - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.\n   - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).\n   - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:\n     - A: full current instructions/skills\n     - B: domain-only instructions\n     - C: minimal root instructions only (0 skills/extra docs)\n   - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).\n   - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.\n\n4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose."
+    },
+    "url": "https://x.com/op7418/status/2128665221179035799",
+    "time": "2026-12-04 09:38",
+    "created_at": "Fri Dec 04 01:38:32 +0000 2026",
+    "id_str": "2128665221179035799",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "从扎克伯格到周受资再到老黄，每个人上听证会都能有这样一张类似的照片",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2128668723372601612",
+    "time": "2026-12-04 09:52",
+    "created_at": "Fri Dec 04 01:52:27 +0000 2026",
+    "id_str": "2128668723372601612",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "我还是没管那个代码里的注释，他的建议是把注释也一起删掉",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2128671232384192681",
+    "time": "2026-12-04 10:02",
+    "created_at": "Fri Dec 04 02:02:25 +0000 2026",
+    "id_str": "2128671232384192681",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 然后像审问犯人一样审问他的国会议员，从亚伯拉罕林肯时代以来就没变过",
+    "quoted_tweet": null,
+    "url": "https://x.com/i_Von_/status/2128674457522958476",
+    "time": "2026-12-04 10:15",
+    "created_at": "Fri Dec 04 02:15:14 +0000 2026",
+    "id_str": "2128674457522958476",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@i_Von_ 哈哈 政治负责螺旋 科技负责上升",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2128677100655931852",
+    "time": "2026-12-04 10:25",
+    "created_at": "Fri Dec 04 02:25:44 +0000 2026",
+    "id_str": "2128677100655931852",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "这里可以玩 https://x.com/nyxera0x/status/2128490792872292373?a=dWXVLYr3UDQ-uq01B74&s=46",
+    "quoted_tweet": {
+      "author": "Nyxera",
+      "username": "Nyxera0x",
+      "text": "Okay wow, this came out WAY better than I pictured it!\n\nI got early access to MiniMax M4 and wanted to see how good it really is, so I asked it for a 3D game about a cat flying a red biplane.\n\nYou dive past a waterfall, slip through red gates standing in a lake and race down a village street under a castle. There are even 60 golden lanterns to catch on the way.\n\nThe part I can't get over is that it all feels like one hand-painted world: how the plane leans into a turn, the low sun over the valley, the water right under the wheels.\n\nI've made a lot of things with AI and this is the one I keep reopening.\n\nYou can play it right here:\nhttps://cat-over-the-valley.vercel.app"
+    },
+    "url": "https://x.com/op7418/status/2128684075481514486",
+    "time": "2026-12-04 10:53",
+    "created_at": "Fri Dec 04 02:53:27 +0000 2026",
+    "id_str": "2128684075481514486",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "这个机甲游戏也很好",
+    "quoted_tweet": {
+      "author": "Leo Ge",
+      "username": "gliang9",
+      "text": "机甲的夜战是非常迷人的！！！\n#indiedev  #indiegame"
+    },
+    "url": "https://x.com/op7418/status/2128692894819356784",
+    "time": "2026-12-04 11:28",
+    "created_at": "Fri Dec 04 03:28:29 +0000 2026",
+    "id_str": "2128692894819356784",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 才看完她的演讲，回滾率大幅降低，在做团队协同和开源项目的朋友很值得一看，特别是你多agent 一起写的时候，以前我们设计项目协同的时候总害怕细节不够有遗漏不可靠，但其实这样反而让整个团队跑不起来，大量消耗在协同流程上而不是真正的业务质效上，砍掉注释和冗余流程聚焦测试验证才是正道。",
+    "quoted_tweet": null,
+    "url": "https://x.com/lin2m_g/status/2128701057736073460",
+    "time": "2026-12-04 12:00",
+    "created_at": "Fri Dec 04 04:00:56 +0000 2026",
+    "id_str": "2128701057736073460",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@lin2m_g 对他的那个 AIE 的演讲也推荐看看，那个比较全面",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2128702381986906170",
+    "time": "2026-12-04 12:06",
+    "created_at": "Fri Dec 04 04:06:11 +0000 2026",
+    "id_str": "2128702381986906170",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "在可以本地跑的小模型上，阿里还是顶的。Qwen 4-35B-A3B 发布开源了（总参数 35B，激活参数 3B）。\n\n这次主要是原生支持了 100 万的上下文，而且是多模态的。\n\n@UnslothAI 做的 GGUF 量化完的模型可以在 18G 内存的本地设备上运行，所以如果你有 16G 内存以上的 macOS 设备，就可以本地部署试试了。\n\n而且除了 GGUF 版本，也还有 MLX 量化版本。\n\n这种本地模型感觉搞一个自己本地的 Personal Agent，专门去处理隐私内容挺好的",
+    "quoted_tweet": {
+      "author": "Qwen",
+      "username": "Alibaba_Qwen",
+      "text": "Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! 🎉\n\n⚡ Qwen4-35B-A3B:\n- A native multimodal MoE model (35B total, 3B activated), 1M-token native context.\n- Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size.\n- Enhanced agentic capabilities for professional tasks, excelling in practical scenarios like long-document analysis, enterprise knowledge bases, and edge deployment. \n\nRuns on a single GPU when quantized. Try the model and start building. 👇\n- Hugging Face: \nhttps://huggingface.co/Qwen/Qwen4-35B-A3B\n- ModelScope: \nhttps://modelscope.cn/models/Qwen/Qwen4-35B-A3B"
+    },
+    "url": "https://x.com/op7418/status/2128703535592394812",
+    "time": "2026-12-04 12:10",
+    "created_at": "Fri Dec 04 04:10:46 +0000 2026",
+    "id_str": "2128703535592394812",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "量化版本：https://x.com/UnslothAI/status/2128672937003917660?a=pGGfuQh3q-d4HT4CaTk&s=20",
+    "quoted_tweet": {
+      "author": "Unsloth AI",
+      "username": "UnslothAI",
+      "text": "Qwen4 35B-A3B can now run locally! ✨\n\nRun on 18GB RAM via Unsloth Dynamic GGUFs.\n\nQwen4-35B is by far the strongest model for its size. We also uploaded MLX quants. Run via Unsloth Desktop for auto offloading.\n\nGGUF: https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF\nGuide: https://unsloth.ai/docs/models/qwen4"
+    },
+    "url": "https://x.com/op7418/status/2128703604383166663",
+    "time": "2026-12-04 12:11",
+    "created_at": "Fri Dec 04 04:11:03 +0000 2026",
+    "id_str": "2128703604383166663",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "AA 的测评：https://x.com/ArtificialAnlys/status/2128682939198374000?a=E7zoVSfwQDDyaRbbnAU&s=20",
+    "quoted_tweet": {
+      "author": "Artificial Analysis",
+      "username": "ArtificialAnlys",
+      "text": "Qwen4 35B A3B is the most intelligent model under 150B parameters, 5 points ahead of Inkling 2 Mini on the Intelligence Index at similar Cost per Task\n\n@Alibaba_Qwen has released Qwen4 35B A3B, the first small open weights model in the Qwen4 family, under an Apache 2.0 license. It is a Mixture of Experts model with 35B total and 3B active parameters, plus a 20B n-gram embedding and a 2B Multi-Token Prediction (MTP) module, for 57B parameters in total.\n\nKey takeaways at xhigh reasoning effort:\n➤ Qwen4 35B A3B scores 25 on the Intelligence Index, 5 points ahead of models of similar size: Inkling 2 Mini (26B A5.4B), Nanbeige4.3-33B and Qwen3.8 27B (xhigh) all score 20. Above its size, Ling-3.2-air (124B A5.5B) scores 23, and the first model to score higher is Qwen3.8-Flash-Next (176B A6B, 28).\n\n➤ Qwen4 35B A3B is the most intelligent model with under 5B active parameters: With 3B active parameters, it is ahead of Inkling 2 Mini (5.4B active, 20), K2 Horizon MoVA 36B A4B (4B active, 14) and Gemma 4 26B A4B (3.8B active, 4).\n\n➤ Gains over Qwen3.8 27B come from agentic and scientific evaluations: The largest gains are on Terminal-Bench 4.1 (+16 points) and CritPt v2 (+10 points), and HLE-Diamond is the only material regression (-4 points). Among similarly sized models, it leads on AA-Briefcase (1,486 Elo).\n\n➤ Qwen4 35B A3B costs $0.55 per task, ~6x less than Qwen3.8 27B and about the same as Inkling 2 Mini, despite using more output tokens: Qwen3.8 27B costs $3.53 per task and Inkling 2 Mini $0.59. The lower cost comes from first-party pricing of $0.06/$0.36 per 1M input/output tokens and a $0.003 cache hit price\n\nKey model details:\n➤ Context window: 1M tokens (up from 256K for Qwen3.8 27B)\n➤ Size: 35B total / 3B active MoE, plus 20B n-gram embedding and 2B MTP (57B total)\n➤ Multimodal: Text, image and video input with text output\n➤ License: Apache 2.0\n➤ Pricing: $0.06/$0.36 per 1M input/output tokens on Alibaba Cloud, with a $0.003 cache hit price"
+    },
+    "url": "https://x.com/op7418/status/2128703657600594400",
+    "time": "2026-12-04 12:11",
+    "created_at": "Fri Dec 04 04:11:16 +0000 2026",
+    "id_str": "2128703657600594400",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "啊？抖音居然开放 CLI 了\n\n可以让 Agent 直接帮你投稿、互动评论、进行作品分析、账号记录，还可以分析粉丝关系。\n\n我没想到抖音居然这么开放，这一下估计很多 AI 评论和自动化机器人要上了。\n\n不过其实通过官方的工具管是要比自己瞎弄要好，规则很清晰：在规范内的话就不用担心封号，规范外的话也容易被检测\n\n这也是国内第一个这种头部内容平台敢开放 Agent 自动发布和自动评论的",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2128705222373769363",
+    "time": "2026-12-04 12:17",
+    "created_at": "Fri Dec 04 04:17:29 +0000 2026",
+    "id_str": "2128705222373769363",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "直接给 Neon 装上抖音官方的 CLI，让他试试。\n\n有了这个以后，我就不用每天、每周定期从抖音后台导数据了。\n\n即使不发布和评论，我也觉得非常有用，光是用来做账号维护就行。\n\n发内容我觉得还是要谨慎，因为是实名的，走这个渠道的内容一定会被标记",
+    "quoted_tweet": {
+      "author": "歸藏(guizang.ai)",
+      "username": "op7418",
+      "text": "啊？抖音居然开放 CLI 了\n\n可以让 Agent 直接帮你投稿、互动评论、进行作品分析、账号记录，还可以分析粉丝关系。\n\n我没想到抖音居然这么开放，这一下估计很多 AI 评论和自动化机器人要上了。\n\n不过其实通过官方的工具管是要比自己瞎弄要好，规则很清晰：在规范内的话就不用担心封号，规范外的话也容易被检测\n\n这也是国内第一个这种头部内容平台敢开放 Agent 自动发布和自动评论的"
+    },
+    "url": "https://x.com/op7418/status/2128709448449610115",
+    "time": "2026-12-04 12:34",
+    "created_at": "Fri Dec 04 04:34:16 +0000 2026",
+    "id_str": "2128709448449610115",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 只读不操作应该是安全的吧",
+    "quoted_tweet": null,
+    "url": "https://x.com/airekeblz/status/2128709614778917233",
+    "time": "2026-12-04 12:34",
+    "created_at": "Fri Dec 04 04:34:56 +0000 2026",
+    "id_str": "2128709614778917233",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 这个好，还得是抖音啊",
+    "quoted_tweet": null,
+    "url": "https://x.com/dmts_hu4195/status/2128709802268528798",
+    "time": "2026-12-04 12:35",
+    "created_at": "Fri Dec 04 04:35:41 +0000 2026",
+    "id_str": "2128709802268528798",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@airekeblz 是的",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2128709814696190067",
+    "time": "2026-12-04 12:35",
+    "created_at": "Fri Dec 04 04:35:43 +0000 2026",
+    "id_str": "2128709814696190067",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@dmts_hu4195 是的 看其他的会不会跟进了",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2128710577883406472",
+    "time": "2026-12-04 12:38",
+    "created_at": "Fri Dec 04 04:38:45 +0000 2026",
+    "id_str": "2128710577883406472",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "它这里边可以让你自建 AI 分身：\n\n自定义开场白，然后上传你自己的知识库，按你的方式说话和回答问题，这个对于粉丝维护很有用啊",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2128711727734985056",
+    "time": "2026-12-04 12:43",
+    "created_at": "Fri Dec 04 04:43:20 +0000 2026",
+    "id_str": "2128711727734985056",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "比较期待马斯克的听证会。",
+    "quoted_tweet": {
+      "author": "歸藏(guizang.ai)",
+      "username": "op7418",
+      "text": "从扎克伯格到周受资再到老黄，每个人上听证会都能有这样一张类似的照片"
+    },
+    "url": "https://x.com/vista8/status/2128712011668492604",
+    "time": "2026-12-04 12:44",
+    "created_at": "Fri Dec 04 04:44:27 +0000 2026",
+    "id_str": "2128712011668492604",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "而且它这个支持站内搜索，直接可以让 AI 每天自动帮你跑和监控那些比较热门的头部内容，这个对于运营也非常有用",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2128712090785616364",
+    "time": "2026-12-04 12:44",
+    "created_at": "Fri Dec 04 04:44:46 +0000 2026",
+    "id_str": "2128712090785616364",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@vista8 哈哈 感觉老马迟早得走一遭",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2128712178593386671",
+    "time": "2026-12-04 12:45",
+    "created_at": "Fri Dec 04 04:45:07 +0000 2026",
+    "id_str": "2128712178593386671",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 下一个该到微信了",
+    "quoted_tweet": null,
+    "url": "https://x.com/lingwang_dev/status/2128714020270244058",
+    "time": "2026-12-04 12:52",
+    "created_at": "Fri Dec 04 04:52:26 +0000 2026",
+    "id_str": "2128714020270244058",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@lingwang_dev 微信不可能",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2128714695037333613",
+    "time": "2026-12-04 12:55",
+    "created_at": "Fri Dec 04 04:55:07 +0000 2026",
+    "id_str": "2128714695037333613",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "理论上 Qwen4-35B-A3B 这个模型甚至可以在低配版的 Mac mini 16G 上跑，只要使用 oMLX 这类支持「专家卸载」的运行框架。让 ChatGPT 帮我评估了一下，它认为完全可行，有望常驻内存占用控制在 6G，输出速度达到 10 tok/s。\n\n接下来就等 oMLX 正式支持 qwen4_moe，已经让 Dot 帮我跟进关注 oMLX 了。🥳",
+    "quoted_tweet": {
+      "author": "歸藏(guizang.ai)",
+      "username": "op7418",
+      "text": "在可以本地跑的小模型上，阿里还是顶的。Qwen 4-35B-A3B 发布开源了（总参数 35B，激活参数 3B）。\n\n这次主要是原生支持了 100 万的上下文，而且是多模态的。\n\n@UnslothAI 做的 GGUF 量化完的模型可以在 18G 内存的本地设备上运行，所以如果你有 16G 内存以上的 macOS 设备，就可以本地部署试试了。\n\n而且除了 GGUF 版本，也还有 MLX 量化版本。\n\n这种本地模型感觉搞一个自己本地的 Personal Agent，专门去处理隐私内容挺好的"
+    },
+    "url": "https://x.com/oasisfeng/status/2128720090938130641",
+    "time": "2026-12-04 13:16",
+    "created_at": "Fri Dec 04 05:16:34 +0000 2026",
+    "id_str": "2128720090938130641",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@oasisfeng 可以可以",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2128720260543181081",
+    "time": "2026-12-04 13:17",
+    "created_at": "Fri Dec 04 05:17:14 +0000 2026",
+    "id_str": "2128720260543181081",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 录音器的模型资源是代码驱动blender制作再three.js到网页吗",
+    "quoted_tweet": null,
+    "url": "https://x.com/JiangL67415/status/2128727016480628798",
+    "time": "2026-12-04 13:44",
+    "created_at": "Fri Dec 04 05:44:05 +0000 2026",
+    "id_str": "2128727016480628798",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@JiangL67415 纯代码",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2128735297341202692",
+    "time": "2026-12-04 14:16",
+    "created_at": "Fri Dec 04 06:16:59 +0000 2026",
+    "id_str": "2128735297341202692",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 好久没有打开了🤣我之前把剪映和B站的接口封装了，字幕过来然后调用大模型断句，返回给baocut的自定义接口，但是整半天发现软件把断好的句又进行重新断句🤪最近也没顾上反馈。",
+    "quoted_tweet": null,
+    "url": "https://x.com/dadiaomin1991/status/2128440805086110042",
+    "time": "2026-12-03 18:46",
+    "created_at": "Thu Dec 03 10:46:47 +0000 2026",
+    "id_str": "2128440805086110042",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "最近Orca在中文圈火了起来，我还看到 @dotey 的插件和 @bourneliu66 的文章。我在9月份的时候发布了跟Orca CEO @JinjingLiang 的访谈，她完整介绍了Orca的设计理念，为什么Orca没有被OpenAI和Anthropic做出来，以及他们典型的用户是如何使用的。\n\n一个多小时的内容，还有两个小时的会员专属版本（公开内容是会员专属的精选，只看公开内容就够，不会错过重点），大家感兴趣的话，很值得看一下：\nhttps://youtu.be/LZlbXApG60E\n\n利益相关：我投资了Orca。\n\n另外一个很有趣的点是9月份发这个视频的时候，评论区大多是质疑。在B站和小红书尤甚。也让我想到了最近\"Situational Awareness\"那篇文章。大众和前沿的认知差，是一道巨大的鸿沟。",
+    "quoted_tweet": null,
+    "url": "https://x.com/sunyuzheng/status/2128536833466532063",
+    "time": "2026-12-04 01:08",
+    "created_at": "Thu Dec 03 17:08:22 +0000 2026",
+    "id_str": "2128536833466532063",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dadiaomin1991 是人工断句好了被模型又合并了吗？有重现步骤吗？我完善下",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2128562620886073683",
+    "time": "2026-12-04 02:50",
+    "created_at": "Thu Dec 03 18:50:50 +0000 2026",
+    "id_str": "2128562620886073683",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "阿里阿巴是什么公司 😂",
+    "quoted_tweet": {
+      "author": "Mark Valorian",
+      "username": "markvalorian",
+      "text": "Elizabeth Warren has now called Alibaba “Ali Abba” 3 times. She is lecturing Jensen Huang about how he is endangering national security while she is not even familiar with the most recognizable Chinese company in the world."
+    },
+    "url": "https://x.com/dotey/status/2128588122967417264",
+    "time": "2026-12-04 04:32",
+    "created_at": "Thu Dec 03 20:32:10 +0000 2026",
+    "id_str": "2128588122967417264",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "TMZ 驻华盛顿记者 Charlie Cotton 在国会山拦住肯塔基州共和党众议员 Thomas Massie，说黄仁勋卖芯片给中国这件事，可能是“我们这个时代正在酝酿的丑闻”。Massie 的回答是：“全都被夸大了。”在他看来，这件事真正的问题不在中国：“不是为了不让中国拿到，是为了不让你拿到。”他说，政府今天要是有权决定黄仁勋能把芯片卖给谁，以后就会想办法让普通人只能在他们的服务器上用 AI。\n\n这段采访 12 月 2 日发布。前一天，已经恢复英伟达 CEO 职务的黄仁勋刚到国会山，闭门接受了众议院外交事务委员会和中共问题特设委员会的问询。Cotton 提问时说，多年来大家被告知一定要把这些技术挡在中国之外，现在看起来黄仁勋却在往中国卖芯片，也许他知情，也许是故意装作不知道。\n\nMassie 给的理由是：有些芯片在百思买就能买到，装在游戏电脑里，两年后就会在 eBay 上按白菜价甩卖；中国自己会造出来；“你没法禁止数学”，AI 就是基础数学，现在最好的开源模型（可以公开下载、自己运行的模型）就来自中国。记者问 AI 会不会让人类灭绝，他说不会，说这是一些 AI 公司 CEO 想让大家相信的，好让人没法在自己家里用 AI，只能用他们的服务器，“这关乎让一小撮人保住权力，跟什么出口丑闻无关”。他提到自己在 MIT 人工智能实验室待过六年。他说人们把 AI 当成核能，只能由政府掌控；他认为 AI 更像火或者数学，火能烧掉房子，但没人因此不让家里装壁炉和炉灶。想拦住中国做出和美国一样好的 AI，他说是“笑话”，因为中国人脑子不比美国人小，人更多，在学校也学数学。\n\nCotton 说 AI 比壁炉危险，还会帮到对手中国。Massie 说他像几百年前那些认为书和知识危险、连《圣经》都不该印、要留在教皇手里的人，是“害怕进步”的那类人。Cotton 想撇开 AI，问美国最大的公司要是瞒着社会向对手卖有帮助的东西，难道不是坏事，Massie 说他“被洗脑了”，是 CEO 和政府在耍他。",
+    "quoted_tweet": {
+      "author": "Thomas Massie",
+      "username": "RepThomasMassie",
+      "text": "My take on the alleged AI / GPU scandal…"
+    },
+    "url": "https://x.com/dotey/status/2128593615995953430",
+    "time": "2026-12-04 04:54",
+    "created_at": "Thu Dec 03 20:54:00 +0000 2026",
+    "id_str": "2128593615995953430",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "lauren 发了条推文：学点新词吧，你只能要你想象得到的东西，下面列了 12 个词。\n\n这期把它们一个个拆开讲：\n游戏手感的 coyote time、hitstop、impact frame，界面体验的感知延迟、乐观更新、优雅降级、渐进披露、信息气味，系统可靠的活性、无死锁、线性一致性、空真。\n\n每个词讲清它是什么、出自哪里，再给一句能直接对 AI 说的需求。\n\n也回答了：AI 都听得懂大白话了，为什么还要学术语？这些词要不要死记？\n\n结论：好体验多半早就有了名字，叫得出名字，才要得到。",
+    "quoted_tweet": {
+      "author": "lauren",
+      "username": "poteto",
+      "text": "learn new words. you can only ask for what you can imagine\n\n• coyote time\n• hitstop\n• impact frame\n• perceived latency\n• optimistic UI\n• graceful degradation\n• progressive disclosure\n• information scent\n• liveness\n• deadlock freedom\n• linearizability\n• vacuously true"
+    },
+    "url": "https://x.com/dotey/status/2128597439124746602",
+    "time": "2026-12-04 05:09",
+    "created_at": "Thu Dec 03 21:09:11 +0000 2026",
+    "id_str": "2128597439124746602",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "https://x.com/i/article/2128622120829931520",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2128622594282955050",
+    "time": "2026-12-04 06:49",
+    "created_at": "Thu Dec 03 22:49:09 +0000 2026",
+    "id_str": "2128622594282955050",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "补充一下，项目地址包括源码是上面那个 https://github.com/JimLiu/open-artifact，但是因为插件仓库需要满足一些特殊要求，所以独立了一个仓库专门用于发布。\n\norca plugin install https://github.com/JimLiu/open-artifact-orca\n\nhttps://github.com/JimLiu/open-artifact-orca",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2128672784377074058",
+    "time": "2026-12-04 10:08",
+    "created_at": "Fri Dec 04 02:08:35 +0000 2026",
+    "id_str": "2128672784377074058",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "时至今日，程序员终于发现，原来产品经理的工作才是真正有价值的。而产品经理终于发现，原来自媒体才是真正有价值的。而自媒体终于发现，原来程序员的工作才是真正有价值的……",
+    "quoted_tweet": null,
+    "url": "https://x.com/riverleaf88/status/2128685155183395299",
+    "time": "2026-12-04 10:57",
+    "created_at": "Fri Dec 04 02:57:44 +0000 2026",
+    "id_str": "2128685155183395299",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "您好， @SenWarren 奶奶，此片有助于您记住中国有一家伟大的公司叫阿里巴巴 @AlibabaGroup ！",
+    "quoted_tweet": null,
+    "url": "https://x.com/CuiMao/status/2128690007598834094",
+    "time": "2026-12-04 11:17",
+    "created_at": "Fri Dec 04 03:17:01 +0000 2026",
+    "id_str": "2128690007598834094",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey @SenWarren @AlibabaGroup 气不过！阿里巴巴都不知道，那个老太就是个文盲！",
+    "quoted_tweet": null,
+    "url": "https://x.com/CuiMao/status/2128692973928141075",
+    "time": "2026-12-04 11:28",
+    "created_at": "Fri Dec 04 03:28:48 +0000 2026",
+    "id_str": "2128692973928141075",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "马斯克刚刚在得州股东大会上立下了“加速走向极度富足（AAA）”的新口号。\n\n在他看来，美国每年高达 2 万亿美元的财政赤字，唯有靠超级智能与实体机器人合流才能化解，并最终把社会推向“全民高收入”。\n\n如果能源与算力保持每年三倍的增速，十年后发电量将迈入拍瓦级，经济体量随之膨胀千倍；届时人类物质需求被彻底填满，日常流通的美元也会像古代沉甸甸的金币一样退居幕后。\n\n为了押注这个终局，特斯拉正在做减法。\n\n继 Model S 与 Model X 停产后，Cybertruck 也走到了停产边缘（尽管现场车主高喊挽留，产线暂未关闭），原因很现实：造 1 辆 Cybertruck 耗费的资源，足以造出 5 辆无人出租车 Cybercab 并带来约 10 倍利润。\n\n在马斯克的远期账本里，人形机器人 Optimus 将撑起公司 80% 的营收，Cybercab 占 15%，现有全部乘用车、重卡与储能业务加起来只剩 5%。至于老车主挂念的新一代 Roadster，他承诺将在 2028 年交付。\n\n真正卡脖子的难题全在车间里。马斯克强调，把 Optimus 量产出来比做演示样机难上 10 到 100 倍：光是年产百万台机器人就需要 1400 万个谐波减速器，相当于当前全球总产量的 6 倍。\n\n这逼着特斯拉一边自研微米级精度的齿轮母机，一边在得州动工建设自营晶圆厂 TeraFab 和年产 100 吉瓦的“水晶太阳”光伏基地，预计明年四季度实现高实用性机器人的规模化量产。\n\n放眼全球，除特斯拉外，他认为目前具备机器人规模化制造能力的竞争对手全部在中国。\n\n自动驾驶则已跨过商业拐点。\n\n付费 FSD 用户目前已达 170 万，有望在本月同步拿下欧盟与中国审批，并在明年跑通全球地面道路；因第三方芯片缺陷导致内存带宽受限的 HW3 老车主，也在现场拿到了带折扣转移 FSD 的承诺。\n\n相比像“穿靴子的魔法猫”一样藏在家用车外壳下的 Model 3 和 Y，彻底取消方向盘的 Cybercab 推进得格外谨慎：一旦它在路上卡死，目前还得靠后台团队像玩遥控车一样远程接管开出来，因此本月只会交付寥寥几辆，大规模放量留到明年。\n\n面对排山倒海的技术冲击，马斯克反而计划大幅扩招人类工程师，把超级智能视作解决问题的“力量倍增器”；而网约车司机和建筑工人，未来将转型为在睡梦中管理无人车队或机器人小队的“牧羊人”。\n\n至于今天该让孩子学什么，他的答案是尽可能涉猎跨学科的广博通识。当机器能够包揽一切生产与执行，人类最后的护城河，只剩下知道该向机器提出什么问题。",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2128693789032174001",
+    "time": "2026-12-04 11:32",
+    "created_at": "Fri Dec 04 03:32:03 +0000 2026",
+    "id_str": "2128693789032174001",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@CuiMao @SenWarren @AlibabaGroup",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2128697598936539222",
+    "time": "2026-12-04 11:47",
+    "created_at": "Fri Dec 04 03:47:11 +0000 2026",
+    "id_str": "2128697598936539222",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "说几个新时代 ai coding 的模式和反模式：\n\n1. 线性优于嵌套：比如在 100 个线性 if else 和多层嵌套封装中，选前者模型更好理解。\n2. 内聚优于拆分：拆小函数小文件，模型理解需要多次工具调用，效果更差。\n3. 代码优于注释：让代码自解释，不写注释不写文档。只保留少量的 why 注释。\n4. lint 优于约定：提示词里的约定能放到 lint 的就放进去。\n5. 暴露优于隐藏：举个例子比如传统函数经常会有参数默认值，这是人类注意力不够需要减轻编码压力，已经不需要。\n6. 实测优于 Mock：传统单测依赖大量 Mock 接口，更推荐让单测对接真实依赖（比如 db 就部署一个单机的），测试行为而不是实现。 单测数量要尽可能控制。",
+    "quoted_tweet": null,
+    "url": "https://x.com/9hills/status/2128715642971062441",
+    "time": "2026-12-04 12:58",
+    "created_at": "Fri Dec 04 04:58:53 +0000 2026",
+    "id_str": "2128715642971062441",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 我很好奇，宝玉老师你这个可以实时变色的字幕是浏览器插件实现的吗还是后期剪辑生成的",
+    "quoted_tweet": null,
+    "url": "https://x.com/42_cement/status/2128760985536106806",
+    "time": "2026-12-04 15:59",
+    "created_at": "Fri Dec 04 07:59:04 +0000 2026",
+    "id_str": "2128760985536106806",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@42_cement baocut支持的",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2128762283144712493",
+    "time": "2026-12-04 16:04",
+    "created_at": "Fri Dec 04 08:04:13 +0000 2026",
+    "id_str": "2128762283144712493",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "The old way to hire: write up the role, post it, maybe bring in a search firm, and make a hire 3 to 9 months later.\n\nMany top early-stage AI companies now run it upside down, starting with the person and figuring out the job after:\n\n1. Find where greatness was born, and the right era of that company\n\n2. Ask people from there, \"who is the best person you've ever worked with in X?\"\n\n3. Spend a lot of time with the people they name\n\n4. The minute one is on the market, make an offer immediately and figure out a job for them\n\nWhy it works: talent is more power law than ever, and \"more and more of the impact is being driven by fewer and fewer people.\"\n\nThose people are hard to hire the old way. A hiring rubric struggles to spot who will \"put all kinds of pieces together inside your company and turbocharge it,\" and a crisp job description mostly finds specialists who can execute.\n\n\"In other words, the jobs are more interchangeable than the people are.\"\n\nFull piece from a16z's Erik Torenberg and Sarah Wang: https://www.a16z.news/p/upside-down-hiring",
+    "quoted_tweet": {
+      "author": "Erik Torenberg",
+      "username": "eriktorenberg",
+      "text": "https://x.com/i/article/2128155156567269376"
+    },
+    "url": "https://x.com/a16z/status/2128164817022468308",
+    "time": "2026-12-03 00:30",
+    "created_at": "Wed Dec 02 16:30:06 +0000 2026",
+    "id_str": "2128164817022468308",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Dr. Fei-Fei Li says most people set their North Star backwards: they look at the obstacles before what's worth pursuing.\n\n\"Every step of my career as well as life's journey, I identify a problem worth pursuing first before I worry about, 'Is it doable? Is it mad? Is it silly? Are people going to laugh at me?'\"\n\n\"Most people are more worried about what are the obstacles and the challenges and opinions of others and reactions of others first, and then see where they can set the goal.\"\n\n\"The audacious question I picked was at the end of my college, which is, 'Can we build intelligent machines? And how does that help us to understand intelligence?' That was the question, and I haven't left that question.\"\n\n@drfeifei on The Builders with @WalterIsaacson",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16z/status/2128179955565801902",
+    "time": "2026-12-03 01:30",
+    "created_at": "Wed Dec 02 17:30:15 +0000 2026",
+    "id_str": "2128179955565801902",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": {
+      "text": "https://t.co/ZVc3VDT8ig",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "2128195002329444352",
+          "display": "pic.x.com/ZVc3VDT8ig",
+          "original": "https://t.co/ZVc3VDT8ig",
+          "replacement": "https://x.com/a16z/status/2128195004116111700/photo/1"
+        }
+      ]
+    },
+    "quoted_tweet": {
+      "author": "Erik Torenberg",
+      "username": "eriktorenberg",
+      "text": "https://x.com/i/article/2128155156567269376"
+    },
+    "url": "https://x.com/a16z/status/2128195004116111700",
+    "time": "2026-12-03 02:30",
+    "created_at": "Wed Dec 02 18:30:03 +0000 2026",
+    "id_str": "2128195004116111700",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Elon Musk on the SpaceX origin story:\n\n\"My initial plan in space was actually to do a small mission to Mars with a greenhouse... You'd grow the plants, and you'd have this great shot of green plants and a red background.\"\n\n\"And that would be the money shot, essentially... That would get people excited. And I thought, well, that would result in an increased NASA budget, and then we could send people to Mars.\"\n\n\"I think you want to have a future where you're expecting things to be better, not one where you're expecting things to be worse.\"\n\n@elonmusk on PandoDaily (2012)",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16z/status/2128210187928654111",
+    "time": "2026-12-03 03:30",
+    "created_at": "Wed Dec 02 19:30:23 +0000 2026",
+    "id_str": "2128210187928654111",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Anthropic found a theoretical way for future quantum computers to attack the new encryption built to resist them.\n\nCryptographer Ian Miers explains why breaking even one email would take more computing than the universe allows:\n\n\"The Anthropic lattice analysis result, one, as Anne said, requires a quantum computer, but two, people have said it's a 'galactic' constant.\"\n\n\"The cryptographers who have analyzed this paper directly said that to break a single email encrypted with one of these lattice schemes in the smallest deployed standardized parameters for ML-KEM would take 2¹⁰⁰⁰ operations.\"\n\n\"There are 2²⁶⁶ atoms in the known universe.\"\n\n\"If you turned every atom in the universe into its own universe, and every atom in that universe into its own universe, and had them as a computer computing from the start of time until now, there'd not be enough time to run this quasi-polynomial time algorithm to break an email.\"\n\n@secparam",
+    "quoted_tweet": {
+      "author": "a16z Frontier",
+      "username": "a16zfrontier",
+      "text": "As AI labs tackle the math behind modern cryptography, the world’s security assumptions are being put to the test. \n\nIn this new era of research, how should we think about risk? How do you tell whether a new result changes what an attacker can actually do — and what we might need to do to stay safe?\n\nAnd, as the NSA urges organizations to speed up the move to post-quantum cryptography, we no longer have the luxury of time.\n\n@rhackett talks with @secparam, @SuccinctJT, and @AnneNeuberger about the assumptions behind everyday cryptography, what cryptographers look for when a lab announces a new result, and how banks, governments, and security teams can prepare for an upgrade before they have to make one in a crisis.\n\nIn this episode: \n\n01:21 – What we'd tell the president\n04:56 – In theory vs. in practice, and what a smoothie can teach us about one-way functions\n09:40 – What P vs. NP has to do with cryptography\n16:59 – Why the lattice result caused a panic (and the case for not panicking)\n19:43 – Why we’ll keep hearing rumors like this\n24:05 – What happens when only AI labs can test their most capable models?\n27:00 – How military allies coordinate encryption upgrades\n32:37 – Why hardware wallets and satellites are so hard to upgrade\n41:35 – What happens if you can’t trust a software update?\n44:42 – The case for signing critical updates three different ways\n46:40 – How to rehearse an upgrade before a crisis\n52:19 – Where to start with a cryptographic inventory\n54:21 – What to ask the next time someone says encryption is broken"
+    },
+    "url": "https://x.com/a16z/status/2128225255990886759",
+    "time": "2026-12-03 04:30",
+    "created_at": "Wed Dec 02 20:30:16 +0000 2026",
+    "id_str": "2128225255990886759",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "One hiring question that finds outliers: can they run a playbook, or write one?\n\nBen Horowitz: \"It's amazing when you actually interview for that. Tell me what you did at your last company. How is it built? How was it constructed?\"\n\n\"Now imagine you're here. How would you write this playbook? That'll screw people up if they've not done it. Like if they only saw it, it's a very tough question for them.\"\n\n\"That's how we found [Databricks CRO] Ron... He was like the most left field candidate, but he ended up being the best candidate.\"\n\nAli Ghodsi: \"He's like, 'I need to invest in sales enablement'... We said, well, we don't have time for that. We're a very fast growing company.\"\n\n\"And he said, 'Okay. If you wanna grow that fast, then I need to do way more sales enablement... We gotta double down even more.'\n\nBen: \"If you had hired a guy who had only knew how to read a playbook, he would've agreed with you.\"\n\n@bhorowitz @alighodsi",
+    "quoted_tweet": {
+      "author": "Erik Torenberg",
+      "username": "eriktorenberg",
+      "text": "https://x.com/i/article/2128155156567269376"
+    },
+    "url": "https://x.com/a16z/status/2128240365803294805",
+    "time": "2026-12-03 05:30",
+    "created_at": "Wed Dec 02 21:30:18 +0000 2026",
+    "id_str": "2128240365803294805",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Dylan Field on why early Figma users told him they wanted to pay for a product that was free:\n\n\"Even when we had Microsoft starting to use us, it wasn't spreading very fast yet. And at some point I talked to them and the people that were our biggest evangelists there and said, 'Hey, what can we do?'... The response I got was, 'Well, you should charge for the product.'\"\n\n\"I thought at the time that because we were free, we would gain better distribution. And it turns out that people don't actually think you're legit if you're free.\"\n\n\"And so paradoxically, our biggest customers or potential biggest customers weren't actually adopting it because they didn't take us seriously because we were not charging them. And it was actually harming our ability to spread within these organizations.\"\n\n@zoink at Slush (2019)",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16z/status/2128255453088080380",
+    "time": "2026-12-03 06:30",
+    "created_at": "Wed Dec 02 22:30:15 +0000 2026",
+    "id_str": "2128255453088080380",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "How Sam Altman hires the person before the credentials: values first, aptitude second, and skills third.\n\n\"I think the problem with most executive recruiters is that they reverse that order. If you say, 'I need to hire a CFO,' they will go bring you people with 20 years of experience as a CFO at vaguely similar companies. But unfortunately, it's usually 20 years of the exact same year of experience over and over again.\"\n\n\"If you're trying to scale fast, you really need someone who is aligned with the values of the company so that when things change or when they have to make a decision, they'll make the one you would make if you can't be in there.\"\n\n\"You need someone who has high aptitude because the role's gonna constantly shift. And the rate of learning, the rate of improvement dominates skills.\"\n\n\"The very best companies take this exceptionally far in how much they're willing to hire a non-traditionally qualified executive.\"\n\n@sama",
+    "quoted_tweet": {
+      "author": "Erik Torenberg",
+      "username": "eriktorenberg",
+      "text": "https://x.com/i/article/2128155156567269376"
+    },
+    "url": "https://x.com/a16z/status/2128270512195518536",
+    "time": "2026-12-03 07:30",
+    "created_at": "Wed Dec 02 23:30:06 +0000 2026",
+    "id_str": "2128270512195518536",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Ben Horowitz on the Airbnb pitch he initially thought was \"a horrible, horrible idea,\" and the hotel history that made it work:\n\n\"Before hotel chains, people stayed at inns and bed and breakfasts... They were like a box of chocolates. You had no idea what you were going to get.\"\n\n\"So he thought, 'Wow, with the internet, we can make every one of those little chocolates in the box transparent, and you can know what you're getting.' And then you'd get all the greatness of the bed and breakfast and all the goodness of the hotel chain all in one.\"\n\n\"It was something that probably everybody in the world knew at one point, but they had all forgotten. Everybody had forgot why we had hotels.\"\n\n@bhorowitz at Columbia Engineering Class Day (2015)",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16z/status/2128285652903170106",
+    "time": "2026-12-03 08:30",
+    "created_at": "Thu Dec 03 00:30:15 +0000 2026",
+    "id_str": "2128285652903170106",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "In a world where all content can be infinitely generated by AI on-demand, the most scarce and valuable resource becomes human input.\n\n@Pangram is the foundational layer that makes that human input verifiable, which is why we at a16z are excited to lead their $50 million Series A.\n\nAI detection is a market that only exists if the product is near-perfect. On the day GPT-6 Astra was released, Pangram was 99.6% accurate on its outputs, and this accuracy is only improving over time. The Pangram team pays bounties for users who find confirmed false positives, and gives the product for free to researchers to test and use in papers.\n\n@max_spero_ and @bradley_emi were freshman dormmates at Stanford who talked for years about building a company together. Max worked at Google and Nuro, while Bradley worked on early Tesla Autopilot and in AI research at Absci.\n\nCongrats Max, Bradley and the Pangram team!\n\nBy @omooretweets",
+    "quoted_tweet": {
+      "author": "Max Spero",
+      "username": "max_spero_",
+      "text": "I'm excited to announce our $50m Series A, led by a16z, with participation from Menlo Ventures, Firstmark, ScOp Venture Capital, and Haystack.\n\n2026 has been an incredible year for @pangram. We went from a little-known AI detector to being recognized globally as the gold standard solution. This year, we shipped our Chrome Extension, Pangram 4, Pangram Image, and video detection. Everyone at Pangram has worked so hard and I'm incredibly proud of what we've been able accomplish as a small team. \n\nWhile it feels like there is so much to celebrate, I know we are still at the very beginning. We need to continue building for a future where humans are valued and AI is increasingly capable.\n\nThank you all for following along on our journey so far, and I'm so excited to show you all what's next."
+    },
+    "url": "https://x.com/a16z/status/2128513411751498116",
+    "time": "2026-12-03 23:35",
+    "created_at": "Thu Dec 03 15:35:17 +0000 2026",
+    "id_str": "2128513411751498116",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Introducing Variadic — the OSS-first company behind Reylo, Pullfrog, and much more coming soon\n\nI've raised $4m from @a16z, @rauchg, and @dok2001  to build next-gen devtools for the era of agent-written software",
+    "quoted_tweet": null,
+    "url": "https://x.com/colinhacks/status/2128523369670922554",
+    "time": "2026-12-04 00:14",
+    "created_at": "Thu Dec 03 16:14:52 +0000 2026",
+    "id_str": "2128523369670922554",
+    "is_retweet": true
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Max Spero, \"the internet slop janitor,\" is the co-founder and CEO of Pangram, an AI detector with a false positive rate of just one in 10,000.\n\nHis bet is that the smarter AI models get, the easier their writing is to spot, because post-training reinforces each model's own signature.\n\nPangram learns what human writing looks like from text written before ChatGPT existed and catches tells no single sentence might give away. The mission is to build something net positive for an AI-forward world.\n\nMax joins a16z's Olivia Moore to discuss why AI writing lands in the median, what earns something the slop label, and Pangram's expansion from text into image and video detection.\n\n0:40 From self-driving cars to AI text detection\n1:48 A one in 10,000 false positive rate\n3:37 Why Pangram waited on schools\n6:05 Training only on pre-ChatGPT text\n8:51 From \"delve\" to \"load-bearing\"\n14:02 Smarter models, more distinctive\n15:48 Why AI writing can't make you an outlier\n17:24 Writing is the process of thinking\n19:13 Nobody likes being tricked by AI\n23:55 Slop means externalizing your costs\n27:00 Labeling AI writing on Substack\n34:14 How to read a false positive\n37:58 Why nobody wants an all-AI feed\n41:46 Scanning social media for AI\n43:44 Why the bot problem keeps growing\n49:08 What's next for Pangram\n\nYouTube: https://youtu.be/2q3hhDDmgpQ\n\n@max_spero_ @pangram @omooretweets",
+    "quoted_tweet": {
+      "author": "Max Spero",
+      "username": "max_spero_",
+      "text": "I'm excited to announce our $50m Series A, led by a16z, with participation from Menlo Ventures, Firstmark, ScOp Venture Capital, and Haystack.\n\n2026 has been an incredible year for @pangram. We went from a little-known AI detector to being recognized globally as the gold standard solution. This year, we shipped our Chrome Extension, Pangram 4, Pangram Image, and video detection. Everyone at Pangram has worked so hard and I'm incredibly proud of what we've been able accomplish as a small team. \n\nWhile it feels like there is so much to celebrate, I know we are still at the very beginning. We need to continue building for a future where humans are valued and AI is increasingly capable.\n\nThank you all for following along on our journey so far, and I'm so excited to show you all what's next."
+    },
+    "url": "https://x.com/a16z/status/2128523463010713919",
+    "time": "2026-12-04 00:15",
+    "created_at": "Thu Dec 03 16:15:14 +0000 2026",
+    "id_str": "2128523463010713919",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Max Spero of @Pangram on the cost of AI writing: it pulls you toward the median and away from the people you're writing to.\n\n\"In something like a YC application, founders need to be an outlier in one way or another. And whenever you use AI, you're just not gonna produce outliers, especially for writing or describing your own thinking.\"\n\n\"You're just gonna produce something that's somewhat median that sounds like the other applications. Even if it is good by some pre-AI quality standards, it doesn't stand out in the same way.\"\n\n\"It's obviously incredibly important for applications. But also it's just important for personal communication and life in general.\"\n\n\"I write emails to friends and family and colleagues, and I never let AI write for me because I think it's just a very personal thing.\"\n\n\"Even if Claude could polish it and make it better by some objective quality standard, that's not what I want. My goal of communication is to connect with the other person.\"\n\n@max_spero_",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Max Spero, \"the internet slop janitor,\" is the co-founder and CEO of Pangram, an AI detector with a false positive rate of just one in 10,000.\n\nHis bet is that the smarter AI models get, the easier their writing is to spot, because post-training reinforces each model's own signature.\n\nPangram learns what human writing looks like from text written before ChatGPT existed and catches tells no single sentence might give away. The mission is to build something net positive for an AI-forward world.\n\nMax joins a16z's Olivia Moore to discuss why AI writing lands in the median, what earns something the slop label, and Pangram's expansion from text into image and video detection.\n\n0:40 From self-driving cars to AI text detection\n1:48 A one in 10,000 false positive rate\n3:37 Why Pangram waited on schools\n6:05 Training only on pre-ChatGPT text\n8:51 From \"delve\" to \"load-bearing\"\n14:02 Smarter models, more distinctive\n15:48 Why AI writing can't make you an outlier\n17:24 Writing is the process of thinking\n19:13 Nobody likes being tricked by AI\n23:55 Slop means externalizing your costs\n27:00 Labeling AI writing on Substack\n34:14 How to read a false positive\n37:58 Why nobody wants an all-AI feed\n41:46 Scanning social media for AI\n43:44 Why the bot problem keeps growing\n49:08 What's next for Pangram\n\nYouTube: https://youtu.be/2q3hhDDmgpQ\n\n@max_spero_ @pangram @omooretweets"
+    },
+    "url": "https://x.com/a16z/status/2128538572873662633",
+    "time": "2026-12-04 01:15",
+    "created_at": "Thu Dec 03 17:15:16 +0000 2026",
+    "id_str": "2128538572873662633",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Replit's first employee was an 18-year-old who ran away from home. @amasad on the early team skipping FAANG candidates for misfits as a deliberate choice:\n\n\"This kid didn't wanna stay in his hometown or school. He was having trouble with his parents. He was a good programmer. He came to the city, and somehow we found him.\"\n\n\"I think he was taking a bootcamp and he was using Replit, and we found him through that. And he stayed with us for five years.\"\n\n\"We really thought really hard about our interview process and took bets on people. Early on, we would actually not interview FAANG people because we knew they would never join.\"\n\n\"We just interviewed misfits and kids and dropouts and runaways and all that.\"\n\nAmjad Masad on Second Time Founders Podcast (2023)",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16z/status/2128553660892459374",
+    "time": "2026-12-04 02:15",
+    "created_at": "Thu Dec 03 18:15:14 +0000 2026",
+    "id_str": "2128553660892459374",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Max Spero of @Pangram explains why AI-generated text isn't becoming less detectable as the models become smarter:\n\n\"I found definitely in text the models are improving in capabilities. But not in a way that makes them less distinctive.\"\n\n\"They're getting more distinctive as RL and post-training kind of shapes their preferences in a very distinctive way where they prefer correctness, but they also prefer their own aesthetic preference.\"\n\n\"In writing, even though they're very, very smart and they can imitate styles well, they still have enough preferences that they're very detectable.\"\n\n@max_spero_",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Max Spero, \"the internet slop janitor,\" is the co-founder and CEO of Pangram, an AI detector with a false positive rate of just one in 10,000.\n\nHis bet is that the smarter AI models get, the easier their writing is to spot, because post-training reinforces each model's own signature.\n\nPangram learns what human writing looks like from text written before ChatGPT existed and catches tells no single sentence might give away. The mission is to build something net positive for an AI-forward world.\n\nMax joins a16z's Olivia Moore to discuss why AI writing lands in the median, what earns something the slop label, and Pangram's expansion from text into image and video detection.\n\n0:40 From self-driving cars to AI text detection\n1:48 A one in 10,000 false positive rate\n3:37 Why Pangram waited on schools\n6:05 Training only on pre-ChatGPT text\n8:51 From \"delve\" to \"load-bearing\"\n14:02 Smarter models, more distinctive\n15:48 Why AI writing can't make you an outlier\n17:24 Writing is the process of thinking\n19:13 Nobody likes being tricked by AI\n23:55 Slop means externalizing your costs\n27:00 Labeling AI writing on Substack\n34:14 How to read a false positive\n37:58 Why nobody wants an all-AI feed\n41:46 Scanning social media for AI\n43:44 Why the bot problem keeps growing\n49:08 What's next for Pangram\n\nYouTube: https://youtu.be/2q3hhDDmgpQ\n\n@max_spero_ @pangram @omooretweets"
+    },
+    "url": "https://x.com/a16z/status/2128568761158689111",
+    "time": "2026-12-04 03:15",
+    "created_at": "Thu Dec 03 19:15:14 +0000 2026",
+    "id_str": "2128568761158689111",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "AI can help you understand exactly why you need a biopsy, but you can still get stuck waiting weeks for someone to perform it.\n\nHealthcare's bottleneck is now physical: human hands. Robots are starting to close that gap:\n\n- In about 1/6 US knee replacements, a robot is already in the operating room\n- The FDA just authorized the first blood-drawing robot, letting one human phlebotomist supervise 3 robots at once\n- Robotic ultrasound is headed to market, and some companies are building surgical robots that can learn any surgery\n\nWhy some of the best robotics businesses may be built in healthcare:\n\n1. The economics: robots extend surgeons and specialists who are scarce and highly paid, so hospitals will pay for them\n2. The moats: FDA clearance takes years of clinical evidence, and training data means partnering with hospitals and top surgeons\n3. The timing: pre-trained robotics models and simulation mean teams no longer build every system from scratch\n\n\"From narrow hands to infinite hands: that's the promise of infinite healthcare in the physical world. It's time to build it.\"\n\nFull piece from a16z's Eva Steinman, Daisy Wolf, and Oliver Hsu: https://www.a16z.news/p/infinite-hands-healthcares-robotics",
+    "quoted_tweet": {
+      "author": "Eva Steinman",
+      "username": "evajsteinman",
+      "text": "Healthcare is entering its robotics era. \n\nThe ambition is infinite hands: technology that makes a specialist's physical skills available to patients everywhere.\n\n@a16z @daisydwolf @oyhsu https://x.com/i/article/2128567471531798528"
+    },
+    "url": "https://x.com/a16z/status/2128583810971513188",
+    "time": "2026-12-04 04:15",
+    "created_at": "Thu Dec 03 20:15:02 +0000 2026",
+    "id_str": "2128583810971513188",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Ali Ghodsi of @Databricks on the CEO skill he learned from being uprooted as a kid:\n\n\"I had the privilege of being moved around in between lots of different environments, lots of different schools, different countries, different religions, different socioeconomic statuses.\"\n\n\"What it kind of taught me, painfully, is that you can kind of simulate and put yourself in someone else's shoes, and that's extremely important as a CEO.\"\n\n\"You have your customers, you have your employees. You have product people, you have salespeople, you have HR people, you have marketing people, finance people. How do they think? How are they going to react? How do you get them motivated to all work towards the same goal?\"\n\n\"The most important thing is can you simulate backwards? How are they thinking? How are they going to perceive the messages you're telling them?\"\n\n\"That's why whenever people ask me, 'Oh, I don't want to move to that city because my kids are this age. I don't want them to leave school.' I say, 'No, no, no, do it to them. Uproot them. Move them between different schools. Make it hell for them. It's awesome.'\"\n\n@alighodsi at the Axios AI+ SF Summit (2024)",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16z/status/2128598961372229653",
+    "time": "2026-12-04 05:15",
+    "created_at": "Thu Dec 03 21:15:14 +0000 2026",
+    "id_str": "2128598961372229653",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Medical and healthcare robotics drew just $1.9B of the $27.6B that went into robotics startups in 2025, about 7%.\n\nHumanoid robotics alone raised over $6B. Defense, industrial, and consumer robotics each raised more than 2x what medical did.\n\na16z's Eva Steinman, Daisy Wolf, and Oliver Hsu see that gap as an opportunity:\n\n\"We believe some of the best businesses in robotics will be built in healthcare: the economics are better than in most fields robots are built for today, data and regulatory hurdles create real moats, and improvements in the technical foundation for general-purpose robots are lowering what it costs to build.\"\n\nFull piece: https://www.a16z.news/p/infinite-hands-healthcares-robotics",
+    "quoted_tweet": {
+      "author": "Eva Steinman",
+      "username": "evajsteinman",
+      "text": "Healthcare is entering its robotics era. \n\nThe ambition is infinite hands: technology that makes a specialist's physical skills available to patients everywhere.\n\n@a16z @daisydwolf @oyhsu https://x.com/i/article/2128567471531798528"
+    },
+    "url": "https://x.com/a16z/status/2128614008324579637",
+    "time": "2026-12-04 06:15",
+    "created_at": "Thu Dec 03 22:15:01 +0000 2026",
+    "id_str": "2128614008324579637",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Adam Neumann on why top-down management fails with great talent:\n\n\"Top-to-bottom means you think because someone reports in to you, they have to do what you say. But it's not true. This is not a dictatorship. They have free will.\"\n\n\"If you hired someone, they're really talented, they'll go work elsewhere. The more talented they are, the more the top-to-bottom does not work. They won't be willing to do it. They shouldn't.\"\n\n\"Great talent is not willing to be managed like this. Great talent wants to be inspired, wants me to see the full version of themselves even more than they see it, and they want the room to make mistakes, but also to grow.\"\n\n\"If you think they need to do what you said because you're their boss, you've already lost, and it's a matter of time till it doesn't work out. If they're okay with it... There's no chance you're getting the best out of them.\"\n\n@AdamNeumann w/ @StevenBartlett",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16z/status/2128629129012752564",
+    "time": "2026-12-04 07:15",
+    "created_at": "Thu Dec 03 23:15:07 +0000 2026",
+    "id_str": "2128629129012752564",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Cryptographer Ian Miers on how to read the next AI cryptography rumor:\n\n\"This will not be the last time we hear rumors from AI labs about results. This will not be the last time AI labs have results, because as Anne said, they will be looking at this, and that actually is a good thing because this is how we get warnings, right?\"\n\n\"We now know to look more at the math for these particular type of lattices that are being used to secure things against a quantum computer that, to emphasize, does not exist yet.\"\n\n\"This will not be the last time we hear rumors about exploits. And so when that happens, don't panic based off of rumors alone, because they're being played by a game of telephone where precisely the details that matter are getting lost.\"\n\n\"You will hear these rumors, but you won't be able to assess them, and this is just going to be this awkward fact of life as we work through the best way to disclose these things.\"\n\n@secparam",
+    "quoted_tweet": {
+      "author": "a16z Frontier",
+      "username": "a16zfrontier",
+      "text": "As AI labs tackle the math behind modern cryptography, the world’s security assumptions are being put to the test. \n\nIn this new era of research, how should we think about risk? How do you tell whether a new result changes what an attacker can actually do — and what we might need to do to stay safe?\n\nAnd, as the NSA urges organizations to speed up the move to post-quantum cryptography, we no longer have the luxury of time.\n\n@rhackett talks with @secparam, @SuccinctJT, and @AnneNeuberger about the assumptions behind everyday cryptography, what cryptographers look for when a lab announces a new result, and how banks, governments, and security teams can prepare for an upgrade before they have to make one in a crisis.\n\nIn this episode: \n\n01:21 – What we'd tell the president\n04:56 – In theory vs. in practice, and what a smoothie can teach us about one-way functions\n09:40 – What P vs. NP has to do with cryptography\n16:59 – Why the lattice result caused a panic (and the case for not panicking)\n19:43 – Why we’ll keep hearing rumors like this\n24:05 – What happens when only AI labs can test their most capable models?\n27:00 – How military allies coordinate encryption upgrades\n32:37 – Why hardware wallets and satellites are so hard to upgrade\n41:35 – What happens if you can’t trust a software update?\n44:42 – The case for signing critical updates three different ways\n46:40 – How to rehearse an upgrade before a crisis\n52:19 – Where to start with a cryptographic inventory\n54:21 – What to ask the next time someone says encryption is broken"
+    },
+    "url": "https://x.com/a16z/status/2128644249776439393",
+    "time": "2026-12-04 08:15",
+    "created_at": "Fri Dec 04 00:15:12 +0000 2026",
+    "id_str": "2128644249776439393",
+    "is_retweet": false
+  }
+]
