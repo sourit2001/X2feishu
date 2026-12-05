@@ -1080,5 +1080,244 @@
     "created_at": "Sat Dec 05 19:01:49 +0000 2026",
     "id_str": "2129290161989042477",
     "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "马斯克今天表示 $SPCX 观察到，大型 GPU 集群的租金正在“显著”上涨，而小规模 GPU 集群的租金却在下降\n\n我认为，对 $NBIS, Sharon AI, IREN CoreWeave 等专做 GPU 算力的云服务商来说，这是一个很强的利好信号\n\n马斯克还说, SpaceX 迫切希望租到更多算力，用来运行自家的前沿模型 Grok",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2129333094318854452",
+    "time": "2026-12-06 05:52",
+    "created_at": "Sat Dec 05 21:52:25 +0000 2026",
+    "id_str": "2129333094318854452",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "You don't need to hire your next 5 people. A 3-person company says it hit an $80M run rate in 7 months with AI agents doing the work.\n\nThe founder sold his last company in 2020. This week he shared how the new one runs (784K views, 6.5K bookmarks):\n→ anything they'd normally hire for, they built an agent for instead, with no contractors\n→ marketing, ad creative, customer support, SEO, QA, product analysis and engineering each have their own agent department\n→ every agent has its own Slack channel and its own memory\n→ one agent's only job is building other agents\n→ agents write down what they learn and suggest improvements, and the humans review them\nHe says revenue grew 25% while he was home with his newborn.\n\nThe $80M is his number and we can't check it. The setup is the part you can copy.\n\nYou don't need a fleet to start. Pick the one job you'd hire for first and give an agent only that job, plus a memory.\n\nThe 4 cards are the job descriptions:\n→ a support agent that answers from your docs and hands you the hard ones\n→ an ad agent that writes new versions from last week's numbers\n→ an SEO agent that finds the pages worth writing first\n→ a memory routine so every agent gets better each week\n\nThey work in ChatGPT, Claude or Grok Bot.\n\nWe built a full set of agent files like these for sales, ops and marketing, with setup guides for Grok Bot, ChatGPT dots and Claude Duet. It's the AI Agents Toolkit. Link in the first reply.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2129319938548711665",
+    "time": "2026-12-06 05:00",
+    "created_at": "Sat Dec 05 21:00:08 +0000 2026",
+    "id_str": "2129319938548711665",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "https://godofprompt.ai/ai-agents-toolkit?utm_source=x&utm_medium=post&utm_campaign=agent-departments",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2129319950674481186",
+    "time": "2026-12-06 05:00",
+    "created_at": "Sat Dec 05 21:00:11 +0000 2026",
+    "id_str": "2129319950674481186",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 这么看起来感觉 Neon 表现最差呀，有没有什么特别适合neon做的工作吗？",
+    "quoted_tweet": null,
+    "url": "https://x.com/citarreikee/status/2129141624685146552",
+    "time": "2026-12-05 17:11",
+    "created_at": "Sat Dec 05 09:11:35 +0000 2026",
+    "id_str": "2129141624685146552",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge Fable 动态版本下就看出差异了。不过不知道其他几个版本是否有动态的。",
+    "quoted_tweet": null,
+    "url": "https://x.com/roofkeeper/status/2129142096166879616",
+    "time": "2026-12-05 17:13",
+    "created_at": "Sat Dec 05 09:13:27 +0000 2026",
+    "id_str": "2129142096166879616",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "这有点反直觉\nAnthropic 首席科学家发了一篇文章，他说外界一直高估了前沿模型的算力需求\nAnthropic 今年发布的大多数Claude模型，包括那些推动了能力前沿的模型，其训练所用计算量都低于1e26 FLOPs\n为什么 1e26 这个数字很重要呢，因为 1e26 是加州 SB 53 的触发线，过了这个数就得按前沿模型报安全框架（ GPT 4.5 大概就是这个计算量）\n现在 A 社说了，其实训练一个危险的前沿模型，根本不需要过线。\nscaling law 不是说算力越大越好吗？为什么训一个前沿模型的算力要求反而在下降呢？\n这是因为 AI 研发生产率被 AI 大幅提升了，现在不需要那么多的计算量也能训练前沿模型。（这何尝不是一种 RSI😂）\n另外，Anthropic 特别强调，现在模型能力的大幅提升，除了预训练之外，其实作用更大的是大规模的RL。\nAnthropic 认为在限制算力不仅要限制预训练的算力，也要限制大规模 RL 的算力。\n但是有趣的地方在于，刚好 MiniMax M4 发了个报告说，大规模 RL 其实不需要英伟达的卡用国产卡就能搞定了。\n这竟然连起来了。",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2129152682414022928",
+    "time": "2026-12-05 17:55",
+    "created_at": "Sat Dec 05 09:55:31 +0000 2026",
+    "id_str": "2129152682414022928",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "全文在此\nhttps://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2129153346791710950",
+    "time": "2026-12-05 17:58",
+    "created_at": "Sat Dec 05 09:58:10 +0000 2026",
+    "id_str": "2129153346791710950",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "连续熬了四个晚上，基本没怎么睡觉，M4终于按期发布，像过年了。不过背后还是很辛苦，坦白说发布前1小时paper还没写完，一边还要准备宣发材料，一边还要和跨时区和十几个合作方去对齐评测结果。这么高强度的工作，我希望短期还是不要再经历了。🤣\n\n但是总之结果还是好的，不管榜单怎么样，目前大家体感还是不错的。\n\n虽然 Mplan的用量比较紧张，不过我们有我们的Tibo @Ronny_MiniMax 给大家重置🫡\n\n不管怎么样，这个模型已经发布了，希望大家可以多用多给我们反馈。\n\n目前已经翻过了一座大山，接下来我们将会去挑战更高的山峰。\n\n作为一个小实验室，面对几万亿刀市值的前沿巨头，我脑子里只有雷军那句话 “后来者总有机会”",
+    "quoted_tweet": {
+      "author": "RyanLee",
+      "username": "RyanLeeMiniMax",
+      "text": "MiniMax M4 is only the start. \nWe’ve found the right path for scaling RL. \nM4.1 is on the way.\n\nI won’t promise it outperforms Opus 5.5, but the gap will keep closing."
+    },
+    "url": "https://x.com/RyanLeeMiniMax/status/2129187740348821720",
+    "time": "2026-12-05 20:14",
+    "created_at": "Sat Dec 05 12:14:50 +0000 2026",
+    "id_str": "2129187740348821720",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@RyanLeeMiniMax 干得不错",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2129197514536706082",
+    "time": "2026-12-05 20:53",
+    "created_at": "Sat Dec 05 12:53:40 +0000 2026",
+    "id_str": "2129197514536706082",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@AlexCaswen wait what?",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2129197998056083925",
+    "time": "2026-12-05 20:55",
+    "created_at": "Sat Dec 05 12:55:35 +0000 2026",
+    "id_str": "2129197998056083925",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "测了两天，简单来说一说 MiniMax M4 吧\n\n首先，M4 是 MiniMax 经历了 M3 的至暗时刻之后，重回一线国模的重要作品，确实还是让人非常惊喜的。用一句话总结的话就是：\n\nM4 的模型通用智能和视觉 Coding 能力显著提升，将 3T 级别模型打到了超低价格。\n\n先说智能方面，AA 的评分是 47 分，位列第 12 位，不过前面 11 个都是闭源模型，所以在开源模型里位列第一，和 Kimi K3.1 Pro 并列。\n\nArena 的评分 Agent 和 Code 方面， M4 都是开源第一。\n\n虽然还有三周今年才结束，但听说其他几家都推迟到1月了，所以 M4 也很可能成为今年最好的开源模型。\n\n从模型特点方面看，这次 M4 通过自身 Coding 能力的提升，泛化地大幅提升了平面设计、HTML 视频、3D 游戏等能力，小红书上已经被这些刷屏。\n\n小游戏方面，我用滑雪游戏实测，M4 的表现是比 Sol 要强的，但确实不如 Opus 5.5。\n\n网页设计方面，上周末在线下 Demo 的时候，我顺手帮科技早知道做了一个官网，Neon 自行设计了一个类似网易云音乐的黑胶唱片动画（对应logo里的黑胶以及播客主题），非常完美，直接被官方采纳了。在我拿到 M4 之后也做了一个，M4 设计的显得更为花哨，增加了早晨太阳升起的网页动画元素，但两者设计风格切实非常相近。\n\n后来我观察到 M4 虽然具备类似 Opus 5.5 的 code 出网页和视频的能力，但审美方面，M4 的审美取向还是挺独特的，审美方面远超 DS Flash，比 Sol 也好很多，但和 Neon 、Fable 明显差一截。这方面我做了一个盲测，可以在回复里看到，虽然是个非常简单的任务，M4 还是 coding 出了一个很花哨的动画效果，并且用代码绘制了一个自带光照效果的橘子，我认为这个任务还蛮能体现 M4 的审美和行为走向的。\n\nM4 的性价比还是很高的，3T 模型，开源第一，有一定审美，但百万 Token 价格却比 许多没这么大的国产模型和 GPT Terra 还要便宜一些。比较遗憾的是 M4 和最近发布的诸多模型一样，都有雷霆大思考的问题，做个网页，十分钟起步，在使用体验上是有点慢的。\n\n每次大家提到国产模型的高价格都说摇着头说是客观条件，可为什么 DeepSeek 和 MiniMax 能把价格打下来呢？这真是一个很有值得深挖的话题。\n\n最近观察到一些朋友都觉得国内模型挺悲观的，因为显卡非常短缺，并且蒸馏的羊肠小道也被关闭了。不过我倒是觉得还好，因为我一直相信随着模型的智能越来越强，对自身模型训练和推理的算法的提升一定是指数级的。\n\n不过我观察到一个很有意思的现象，这周看到 Anthropic 首席科学家发了一篇文章，他说外界一直高估了前沿模型的算力需求。\n\n像 Anthropic 今年发布的大多数 Claude 模型，包括那些推动了能力前沿的模型，其训练所用计算量都低于1e26 FLOPs（大概是 GPT 4.5 的计算量）。\n\n欸，scaling law 不是说算力越大越好吗？为什么训一个前沿模型的算力要求反而在下降呢？\n\n这是因为 AI 研发生产率被 AI 大幅提升了，现在不需要那么多的计算量也能训练前沿模型。（这何尝不是一种 RSI😂）\n\n另外，Anthropic 特别强调，现在模型能力的大幅提升，除了预训练之外，其实作用更大的是大规模的RL。\n\n刚好 MiniMax M4 发模型的时候带了个很重要的报告《在算力约束下追求智能前沿》（感觉国内每家模型公司看到这个标题都忍不住读一读），M4 的报告里提到说大规模 RL 非常重要，M4 的 RL 部分的算力是预训练的五分之一，并且还未见饱和，官方还说未来打算把 RL 的算力比例提到 50%。\n\n官方说，M4 的设计原则之一，就是让模型在不同芯片家族上都能高效跑。为此他们把单个 token 的显存占用压到极限，KV 缓存只有上一代的四分之一，还把长上下文直接放到固态硬盘。这些事情都是为了能缓解异构计算池的算力瓶颈，让多样的加速卡都能拿来加速模型研发。\n\n这样，一切就都连起来了。\n\n结论很清晰，今天国模的算力毫无疑问是非常紧缺的。\n\n但算力紧缺并非追求前沿智能的的绝对瓶颈，同时 RSI 也会大幅提高模型训练效率。\n\n不管外界发生什么，我们依然要在前沿智能方向上继续持续追赶，我们也只能全力追赶。",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2129202188060971048",
+    "time": "2026-12-05 21:12",
+    "created_at": "Sat Dec 05 13:12:14 +0000 2026",
+    "id_str": "2129202188060971048",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "几个模型的审美盲测\nhttps://x.com/oran_ge/status/2129074793160871948",
+    "quoted_tweet": {
+      "author": "Orange AI",
+      "username": "oran_ge",
+      "text": "比较不同模型的审美很有意思\n早晨分别用 Fable、Neon、Sol、M4 做了四个个人主页\n大家觉得哪个模型的审美最好呢？\n这是一个盲测，图片顺序是打乱的"
+    },
+    "url": "https://x.com/oran_ge/status/2129202316683378860",
+    "time": "2026-12-05 21:12",
+    "created_at": "Sat Dec 05 13:12:45 +0000 2026",
+    "id_str": "2129202316683378860",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 他在自己独特的华理审美之路上走了很远，反正我欣赏不来",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiatouguonan01/status/2129203586534137978",
+    "time": "2026-12-05 21:17",
+    "created_at": "Sat Dec 05 13:17:48 +0000 2026",
+    "id_str": "2129203586534137978",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@roofkeeper M4 也有动态，但有花哨了",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2129208805246591018",
+    "time": "2026-12-05 21:38",
+    "created_at": "Sat Dec 05 13:38:32 +0000 2026",
+    "id_str": "2129208805246591018",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@citarreikee neon 文采飞扬",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2129208907512037695",
+    "time": "2026-12-05 21:38",
+    "created_at": "Sat Dec 05 13:38:56 +0000 2026",
+    "id_str": "2129208907512037695",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@xiatouguonan01 还是比 gpt 好一些的 😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2129209899200745658",
+    "time": "2026-12-05 21:42",
+    "created_at": "Sat Dec 05 13:42:53 +0000 2026",
+    "id_str": "2129209899200745658",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 便宜是真便宜 就是每次都得先去倒杯水回来再看 🫠",
+    "quoted_tweet": null,
+    "url": "https://x.com/lanyang_ai/status/2129217203312746859",
+    "time": "2026-12-05 22:11",
+    "created_at": "Sat Dec 05 14:11:54 +0000 2026",
+    "id_str": "2129217203312746859",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@lanyang_ai 我为什么测两天，有几个任务8小时才出来",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2129218210134364377",
+    "time": "2026-12-05 22:15",
+    "created_at": "Sat Dec 05 14:15:54 +0000 2026",
+    "id_str": "2129218210134364377",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 只是预训练",
+    "quoted_tweet": null,
+    "url": "https://x.com/indigox/status/2129254631473914198",
+    "time": "2026-12-06 00:40",
+    "created_at": "Sat Dec 05 16:40:38 +0000 2026",
+    "id_str": "2129254631473914198",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "我查到的信息是包含全部的\nThe quantity of computing power described in paragraph (1) shall include computing for the original training run and for any subsequent fine-tuning, reinforcement learning, or other material modifications the developer applies to a preceding foundation model.",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2129343195750510858",
+    "time": "2026-12-06 06:32",
+    "created_at": "Sat Dec 05 22:32:33 +0000 2026",
+    "id_str": "2129343195750510858",
+    "is_retweet": false
+  },
+  {
+    "username": "lijigang",
+    "nickname": "李继刚",
+    "text": "AI 在前面跑，边跑边抛答案；\n人在后面追，边追边找问题。",
+    "quoted_tweet": null,
+    "url": "https://x.com/lijigang/status/2129232708828381195",
+    "time": "2026-12-05 23:13",
+    "created_at": "Sat Dec 05 15:13:31 +0000 2026",
+    "id_str": "2129232708828381195",
+    "is_retweet": false
   }
 ]
