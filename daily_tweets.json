@@ -419,5 +419,86 @@
     "created_at": "Thu Dec 03 04:40:04 +0000 2026",
     "id_str": "2128348520893857854",
     "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit 我去 这波比特币跌麻了",
+    "quoted_tweet": null,
+    "url": "https://x.com/xminipopo/status/2129011686325780951",
+    "time": "2026-12-05 08:35",
+    "created_at": "Sat Dec 05 00:35:15 +0000 2026",
+    "id_str": "2129011686325780951",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@xminipopo Update: https://x.com/aleabitoreddit/status/2129003591193252236?a=7zKKxeVkBwrAlX6OVSs&s=46",
+    "quoted_tweet": {
+      "author": "Serenity",
+      "username": "aleabitoreddit",
+      "text": "OpenAI Frontier Lead Dan Roberts: \"Can confirm we do not have this result\" for a proof of P=BQP\n\nFalse alarm?"
+    },
+    "url": "https://x.com/aleabitoreddit/status/2129014206704079072",
+    "time": "2026-12-05 08:45",
+    "created_at": "Sat Dec 05 00:45:16 +0000 2026",
+    "id_str": "2129014206704079072",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@Moon1ightSt Yeah I’ve never seen it this low either!",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2129015394690351563",
+    "time": "2026-12-05 08:49",
+    "created_at": "Sat Dec 05 00:49:59 +0000 2026",
+    "id_str": "2129015394690351563",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "$GOOGL taking lessons from Nvidia and creating bottlenecks for others.\n\nChannel checks state that Google locked up ~20 million optical DSP capacity to assign to module partners.\n\nHilariously $AAOI faced these same DSP bottlenecks and it’s limiting their 1.6T optical transceiver ramps for other hyperscalers\n\n“our customers are not very happy,” said Dr. Lin talking about the DSP bottleneck. (Prob Amazon, Microsoft lol).\n\nApparently there’s only 40-50 million units for 1.6T DSP supply in 2027 from a Nomura note.\n\nSo depending on the blend/timeframe, it might be a very material % of the world’s yearly capacity that Google secured.\n\n$NVDA started the trend…. But capacity allocation game theory for upstream optical components like lasers + DSP\n\nIs going to get more heated soon.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2129209352020275701",
+    "time": "2026-12-05 21:40",
+    "created_at": "Sat Dec 05 13:40:42 +0000 2026",
+    "id_str": "2129209352020275701",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but I found out they actually go to GPT-4.1 mini/4o.\n\nHeads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. That is no longer possible (a general problem with research on older models).",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129268121307414610",
+    "time": "2026-12-06 01:34",
+    "created_at": "Sat Dec 05 17:34:14 +0000 2026",
+    "id_str": "2129268121307414610",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "You ask AI to write for you and get the same bland text everyone else gets. An Anthropic engineer asks it to edit instead, and keeps his own voice.\n\nFelix Rieseberg builds at Anthropic and says plenty of engineers there studied poetry. His post on writing with AI got 148K views and 1.6K bookmarks this week. Its title: the slop machine is a great editor.\n\nYou bring the messy thinking, and the AI asks questions until you know what you mean. Every sentence stays yours.\n\nHis prompt, for when you don't know yet what you're trying to say:\n\nPrompt 1: Think it through\n\"I want to write about [topic], but I don't know exactly what I'm trying to say. Help me understand my own thoughts, beliefs, and opinions. Regularly explain my own thoughts to me in your own words so I gain perspective on what I'm actually trying to say. Bring up perspectives I may have missed, and challenge me the way a skeptical reader would. Make sure we pin down who the audience is, why we want them to read our text, and what we'd like them to do. For now, don't write any prose for me. Here's what I'm thinking: [paste your messy notes]\"\n\nThree more we use once there's a draft:\n\nPrompt 2: Skeptical reader\n\"Read my draft as [reader], who is busy and doubts what I'm saying. Go paragraph by paragraph. Mark the exact sentence where you'd stop reading and why, every claim you don't believe yet and what proof would convince you, and any line you had to read twice. Don't rewrite anything. Give me a list I can fix myself, worst problem first.\"\n\nPrompt 3: Cut pass\n\"Cut this draft by 30% and keep my voice. Only delete. Don't add new words and don't swap mine for fancier ones. Remove repeats, warm-up sentences and anything the reader already knows. Show me the cut version, then list every sentence you removed so I can put back what matters.\"\n\nPrompt 4: Voice check\n\"Here are 3 things I wrote that sound like me: [paste]. Now read this draft: [paste]. Highlight every line that sounds more like a generic AI than like me: stock phrases, safe filler, words I never use. For each one, tell me what it breaks compared with my samples. Don't suggest replacements. I'll rewrite them myself.\"\n\nThe words people remember are the ones only you would write. Let the AI ask the questions.\n\nMore prompts for writing, marketing and work are in our prompt library: 7,900+ prompts in 18 categories. Link in the first reply.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2129259774537773541",
+    "time": "2026-12-06 01:01",
+    "created_at": "Sat Dec 05 17:01:04 +0000 2026",
+    "id_str": "2129259774537773541",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "https://godofprompt.ai/prompt-library?utm_source=x&utm_medium=post&utm_campaign=felix-editor",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2129259786592309481",
+    "time": "2026-12-06 01:01",
+    "created_at": "Sat Dec 05 17:01:07 +0000 2026",
+    "id_str": "2129259786592309481",
+    "is_retweet": false
   }
 ]
