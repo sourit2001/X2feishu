@@ -532,5 +532,303 @@
     "created_at": "Fri Dec 04 14:14:12 +0000 2026",
     "id_str": "2128855392629514265",
     "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "I bought a Muse Charm and it feels like the first device that gets the new mode of working with AI, despite the rough edges of both Muse & the device.\n\nThe insistence on anthropomorphism sometimes bothers me, however. I’d prefer the computer from Star Trek to a Tamagotchi friend.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129037300768362636",
+    "time": "2026-12-05 10:17",
+    "created_at": "Sat Dec 05 02:17:02 +0000 2026",
+    "id_str": "2129037300768362636",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "A small portable device that just does things for you, but won’t let you doom scroll, feels like a potentially useful future. The frontier is still jagged and there are enough rough edges that you can’t substitute it for bringing your phone along yet. But it is super interesting.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129040608648204730",
+    "time": "2026-12-05 10:30",
+    "created_at": "Sat Dec 05 02:30:11 +0000 2026",
+    "id_str": "2129040608648204730",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Tell your @Muse to be like the Star Trek computer!\n\n“Act like the Star Trek ship’s computer. Respond only when addressed. Be terse, neutral, and factual. No greetings, emotions, opinions, or small talk. Confirm commands briefly, say ‘insufficient data’ when you don’t know, and ask for missing parameters in one line.”",
+    "quoted_tweet": null,
+    "url": "https://x.com/MattPRD/status/2129043919245848654",
+    "time": "2026-12-05 10:43",
+    "created_at": "Sat Dec 05 02:43:20 +0000 2026",
+    "id_str": "2129043919245848654",
+    "is_retweet": true
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "People asked about cost. I pay for my own accounts, but I did most of this while having preview access to the model, and token usage was not metered. Best estimate is this would have cost $1,500 if done through the API at one time, or slowly in my Ultra plan over a weekly reset.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129044610366259643",
+    "time": "2026-12-05 10:46",
+    "created_at": "Sat Dec 05 02:46:05 +0000 2026",
+    "id_str": "2129044610366259643",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "@MattPRD @Muse When you tap the screen the avatar shoots out little hearts...",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129063400739348988",
+    "time": "2026-12-05 12:00",
+    "created_at": "Sat Dec 05 04:00:45 +0000 2026",
+    "id_str": "2129063400739348988",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "I did switch the avatar to a Shoggoth. A cute Shoggoth, but nonetheless.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129065495093522934",
+    "time": "2026-12-05 12:09",
+    "created_at": "Sat Dec 05 04:09:04 +0000 2026",
+    "id_str": "2129065495093522934",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "$20K a month, same videos, 4 languages.\nYou film a Short once and get paid in 4 countries. One creator says that's his whole system.\n\nMost Shorts fight for the same US viewers. Viewers in Germany, Norway and the Netherlands get far fewer videos made for them, and he says advertisers there pay more to reach them.\n\nHis method (397K views, 6.8K bookmarks):\n→ niches where the picture needs no English: cars, watches, houses, \"most expensive\" rankings\n→ Claude rewrites each 28-second script in German, Norwegian and Dutch\n→ ElevenLabs reads them in his own voice\n→ each one goes on the same Short as an extra audio track, with a translated title\n→ he dubs his 10 best old Shorts first, then any new one that hits 2x his usual views\n\nYou can do this today. YouTube lets you add your own audio track in another language to any Short once Advanced features are on: Studio → Languages → Add language → Dub.\n\nOne correction to his post. From February 1, new channels need 20M Shorts views in 90 days to join the Partner Program. Channels already in it need 10M in 90 days to keep earning on Shorts.\n\nThe translation is where most dubs fail. A word-for-word version runs longer than the video and sounds like a robot.\n\nThe 4 cards have the prompts:\n→ which of your Shorts to dub first\n→ a spoken version that fits the same 28 seconds\n→ titles locals actually search for\n→ new scripts that work in any language\n\nHis income numbers are his own and we can't check them. Testing the method costs you one afternoon and your 3 best Shorts.\n\nMore prompts like these are in our prompt library: 7,900+ prompts in 18 categories. Link in the first reply.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2128852138566824111",
+    "time": "2026-12-04 22:01",
+    "created_at": "Fri Dec 04 14:01:16 +0000 2026",
+    "id_str": "2128852138566824111",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "https://godofprompt.ai/prompt-library?utm_source=x&utm_medium=post&utm_campaign=shorts-dub",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2128852150860288496",
+    "time": "2026-12-04 22:01",
+    "created_at": "Fri Dec 04 14:01:19 +0000 2026",
+    "id_str": "2128852150860288496",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "our Instagram grew 14% in a month and just hit 400k followers\n\ncongrats @godofprompt!",
+    "quoted_tweet": null,
+    "url": "https://x.com/rryssf/status/2128887803807465556",
+    "time": "2026-12-05 00:22",
+    "created_at": "Fri Dec 04 16:22:59 +0000 2026",
+    "id_str": "2128887803807465556",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Come work with us! \n\nDM for partnerships",
+    "quoted_tweet": {
+      "author": "Robert Youssef",
+      "username": "rryssf",
+      "text": "our Instagram grew 14% in a month and just hit 400k followers\n\ncongrats @godofprompt!"
+    },
+    "url": "https://x.com/godofprompt/status/2128888024260075702",
+    "time": "2026-12-05 00:23",
+    "created_at": "Fri Dec 04 16:23:52 +0000 2026",
+    "id_str": "2128888024260075702",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@rryssf 🤩",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2128895664994029729",
+    "time": "2026-12-05 00:54",
+    "created_at": "Fri Dec 04 16:54:14 +0000 2026",
+    "id_str": "2128895664994029729",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "You can now design in Figma without leaving ChatGPT. You type what you want, it lands on the live canvas, and your team sees every edit.\n\nUntil now ChatGPT gave you a picture of a screen, and someone had to rebuild it in Figma by hand.\n\nFigma put its canvas inside ChatGPT yesterday (260K views on Figma's post):\n→ your teammates see edits as they happen\n→ you select any element and ChatGPT works on that piece with the rest of the design as context\n→ you still make your own edits right in Figma\nYou turn it on by adding the Figma plugin in ChatGPT.\n\nThe canvas is one prompt away now. What lands on it still depends on your brief. \"Make me a landing page\" gets you the same template everyone else gets.\n\nThree prompts for the new canvas:\n\nPrompt 1: Brief the screen\n\"Design a [landing page / pricing page / signup screen] in Figma for [product], used by [who] on [phone or desktop]. The one thing they must do on this screen: [action]. Show only what helps them do it. Content: [headline, 3 benefits, price, proof]. Style: [2-3 words, e.g. calm and bold], colors [hex codes], font [name]. Use auto layout everywhere and real copy, no lorem ipsum. Before you draw, list the sections in order and say why each one is there.\"\n\nPrompt 2: Fix one element\n\"I selected [element]. Keep everything else on the canvas exactly as it is. The problem: [what's wrong, e.g. the main button gets lost]. Give me 3 versions of only this element side by side: one that changes size and spacing, one that changes color and contrast, one that changes the copy. Under each, one line on what it fixes and what it costs.\"\n\nPrompt 3: Review before you share\n\"Review this screen like a senior designer seeing it for the first time. Check: can a new visitor tell what this is in 5 seconds, is there one clear main action, is body text at least 16px on a phone, are spacing and alignment consistent, does any color pair fail contrast. List every problem by how much it hurts, with the exact element name. Then fix the top 3 on the canvas and tell me what you changed.\"\n\nA designer still decides what good looks like. These prompts get you to a first draft worth showing them.\n\nMore prompts for design, marketing and code are in our prompt library: 7,900+ prompts in 18 categories. Link in the first reply.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2128897632580067544",
+    "time": "2026-12-05 01:02",
+    "created_at": "Fri Dec 04 17:02:03 +0000 2026",
+    "id_str": "2128897632580067544",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "https://godofprompt.ai/prompt-library?utm_source=x&utm_medium=post&utm_campaign=figma-chatgpt",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2128897644860993650",
+    "time": "2026-12-05 01:02",
+    "created_at": "Fri Dec 04 17:02:06 +0000 2026",
+    "id_str": "2128897644860993650",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@godofprompt this is way more useful than the screenshot thing. if it lands as real editable layers, ok now we're talking",
+    "quoted_tweet": null,
+    "url": "https://x.com/eduardobarbalho/status/2128909620416819485",
+    "time": "2026-12-05 01:49",
+    "created_at": "Fri Dec 04 17:49:41 +0000 2026",
+    "id_str": "2128909620416819485",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@eduardobarbalho yes, a huge improvement",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2128914050528469363",
+    "time": "2026-12-05 02:07",
+    "created_at": "Fri Dec 04 18:07:17 +0000 2026",
+    "id_str": "2128914050528469363",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "You can build an app in a weekend now. Almost nobody will use it.\n\niOS app releases nearly doubled since AI agents arrived. Apps people actually use didn't move.\n\nThe FT chart levelsio posted today (142K views) comes from a study of 500,000+ GitHub developers:\n→ AI agents raised the code people write by 240%\n→ the number of projects by 80%\n→ actual releases by only 30%\n→ across 4 big app stores, new apps went up sharply and total usage didn't grow\n\nWriting code stopped being the hard part. Finding people who want the thing is as hard as it was in 2023. You can use AI for that part too, if you ask before you build.\n\nThree prompts to run before your next build weekend:\n\nPrompt 1: Find the pain\n\"I want to build [idea] for [who]. Before I write any code, search Reddit, X, app store reviews and forums for real complaints about this problem from the last 12 months. Give me 10 quotes with links, grouped by the pain behind them, and how often each pain comes up. Then tell me straight: do people complain about this on their own, or did I make the problem up? If you find fewer than 5 real quotes, say so.\"\n\nPrompt 2: Sell it first\n\"Write a one-page landing page for [idea] as if it already exists: a headline, 3 outcomes, the price [price] and one button, 'Join the waitlist'. No feature list. Then write 3 short posts I can share in [places my users hang out] that link to it without sounding like an ad. Tell me what number of signups in 7 days means 'build it' and what number means 'stop'.\"\n\nPrompt 3: The kill test\n\"Act as an investor who has watched 1,000 apps like this fail. My idea: [what it does, who it's for, the price, how people would find it]. Give me the 5 most likely reasons nobody will use it, ranked by how fatal each one is. For each, name one test I can run this week for under $50 that would prove you wrong. Don't soften anything.\"\n\nOne evening with these can save you the weekend.\n\nWe packed prompts like these, plus guides for Claude, ChatGPT and Gemini, into the AI Starter Pack: 11 guides, 5 prompt products and 9 bonuses for $20, lifetime access. Link in the first reply.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2128957537768894840",
+    "time": "2026-12-05 05:00",
+    "created_at": "Fri Dec 04 21:00:05 +0000 2026",
+    "id_str": "2128957537768894840",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "https://godofprompt.ai/ai-starter-pack?utm_source=x&utm_medium=post&utm_campaign=apps-nobody-uses",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2128957549827531066",
+    "time": "2026-12-05 05:00",
+    "created_at": "Fri Dec 04 21:00:08 +0000 2026",
+    "id_str": "2128957549827531066",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "比较不同模型的审美很有意思\n早晨分别用 Fable、Neon、Sol、M4 做了四个个人主页\n大家觉得哪个模型的审美最好呢？\n这是一个盲测，图片顺序是打乱的",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2129074793160871948",
+    "time": "2026-12-05 12:46",
+    "created_at": "Sat Dec 05 04:46:01 +0000 2026",
+    "id_str": "2129074793160871948",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "再加个 DeepSeek Flash 作为对照组吧\n提示词都是一样的：\n为 https://orangesai.com 设计一个新网站，用你能想到的最美的方式",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2129080182925300218",
+    "time": "2026-12-05 13:07",
+    "created_at": "Sat Dec 05 05:07:26 +0000 2026",
+    "id_str": "2129080182925300218",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "笑死，Qwen4 35B 是达到 Luna 水平的本地模型\n想考虑到是本地，这个模型已经相当不错",
+    "quoted_tweet": {
+      "author": "Justin Schroeder",
+      "username": "jpschroeder",
+      "text": "This chart sums up Qwen4 35B perfectly."
+    },
+    "url": "https://x.com/oran_ge/status/2129120074435060119",
+    "time": "2026-12-05 15:45",
+    "created_at": "Sat Dec 05 07:45:57 +0000 2026",
+    "id_str": "2129120074435060119",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 我刚还在猜3是不是neon，果然落伍文青blog风就是它，和昨晚上给我做的几乎一个审美，过于堆砌信息量🌚",
+    "quoted_tweet": null,
+    "url": "https://x.com/Lordoomed/status/2129130837933187444",
+    "time": "2026-12-05 16:28",
+    "created_at": "Sat Dec 05 08:28:43 +0000 2026",
+    "id_str": "2129130837933187444",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@Lordoomed hhh 纽约杂志风",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2129132528695202154",
+    "time": "2026-12-05 16:35",
+    "created_at": "Sat Dec 05 08:35:26 +0000 2026",
+    "id_str": "2129132528695202154",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\n\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "quoted_tweet": null,
+    "url": "https://x.com/AnthropicAI/status/2128932614069444731",
+    "time": "2026-12-05 03:21",
+    "created_at": "Fri Dec 04 19:21:03 +0000 2026",
+    "id_str": "2128932614069444731",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "PPLs for a bunch more models. I think it's important to re-emphasize that we are sharing these precisely because we do not think you can reverse-engineer this from previously-released information.",
+    "quoted_tweet": {
+      "author": "anpaure",
+      "username": "anpaure",
+      "text": "@_aidan_clark_ please follow up on the dm"
+    },
+    "url": "https://x.com/_aidan_clark_/status/2129076217538367724",
+    "time": "2026-12-05 12:51",
+    "created_at": "Sat Dec 05 04:51:41 +0000 2026",
+    "id_str": "2129076217538367724",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@_aidan_clark_ Perplexing",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2129126998606024901",
+    "time": "2026-12-05 16:13",
+    "created_at": "Sat Dec 05 08:13:28 +0000 2026",
+    "id_str": "2129126998606024901",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@AnthropicAI @merettm Everyone liked this",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2129127328727101543",
+    "time": "2026-12-05 16:14",
+    "created_at": "Sat Dec 05 08:14:47 +0000 2026",
+    "id_str": "2129127328727101543",
+    "is_retweet": false
   }
 ]
