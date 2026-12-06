@@ -1,1 +1,293 @@
-[]
+[
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "Yeah so UK Gov announced a new quantum program today, funding names like $QNT, and naming $SIVE as upstream suppliers (hello IQE too)\n\nThis is not really known, but Sivers is in emerging quantum supply chains already:   \n\n- Sivers is likely in upstream supply chains for $INFQ, Alter for atomic clock stuff \n- Also Toshiba, Alter for quantum communication  \n\nAnd likely others, as seen with the UK Government namedrop today; among the quantum companies there were:  \n1. Aegiq \n2. Diraq \n3. $INFQ \n4. IQM \n5. ORCA \n6. $IONQ \n7. OQC \n8. planqc \n9. $QNT \n10. Quantum Motion \n11. $RGTI  \n\nQuantum applications haven't reached high volume yet so likely no material revenue from upstream DFB lasers for quantum sector, aside from NRE.   \n\nBuuut, the UK Government namedrop is strategic validation to how important Sivers is. (Same with CHIPS act grants) over the long run.   \n\nBut in terms of scaling revenue, I'd prefer Sivers focus on their existing direction with AI DC optical volume. And scale up to higher range lasers like SHP/UHP.   \n\nMore excited about incoming future hyperscaler + optical module capacity agreements.",
+    "quoted_tweet": {
+      "author": "levizoomer",
+      "username": "levizoomer",
+      "text": "@aleabitoreddit No comment on the Sivers $sive UK announcement?"
+    },
+    "url": "https://x.com/aleabitoreddit/status/2129372046002172398",
+    "time": "2026-12-06 08:27",
+    "created_at": "Sun Dec 06 00:27:12 +0000 2026",
+    "id_str": "2129372046002172398",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit I often get the impression that Sivers is just full of supernerds who are more (sometimes) interested in cool tech than making money for the business",
+    "quoted_tweet": null,
+    "url": "https://x.com/Nick37993180/status/2129373006891802929",
+    "time": "2026-12-06 08:31",
+    "created_at": "Sun Dec 06 00:31:01 +0000 2026",
+    "id_str": "2129373006891802929",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "Yeah that was pre 2025, $SIVE way way way too much NRE stuff from CPO work (~Lightmatter, Ayar, and others) to Quantum/Space\n\njust to not see it not materialize into meaningful revenue. \n\nThey still have the same cutting edge technology, but are applying it downward for volume products now (eg. 70mW/100mW/200mW) \n\nI don't really see meaningful revenue drivers from quantum near-term but it's fun to see",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2129375857022206071",
+    "time": "2026-12-06 08:42",
+    "created_at": "Sun Dec 06 00:42:20 +0000 2026",
+    "id_str": "2129375857022206071",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "I think US policy as of recent primarily looks at everything through the lens of GPUs + $NVDA, which is one part of a multifaceted equation.\n\nTo actually slow Huawei + Chinese AI capabilities down, I would argue the best way is to cripple their ability to scale up in the first place. \n\nTargeting SMIC and Chinese tech upstream suppliers, by leveraging allies in Europe, Taiwan, Japan, Korea and others.\n\nI think the way to \"win\" and cement US dominance is putting a ceiling on Chinese domestic capabilities through chokepoints in allied countries (that we kinda pissed off with tariffs)\n\nHowever the nuance is downstream impact shouldn't hit US programs:\n\n1. For example with a blanket ban on red phosphorus imports from Rasa/Nippon Chemical to Chinese substrate makers like $AXTI or Yunnan...\n\nYou probably cripple the entire optical networking industry and InP substrate supply that ends up in $LITE / $COHR (so probably not a good idea).\n\n2. But if there's some way to have serialized wafer/substrate lot tracking from monopolies in Europe to Japan.\n\nLike ABF supply from Ajinomoto in Japan, $SOI wafer supply + licenses that they gave to Chinese companies, to make sure they don't get redirected to domestic programs.\n\nGo down the list with Nittobo and too, you probably put a ceiling over Huawei's Ascend AI cluster upstream suppliers.\n\nSo this would be something to look into more in my opinion. \n\n3. There's a lot of nuances like Japanese ULVAC and equipment suppliers. \n\nSince they can be multi use (magnets for robot actuators, EVs), and they eventually flow into US humanoid programs. While enabling China's physical AI buildout with Unitree.\n\nBut I'm sure US gov has more in theoretical downstream supply chain impacts / retaliatory measures like rare earths and can figure out a better plan.\n\nTLDR: On top of $NVDA GPU export controls, to actually put a ceiling on China's ability to scale up domestic AI capabilities:\n\nI'd argue it's a good idea to put more focus on chokepoints in allied nations (rather than tariffs). \n\nLook one-by-one on enforceable end use cases restrictions that targets SMIC, Huawei upstream suppliers, etc. While not hurting US supply chains that blanket restrictions would.\n\nI think America is really limiting itself by not working more with our partners and putting primary focus on $NVDA.",
+    "quoted_tweet": {
+      "author": "Gavin Baker",
+      "username": "GavinSBaker",
+      "text": "It is not too late. \n\nWe can go back to the old GPU export control policy, take advantage of divisions within China, slow Huawei down and win *forever* especially with Jensen back on team America.\n\nWe were literally about to unfold a sophon over China."
+    },
+    "url": "https://x.com/aleabitoreddit/status/2129386922799952287",
+    "time": "2026-12-06 09:26",
+    "created_at": "Sun Dec 06 01:26:19 +0000 2026",
+    "id_str": "2129386922799952287",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit All RETs at senate and congress recommended to read this at the very least.",
+    "quoted_tweet": null,
+    "url": "https://x.com/arctradingmacro/status/2129388719824048503",
+    "time": "2026-12-06 09:33",
+    "created_at": "Sun Dec 06 01:33:27 +0000 2026",
+    "id_str": "2129388719824048503",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit Ask the allies we just tariffed to hold the chokepoints. What could go wrong.",
+    "quoted_tweet": null,
+    "url": "https://x.com/nnnooolan/status/2129395183326245221",
+    "time": "2026-12-06 09:59",
+    "created_at": "Sun Dec 06 01:59:08 +0000 2026",
+    "id_str": "2129395183326245221",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "So if I had to come up with an strategy (purely educational):\n\n1. Target sovereign Chinese domestic requirements than merchant players ending up in US supply chains.\n\n- HBM underfill resins (NAMICS)\n- wafer thinners (DISCO)\n- Hybrid bonders (BESI, Hanmi)\n- IC substrate materials (Ajinomoto, Nittobo, SCHOTT)\n- epoxy compounds (Sumitomo Bakelite)\n- photoresists (Shin-Etsu, JSR, TOK)\n\n... and just go down the list. Used at CXMT, XMC, Huawei, Baidu, supply chains.\n\n2. Tier 2 are equipment (similar to MATCH act) :\n\n- MOCVD epitaxy (eg. $AIXA)\n- gear/thread grinders (Reishauer, Studer, SMS, Mitsui Seiki, Holroyd)\n- Encoders for Chinese actuator prod (Heidenhain, Nabtesco, THK)\n\n3. Review Chinese acquisitions made of chokepoints in Allied countries:\n\n- eg. China's Hengerda acquired EU thread-grinding manufacturer SMS Maschinenbau (planetary roller screws and ball screws)\n\n- RoboTechnik's acqusition of ficonTEC used heavily for $NVDA CPO/optical upstream supply chains.\n\n4. Review licenses like $SOI and others given to Chinese manufactures, enforce wafer tracking + end-user flow visibility\n\n5. Of course there's threat of Chinese retaliation so US needs to heavily scale and pour funds into Western substitution, especially rare earths now.\n\nI don't think the current subsidies to $MP, $USAR, and others are enough in breadth and amounts.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2129396667078320474",
+    "time": "2026-12-06 10:05",
+    "created_at": "Sun Dec 06 02:05:02 +0000 2026",
+    "id_str": "2129396667078320474",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@nnnooolan Cooperation is not guaranteed, as seen with some European Union/Dutch reactions to the MATCH act\n\nWhich is why I thought tariffs weren’t the brightest move.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2129417397664882838",
+    "time": "2026-12-06 11:27",
+    "created_at": "Sun Dec 06 03:27:24 +0000 2026",
+    "id_str": "2129417397664882838",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "$AXTI at UBS: \n\n- \"Really, there's only three indium phosphide core suppliers in the world\" (AXT, Sumitomo, JX)\n\n- \"Some of the people we're dealing with right now are telling us to expect, from scale-out to scale-up, we need to be looking at 100x the number of indium phosphine substrates.\"\n\n- \"The demand between, let's call it day zero, 2025 (when I posted discovery), the demand has gone at least 10x. And this is just scale-out\"\n\n\"We are struggling to keep up with supply on scale-out\"\n\n- Hints at IPO for subsidiary on Hong Kong Stock exchange in 2027 (major major valuation unlock)\n\n- \"We are seeing some near-packed optics coming sooner than co-packed optics. We are probably looking in the 2029 kind of range for some scale-in, the beginning of scale-in\"\n\nI will continue to make the argument many optical companies from substrates to lasers are going to see  exponential growth independent of aggregate AI capex:\n\n\"we need to be looking at 100x the number of indium phosphine substrates\" is absurd... you went from 10x to now... now 100x into scale up.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2129442822977958041",
+    "time": "2026-12-06 13:08",
+    "created_at": "Sun Dec 06 05:08:26 +0000 2026",
+    "id_str": "2129442822977958041",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit Isn't JX and chinese expansion going to prevent price increases?",
+    "quoted_tweet": null,
+    "url": "https://x.com/Ud197601/status/2129443082278207619",
+    "time": "2026-12-06 13:09",
+    "created_at": "Sun Dec 06 05:09:28 +0000 2026",
+    "id_str": "2129443082278207619",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@Ud197601 I think we'll see InP substrate prices continuing to go up. $AXTI said a Japanese rival was planning 10x capacity increase by 2032. \n\nScale up happens 2028 onward... and according to AXT, it's 100x the number of InP substrates. \n\nCapacity won't come online in time.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2129443808115126530",
+    "time": "2026-12-06 13:12",
+    "created_at": "Sun Dec 06 05:12:21 +0000 2026",
+    "id_str": "2129443808115126530",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "There were two seperate discoveries, the lattice one that seemed overhyped & \"weaknesses in some of the cryptography that  protects the internet\" that caused the US government announcement.\n\nRecommendation is to move migration to post-quantum cryptography in months, not years.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129275970515263620",
+    "time": "2026-12-06 02:05",
+    "created_at": "Sat Dec 05 18:05:26 +0000 2026",
+    "id_str": "2129275970515263620",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129276920550522969",
+    "time": "2026-12-06 02:09",
+    "created_at": "Sat Dec 05 18:09:12 +0000 2026",
+    "id_str": "2129276920550522969",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Best way to rub in a Krillion victory is to brag about my one-in-krillion answer to the New York Times. https://www.nytimes.com/2026/12/05/style/krillion-trivia-gen-z.html?unlocked_article_code=1.VlE.hf2j.BEQXGeNYRf5o&smid=nytcore-ios-share",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129295215357800465",
+    "time": "2026-12-06 03:21",
+    "created_at": "Sat Dec 05 19:21:54 +0000 2026",
+    "id_str": "2129295215357800465",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Especially because I came in last place among the family yesterday",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129296134933791010",
+    "time": "2026-12-06 03:25",
+    "created_at": "Sat Dec 05 19:25:33 +0000 2026",
+    "id_str": "2129296134933791010",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "If you don’t know it: https://krillion.io/",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129296704046243907",
+    "time": "2026-12-06 03:27",
+    "created_at": "Sat Dec 05 19:27:49 +0000 2026",
+    "id_str": "2129296704046243907",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Making of video, how the AI generated this all in code.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129298535573053700",
+    "time": "2026-12-06 03:35",
+    "created_at": "Sat Dec 05 19:35:05 +0000 2026",
+    "id_str": "2129298535573053700",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Google & Meta show the advantage of having your own frontier models\n\nIt gives capability, but also seems to make the organization more willing to experiment with radical change using their AI\n\nMuse undermines scrolling, Gemini undermines search. Huge potential shifts in business",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129402605357150270",
+    "time": "2026-12-06 10:28",
+    "created_at": "Sun Dec 06 02:28:38 +0000 2026",
+    "id_str": "2129402605357150270",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "I don't know if Meta or Google turn out to win, of course, but there is a huge difference between how much they seem to be embracing AI-driven change and innovation to what Apple, Amazon, etc. are doing.\n\nIt isn't a single frontier model, but owning a stream of them that helpps.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129403613814432233",
+    "time": "2026-12-06 10:32",
+    "created_at": "Sun Dec 06 02:32:38 +0000 2026",
+    "id_str": "2129403613814432233",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Also, investing the enormous proceeds of their existing ad businesses into potential buffers against AI disruption of those businesses (maybe even driven by themselves) may pay off as other firms are caught in the Innovator's Dilemma: Apple's customers only need Siri, for now.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129404126593482997",
+    "time": "2026-12-06 10:34",
+    "created_at": "Sun Dec 06 02:34:40 +0000 2026",
+    "id_str": "2129404126593482997",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Frustrating thing about Google is that they have a mix of models everywhere in their products, all in different harnesses, mostly unidentified\n\nAlso means people don't get to see the frontier because they encounter some bit of Gemini 3 Flash or old Gemini Live embedded somewhere",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129415167314370846",
+    "time": "2026-12-06 11:18",
+    "created_at": "Sun Dec 06 03:18:33 +0000 2026",
+    "id_str": "2129415167314370846",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "The annoying habit of Gemini models to refuse to identify themselves adds to the the confusion. The models often won't tell you, and if you dare ask them if they are Neon or Carbon, it will tell you \"I am a large language model, not an element, silly\"",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129415625852203420",
+    "time": "2026-12-06 11:20",
+    "created_at": "Sun Dec 06 03:20:22 +0000 2026",
+    "id_str": "2129415625852203420",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "x 上的用户都是来赚钱的\n让他们花钱是有点难的 😂",
+    "quoted_tweet": {
+      "author": "王帅真",
+      "username": "qizong007",
+      "text": "这就是为什么我说不要赚我们 X 上开发者的钱，自讨苦吃（无奈地苦笑了两声"
+    },
+    "url": "https://x.com/oran_ge/status/2129380802526077322",
+    "time": "2026-12-06 09:01",
+    "created_at": "Sun Dec 06 01:01:59 +0000 2026",
+    "id_str": "2129380802526077322",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@KernelAILab less structure 了",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2129390060621762672",
+    "time": "2026-12-06 09:38",
+    "created_at": "Sun Dec 06 01:38:47 +0000 2026",
+    "id_str": "2129390060621762672",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "密码学不存在了\n？",
+    "quoted_tweet": {
+      "author": "OpenAI",
+      "username": "OpenAI",
+      "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography\n\nhttps://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    "url": "https://x.com/oran_ge/status/2129399382848229587",
+    "time": "2026-12-06 10:15",
+    "created_at": "Sun Dec 06 02:15:49 +0000 2026",
+    "id_str": "2129399382848229587",
+    "is_retweet": false
+  }
+]
