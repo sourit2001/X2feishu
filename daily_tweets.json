@@ -347,5 +347,185 @@
     "created_at": "Sun Dec 06 13:09:50 +0000 2026",
     "id_str": "2129563968888778953",
     "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit Broadcom released Vecsel GaAs laser based 3.2T NPO that's super cost and power efficient. It's being qualified by META MAFT actively and doesn't rely on InP laser at all.",
+    "quoted_tweet": null,
+    "url": "https://x.com/GableJay47133/status/2129467685285298380",
+    "time": "2026-12-06 14:47",
+    "created_at": "Sun Dec 06 06:47:14 +0000 2026",
+    "id_str": "2129467685285298380",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@GableJay47133 did u know $AXTI was the world's leader in 6in/8in gallium arsenide substrates too? \n\nThats why they also mentioned 100x demand for GaAs substrates as potential other paths",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2129476948216951152",
+    "time": "2026-12-06 15:24",
+    "created_at": "Sun Dec 06 07:24:02 +0000 2026",
+    "id_str": "2129476948216951152",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "Citing industry dynamics from $LITE, $COHR, and others:\n\nDigitimes - “Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027.\n\nWith supply unlikely to ease significantly before 2029”\n\n- “Global shipments of pluggable optical transceivers to reach 166 million units in 2027, led by 800G and 1.6T products.”\n\n(Similar to what $MXL cited at 160-200M units)\n\n- “Pluggable transceivers are expected to remain the dominant architecture in 2027”\n\n- “Growing adoption of CPO and NPO is expected to add to laser demand even as suppliers expand production capacity.”\n\n- “forecasts shipments of 4.3 million NPO optical ports and 3.5 million CPO optical ports in 2027.“ \n\nI have my own nuanced opinions around power classes (eg. SHP lasers likely way past 2029 as bottlenecks evolve)\n\nBut happy to share incremental industry commentary on duration/shipments forecasts",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2129570968603656671",
+    "time": "2026-12-06 21:37",
+    "created_at": "Sun Dec 06 13:37:39 +0000 2026",
+    "id_str": "2129570968603656671",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "What Bruce Schneier wrote yesterday is being exaggerated and misinterpreted.\n\nSchneier is very likely focusing on P-256 because it’s the one cryptographic primitive that’s been lent undue attention due to entirely unrelated coincidental reasons:\n\n- A breathless and hurried blog post on Wednesday erroneously claimed that the NSA “mentioned P-256 by exclusion” as a specific threat in its latest announcement, whereas the NSA had actually deprecated it a decade ago,\n\n- P-256 has been the focus of announcements by Google Chrome and Mozilla, but this is only because these companies deal with browsers, and P-256 is the only 128-bit security ECC scheme that is permitted for use for HTTPS/TLS certificate signing. Curve25519 is only permitted for key exchange, and there is no risk there because we’ve already hybridized it with post-quantum cryptography a few years ago.\n\nI strongly suspect that Schneier’s reading of the tea leaves is being influenced by the above takes, which only coincidentally lend undue weight to the idea that P-256 is weaker than other 128-bit security elliptic curves.\n\nI do not believe this to be the case. Once more, what I believe is that as of right now, everything points to *all* 128-bit security elliptic curves, not just P-256, being only partially weakened without being broken outright.\n\nThere is absolutely no reason to think that these curves are practically broken today.\n\nHowever, all signs point to a significant reduction in the security margin such that migration within the next two to three years is necessary.\n\nCalling them broken today is irresponsible. Delaying a migration beyond two-three years is equally irresponsible.\n\nFinally, and I’m sorry to say this: Schneier is not as reliable a source as some believe.",
+    "quoted_tweet": null,
+    "url": "https://x.com/kaepora/status/2129125843087605837",
+    "time": "2026-12-05 16:08",
+    "created_at": "Sat Dec 05 08:08:52 +0000 2026",
+    "id_str": "2129125843087605837",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "The basic reason why we think this is:\n\n* Even without any new attacks, bn254 already is down to only ~78 bits of security. This is the whole reason why the shift toward bls12-381 began.\n* No one with direct knowledge is yet willing to come out and say useful things directly, but the whisper networks (which have been early and correct on some previous revelations, which is why we take them seriously) are pointing strongly toward elliptic curves having been significantly weakened, maybe O(n^(1/3)), maybe something L[1/2] with very high constant factors, we don't know. Basically: not laptop-attackable but also no longer 128-bit.\n* Such a medium-severity degradation of elliptic curves aligns well with the content of statements like https://www.anthropic.com/news/joint-statement-cryptography and other public-facing behavior we've seen.\n* And so if that attack compounds with the extra structure that bn254 has to enable pairings (or it's a serious attack that depends on extra structure, which bn254 like all pairing-friendly curves has lots of), then bn254 might drop to ... 60 bits? maybe more, maybe less. Also, 2**60 base field ops vs ext field ops or ECADDs vs ECMULs is very different.\n\nHence, it seems likely that bn254 is safe for pocket change but breakable at very high cost, and there's a lot of uncertainty about exactly where the line is.\n\nNotably, this also means that bls12-381 drops from \"comfortably safe\" to \"maybe within nation-state reach, in any case no longer comfortably safe\". As a result, for days now we've been refining even-more-accelerated plans for a bare-bones transition to PQ consensus.\n\nAlso also, I've become a proponent of pushing leanPCS onto mainnet ASAP, so we can start to have quantum-safe privacy protocols as soon as possible.",
+    "quoted_tweet": {
+      "author": "Ethereum Foundation",
+      "username": "ethereumfndn",
+      "text": "Security update: BN254 should now be treated as insecure.\n\nBN254 is an elliptic curve used by some zero-knowledge protocols and applications to verify proofs. This update applies to classical (non-quantum) attackers.\n\nUsers of Tornado Cash are advised to withdraw funds over the coming weeks.\n\nEthereum L1 is not at risk. ETH and tokens in normal accounts don’t depend on BN254, so no action is needed.\n\nhttps://blog.ethereum.org/2026/12/06/bn254-security-warning"
+    },
+    "url": "https://x.com/VitalikButerin/status/2129619575419617493",
+    "time": "2026-12-07 00:50",
+    "created_at": "Sun Dec 06 16:50:47 +0000 2026",
+    "id_str": "2129619575419617493",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "BTW I should explain some of how these whisper networks work.\n\nBasically, everyone has a source, potentially multiple sources. Each source does not want it to become known that they are a source, because then the source *one level above them* will become less willing to tell them things.\n\nAnd so there are incentives facing every layer to be as deniable as possible - which is exactly what we see.\n\nThat's basically it.\n\nI personally really dislike this situation.\n\nThis is all a horrible epistemology to be building decentralized networks around.\n\nThe whole point of cryptography is transparency of the wires, privacy of what goes on the wires, and being trustless.\n\nRemember the trustless manifesto: https://trustlessness.eth.limo/general/2025/11/11/the-trustless-manifesto.html\n\nIf being able to trust elliptic curves depends on being confident that whisper networks are telling us about attacks correctly, then elliptic curves are not trustless. Likewise with lattices.\n\nHence, in the situation today, the only way I know to build cryptography around a \"good\" epistemology (ie. trustlessly) is either (i) purely hash-based, or (ii) *very* conservative key sizes. And (i) is exactly what we are maximally accelerating.\n\nI would really prefer if we just learned what the target and severity of the currently known attacks are, so that those who need to upgrade would upgrade and needless panic is minimized. I think the benefits of defenders being able to coordinate around the need to upgrade and on the flip side minimizing needless panic greatly outweigh the risks of giving other attackers a few bits of info as a hint on what the attack is. But alas this is not the path that frontier AI labs have chosen so far.\n\nAnd so Ethereum needs to move asap toward security that we can be maximally confident in without needing to trust frontier AI labs or the NSA or whisperers. That means hashes, and on both the execution and consensus layer. The entire roadmap has been reworked over the past five weeks or so to make this shift happen as soon as practically possible.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2129619578712195422",
+    "time": "2026-12-07 00:50",
+    "created_at": "Sun Dec 06 16:50:48 +0000 2026",
+    "id_str": "2129619578712195422",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Wait so that post was a lie too?? What is going on holy crap. How is no one just reporting on what’s going on? I’d rather people just STFU until we know. Or at least don’t make announcements from giant accounts like the Eth Foundation holy crap.\n\nWere you not just a couple days talking crap about this method of disclosure? I’m so confused.",
+    "quoted_tweet": null,
+    "url": "https://x.com/R4vonus/status/2129621773285294472",
+    "time": "2026-12-07 00:59",
+    "created_at": "Sun Dec 06 16:59:31 +0000 2026",
+    "id_str": "2129621773285294472",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@kaepora https://medium.com/@chinmayshringi4/claude-solved-the-nsas-p-256-seed-mystery-in-under-30-minutes-8b481c51f0cd\n\nI think this is pretty conclusive evidence that the whole \"P-256 was backdoored\" theory is false.\n\nIf anything, P-256 is less vulnerable than other curves, because it lacks a (useful) GLV endomorphism.\n\nSo if P-256 is weakened, probably all curves are.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2129621777466966482",
+    "time": "2026-12-07 00:59",
+    "created_at": "Sun Dec 06 16:59:32 +0000 2026",
+    "id_str": "2129621777466966482",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "How viable would it be to have \"frames with LeanPCS\" instead of or alongside \"frames with LeanSPHINCS\" as a way to bring more optionality to a high-priority PQ fork (avoid relying on only SPHINCS/falling into NSA traps like @pcaversaccio said), even without aggregation?\n\nIt seems like a good idea to rely on an optimized recommended thing (LeanSPHINCS) alongside a less-tested thing like LeanPCS, and let users can explore the trade-off space.",
+    "quoted_tweet": null,
+    "url": "https://x.com/XRS_02/status/2129621872773837047",
+    "time": "2026-12-07 00:59",
+    "created_at": "Sun Dec 06 16:59:55 +0000 2026",
+    "id_str": "2129621872773837047",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "LeanPCS without aggregation is not viable, because that's like tens of kB of calldata per instance.\n\nLeanPCS *with* aggregation is, as I understand, surprisingly close to viable, FV is already very advanced.\n\nThe main challenging piece would be mempool. But I think it's totally fine to push out leanPCS without a mempool, let privacy protocols set up custom builders/relayers at first, and then work on the mempool over time.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2129622469736796629",
+    "time": "2026-12-07 01:02",
+    "created_at": "Sun Dec 06 17:02:17 +0000 2026",
+    "id_str": "2129622469736796629",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Yes, I was talking crap about this method of disclosure.\n\nPrecisely because it puts us in a situation where we don't know exactly what is insecure and by how much and we're stuck guessing.\n\nUnfortunately though, neither we nor application devs have the luxury to assume \"there's no vulnerability\" until we get a clear confirmation. If we do that, then if there *is* an issue, we lose precious days and weeks that could have been spent starting earlier on fixing it.\n\nAgain, think about this from the perspective of \"Ethereum must be trustless\".\n\nEvery day that Ethereum stays on elliptic curves, is a day that its security depends on trusting that the frontier labs and the whisper networks are not deceiving us by hiding attacks from us.\n\nSwitching to hashes (for which attacks are of course possible too, but there are strong theoretical reasons to believe they're much less likely) reduces the amount of trust in other people that Ethereum depends on.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2129624101333717049",
+    "time": "2026-12-07 01:08",
+    "created_at": "Sun Dec 06 17:08:46 +0000 2026",
+    "id_str": "2129624101333717049",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Screenshot agents are cooked.\n\nshadcn built UI SDK so a web page hands an agent its own tools, instead of making it screenshot, click and type its way through an interface designed for humans.\n\nhere's what the page exposes 👇\n→ snapshot: every element on the page and its current state\n→ query: every state an element can take, like each option in a country selector\n→ act: any action a human could perform on those elements\n\nThe tools live inside the page. An agent that lands on a UI SDK site picks them up automatically.\n\nChatGPT's desktop browser already does this through WebMCP. That's separate from the server-based MCP ChatGPT has supported since 2025: ChatGPT or Codex discovers the tools a compatible page publishes and calls them directly, with no simulated clicks or keystrokes.\n\nshadcn's own benchmark puts it at roughly 50% fewer tool calls, 75% fewer tokens and 70% lower cost than existing libraries and tools.\n\nAn independent test by developer saifcodes_exe ran Claude Sonnet 5.5 against a UI SDK build and a non-UI SDK build of the same page, median of 3 runs. Agents finished 43% faster with 74% fewer tool calls.\n\nThe tradeoff: only sites built with UI SDK expose these tools.\n\nOn the developer side, the agent API starts with createAgent(). It gives you a snapshot() method and an act() method that takes a list of steps referencing component labels.",
+    "quoted_tweet": null,
+    "url": "https://x.com/rryssf/status/2129561584544707053",
+    "time": "2026-12-06 21:00",
+    "created_at": "Sun Dec 06 13:00:21 +0000 2026",
+    "id_str": "2129561584544707053",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "You pay $200 a month for AI. A famous programmer says his is worth $1 million a year, more than 4 or 5 engineers. The difference is what you hand it.\n\nMost people pay for the top plan and use it like a search box. They ask a question and close the tab.\n\nDHH, the creator of Ruby on Rails, posted this today (153K views): his $200 Gemini Ultra plan is worth at least $1 million to him. A million dollars used to pay 4 or 5 programmers for a year, and Neon now gets more done in a month.\n\nThe $1M is his own estimate. It only adds up when the model gets a full job, with a clear definition of done and a way to check its own work.\n\nIf you use Neon in Antigravity, your plan just stretched too. Google says subscribers now get close to 75% more Neon work out of the same quota after a caching fix.\n\nThe 4 cards turn your plan into a worker:\n→ a month of to-dos turned into a plan it can run\n→ a work loop that checks itself and knows when to stop\n→ an end-of-day report you can review in 5 minutes\n→ an audit of what you spend your plan on now\n\nThey work in Gemini, ChatGPT and Claude.\n\nWe packed prompts like these, plus guides for Gemini, Claude and ChatGPT, into the AI Starter Pack: 11 guides, 5 prompt products and 9 bonuses for $20, lifetime access. Link in the first reply.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2129576868051603655",
+    "time": "2026-12-06 22:01",
+    "created_at": "Sun Dec 06 14:01:05 +0000 2026",
+    "id_str": "2129576868051603655",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "https://godofprompt.ai/ai-starter-pack?utm_source=x&utm_medium=post&utm_campaign=dhh-200",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2129576880475107509",
+    "time": "2026-12-06 22:01",
+    "created_at": "Sun Dec 06 14:01:08 +0000 2026",
+    "id_str": "2129576880475107509",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "You type a VIN into ChatGPT and a viral post says it shows every road the car ever drove. It can't. What it can do might still save you a few thousand dollars on a used car.\n\nThe claim is going around today (86K views). ChatGPT has no access to where a car has been. Ask it anyway and you get a confident story with nothing behind it.\n\nWhat a VIN really tells you:\n→ make, model, year, engine and the plant that built it, straight from the 17 characters\n→ open recalls, which are public on NHTSA and which ChatGPT can look up with search on\n→ the known problems for that exact model and year, from owner forums and complaint data\n\nAccidents, title problems and mileage records live in paid reports like Carfax and AutoCheck. AI can't replace those. It can tell you what to look for in one.\n\nFour prompts to run before you pay:\n\nPrompt 1: Decode and match\n\"Decode this VIN: [VIN]. Tell me the make, model, year, trim, engine, transmission and assembly plant, and show which characters you used for each. Then compare it with the listing: [paste listing]. Flag anything that doesn't match, like the wrong engine, year or trim, and tell me what each mismatch could mean. If you're not sure about a character, say so.\"\n\nPrompt 2: Recalls and weak spots\n\"Search the web for open recalls on [year make model] using NHTSA and the maker's recall page, and list each recall with the date and the fix. Then find the 5 most common problems owners report for this model and year, the mileage where they show up and what each costs to repair. Cite every source. If you can't find something, say so instead of guessing.\"\n\nPrompt 3: Questions and inspection\n\"I'm seeing a [year make model] with [miles] miles tomorrow. Give me 10 questions to ask the seller, ranked by how much money they could save me, and the answer that should worry me for each. Then give me a 15-minute inspection checklist for this exact model, with its known weak spots first. Keep it to things I can check without tools.\"\n\nPrompt 4: Price it\n\"The seller is asking [price] for a [year make model] with [miles] miles in [condition], in [city]. Using the recalls, the common problems and my inspection notes [paste], tell me a fair price range, the 3 strongest reasons to ask for less and the exact words to open the negotiation. Then tell me the price at which I should walk away.\"\n\nA VIN is where the check starts. The money you save comes from the questions you ask after it.\n\nMore prompts for buying, selling and saving are in our prompt library: 7,900+ prompts in 18 categories. Link in the first reply.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2129682317488890076",
+    "time": "2026-12-07 05:00",
+    "created_at": "Sun Dec 06 21:00:06 +0000 2026",
+    "id_str": "2129682317488890076",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "https://godofprompt.ai/prompt-library?utm_source=x&utm_medium=post&utm_campaign=vin-check",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2129682330042429752",
+    "time": "2026-12-07 05:00",
+    "created_at": "Sun Dec 06 21:00:09 +0000 2026",
+    "id_str": "2129682330042429752",
+    "is_retweet": false
   }
 ]
