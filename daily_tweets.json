@@ -534,5 +534,164 @@
     "created_at": "Mon Dec 07 01:21:06 +0000 2026",
     "id_str": "2129747998209134958",
     "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 与此同时，上海这两天20+℃~",
+    "quoted_tweet": null,
+    "url": "https://x.com/GnaixC44835/status/2129750216299696383",
+    "time": "2026-12-07 09:29",
+    "created_at": "Mon Dec 07 01:29:55 +0000 2026",
+    "id_str": "2129750216299696383",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@GnaixC44835 是的 南边太热了",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2129755024989597754",
+    "time": "2026-12-07 09:49",
+    "created_at": "Mon Dec 07 01:49:01 +0000 2026",
+    "id_str": "2129755024989597754",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "根据 Rex 产品动画演示做了一下 Codepilot 的界面演示动画\n\n这种无限循环的，看着像拍摄的，而且有非常漂亮的虚焦效果的动画，还是挺好看的\n\n总结了一个提示词，可以给你的产品做一下\n\n方法来自 Rex 设计师 @almonk",
+    "quoted_tweet": {
+      "author": "歸藏(guizang.ai)",
+      "username": "op7418",
+      "text": "终于找时间重新做了一下自己的个人网站 https://guizang.ai\n\n主要用到的模型是 Fable 5.2、Google Neon 和 Opus 5.5，做素材用到了 即梦 CLI 和 Tripo CLI\n\n信息和数据来自我的个人 Agent 记忆项目"
+    },
+    "url": "https://x.com/op7418/status/2129777767105618183",
+    "time": "2026-12-07 11:19",
+    "created_at": "Mon Dec 07 03:19:23 +0000 2026",
+    "id_str": "2129777767105618183",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "提示词：\n\n# 任务：为 [产品名] 做一段产品界面特写的循环短片\n\n目标画面：暗色界面的斜拍特写，镜头贴得很近；只有一条清楚的对焦带，前后都虚；\n字发亮，黑色很深；带细颗粒和一圈暖光；画面里只有一个强调色。\n参考帧：[附一张目标质感的成品图，例如 codepilot-film.webp]，做成这种质感。\n\n产品界面截图：[截图路径]\n要讲的故事：[一句话，例如「Agent 请求执行命令 → 用户批准 → 运行 → 完成」]\n\n## 总体流程（不要在网页里实时渲染，全部离线做成视频）\n1. HTML twin：用 HTML/CSS 和真实系统字体，像素级重做产品界面里「故事发生的那一块」（不是整个窗口），\n   约 1280×800pt。所有状态由一个纯函数 renderAt(t) 决定：同一个 t 永远画出同一帧，不用定时器和关键帧。\n2. 逐帧截图：用无头 Chrome（CDP）以 3 倍设备像素比截图，24fps，每帧一张 PNG。\n3. 离线合成：一个 WebGL2 页面把每帧当作纹理，贴在一块悬浮的玻璃屏上拍摄（见下面的质感参数），\n   输出 2880×1800 PNG。\n4. 编码：AV1 10-bit（libsvtav1，crf≈40，开 film-grain）做主版本，H.264 1920×1200 做兼容版本，\n   再导出一帧 WebP/AVIF 静帧。12 秒循环，AV1 目标 2MB 左右。\n\n## 故事和剧情\n- 12 秒一个循环，3～5 拍。界面本身在变（状态标签切换、卡片展开或收起、终端逐行输出、数字滚动、\n  文字逐字打出、列表重排），不要把气泡贴在一张静态截图上。\n- 只有一个强调色，只用在「需要用户注意」的那个元素上，其余全部黑白灰。\n- 可以有一个模拟鼠标指针：滑入、悬停、按下（按钮下沉 1px）、离开。\n\n## 镜头（camera 和焦点都是时间的纯函数 shotAt(t)，并且以 12 秒为周期）\n- 视场角 34°，仰角 50～58°，方位角约 -16～-18°，横滚 -3°。距离要贴近到只框住故事那一块：\n  焦点处的正文在 2880 宽的画面里至少有 20px 高。\n- 用「节拍」表定义每一拍看哪里、对焦在哪，节拍之间用 smoothstep 过渡。焦点跟着动作走，\n  比如先停在按钮上，再到终端输出，再沿着正在打出来的文字移动。\n- 镜头一直极慢地漂移：距离、仰角、方位角各叠一条周期 12 秒的正弦，幅度很小，察觉不到镜头在动。\n- 循环接缝：最后约 0.8 秒和开头约 0.6 秒，曝光压到约 15%、景深放大到约 6 倍，\n  界面状态在最暗的那一帧重置。不要用首尾交叉淡化，那会让两种状态叠在一起。\n\n## 质感参数（合成分三遍，中间结果存成 RGBA16F 并生成 mipmap）\n1. 场景：逐像素光线求交，求出玻璃屏（圆角矩形，位于 z=0）和下方的桌面（z≈-36pt，极深的炭黑，\n   屏幕下方有一圈接触阴影）。屏幕上叠一圈暖色光斑（中心在焦点左上方约 260、200pt，半径约 620pt），\n   边缘加 1.6pt 的极细反光，再加一点菲涅尔光泽 pow(1-N·V,4)。alpha 通道存深度。\n2. 景深：黄金角螺旋采样 192 次，模糊半径按「|深度 - 对焦距离| / 对焦距离」计算，\n   对焦带 ±1.2%，最大模糊为画面宽度的 4.5%。采样时按模糊半径选 mip 层级；一个采样点只有当它自己的\n   模糊圆盘覆盖到当前像素时才计入，这样不会出现清晰的光晕边。\n3. 胶片：曝光 1.75；用 mip 3/5/7 层做泛光，只让高于 0.22 的部分发光；ACES 式的高光压缩曲线；\n   暗角 0.6；每帧换一个随机种子的颗粒，强度 0.05。\n- 黑色要深：桌面和背景的环境光都要极低，不然画面会发灰、发棕。\n- 不要加子像素 RGB 条纹：除非有极近的特写（一个显示像素占 6 个画面像素以上），否则只会产生摩尔纹。\n\n## 已知坑\n- CDP 一次返回十几 MB 的数据会卡死：Page.captureScreenshot 在 2880 宽时不返回。\n  改用 canvas.toBlob 读出 base64，分 4MB 一段取回。\n- 无头 Chrome 默认就能用到真实 GPU（ANGLE Metal）。截图 PNG 要按 SRGB8_ALPHA8 上传成纹理，\n  这样在着色器里采样到的就是线性颜色。\n- ffmpeg 不一定带 AV1 解码器，检查 AV1 成片要在 Chrome 里播放，或者抽 H.264 版本的帧。\n\n## 上网页\n- <video muted loop playsinline>，先放 AV1 源（type 写 'video/mp4; codecs=\"av01.0.12M.10\"'），\n  再放 H.264 源；底下垫静帧图片，视频开始播放后再盖上去。\n- 进入视口才播放，离开就暂停；prefers-reduced-motion 下只显示静帧。\n- 必须有暂停按钮（自动播放超过 5 秒的动画要能暂停，WCAG 2.2.2）。\n\n## 验收\n- 卡片宽 650px 时，焦点处的文字能读出来；任意截一帧，都能一眼看出焦点在哪一行。\n- 循环接缝看不出来；黑色是深的，白字发亮，但不炸白。\n- 先交 4 张关键时刻的测试帧（1440 宽）给我看取景和焦点，确认后再渲染全片。\n- 整条流程用一条命令就能重新出片（例如 npm run film）。",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2129777851583070332",
+    "time": "2026-12-07 11:19",
+    "created_at": "Mon Dec 07 03:19:43 +0000 2026",
+    "id_str": "2129777851583070332",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "他的原始推文：https://x.com/almonk/status/2128782424326738428?a=JcWc7VthYHhPZz-QryM&s=20",
+    "quoted_tweet": {
+      "author": "almonk",
+      "username": "almonk",
+      "text": "A lot of people asked about how I made this video and the various UI videos on the site...\n\nThe idea of the ticking cursor has been in my head since we worked on Echo earlier this year, but I never had any use for it. The Rex launch finally presented an opportunity. \n\nFor the site, I had an agent spend all night building a UI clone of our macOS app in html/css, so that it would be infinitely scalable and we could animate it easily for the site to tell various stories. It worked so well thanks to continually checking pixel difference between the native app and the twin, the output was almost perfect. \n\nOnce I had the twin, I wanted to add depth of field and perspective. The obvious answer was to put the animated html scene in threejs, but you can't directly do this, so instead I take a still of every 2d frame and project it into 3d space, then take all the stills rendered against a virtual clock and render a video out from them all.\n\nFor the launch video I created a little 3d studio app UI in the style of Blender so I could easily control the storyboard, animations and shaders and see the effects in realtime without needing to re-render. It worked so well, and I got the whole video together in an hour or so of tweaking."
+    },
+    "url": "https://x.com/op7418/status/2129777921674166719",
+    "time": "2026-12-07 11:20",
+    "created_at": "Mon Dec 07 03:20:00 +0000 2026",
+    "id_str": "2129777921674166719",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "参考 Rex 的官网动画给 Codepilot 做了一个演示视频，修复了一些一致性问题，统一设计系统 Token\n\nhttps://x.com/op7418/status/2129777767105618183?a=R5hXzfDfnsYc-vL-FQs&s=20",
+    "quoted_tweet": {
+      "author": "歸藏(guizang.ai)",
+      "username": "op7418",
+      "text": "根据 Rex 产品动画演示做了一下 Codepilot 的界面演示动画\n\n这种无限循环的，看着像拍摄的，而且有非常漂亮的虚焦效果的动画，还是挺好看的\n\n总结了一个提示词，可以给你的产品做一下\n\n方法来自 Rex 设计师 @almonk"
+    },
+    "url": "https://x.com/op7418/status/2129778115555835933",
+    "time": "2026-12-07 11:20",
+    "created_at": "Mon Dec 07 03:20:46 +0000 2026",
+    "id_str": "2129778115555835933",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 @almonk 我周末也做了一个",
+    "quoted_tweet": {
+      "author": "joe yang",
+      "username": "joey_cn",
+      "text": "Made a 20-second film for Parlance, my Mac app, the way @almonk made his Rex film: no screen recording.\n\nEvery window is rebuilt in HTML, checked pixel by pixel against real screenshots, then filmed with a virtual camera in three.js. The text in them comes from a real run."
+    },
+    "url": "https://x.com/joey_cn/status/2129794886966862194",
+    "time": "2026-12-07 12:27",
+    "created_at": "Mon Dec 07 04:27:25 +0000 2026",
+    "id_str": "2129794886966862194",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@joey_cn @almonk 可以可以",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2129796839444808072",
+    "time": "2026-12-07 12:35",
+    "created_at": "Mon Dec 07 04:35:10 +0000 2026",
+    "id_str": "2129796839444808072",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@xiaohu muse、grok都具备了这些能力，很好奇自己做一个是为了锻炼AI开发能力吗？",
+    "quoted_tweet": null,
+    "url": "https://x.com/ohmyjosh_ai/status/2129585432908456046",
+    "time": "2026-12-06 22:35",
+    "created_at": "Sun Dec 06 14:35:07 +0000 2026",
+    "id_str": "2129585432908456046",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@ohmyjosh_ai 瞎玩",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2129768452063981820",
+    "time": "2026-12-07 10:42",
+    "created_at": "Mon Dec 07 02:42:22 +0000 2026",
+    "id_str": "2129768452063981820",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "Sam Altman：\n\n我们已站在奇点前夜 \nAI 应该设一条「不能比人聪明太多」的共同上限\n\nhttps://xiaohu.ai/",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2129807041187422507",
+    "time": "2026-12-07 13:15",
+    "created_at": "Mon Dec 07 05:15:43 +0000 2026",
+    "id_str": "2129807041187422507",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@xiaohu 视觉这条路能跑通，代价在每一步都要截一次屏。1280×800 一张图大概一千一百个 token，跑二十步就两万多，还得加上把坐标映射回实际分辨率的误差。我试过的方案里，滚动列表和动态加载的界面最容易点偏，点三次没中就废了。真要用，关键动作还是给它一个可访问性树的锚点，纯看图只当兜底。",
+    "quoted_tweet": null,
+    "url": "https://x.com/CHMU369/status/2129817676478545996",
+    "time": "2026-12-07 13:57",
+    "created_at": "Mon Dec 07 05:57:58 +0000 2026",
+    "id_str": "2129817676478545996",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@CHMU369 并不需要",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2129825155941876107",
+    "time": "2026-12-07 14:27",
+    "created_at": "Mon Dec 07 06:27:42 +0000 2026",
+    "id_str": "2129825155941876107",
+    "is_retweet": false
   }
 ]
