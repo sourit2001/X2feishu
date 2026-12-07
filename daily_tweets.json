@@ -342,5 +342,197 @@
     "created_at": "Sun Dec 06 15:11:55 +0000 2026",
     "id_str": "2129594694841819165",
     "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "In math, the pace of discovery is over the Dario Line. He predicted 50-100 years of scientific progress in 5-10 years.\n\nThis estimate suggests the past six months in math have been the equivalent of 25 years of progress, or $1-$3B of mathematicians’ time. https://defensesindepth.bio/quantifying-the-mathocalypse/",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129448409635406039",
+    "time": "2026-12-06 13:30",
+    "created_at": "Sun Dec 06 05:30:38 +0000 2026",
+    "id_str": "2129448409635406039",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Naïve way to measure progress 👇👇",
+    "quoted_tweet": {
+      "author": "Ethan Mollick",
+      "username": "emollick",
+      "text": "In math, the pace of discovery is over the Dario Line. He predicted 50-100 years of scientific progress in 5-10 years.\n\nThis estimate suggests the past six months in math have been the equivalent of 25 years of progress, or $1-$3B of mathematicians’ time. https://defensesindepth.bio/quantifying-the-mathocalypse/"
+    },
+    "url": "https://x.com/tak3sh8/status/2129450117744992737",
+    "time": "2026-12-06 13:37",
+    "created_at": "Sun Dec 06 05:37:25 +0000 2026",
+    "id_str": "2129450117744992737",
+    "is_retweet": true
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "@tak3sh8 Eh, all measures of progress are approximations, but cumulative research effort has been used before in the literature. It is worth reading the post (not my work) which has a lot of detail.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129450756314988567",
+    "time": "2026-12-06 13:39",
+    "created_at": "Sun Dec 06 05:39:58 +0000 2026",
+    "id_str": "2129450756314988567",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Anyhow, time to reread Lakatos. https://plato.stanford.edu/entries/lakatos/",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129476169066009061",
+    "time": "2026-12-06 15:20",
+    "created_at": "Sun Dec 06 07:20:57 +0000 2026",
+    "id_str": "2129476169066009061",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "The two curves that I think about every time I see arguments about matching intelligence to a job by building narrow solutions around the cheapest AI model that can do the work today:\n\n1) intelligence isn’t just smarter answers. The first paper shows it lowers your error rate, which multiplies how much work you can do. Small improvements in accuracy & judgement compound over long-horizon tasks, creating huge gains in outcomes. And, even in shorter tasks, errors are expensive! (Plus smarter models are less brittle and handle exceptions better)\n\n2) Models are getting cheaper, fast. Epoch, in the second graph, estimates a 47% decline in cost per quarter (about 13× per year) for a given performance level across the benchmarks they tracked. Anthropic also suggests that smarter models can delegate the cheaper ones at large cost savings with no performance decrease, suggesting future approaches to cutting costs. \n\nOn top of it all, workflows and organizations are in flux and automating individual tasks is not going to be the future of work (see https://www.oneusefulthing.org/p/the-organizational-ai-gap). So companies treating AI like a traditional technology and buying a good enough solution for today's job runs the risk of soon being one of those (at the time smart) organizations that built a Llama 4 solution doing a single coding workflow when the whole task can now be done  by Claude Code.\n\nIt doesn't mean there isn't a very big place for small models doing work cheaply, of course, but the idea that you should take today's intelligence-cost trade-off and extrapolate it forward is one I would treat with caution.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129636554201022496",
+    "time": "2026-12-07 01:58",
+    "created_at": "Sun Dec 06 17:58:15 +0000 2026",
+    "id_str": "2129636554201022496",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "I haven't seen enough discussion on the introduction of inline experiences to the answers given by ChatGPT, Claude, and Gemini.\n\nThe idea of having little graphical simulations or visualizations to illustrate points is a long-time pedagogical dream, but now it is just normal.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129688734102913200",
+    "time": "2026-12-07 05:25",
+    "created_at": "Sun Dec 06 21:25:36 +0000 2026",
+    "id_str": "2129688734102913200",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Since a few people asked, I did make up the term \"the Dario Line”",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129741208490504625",
+    "time": "2026-12-07 08:54",
+    "created_at": "Mon Dec 07 00:54:07 +0000 2026",
+    "id_str": "2129741208490504625",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "One of the biggest issues in companies is thinking forward in time about AI. Capabilities are increasing and costs dropping. And sometimes the Wait Equation suggests worth waiting for AIs to get better rather than trying to build an imperfect and expensive implementation today.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129765370508489124",
+    "time": "2026-12-07 10:30",
+    "created_at": "Mon Dec 07 02:30:08 +0000 2026",
+    "id_str": "2129765370508489124",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Vannevar Bush, 1945: \"It is a far cry from the abacus to the modern keyboard accounting machine. It will be an equal step to the arithmetical machine of the future. But even this new machine will not take the scientist where he needs to go. Relief must be secured from laborious detailed manipulation of higher mathematics as well, if the users of it are to free their brains for something more than repetitive detailed transformations in accordance with established rules. A mathematician is not a man who can readily manipulate figures; often he cannot. He is not even a man who can readily perform the transformation of equations by the use of calculus. He is primarily an individual who is skilled in the use of symbolic logic on a high plane, and especially he is a man of intuitive judgment in the choice of the manipulative processes he employs.\n\nAll else he should be able to turn over to his mechanism, just as confidently as he turns over the propelling of his car to the intricate mechanism under the hood. Only then will mathematics be practically effective in bringing the growing knowledge of atomistics to the useful solution of the advanced problems of chemistry, metallurgy, and biology. For this reason there will come more machines to handle advanced mathematics for the scientist. Some of them will be sufficiently bizarre to suit the most fastidious connoisseur of the present artifacts of civilization.\"",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129768283725558034",
+    "time": "2026-12-07 10:41",
+    "created_at": "Mon Dec 07 02:41:42 +0000 2026",
+    "id_str": "2129768283725558034",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "We will need to reconstruct the nature of science. Much of its institutional and intellectual structure was built around the strengths & limitations of human intelligence.\n\nWhat would we build if we were starting from scratch in a world with both human & artificial intelligence?",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129770232898281959",
+    "time": "2026-12-07 10:49",
+    "created_at": "Mon Dec 07 02:49:27 +0000 2026",
+    "id_str": "2129770232898281959",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Uh, the empirical method? I don’t know, just spit balling here…",
+    "quoted_tweet": {
+      "author": "Ethan Mollick",
+      "username": "emollick",
+      "text": "We will need to reconstruct the nature of science. Much of its institutional and intellectual structure was built around the strengths & limitations of human intelligence.\n\nWhat would we build if we were starting from scratch in a world with both human & artificial intelligence?"
+    },
+    "url": "https://x.com/BlueBoxDave/status/2129773848358703515",
+    "time": "2026-12-07 11:03",
+    "created_at": "Mon Dec 07 03:03:49 +0000 2026",
+    "id_str": "2129773848358703515",
+    "is_retweet": true
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "@BlueBoxDave Yes, but the empirical method is just a part of science. It doesn’t tell us which problems are worth investigating, how to allocate scientific effort, how to organize scientific institutions, or whether accumulating knowledge without increasing human understanding is desirable.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129774190131614093",
+    "time": "2026-12-07 11:05",
+    "created_at": "Mon Dec 07 03:05:10 +0000 2026",
+    "id_str": "2129774190131614093",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "And this is not the first time we had to rebuild science. From the 17th century scientific societies to the deliberate creation of Big Science after WWII, we have repeatedly reinvented how science is organized, conducted & rewarded. We don't have to believe this is the final form",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129775814984233215",
+    "time": "2026-12-07 11:11",
+    "created_at": "Mon Dec 07 03:11:38 +0000 2026",
+    "id_str": "2129775814984233215",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "The scientific method is not science. It tells us remarkably little about how to organize science, which problems to pursue, what to reward, or what we should ultimately want science to accomplish. Those are choices, and AI alters everything about the constraints that led to them",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2129780383990313120",
+    "time": "2026-12-07 11:29",
+    "created_at": "Mon Dec 07 03:29:47 +0000 2026",
+    "id_str": "2129780383990313120",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "I'll be honest: I thought giving my AI more memory would make its answers better. I was wrong.\n\nChroma tested it. A focused prompt of about 300 tokens beat the full 113,000-token chat history on every model they tried.\n\nI've spent a year building http://Nject.ai around that. Here's everything I learned about where your memory actually goes:",
+    "quoted_tweet": {
+      "author": "Robert Youssef",
+      "username": "rryssf",
+      "text": "https://x.com/i/article/2129707938889732096"
+    },
+    "url": "https://x.com/rryssf/status/2129718260497088538",
+    "time": "2026-12-07 07:22",
+    "created_at": "Sun Dec 06 23:22:56 +0000 2026",
+    "id_str": "2129718260497088538",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Giving your AI more memory can make its answers worse.\n\nChroma ran the same questions two ways: the whole chat history (113,000 tokens), or only the part that mattered (300).\n\nThe short one won in every model family.\n\nRobert broke down why, and how we built @NjectAI around it 👇",
+    "quoted_tweet": {
+      "author": "Robert Youssef",
+      "username": "rryssf",
+      "text": "https://x.com/i/article/2129707938889732096"
+    },
+    "url": "https://x.com/godofprompt/status/2129747998209134958",
+    "time": "2026-12-07 09:21",
+    "created_at": "Mon Dec 07 01:21:06 +0000 2026",
+    "id_str": "2129747998209134958",
+    "is_retweet": false
   }
 ]
