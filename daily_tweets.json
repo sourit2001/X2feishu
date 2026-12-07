@@ -402,5 +402,160 @@
     "created_at": "Mon Dec 07 12:31:00 +0000 2026",
     "id_str": "2129916586643312906",
     "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "What AI math is like: a look into the sub-n-log-n multiplication algorithm\n\nhttps://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html\n\nThe goal of this was not to study multiplication. Rather, it's a look into what \"superhuman AI math\" actually looks like on the inside.\n\nMy verdict: it's the same sort of combining a few hundred known types of lego bricks that human math is, except while humans can hold 5-9 objects in their head at a time, AI can hold a thousand.\n\nFurthermore, the very same fact that has put these algos outside our reach until now (the large number of moving parts) is also exactly what makes the constant factors galactic.\n\nThis is important to understand. It's also a key reason why I believe that we will see diminishing returns from increasing fanciness in algorithms, and things will settle down at a point where many hard problems will be \"wounded\" relative to today, but few will be \"broken\" - we'll settle down at a new normal and cryptography will go on with firmer foundations.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2129805681176051802",
+    "time": "2026-12-07 13:10",
+    "created_at": "Mon Dec 07 05:10:18 +0000 2026",
+    "id_str": "2129805681176051802",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "For elliptic curves, I've been predicting for a while that more complex algos exist to break them faster than existing black box algos - that there exists a parallel ladder to factoring, but shifted up in complexity, so the higher steps of the ladder have been hidden until now.\n\nBut notice what happened to factoring so far: it got weakened, but not broken. I predict the same for elliptic curves.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2129805709319815611",
+    "time": "2026-12-07 13:10",
+    "created_at": "Mon Dec 07 05:10:25 +0000 2026",
+    "id_str": "2129805709319815611",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "My hopeful long-term prediction for cryptography:",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2129805714311053609",
+    "time": "2026-12-07 13:10",
+    "created_at": "Mon Dec 07 05:10:26 +0000 2026",
+    "id_str": "2129805714311053609",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Part of why I believe that cryptography will survive, and the \"AI cryptography apocalypse\" will not look like smarter and smarter AIs that keep breaking everything - rather, I expect it will be a one-time event from which we will settle into a new normal.",
+    "quoted_tweet": {
+      "author": "vitalik.eth",
+      "username": "VitalikButerin",
+      "text": "What AI math is like: a look into the sub-n-log-n multiplication algorithm\n\nhttps://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html\n\nThe goal of this was not to study multiplication. Rather, it's a look into what \"superhuman AI math\" actually looks like on the inside.\n\nMy verdict: it's the same sort of combining a few hundred known types of lego bricks that human math is, except while humans can hold 5-9 objects in their head at a time, AI can hold a thousand.\n\nFurthermore, the very same fact that has put these algos outside our reach until now (the large number of moving parts) is also exactly what makes the constant factors galactic.\n\nThis is important to understand. It's also a key reason why I believe that we will see diminishing returns from increasing fanciness in algorithms, and things will settle down at a point where many hard problems will be \"wounded\" relative to today, but few will be \"broken\" - we'll settle down at a new normal and cryptography will go on with firmer foundations."
+    },
+    "url": "https://x.com/VitalikButerin/status/2129807379802018193",
+    "time": "2026-12-07 13:17",
+    "created_at": "Mon Dec 07 05:17:03 +0000 2026",
+    "id_str": "2129807379802018193",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Aztec has a layer of protection against BN254 risk because (if you use the right bridges) it does a 2-of-2 between cryptography and TEEs.\n\nI like this kind of \"additive\" use of TEEs as extra-layer-of-defense; I advocated it for zk rollups 1-2 years ago, and for risky obfuscation protocols in the past few months.\n\nIt can be a good short-term route for projects while the ecosystem upgrades to full FV and hash-based privacy.",
+    "quoted_tweet": {
+      "author": "Aztec Labs",
+      "username": "AztecLabs_",
+      "text": "The Ethereum Foundation warned today that BN254, the curve behind most ZK proof systems on Ethereum, should be treated as insecure.\n\nFunds on @zk_money were already protected by Oxide, our security protocol for onchain privacy. \n\nToday we're open sourcing Oxide."
+    },
+    "url": "https://x.com/VitalikButerin/status/2129827340578640150",
+    "time": "2026-12-07 14:36",
+    "created_at": "Mon Dec 07 06:36:22 +0000 2026",
+    "id_str": "2129827340578640150",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Yes - unlike cybersecurity or other competitive domains, it seems overwhelmingly clear that whatever resolution to conjectures we get, it will create a solid foundation for new cryptography.\n\nBut the transition could be very painful!",
+    "quoted_tweet": {
+      "author": "vitalik.eth",
+      "username": "VitalikButerin",
+      "text": "Part of why I believe that cryptography will survive, and the \"AI cryptography apocalypse\" will not look like smarter and smarter AIs that keep breaking everything - rather, I expect it will be a one-time event from which we will settle into a new normal."
+    },
+    "url": "https://x.com/davidmanheim/status/2129827880976990555",
+    "time": "2026-12-07 14:38",
+    "created_at": "Mon Dec 07 06:38:31 +0000 2026",
+    "id_str": "2129827880976990555",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Genuine question: why is all the excitement (and compute?) going towards biology and robotics and not material science? Seems easier to make crazy breakthroughs in material science than in many other fields?",
+    "quoted_tweet": null,
+    "url": "https://x.com/Scholars_Stage/status/2129828602732573107",
+    "time": "2026-12-07 14:41",
+    "created_at": "Mon Dec 07 06:41:23 +0000 2026",
+    "id_str": "2129828602732573107",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@davidmanheim I think much cybersecurity is also in the \"it's actually peaceful on the other side\" bucket.\n\nBasically, this will get democratized and go much further:",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2129828993050563046",
+    "time": "2026-12-07 14:42",
+    "created_at": "Mon Dec 07 06:42:56 +0000 2026",
+    "id_str": "2129828993050563046",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@Scholars_Stage biology: cure all diseases and aging\nrobotics: no more chores\nmaterial science: ????\n\nNot saying there isn't a shining positive vision, but I don't think it's been expressed widely or well",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2129850783290249582",
+    "time": "2026-12-07 16:09",
+    "created_at": "Mon Dec 07 08:09:32 +0000 2026",
+    "id_str": "2129850783290249582",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "You can make your ChatGPT dot pay for itself this month. Sam Altman just told 3 million people to try it.\n\nHis post last night: ask your dot to find ways to save you money. Cancel the subscriptions you forgot, find refunds you're owed, get lower rates on your bills.\n\nMost people will type \"save me money\" and get a list of generic tips. A dot does real work when you give it a job description: what to look at, what counts as a win, and when to stop and ask you.\n\nThe 6 cards are the agents we'd set up first:\n→ Sweep finds every recurring charge and the ones you stopped using\n→ Refunds checks your last 90 days for money you're owed\n→ Rates writes the call script that lowers your phone, internet and insurance bills\n→ Price Drop claims the difference when something you bought gets cheaper\n→ Bill Check finds fees and price increases nobody told you about\n→ Trial Guard asks you before every trial turns into a charge\n\nPaste one into a dot, a Claude Project or a Grok Bot. Give it your email receipts and check its list before anything gets canceled.\n\nWe built agents like these for business, marketing and coding into the AI Agents Toolkit, with install guides for dots, Grok Bot and Claude Duet. $99 once, lifetime updates. Link in the first reply.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2129939280806150421",
+    "time": "2026-12-07 22:01",
+    "created_at": "Mon Dec 07 14:01:11 +0000 2026",
+    "id_str": "2129939280806150421",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "https://godofprompt.ai/ai-agents-toolkit?utm_source=x&utm_medium=reply&utm_campaign=dots-save-money",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2129939293212942342",
+    "time": "2026-12-07 22:01",
+    "created_at": "Mon Dec 07 14:01:14 +0000 2026",
+    "id_str": "2129939293212942342",
+    "is_retweet": false
+  },
+  {
+    "username": "lijigang",
+    "nickname": "李继刚",
+    "text": "自己平时学习单词的 bot：\n\nhttps://x.ai/bot/bJ-J64fNpNHHXfT7JzRCm",
+    "quoted_tweet": null,
+    "url": "https://x.com/lijigang/status/2129884241186148463",
+    "time": "2026-12-07 18:22",
+    "created_at": "Mon Dec 07 10:22:29 +0000 2026",
+    "id_str": "2129884241186148463",
+    "is_retweet": false
+  },
+  {
+    "username": "lijigang",
+    "nickname": "李继刚",
+    "text": "You're looking at me, but you didn't see me.",
+    "quoted_tweet": null,
+    "url": "https://x.com/lijigang/status/2129893476288369074",
+    "time": "2026-12-07 18:59",
+    "created_at": "Mon Dec 07 10:59:10 +0000 2026",
+    "id_str": "2129893476288369074",
+    "is_retweet": false
   }
 ]
