@@ -1268,5 +1268,633 @@
     "created_at": "Mon Dec 07 23:51:34 +0000 2026",
     "id_str": "2130087857398464706",
     "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "MiniMax 这个 MFlashKV 的研究牛，直接给各大内存厂商整麻了估计。\n\n直接给存放 KV Cache 的成本降低了 160 倍\n\n他们把大语言模型推理时最占显存的 KV Cache，从昂贵的 HBM 显存移动到了非常便宜的 SSD 固态硬盘上（HBM 是非常非常贵的）。\n\n而且放到 SSD 上以后，最后的生成速度不会变慢。\n\n如果用全国产 SSD 的话，可以降低 99.4% 的成本。\n\n而且已经适配了华为的昇腾 950DT 和国产的 SSD",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2129974520618561947",
+    "time": "2026-12-08 00:21",
+    "created_at": "Mon Dec 07 16:21:13 +0000 2026",
+    "id_str": "2129974520618561947",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "项目地址：https://github.com/MiniMax-AI/MFlashKV",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2129974598976541098",
+    "time": "2026-12-08 00:21",
+    "created_at": "Mon Dec 07 16:21:32 +0000 2026",
+    "id_str": "2129974598976541098",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 这个降幅也太离谱了吧？！但是，性能不降我咋有点不信呢？这个读写速度理论差距也太大了吧",
+    "quoted_tweet": null,
+    "url": "https://x.com/huangtomn/status/2129975349857689765",
+    "time": "2026-12-08 00:24",
+    "created_at": "Mon Dec 07 16:24:31 +0000 2026",
+    "id_str": "2129975349857689765",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "啊？即梦居然上线了阿里的 HappyWan 视频模型",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2129976238332875052",
+    "time": "2026-12-08 00:28",
+    "created_at": "Mon Dec 07 16:28:02 +0000 2026",
+    "id_str": "2129976238332875052",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@huangtomn M4 的稀疏注意力机制 MSA2会提前两层选出接下来需要的 KV 块，在模型继续计算的同时，加速器会批量从 SSD 取回这些数据，让计算和读盘并行，这样延迟就没有区别了",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2129976722422706637",
+    "time": "2026-12-08 00:29",
+    "created_at": "Mon Dec 07 16:29:58 +0000 2026",
+    "id_str": "2129976722422706637",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 并行起来确实是个方法，但是hbm也可以并行啊。不是很理解，从ssd到内存的时间没法省啊，就一个杯子，总得先装到杯子里才能喝吧。",
+    "quoted_tweet": null,
+    "url": "https://x.com/huangtomn/status/2129978819687985319",
+    "time": "2026-12-08 00:38",
+    "created_at": "Mon Dec 07 16:38:18 +0000 2026",
+    "id_str": "2129978819687985319",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@huangtomn 嗯嗯 再多我就没看了，可以看看项目细节",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2129979489467912270",
+    "time": "2026-12-08 00:40",
+    "created_at": "Mon Dec 07 16:40:58 +0000 2026",
+    "id_str": "2129979489467912270",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 我印象这个技术DeepSeek之前不是已经在用了吗",
+    "quoted_tweet": null,
+    "url": "https://x.com/xcvep7/status/2129982675763015795",
+    "time": "2026-12-08 00:53",
+    "created_at": "Mon Dec 07 16:53:37 +0000 2026",
+    "id_str": "2129982675763015795",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@xcvep7 @grok Deepseek 的类似技术和这个有啥区别",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2129984378386411652",
+    "time": "2026-12-08 01:00",
+    "created_at": "Mon Dec 07 17:00:23 +0000 2026",
+    "id_str": "2129984378386411652",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "看来又有新的 Nano Banana 模型要发布了",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2130111755582115942",
+    "time": "2026-12-08 09:26",
+    "created_at": "Tue Dec 08 01:26:32 +0000 2026",
+    "id_str": "2130111755582115942",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "官方发布：",
+    "quoted_tweet": {
+      "author": "RyanLee",
+      "username": "RyanLeeMiniMax",
+      "text": "Today we’re open-sourcing MFlashKV, a high-performance NVMe I/O engine for KV caching on SSDs.\n\nEstimated cost per GB\n• HBM $220\n• DRAM $10–34\n• SSD $1.25\n\nIn a 768-session MiniMax-M4 replay, SSD-backed KV matched all-HBM at 14.2 ms median per output token.\n\nhttps://github.com/MiniMax-AI/MFlashKV\n\npaper ↓ tech blog day (4/6)"
+    },
+    "url": "https://x.com/op7418/status/2130115428030787732",
+    "time": "2026-12-08 09:41",
+    "created_at": "Tue Dec 08 01:41:08 +0000 2026",
+    "id_str": "2130115428030787732",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "还是霓虹灯，看起来跟 Neon 还有点关系",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2130119499357868435",
+    "time": "2026-12-08 09:57",
+    "created_at": "Tue Dec 08 01:57:19 +0000 2026",
+    "id_str": "2130119499357868435",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "HappyWan 与我们的首支合作影片！憋死了终于可以放出来了。这绝对是近期视频模型看到的最大惊喜\n- 单条45 秒直出的效果好的惊人。\n- 冷兵器实战的扎实物理特性是个人体验下最好的\n- 50 图像/70 对象的主体参考\n- 多人场景+多主体画面稳定性极出色\n- 价格优势\n详细内容这两天我的公众号会有完整评测。",
+    "quoted_tweet": null,
+    "url": "https://x.com/hq4ai/status/2130162426842845551",
+    "time": "2026-12-08 12:47",
+    "created_at": "Tue Dec 08 04:47:53 +0000 2026",
+    "id_str": "2130162426842845551",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 感谢归师傅来翻牌子",
+    "quoted_tweet": null,
+    "url": "https://x.com/hq4ai/status/2130215418103206035",
+    "time": "2026-12-08 16:18",
+    "created_at": "Tue Dec 08 08:18:27 +0000 2026",
+    "id_str": "2130215418103206035",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@hq4ai 哈哈",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2130217064006897875",
+    "time": "2026-12-08 16:25",
+    "created_at": "Tue Dec 08 08:25:00 +0000 2026",
+    "id_str": "2130217064006897875",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": ".@sama",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Sam Altman on the singularity, with Ben Horowitz and Erik Torenberg.\n\n1:15 Racing to post-quantum encryption\n4:01 What life looks like when AI invents\n5:45 Why history is no longer a guide\n6:48 Minding the human-AI intelligence gap\n9:37 An accelerationist's case for limits\n15:49 The overlooked AI risks\n18:11 AI's breakout year in math\n22:31 A new Renaissance\n26:03 AI is massively deflationary\n30:19 Nobody can see past 2029\n32:16 Agent swarms and the compute frontier\n35:04 Wall Street vs. the eve of RSI\n37:40 The new math behind when to sell\n40:15 Robotics' ChatGPT moment\n41:27 Staying grounded amid the hype\n42:55 What Americans want from AI\n\nYouTube: https://youtu.be/oXqDllZfe5g\n\n@sama @bhorowitz @eriktorenberg"
+    },
+    "url": "https://x.com/a16z/status/2129614396200808691",
+    "time": "2026-12-07 00:30",
+    "created_at": "Sun Dec 06 16:30:13 +0000 2026",
+    "id_str": "2129614396200808691",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Sam Altman's read on the split between Wall Street and San Francisco, and where to look to understand the economy of the future:\n\n\"I think the SF crowd is right that we are on the eve of the singularity.\"\n\n\"It's hard to continue to price things in the traditional way. Like, maybe existing chips are more valuable, or maybe they're less valuable because the superintelligence invents a better kind of compute substrate.\"\n\n\"But I think the thing I have the hardest time with is people who have both a very strong prediction that superintelligence arrives next year and can tell me exactly what's gonna happen with the economy.\"\n\n\"These startups that are kind of the mega users of AI, three founders and a gigantic fleet of agents. I think there's something very interesting to study about the future shape of the economy by studying them.\"\n\n\"Even a year ago, even the most AI-pilled startups weren't quite there, and now some of them really are.\"\n\n@sama @eriktorenberg",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Sam Altman on the singularity, with Ben Horowitz and Erik Torenberg.\n\n1:15 Racing to post-quantum encryption\n4:01 What life looks like when AI invents\n5:45 Why history is no longer a guide\n6:48 Minding the human-AI intelligence gap\n9:37 An accelerationist's case for limits\n15:49 The overlooked AI risks\n18:11 AI's breakout year in math\n22:31 A new Renaissance\n26:03 AI is massively deflationary\n30:19 Nobody can see past 2029\n32:16 Agent swarms and the compute frontier\n35:04 Wall Street vs. the eve of RSI\n37:40 The new math behind when to sell\n40:15 Robotics' ChatGPT moment\n41:27 Staying grounded amid the hype\n42:55 What Americans want from AI\n\nYouTube: https://youtu.be/oXqDllZfe5g\n\n@sama @bhorowitz @eriktorenberg"
+    },
+    "url": "https://x.com/a16z/status/2129623233410568292",
+    "time": "2026-12-07 01:05",
+    "created_at": "Sun Dec 06 17:05:19 +0000 2026",
+    "id_str": "2129623233410568292",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Sam Altman's case for the singularity is that it feels less like the Industrial Revolution and more like the Renaissance:\n\n\"It was a reorganizing of society, a lot of scientific progress, a lot of sort of new knowledge, people that were bringing together old ideas and new ones in new ways, explosions of creativity in new directions in many fields all at once.\"\n\n\"I think a lot of people who lived through Industrial Revolution found it interesting and strange and terrifying and were very happy to have the material abundance and quality of life improvements...\"\n\n\"But maybe their day-to-day and working in the factory in the kinda crazy shift doing the mindless thing felt less human, not more.\"\n\n@sama",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Sam Altman on the singularity, with Ben Horowitz and Erik Torenberg.\n\n1:15 Racing to post-quantum encryption\n4:01 What life looks like when AI invents\n5:45 Why history is no longer a guide\n6:48 Minding the human-AI intelligence gap\n9:37 An accelerationist's case for limits\n15:49 The overlooked AI risks\n18:11 AI's breakout year in math\n22:31 A new Renaissance\n26:03 AI is massively deflationary\n30:19 Nobody can see past 2029\n32:16 Agent swarms and the compute frontier\n35:04 Wall Street vs. the eve of RSI\n37:40 The new math behind when to sell\n40:15 Robotics' ChatGPT moment\n41:27 Staying grounded amid the hype\n42:55 What Americans want from AI\n\nYouTube: https://youtu.be/oXqDllZfe5g\n\n@sama @bhorowitz @eriktorenberg"
+    },
+    "url": "https://x.com/a16z/status/2129630745102864763",
+    "time": "2026-12-07 01:35",
+    "created_at": "Sun Dec 06 17:35:10 +0000 2026",
+    "id_str": "2129630745102864763",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Sam Altman says we're still thinking too small with AI, and the bar that excites him is 1,000 years of science in a single year:\n\n\"I expect [AI demand] kind of to increase a lot for everybody. So companies that aren't using it much are gonna use it much more. The companies that are using it for the frontier of scientific discovery are going to use crazy more amounts.\"\n\n\"I kind of think that we still are not being that creative in the scale of our ambition with what we can do with these models.\"\n\n\"Until we see that happen, it's hard to know how power law-shaped it's going to be or not.\"\n\n\"One of the things I am most excited about is this 1,000 years of science or 100 years of science in a year. And that is going to require a huge amount of compute, I think. So in that sense, probably it stays power law-ish.\"\n\n@sama",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Sam Altman on the singularity, with Ben Horowitz and Erik Torenberg.\n\n1:15 Racing to post-quantum encryption\n4:01 What life looks like when AI invents\n5:45 Why history is no longer a guide\n6:48 Minding the human-AI intelligence gap\n9:37 An accelerationist's case for limits\n15:49 The overlooked AI risks\n18:11 AI's breakout year in math\n22:31 A new Renaissance\n26:03 AI is massively deflationary\n30:19 Nobody can see past 2029\n32:16 Agent swarms and the compute frontier\n35:04 Wall Street vs. the eve of RSI\n37:40 The new math behind when to sell\n40:15 Robotics' ChatGPT moment\n41:27 Staying grounded amid the hype\n42:55 What Americans want from AI\n\nYouTube: https://youtu.be/oXqDllZfe5g\n\n@sama @bhorowitz @eriktorenberg"
+    },
+    "url": "https://x.com/a16z/status/2129638282787172652",
+    "time": "2026-12-07 02:05",
+    "created_at": "Sun Dec 06 18:05:08 +0000 2026",
+    "id_str": "2129638282787172652",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Sam Altman on what the singularity looks like, and inventing the impossible as the defining trait of the next generation of AI models:\n\n\"How are we supposed to live through the singularity?... What is our day-to-day life going to be like? What is our experience going to be now that AI can do discovery at this incredible rate? Even the current models are obviously capable of net new discovery.\"\n\n\"The upcoming generation of models, I think one of their defining characteristics is going to be that you can use these models with a ton of compute and a data loop of some sort to invent things that were just impossible to invent or discover before.\"\n\n\"This can be small things. This can be making amazing new video games or medium things like designing a new chip or writing new kernels. And then this can be very big things like maybe space elevators or nanobots or some other sci-fi sounding thing is all of a sudden possible.\"\n\n\"Maybe the order will probably be very unpredictable, but the trend seems certain at this point.\"\n\n@sama",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Sam Altman on the singularity, with Ben Horowitz and Erik Torenberg.\n\n1:15 Racing to post-quantum encryption\n4:01 What life looks like when AI invents\n5:45 Why history is no longer a guide\n6:48 Minding the human-AI intelligence gap\n9:37 An accelerationist's case for limits\n15:49 The overlooked AI risks\n18:11 AI's breakout year in math\n22:31 A new Renaissance\n26:03 AI is massively deflationary\n30:19 Nobody can see past 2029\n32:16 Agent swarms and the compute frontier\n35:04 Wall Street vs. the eve of RSI\n37:40 The new math behind when to sell\n40:15 Robotics' ChatGPT moment\n41:27 Staying grounded amid the hype\n42:55 What Americans want from AI\n\nYouTube: https://youtu.be/oXqDllZfe5g\n\n@sama @bhorowitz @eriktorenberg"
+    },
+    "url": "https://x.com/a16z/status/2129657179875717294",
+    "time": "2026-12-07 03:20",
+    "created_at": "Sun Dec 06 19:20:13 +0000 2026",
+    "id_str": "2129657179875717294",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Sam Altman on AI agent swarms as a fundamental new vector of scaling laws:\n\n\"We can now put way more compute at a valuable problem and do it productively.\"\n\n\"In fact, a chart that I've been wanting to make is in each year since 2020, what was the most amount of compute we could productively spend in dollars on any given problem? And it has gone up unbelievably fast, and we can solve way harder problems, but we can also now just put so much compute into one problem.\"\n\n\"So it was amazing to see this for math. You could have a fleet of 10,000 agents coordinated, working together, and they can do something that you can't really imagine 10,000 people doing and coordinating without a leader.\"\n\n\"No ego in the way, full, dispassionate willingness to abandon one idea for a more promising one or pick up another. No pride of authorship, just trying to solve the problem.\"\n\n@sama",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Sam Altman on the singularity, with Ben Horowitz and Erik Torenberg.\n\n1:15 Racing to post-quantum encryption\n4:01 What life looks like when AI invents\n5:45 Why history is no longer a guide\n6:48 Minding the human-AI intelligence gap\n9:37 An accelerationist's case for limits\n15:49 The overlooked AI risks\n18:11 AI's breakout year in math\n22:31 A new Renaissance\n26:03 AI is massively deflationary\n30:19 Nobody can see past 2029\n32:16 Agent swarms and the compute frontier\n35:04 Wall Street vs. the eve of RSI\n37:40 The new math behind when to sell\n40:15 Robotics' ChatGPT moment\n41:27 Staying grounded amid the hype\n42:55 What Americans want from AI\n\nYouTube: https://youtu.be/oXqDllZfe5g\n\n@sama @bhorowitz @eriktorenberg"
+    },
+    "url": "https://x.com/a16z/status/2129679824444887298",
+    "time": "2026-12-07 04:50",
+    "created_at": "Sun Dec 06 20:50:12 +0000 2026",
+    "id_str": "2129679824444887298",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "With AI and cryptography discourse (and disclosures!) running wild — framed as zero-sum, all-or-nothing, or just doom-and-gloom pessimistic — we need a clear way to reason about everything that’s going on right now.\n\n@Tim_Roughgarden, head of research at a16z Frontier and professor at the Institute for Advanced Study, joins @smc90 to offer a useful lens on the discourse: Russell Impagliazzo’s “Five Worlds” from 1995, which may be more relevant than ever today.\n\nWe walk through P vs. NP, outline the Five Worlds, and reason about what’s going on right now, given the latest and recent advancements: Where are the opportunities, and where are the limitations? And what if we can have both better algorithms and strong cryptography?\n\nIn this episode:\n1:11 – P vs. NP, explained: What it means and why it matters\n9:32 – The fundamental tension between progress in algorithms and progress in cryptography\n10:55 – How the “Five Worlds” framework helps us understand the computing advances we’re seeing today\n12:31 – Worlds 1 and 2 (Algorithmica and Heuristica) and what each would mean in practice\n14:29 – Some juicy predictions from the 1995 “Five Worlds” paper that have already come true\n17:57 – If P = NP, which kinds of cryptography could we lose, and what caveats matter in practice\n24:00 – Where the concept of one-way functions comes in\n26:55 – World 3 (Pessiland), without the algorithms or the cryptography we want\n30:16 – Worlds 4 and 5 (Minicrypt and Cryptomania), where we get some or all of the cryptography we want. Plus a note on public-key encryption\n35:05 – An optimistic view and how the five worlds help us reason about cryptography\n39:23 – Curve-based, lattice-based, and hash-based cryptography explained. Which survive in which worlds?\n43:48 – Where quantum computing does and doesn’t come in\n48:58 – Quantum computing, math, cryptography, and AI: where they do and don’t connect\n50:11 – Which world are we living in now? How advances in technology shape the way we think about P vs. NP\n55:37 – Three specific ways AI helps us here, and the limits of each\n59:22 – Can we get the best of both worlds when it comes to P = NP and P ≠ NP? (the opposite of Pessiland)\n1:01:56 – Which way is it gonna go and when proved? Where AI has surprised us, latest advancements, upper bounds vs. lower bounds; and Tim’s bottom line on the full version of P vs NP in practice",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16zfrontier/status/2129709331193151694",
+    "time": "2026-12-07 06:47",
+    "created_at": "Sun Dec 06 22:47:27 +0000 2026",
+    "id_str": "2129709331193151694",
+    "is_retweet": true
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "The Innovator's Dilemma turns 30 next May, and AI is bringing the book back into the discourse:\n\nIts core idea is that new players win by serving the low end of a market with something cheaper that's just good enough, while incumbents keep building for their most demanding, most profitable customers.\n\nLLMs cut both ways:\n\n1. They let teams build software just for their own needs, skipping the expensive part of building software: taste. That's classic low-end disruption.\n\n2. They're also prone to overserving the customer, which leaves AI startups open to cheaper, simpler competition.\n\n\"I think it comes down to the question of, which effect is stronger... Is slop disruptive to taste? Or is taste disruptive to slop?\"\n\nFull piece from a16z's Alex Danco: https://www.a16z.news/p/the-innovators-dillma",
+    "quoted_tweet": {
+      "author": "Alex Danco",
+      "username": "Alex_Danco",
+      "text": "https://x.com/i/article/2129956359034507264"
+    },
+    "url": "https://x.com/a16z/status/2129961690368553024",
+    "time": "2026-12-07 23:30",
+    "created_at": "Mon Dec 07 15:30:14 +0000 2026",
+    "id_str": "2129961690368553024",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "One of Method Security's co-founders started as a GS-7 cyber operator in the Air Force. Another started his career at the NSA building offensive security tools.\n\nIn 2023, they watched GPT-3.5 hack devices on a home network and knew defenders would need AI just as capable as attackers'.\n\nNow, a year out of stealth, Method is a team of 35 that builds a digital twin of a customer's entire environment, simulates autonomous attacks against it, then hardens what it finds. Customers span the Department of War and the Fortune 500.\n\n\"In cybersecurity, the best defense is a good offense. You need to be able to attack yourself all day, every day, find all those open doors and windows before the bad guys do.\"\n\nMethod just raised a $140M Series B at a $1.4B valuation.\n\n80% of Method engineers have no prior cyber background, by design.\n\nThey're hiring across engineering, security, deployment, and government growth in NYC and DC: https://a16zjobs.substack.com/p/method-security-just-raised-140m\n\n@method_security @seanhacker",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16z/status/2129984874618773932",
+    "time": "2026-12-08 01:02",
+    "created_at": "Mon Dec 07 17:02:21 +0000 2026",
+    "id_str": "2129984874618773932",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Sam Altman on what the next generation will find hardest to believe we accepted as normal in 2026:\n\n\"It'll be from little things like you actually got colds and the flu... You would go to a party, and then you would just feel horrible for five days and it did a bunch of damage to your body.\"\n\n\"That will feel unimaginable. I think that stuff will just be over. There will be none of that.\"\n\n\"You spent a lot of your life doing stuff that you didn't find fulfilling, and you had to just do it, and you had to do these things you didn't wanna do. And it was not like the good kind of struggle. It was just dumb, and it was toil.\"\n\n\"Probably people that sit commuting an hour and a half each way every day. Like, that's probably not the good kind of struggle, and that will seem crazy to people that we did stuff like that.\"\n\n@sama",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Sam Altman on the singularity, with Ben Horowitz and Erik Torenberg.\n\n1:15 Racing to post-quantum encryption\n4:01 What life looks like when AI invents\n5:45 Why history is no longer a guide\n6:48 Minding the human-AI intelligence gap\n9:37 An accelerationist's case for limits\n15:49 The overlooked AI risks\n18:11 AI's breakout year in math\n22:31 A new Renaissance\n26:03 AI is massively deflationary\n30:19 Nobody can see past 2029\n32:16 Agent swarms and the compute frontier\n35:04 Wall Street vs. the eve of RSI\n37:40 The new math behind when to sell\n40:15 Robotics' ChatGPT moment\n41:27 Staying grounded amid the hype\n42:55 What Americans want from AI\n\nYouTube: https://youtu.be/oXqDllZfe5g\n\n@sama @bhorowitz @eriktorenberg"
+    },
+    "url": "https://x.com/a16z/status/2130006980047868389",
+    "time": "2026-12-08 02:30",
+    "created_at": "Mon Dec 07 18:30:12 +0000 2026",
+    "id_str": "2130006980047868389",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "a16z's Alex Danco and Moses Sternstein on X as the global town square, with US user time spent up almost 40% while other socials stayed flat:\n\n\"Situation monitoring is so back. Everybody has been so on X, online monitoring the situation, that it's easy to not see the forest for the trees, which is that everybody is monitoring the situation.\"\n\n\"I think it's kind of remarkable and underconsidered... The average time spent, at least according to Sensor Tower... has grown. That's huge. That's almost 40% year-to-date.\"\n\n\"For something that has been kinda established as the global town square of information, for not everybody, but for a set of the population that uses it heavily, a 40% increase over a six month period is huge.\"\n\n@alex_danco @MosesSternstein",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "X is the only big social app Americans are spending way more time on this year\n\nTime spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat\n\nCharts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring"
+    },
+    "url": "https://x.com/a16z/status/2130029671123403136",
+    "time": "2026-12-08 04:00",
+    "created_at": "Mon Dec 07 20:00:22 +0000 2026",
+    "id_str": "2130029671123403136",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Sam Altman on AI's next frontier after math, where the only real limit might be the laws of physics:\n\n\"I would expect big progress [in biology, medicine, and science].\"\n\n\"It's amazing what's happening to AI and startups in general, but particularly what's happening for startups that are trying to do difficult things that require scientific progress.\"\n\n\"They never would've taken it on and now they can. They seem pretty optimistic about applying these same techniques to most of science.\"\n\n\"Someone at OpenAI recently said, 'I think we're gonna find out that most things that are not prevented by the laws of physics are possible.'\"\n\n\"And also, the laws of physics might be much more expansive than we thought, so there might be a lot of stuff possible.\"\n\n@sama @eriktorenberg",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Sam Altman on the singularity, with Ben Horowitz and Erik Torenberg.\n\n1:15 Racing to post-quantum encryption\n4:01 What life looks like when AI invents\n5:45 Why history is no longer a guide\n6:48 Minding the human-AI intelligence gap\n9:37 An accelerationist's case for limits\n15:49 The overlooked AI risks\n18:11 AI's breakout year in math\n22:31 A new Renaissance\n26:03 AI is massively deflationary\n30:19 Nobody can see past 2029\n32:16 Agent swarms and the compute frontier\n35:04 Wall Street vs. the eve of RSI\n37:40 The new math behind when to sell\n40:15 Robotics' ChatGPT moment\n41:27 Staying grounded amid the hype\n42:55 What Americans want from AI\n\nYouTube: https://youtu.be/oXqDllZfe5g\n\n@sama @bhorowitz @eriktorenberg"
+    },
+    "url": "https://x.com/a16z/status/2130052279026004397",
+    "time": "2026-12-08 05:30",
+    "created_at": "Mon Dec 07 21:30:12 +0000 2026",
+    "id_str": "2130052279026004397",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "a16z Frontier's Tim Roughgarden explains P vs NP with a Sudoku puzzle, and the question at its core that math still can't answer:\n\n\"NP is a subclass of problems where if someone cracks them, it's easy to check it.\"\n\n\"Sudoku is an example of an NP problem. It's something where you know a solution when you see it. That's not the problem. The problem, if any, is coming up with a solution in the first place.\"\n\n\"So the P versus NP question just asks, do easily checked solutions automatically imply easy discovery of solutions?... Sure doesn't feel like it. But we literally do not know mathematically whether or not that's true.\"\n\n\"So P not equal to NP would be the analog of our intuition that checking something feels quite a bit easier than coming up with something from scratch.\"\n\n\"P equals NP would be the contrary to that intuition, that in fact, whenever you can easily verify solutions, there is in fact some automated way of discovering them quickly yourself.\"\n\n@Tim_Roughgarden",
+    "quoted_tweet": {
+      "author": "a16z Frontier",
+      "username": "a16zfrontier",
+      "text": "With AI and cryptography discourse (and disclosures!) running wild — framed as zero-sum, all-or-nothing, or just doom-and-gloom pessimistic — we need a clear way to reason about everything that’s going on right now.\n\n@Tim_Roughgarden, head of research at a16z Frontier and professor at the Institute for Advanced Study, joins @smc90 to offer a useful lens on the discourse: Russell Impagliazzo’s “Five Worlds” from 1995, which may be more relevant than ever today.\n\nWe walk through P vs. NP, outline the Five Worlds, and reason about what’s going on right now, given the latest and recent advancements: Where are the opportunities, and where are the limitations? And what if we can have both better algorithms and strong cryptography?\n\nIn this episode:\n1:11 – P vs. NP, explained: What it means and why it matters\n9:32 – The fundamental tension between progress in algorithms and progress in cryptography\n10:55 – How the “Five Worlds” framework helps us understand the computing advances we’re seeing today\n12:31 – Worlds 1 and 2 (Algorithmica and Heuristica) and what each would mean in practice\n14:29 – Some juicy predictions from the 1995 “Five Worlds” paper that have already come true\n17:57 – If P = NP, which kinds of cryptography could we lose, and what caveats matter in practice\n24:00 – Where the concept of one-way functions comes in\n26:55 – World 3 (Pessiland), without the algorithms or the cryptography we want\n30:16 – Worlds 4 and 5 (Minicrypt and Cryptomania), where we get some or all of the cryptography we want. Plus a note on public-key encryption\n35:05 – An optimistic view and how the five worlds help us reason about cryptography\n39:23 – Curve-based, lattice-based, and hash-based cryptography explained. Which survive in which worlds?\n43:48 – Where quantum computing does and doesn’t come in\n48:58 – Quantum computing, math, cryptography, and AI: where they do and don’t connect\n50:11 – Which world are we living in now? How advances in technology shape the way we think about P vs. NP\n55:37 – Three specific ways AI helps us here, and the limits of each\n59:22 – Can we get the best of both worlds when it comes to P = NP and P ≠ NP? (the opposite of Pessiland)\n1:01:56 – Which way is it gonna go and when proved? Where AI has surprised us, latest advancements, upper bounds vs. lower bounds; and Tim’s bottom line on the full version of P vs NP in practice"
+    },
+    "url": "https://x.com/a16z/status/2130067432090005882",
+    "time": "2026-12-08 06:30",
+    "created_at": "Mon Dec 07 22:30:25 +0000 2026",
+    "id_str": "2130067432090005882",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "a16z's Anish Acharya on the gap between how fast models are improving and how slowly companies are changing:\n\n\"I do think that model progress is happening faster than ever before. But if you look at something like economic diffusion. I grew up in a small town. I went back home last summer. Like, people's lives haven't changed that much.\"\n\n\"We might be overestimating how many problems are intelligence-bound... A big change is gonna be using AI versus reorganizing your entire company around AI.\"\n\n\"It took 40 years for us to get from the inception of electricity to reorganizing factories. And that means burning the buildings down and starting from scratch versus taking what was previously coal and simply swapping it with electricity.\"\n\n\"The most ambitious companies are rethinking everything around the models.\"\n\n@illscience w/ @lennysan",
+    "quoted_tweet": {
+      "author": "Anish Acharya",
+      "username": "illscience",
+      "text": "https://x.com/i/article/2129786452238385152"
+    },
+    "url": "https://x.com/a16z/status/2130082481416401035",
+    "time": "2026-12-08 07:30",
+    "created_at": "Mon Dec 07 23:30:13 +0000 2026",
+    "id_str": "2130082481416401035",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "后悔买 MacBook 16 Pro \n48G  M5 Max 触摸屏了\n\n4 万多应该买个 Mac Studio，我现在大部分服务都跑在了 24G 的 Mac mini上\n\nMacBook 几乎变成了一个可移动显示器了😂\n\n你们不要走我的弯路🤪",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2129872159195730309",
+    "time": "2026-12-07 17:34",
+    "created_at": "Mon Dec 07 09:34:28 +0000 2026",
+    "id_str": "2129872159195730309",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@xiaohu 小孩子才做选择！成年人当然是....",
+    "quoted_tweet": null,
+    "url": "https://x.com/SidelightSI/status/2129957559092285511",
+    "time": "2026-12-07 23:13",
+    "created_at": "Mon Dec 07 15:13:49 +0000 2026",
+    "id_str": "2129957559092285511",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@SidelightSI 草",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2129961708924080273",
+    "time": "2026-12-07 23:30",
+    "created_at": "Mon Dec 07 15:30:18 +0000 2026",
+    "id_str": "2129961708924080273",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@xiaohu 还真是成年人才做的选择（笑",
+    "quoted_tweet": null,
+    "url": "https://x.com/SidelightSI/status/2129962251532792094",
+    "time": "2026-12-07 23:32",
+    "created_at": "Mon Dec 07 15:32:28 +0000 2026",
+    "id_str": "2129962251532792094",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@SidelightSI 带带我",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2129962759043621098",
+    "time": "2026-12-07 23:34",
+    "created_at": "Mon Dec 07 15:34:29 +0000 2026",
+    "id_str": "2129962759043621098",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "阿里支棱起来了\n\n这个 HappyWan 模型确实很强\n\n一次直出，没有抽卡，直接生成 45 秒的视频⬇️",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130099611427799091",
+    "time": "2026-12-08 08:38",
+    "created_at": "Tue Dec 08 00:38:17 +0000 2026",
+    "id_str": "2130099611427799091",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "以上测试在  @LibTV_ai  完成\n\n详细测试过程及提示词：https://mp.weixin.qq.com/s/X8tghi7VlgCi-jGLSoblOg",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130099626606989789",
+    "time": "2026-12-08 08:38",
+    "created_at": "Tue Dec 08 00:38:20 +0000 2026",
+    "id_str": "2130099626606989789",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@LibTV_ai HappyWan 视频模型详细介绍：https://xiaohu.ai/article/happy-wan/\nHappyWan 提示词指南：https://xiaohu.ai/article/happy-wan-guide/",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130108678510670323",
+    "time": "2026-12-08 09:14",
+    "created_at": "Tue Dec 08 01:14:19 +0000 2026",
+    "id_str": "2130108678510670323",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "兄弟们好东西来了 \n\n生数开源了他们的 Vidu S3：实时数字人模型\n\n数字人能边聊边听，听你指挥拿道具、换衣服，1080p 实时出画面\n\n接入摄像头或录好的视频，给一句话或一两张参考图，就能实时换装、换人、换背景、加特效，人物原本的动作和节奏完全不变\n\n- 支持 1080p 实时输出，多张消费级显卡就能跑起来；\n\n- 数字人聊到一半随时接新指令，拿道具、换衣服、切场景一气呵成，动作不断档；\n\n- 单个编辑模型通吃换装、换风格、换背景、换主体、局部修改和视觉特效；\n\n- 两款模型都提供 Pro 和 Mini 两档，权重、推理代码和网页客户端全部开源。",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130111095570661686",
+    "time": "2026-12-08 09:23",
+    "created_at": "Tue Dec 08 01:23:55 +0000 2026",
+    "id_str": "2130111095570661686",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "详细介绍：https://xiaohu.ai/article/vidu-s3-open-source/\n\n模型权重：https://huggingface.co/GensPI/Vidu-S3",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130111097638359105",
+    "time": "2026-12-08 09:23",
+    "created_at": "Tue Dec 08 01:23:55 +0000 2026",
+    "id_str": "2130111097638359105",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@xiaohu 我目前是用 Purx X Max 折叠屏 + 家里的 mac mini，直接远程回去即可，在口水要不要换 华为 fold s 折叠屏电脑来远程。",
+    "quoted_tweet": null,
+    "url": "https://x.com/atian25/status/2130111159550595254",
+    "time": "2026-12-08 09:24",
+    "created_at": "Tue Dec 08 01:24:10 +0000 2026",
+    "id_str": "2130111159550595254",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@atian25 买个 air",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130111751798825436",
+    "time": "2026-12-08 09:26",
+    "created_at": "Tue Dec 08 01:26:31 +0000 2026",
+    "id_str": "2130111751798825436",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@xiaohu 有触摸过屏幕吗",
+    "quoted_tweet": null,
+    "url": "https://x.com/MRAI888/status/2130115602018918612",
+    "time": "2026-12-08 09:41",
+    "created_at": "Tue Dec 08 01:41:49 +0000 2026",
+    "id_str": "2130115602018918612",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@MRAI888 几乎没，偶尔",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130118837786042703",
+    "time": "2026-12-08 09:54",
+    "created_at": "Tue Dec 08 01:54:41 +0000 2026",
+    "id_str": "2130118837786042703",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "Neon Banana 3 is coming...\n\n🍌",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130119556287131985",
+    "time": "2026-12-08 09:57",
+    "created_at": "Tue Dec 08 01:57:32 +0000 2026",
+    "id_str": "2130119556287131985",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "谁说本地模型只是玩具？！之前我也这么想。\n\n现在吹爆阿里 Qwen4-35b-a3b\n\n配合本地小工具直呼过瘾，露出 Token 无限的笑容，哈哈",
+    "quoted_tweet": null,
+    "url": "https://x.com/vista8/status/2130126366146453572",
+    "time": "2026-12-08 10:24",
+    "created_at": "Tue Dec 08 02:24:36 +0000 2026",
+    "id_str": "2130126366146453572",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@vista8 那我这算什么",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130129450226597932",
+    "time": "2026-12-08 10:36",
+    "created_at": "Tue Dec 08 02:36:51 +0000 2026",
+    "id_str": "2130129450226597932",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "我想做一个本地的知识库，然后我只要输入一点关键词，或者几个字就可以找出我想要的东西，然后我就可以把我的文档，网站链接，资料什么的都放进去就可以用了。朋友们，有什么推荐的吗？我想要纯本地，在mac上能跑得动的。我找几个开源的试了一下，发现mac的性能带不起来",
+    "quoted_tweet": null,
+    "url": "https://x.com/liujiayi1111/status/2130134152955527248",
+    "time": "2026-12-08 10:55",
+    "created_at": "Tue Dec 08 02:55:32 +0000 2026",
+    "id_str": "2130134152955527248",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@xiaohu 在x上发视频是不是数据会好一些，我发现我发的帖子里视频会数据相对较好。",
+    "quoted_tweet": null,
+    "url": "https://x.com/lin2m_g/status/2130154344859472005",
+    "time": "2026-12-08 12:15",
+    "created_at": "Tue Dec 08 04:15:46 +0000 2026",
+    "id_str": "2130154344859472005",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@lin2m_g 视觉类的都好",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130162944289993133",
+    "time": "2026-12-08 12:49",
+    "created_at": "Tue Dec 08 04:49:57 +0000 2026",
+    "id_str": "2130162944289993133",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "替字节辟个谣\n并没有什么二选一\n\n因为他妈的字节旗下的即梦AI自己都上线了Happywan\n\n搞个P二选一啊😂\n\n而且国内包括LibTV、TapNow、OiiOii都首发了Happywan 模型\n\n好在原推已经删帖了，避免了律师函...",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130166700859597068",
+    "time": "2026-12-08 13:04",
+    "created_at": "Tue Dec 08 05:04:52 +0000 2026",
+    "id_str": "2130166700859597068",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@liujiayi1111 这个直接就能vibe一个",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130213691706704250",
+    "time": "2026-12-08 16:11",
+    "created_at": "Tue Dec 08 08:11:36 +0000 2026",
+    "id_str": "2130213691706704250",
+    "is_retweet": false
+  },
+  {
+    "username": "pmarca",
+    "nickname": "Marc Andreessen",
+    "text": "i spoke with the creator of this video, turns out he spends hours of tedious work prompting midjourney and seedance to turn his lucid dream sequences into films. there is no way you can call that slop, in fact we should probably retire the word — it's too low-resolution for what's happening in culture rn\n\nanyway. i love seeing someone doing weird shit in their own lane (and i'm haunted by the little orange people coming out of that disgusting latex mouth)\n\nmy interview with @glumlot_, the first real ai artist 👇",
+    "quoted_tweet": {
+      "author": "GLUMLOT",
+      "username": "glumlot_",
+      "text": "The Everhalls"
+    },
+    "url": "https://x.com/HarrisSockel/status/2130026275678859379",
+    "time": "2026-12-08 03:46",
+    "created_at": "Mon Dec 07 19:46:52 +0000 2026",
+    "id_str": "2130026275678859379",
+    "is_retweet": true
   }
 ]
