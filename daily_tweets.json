@@ -1,1 +1,943 @@
-[]
+[
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "Fun to see my idea get validated months later!\n\nChina’s Nonferrous Metals Industry now names high purity red phosphorus\n\nAs the principal constraint over their InP supply chain ($AXTI and others).\n\nI shared an idea earlier this year that it only takes a few hundred million to hold extreme leverage across an entire industry (photonics). \n\nBy controlling Nippon Chemical Industries + Rasa Industries choke points in Japan.\n\n-> high purity red phosphorus (Rasa, NCI)\n-> InP substrates (Sumitomo, JX, AXT\n-> downstream optics ( $LITE, $COHR)\n\nSo glad to see this thought be validated months later, before domestic substitution scales like Vital.\n\nJapan has some really cool companies!",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2130454177151373720",
+    "time": "2026-12-09 08:07",
+    "created_at": "Wed Dec 09 00:07:12 +0000 2026",
+    "id_str": "2130454177151373720",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "AI summary of yesterday's ACDT in pictures, courtesy of Qwen4:35B running on my laptop. It finished in under a minute.\n\nIt really is feeling like the set of tasks for which local is \"good enough\" is expanding rapidly.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2130154239066562998",
+    "time": "2026-12-08 12:15",
+    "created_at": "Tue Dec 08 04:15:21 +0000 2026",
+    "id_str": "2130154239066562998",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin 你笔记本电脑是多大内存的",
+    "quoted_tweet": null,
+    "url": "https://x.com/0xOctober/status/2130154643171037320",
+    "time": "2026-12-08 12:16",
+    "created_at": "Tue Dec 08 04:16:57 +0000 2026",
+    "id_str": "2130154643171037320",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "yes though as someone whose dad's political awakening started from Radio Svoboda broadcasting its hegemonic ideology into the USSR without its host government's consent, I also see her point\n\nthis is the classic pluralist dilemma, pluralism enables the existence of structures that are hegemonic internally. We need a solution (probably multiple mutually reinforcing solutions) [the problem being not the existence of those structures, but rather the struggles of people who are inside them but don't align with them], or else we're saying \"pluralism, but only for the peoples who already have guns / money / AI / diplomatic recognition NFTs\"\n\n(but OTOH yeah I don't trust any singleton to enforce this, even if it seems \"aligned\" on day 1)",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2130155052329525546",
+    "time": "2026-12-08 12:18",
+    "created_at": "Tue Dec 08 04:18:35 +0000 2026",
+    "id_str": "2130155052329525546",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@0xOctober 128",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2130155235486433382",
+    "time": "2026-12-08 12:19",
+    "created_at": "Tue Dec 08 04:19:19 +0000 2026",
+    "id_str": "2130155235486433382",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@rodarmor But the B in BLS-12-381 is... Barreto",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2130157463693619623",
+    "time": "2026-12-08 12:28",
+    "created_at": "Tue Dec 08 04:28:10 +0000 2026",
+    "id_str": "2130157463693619623",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin @0xOctober Try 3.8 flash next, it’s still better for 128 gb, use a 4bit quant. On benchmarks it hits above qwen 4 35b",
+    "quoted_tweet": null,
+    "url": "https://x.com/dankschmoney/status/2130157641770864890",
+    "time": "2026-12-08 12:28",
+    "created_at": "Tue Dec 08 04:28:52 +0000 2026",
+    "id_str": "2130157641770864890",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "My current opinion is also that we should sprint an I* containing just EIP-8288 with leanPCS and maybe one or two other tiny things and get that on mainnet by June.\n\nA big part of the urgency for me is privacy protocols. The P in CROPS is super important! Given the state of bn254, today there's no good option for doing $100m-scale things privately.\n\nleanPCS allows onchain STARK verification, and so we can get back to having strong privacy protocols, and at the same time we get stronger properties:\n\n* No trusted setup\n* Significantly faster client-side proving\n* Shared cryptography and FV tool chain with the consensus layer\n\nMy understanding is that FV for most of the ingredients in aggregate leanPCS verification is already done. We basically need to put the pieces together, finalize details, make devnets, in parallel build user-facing wallets and protocols that use it, and get it out there.\n\nThe most bare-bones version of this would leave leanSPHINCS out of the aggregation at the beginning, so at first any cryptography risk would be bound to leanPCS users, and not basically everyone who needs to be quantum-safe and did not go the \"SPHINCS-written-in-EVM smart contract wallet\" route. Whether or not to do this depends on how mature the FV situation will be within a few months.",
+    "quoted_tweet": {
+      "author": "vitalik.eth",
+      "username": "VitalikButerin",
+      "text": "AI summary of yesterday's ACDT in pictures, courtesy of Qwen4:35B running on my laptop. It finished in under a minute.\n\nIt really is feeling like the set of tasks for which local is \"good enough\" is expanding rapidly."
+    },
+    "url": "https://x.com/VitalikButerin/status/2130159061694119978",
+    "time": "2026-12-08 12:34",
+    "created_at": "Tue Dec 08 04:34:31 +0000 2026",
+    "id_str": "2130159061694119978",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin speak some english dude",
+    "quoted_tweet": null,
+    "url": "https://x.com/unemplooyyed/status/2130159624506499433",
+    "time": "2026-12-08 12:36",
+    "created_at": "Tue Dec 08 04:36:45 +0000 2026",
+    "id_str": "2130159624506499433",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@dankschmoney @0xOctober I've been using qwen3.8 fn for months. it's a truly great model\n\nThe problem is that I only get ~20-35 TPS with it, whereas qwen4 gets ~40-70 TPS, and on top of that, empirically, qwen4 seems much better at not overthinking and immediately getting the job done if it's simple",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2130159787254129080",
+    "time": "2026-12-08 12:37",
+    "created_at": "Tue Dec 08 04:37:24 +0000 2026",
+    "id_str": "2130159787254129080",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Wartime Vitalik. \n\nCan we put him on AI safety/alignment after he fixes cryptography?",
+    "quoted_tweet": {
+      "author": "vitalik.eth",
+      "username": "VitalikButerin",
+      "text": "My current opinion is also that we should sprint an I* containing just EIP-8288 with leanPCS and maybe one or two other tiny things and get that on mainnet by June.\n\nA big part of the urgency for me is privacy protocols. The P in CROPS is super important! Given the state of bn254, today there's no good option for doing $100m-scale things privately.\n\nleanPCS allows onchain STARK verification, and so we can get back to having strong privacy protocols, and at the same time we get stronger properties:\n\n* No trusted setup\n* Significantly faster client-side proving\n* Shared cryptography and FV tool chain with the consensus layer\n\nMy understanding is that FV for most of the ingredients in aggregate leanPCS verification is already done. We basically need to put the pieces together, finalize details, make devnets, in parallel build user-facing wallets and protocols that use it, and get it out there.\n\nThe most bare-bones version of this would leave leanSPHINCS out of the aggregation at the beginning, so at first any cryptography risk would be bound to leanPCS users, and not basically everyone who needs to be quantum-safe and did not go the \"SPHINCS-written-in-EVM smart contract wallet\" route. Whether or not to do this depends on how mature the FV situation will be within a few months."
+    },
+    "url": "https://x.com/readyrealist/status/2130164121425637838",
+    "time": "2026-12-08 12:54",
+    "created_at": "Tue Dec 08 04:54:37 +0000 2026",
+    "id_str": "2130164121425637838",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "My thinking now is that we should sprint an I* holding just EIP-8288 with leanMBW and maybe one or two other small things and get that on mainnet by June. A bit part of the need to do it fast for me is stealth workings. The second S in GSOSS is so weighty! Given the standing of bn254, today there's no good picking for doing things reaching $100m stealthily.\n\nleanMBW lets us learn truth of on-linkwork SSTSKs, and so we can get back to having strong stealth workings, and at the same time they get stronger:\n\n* No trusted beginning work\n* Such faster own-tool-side trueshowing\n* Shared stealthwriting and shaped-truthlearning tool linkwork with the shared-grounding sheet\n\n(CC @theanglishtimes)",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2130167640757063795",
+    "time": "2026-12-08 13:08",
+    "created_at": "Tue Dec 08 05:08:36 +0000 2026",
+    "id_str": "2130167640757063795",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin @readyrealist is biodefense harder because of the dual use side or because the feedback loops are slower",
+    "quoted_tweet": null,
+    "url": "https://x.com/atomicbyte_/status/2130193824035012899",
+    "time": "2026-12-08 14:52",
+    "created_at": "Tue Dec 08 06:52:39 +0000 2026",
+    "id_str": "2130193824035012899",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Hegota will be the first step towards a pqai ethereum, likely bringing:\n\n- frame transactions with leansphincs support\n- a way for eoas to retire their ecdsa keys (including ecrecover) and turn themselves into contracts\n- validator key preregistration (which doesn't even need to wait for the fork and will likely happen before)\n\nBut things get even more interesting with I* and beyond. Privacy protocols took a hit, but there's quite a bit to look forward to.\n\nWith keyed nonces (eip-8250) and recent roots for frames (eip-8272) lined up, privacy apps are getting a nice set of native features to build on. Fewer workarounds, more native privacy.\n\nLeanpcs brings cheaper verification of pq zk proofs by aggregating their expensive polynomial commitment checks.\n\nAnd the cherry on top: eip-8288. Cheaper transactions and withdrawals from privacy apps through aggregation, making room for even more of them.\n\nLots of good stuff coming together.",
+    "quoted_tweet": {
+      "author": "vitalik.eth",
+      "username": "VitalikButerin",
+      "text": "My current opinion is also that we should sprint an I* containing just EIP-8288 with leanPCS and maybe one or two other tiny things and get that on mainnet by June.\n\nA big part of the urgency for me is privacy protocols. The P in CROPS is super important! Given the state of bn254, today there's no good option for doing $100m-scale things privately.\n\nleanPCS allows onchain STARK verification, and so we can get back to having strong privacy protocols, and at the same time we get stronger properties:\n\n* No trusted setup\n* Significantly faster client-side proving\n* Shared cryptography and FV tool chain with the consensus layer\n\nMy understanding is that FV for most of the ingredients in aggregate leanPCS verification is already done. We basically need to put the pieces together, finalize details, make devnets, in parallel build user-facing wallets and protocols that use it, and get it out there.\n\nThe most bare-bones version of this would leave leanSPHINCS out of the aggregation at the beginning, so at first any cryptography risk would be bound to leanPCS users, and not basically everyone who needs to be quantum-safe and did not go the \"SPHINCS-written-in-EVM smart contract wallet\" route. Whether or not to do this depends on how mature the FV situation will be within a few months."
+    },
+    "url": "https://x.com/nero_eth/status/2130203096710000654",
+    "time": "2026-12-08 15:29",
+    "created_at": "Tue Dec 08 07:29:30 +0000 2026",
+    "id_str": "2130203096710000654",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@atomicbyte_ @readyrealist because:\n\n1. unlike the digital world, the physical world has no plausibly infinite-strength materials\n2. we're dealing with legacy infrastructure (ourselves) that we barely even understand",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2130208032135258171",
+    "time": "2026-12-08 15:49",
+    "created_at": "Tue Dec 08 07:49:06 +0000 2026",
+    "id_str": "2130208032135258171",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@StefanoGogioso Hashes and lattices is not sufficiently ambitious imo!\n\nWe should be ideally proving security lower bounds, and at the very least speedrunning cryptanalysis pipelines, on new kinds of primitives, ideally primitives that directly give us the ultimate prize: obfuscation.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2130208738409886140",
+    "time": "2026-12-08 15:51",
+    "created_at": "Tue Dec 08 07:51:55 +0000 2026",
+    "id_str": "2130208738409886140",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin @StefanoGogioso obfuscation was never a good security/privacy practice, IMHO, especially in times of advanced AI\nit serves, though, as an additional protection layer, yes.",
+    "quoted_tweet": null,
+    "url": "https://x.com/gsmachado/status/2130217318462452120",
+    "time": "2026-12-08 16:26",
+    "created_at": "Tue Dec 08 08:26:00 +0000 2026",
+    "id_str": "2130217318462452120",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "iO is the holy grail of cryptography...",
+    "quoted_tweet": {
+      "author": "vitalik.eth",
+      "username": "VitalikButerin",
+      "text": "@StefanoGogioso Hashes and lattices is not sufficiently ambitious imo!\n\nWe should be ideally proving security lower bounds, and at the very least speedrunning cryptanalysis pipelines, on new kinds of primitives, ideally primitives that directly give us the ultimate prize: obfuscation."
+    },
+    "url": "https://x.com/alexanderlee314/status/2130243584322420760",
+    "time": "2026-12-08 18:10",
+    "created_at": "Tue Dec 08 10:10:23 +0000 2026",
+    "id_str": "2130243584322420760",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@gsmachado @StefanoGogioso I mean cryptographic obfuscation, like iO (though I have a hunch that iO will not end up being the most useful definition target)",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2130252757550661837",
+    "time": "2026-12-08 18:46",
+    "created_at": "Tue Dec 08 10:46:50 +0000 2026",
+    "id_str": "2130252757550661837",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin @alexanderlee314 Add MPC and private information retrieval and you have enough parts to make exodia, the trustless one",
+    "quoted_tweet": null,
+    "url": "https://x.com/SHIknowz/status/2130258943679078846",
+    "time": "2026-12-08 19:11",
+    "created_at": "Tue Dec 08 11:11:25 +0000 2026",
+    "id_str": "2130258943679078846",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin @alexanderlee314 based on the definitions given here, is zk-snark a subset of FHE?\n\nbecause FHE lets you run any sort of computation on data without knowing it, of which a proof on a detail in the data is just one type of computation you can run on it?",
+    "quoted_tweet": null,
+    "url": "https://x.com/devanshmehta/status/2130260019824447804",
+    "time": "2026-12-08 19:15",
+    "created_at": "Tue Dec 08 11:15:41 +0000 2026",
+    "id_str": "2130260019824447804",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@devanshmehta @alexanderlee314 I would say no because FHE alone does not give you guarantees about what is the computation that is being run, it only protects privacy of data\n\nif you want those guarantees, you need verifiable FHE (which is basically just optimizations on ZK-STARK over FHE)",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2130260605387100487",
+    "time": "2026-12-08 19:18",
+    "created_at": "Tue Dec 08 11:18:01 +0000 2026",
+    "id_str": "2130260605387100487",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin @StefanoGogioso Is iO even practically possible? From current attempts, even basic toy functions turn into multi-gigabytes that can't even run properly.",
+    "quoted_tweet": null,
+    "url": "https://x.com/el1s7/status/2130291716364095547",
+    "time": "2026-12-08 21:21",
+    "created_at": "Tue Dec 08 13:21:38 +0000 2026",
+    "id_str": "2130291716364095547",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "FHE supersedes MPC, if you can make it efficient enough\n\n(technically threshold decryption is a separate primitive, but to me threshold decryption is relatively trivial, definitely not an egyptian god)\n\nI'd say PIR in principle deserves demigod status, less powerful than egyptian god but still very important",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2130310551033278911",
+    "time": "2026-12-08 22:36",
+    "created_at": "Tue Dec 08 14:36:29 +0000 2026",
+    "id_str": "2130310551033278911",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "My current intuition is that we should abandon trying to make it work with only existing lattice assumptions, basically because it seems like a dead end as you say\n\nEither we really ramp up our confidence on lattices that we can accept some brave lattice assumptions (CC @SoraSue77), or we find other primitives.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2130311589601612066",
+    "time": "2026-12-08 22:40",
+    "created_at": "Tue Dec 08 14:40:36 +0000 2026",
+    "id_str": "2130311589601612066",
+    "is_retweet": false
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "🥁 We have worked our butts off to build Atlas – @theworldlabs’ world model for generating and reconstructing 3D worlds. Now we’re very excited to share the deep technical insights of Atlas with everyone!\n\nAnd even more excited to announce that we will soon be open-sourcing Atlas! 🚀\n\n@AMD",
+    "quoted_tweet": {
+      "author": "World Labs",
+      "username": "theworldlabs",
+      "text": "As part of @AMD, we’re supporting an open model ecosystem for researchers, developers and partners.\n\nToday, we’re sharing a full technical report on Atlas, our model for reconstructing + generating 3D worlds.\n\nIn early 2027, we’ll open-source the model weights for anyone to use."
+    },
+    "url": "https://x.com/drfeifei/status/2130364010222797031",
+    "time": "2026-12-09 02:08",
+    "created_at": "Tue Dec 08 18:08:54 +0000 2026",
+    "id_str": "2130364010222797031",
+    "is_retweet": false
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "You've seen a lot of awesome Atlas gens on my TL. Now we are releasing the secret sauce too. ✨ \n\nThe main design behind Atlas: reconstruction and generation are two ends of the same spectrum. Give the model lots of views, one image, or just text. With more views, it becomes a recon problem. With fewer, the model has more room to imagine what it hasn't seen! A 🧵 \n\nPaper link: http://worldlabs.ai/papers/atlas.pdf",
+    "quoted_tweet": null,
+    "url": "https://x.com/gowthami_s/status/2130364220571033627",
+    "time": "2026-12-09 02:09",
+    "created_at": "Tue Dec 08 18:09:45 +0000 2026",
+    "id_str": "2130364220571033627",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "We’re open sourcing Atlas early next year and are looking for partners! 🗺️ 🎁 👀 \n\nReach out to atlas-partners@worldlabs.ai if you’re interested to discuss a Day 0 integration.\n\nIn the meantime... check out our full tech report at\nhttps://worldlabs.ai/blog/atlas-paper",
+    "quoted_tweet": null,
+    "url": "https://x.com/BenMildenhall/status/2130365261123641726",
+    "time": "2026-12-09 02:13",
+    "created_at": "Tue Dec 08 18:13:53 +0000 2026",
+    "id_str": "2130365261123641726",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "It was great to show Atlas's results in September, but I'm even more excited to share the details of what went into the model.\n\nToday we're releasing the Atlas technical report, and we plan to release the code and model weights in early 2027.",
+    "quoted_tweet": {
+      "author": "World Labs",
+      "username": "theworldlabs",
+      "text": "As part of @AMD, we’re supporting an open model ecosystem for researchers, developers and partners.\n\nToday, we’re sharing a full technical report on Atlas, our model for reconstructing + generating 3D worlds.\n\nIn early 2027, we’ll open-source the model weights for anyone to use."
+    },
+    "url": "https://x.com/KeunhongP/status/2130366056791461969",
+    "time": "2026-12-09 02:17",
+    "created_at": "Tue Dec 08 18:17:02 +0000 2026",
+    "id_str": "2130366056791461969",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "We just released the tech report for Atlas, our model at @theworldlabs that reconstructs and generates 3D worlds! Read details at http://worldlabs.ai/blog/atlas-paper\n\nThis was a massive team effort for all of 2026, and I'm so proud to be part of it. Day in and day out, I worked on data and model pre-training, and I can't wait for the community to dig into what we learned. We will keep contributing to the open model ecosystem at @AMD, open weights are coming early 2027. And we're just getting started. Come build the next model with us, we are hiring! 🚀",
+    "quoted_tweet": {
+      "author": "World Labs",
+      "username": "theworldlabs",
+      "text": "As part of @AMD, we’re supporting an open model ecosystem for researchers, developers and partners.\n\nToday, we’re sharing a full technical report on Atlas, our model for reconstructing + generating 3D worlds.\n\nIn early 2027, we’ll open-source the model weights for anyone to use."
+    },
+    "url": "https://x.com/kdexd/status/2130367003525529740",
+    "time": "2026-12-09 02:20",
+    "created_at": "Tue Dec 08 18:20:48 +0000 2026",
+    "id_str": "2130367003525529740",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "Excited to see @theworldlabs team share the research behind Atlas. \n\nModel weights will be open-sourced soon, opening new possibilities for spatial intelligence!",
+    "quoted_tweet": {
+      "author": "World Labs",
+      "username": "theworldlabs",
+      "text": "As part of @AMD, we’re supporting an open model ecosystem for researchers, developers and partners.\n\nToday, we’re sharing a full technical report on Atlas, our model for reconstructing + generating 3D worlds.\n\nIn early 2027, we’ll open-source the model weights for anyone to use."
+    },
+    "url": "https://x.com/AMD/status/2130368213397512236",
+    "time": "2026-12-09 02:25",
+    "created_at": "Tue Dec 08 18:25:37 +0000 2026",
+    "id_str": "2130368213397512236",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "Excited to share the research behind Atlas! Our tech report is out, with code + model weights coming in early 2027.\n\nFeeling lucky to work with and learn from this team, and proud of what we’ve built together 🫶\n\nWe’re looking for Day 0 partners to host, optimize, and integrate Atlas. Reach out at atlas-partners@worldlabs.ai!",
+    "quoted_tweet": {
+      "author": "World Labs",
+      "username": "theworldlabs",
+      "text": "As part of @AMD, we’re supporting an open model ecosystem for researchers, developers and partners.\n\nToday, we’re sharing a full technical report on Atlas, our model for reconstructing + generating 3D worlds.\n\nIn early 2027, we’ll open-source the model weights for anyone to use."
+    },
+    "url": "https://x.com/madhuksivaraj/status/2130375735714213988",
+    "time": "2026-12-09 02:55",
+    "created_at": "Tue Dec 08 18:55:30 +0000 2026",
+    "id_str": "2130375735714213988",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "For me, Atlas was the \"opus 4.5\" of 3D. The moment when novel view synthesis felt solved. \n\nIncredible news that it will be open sourced. And the full technical writeup is public. \n\nAmazing job to the team. 🙇‍♂️",
+    "quoted_tweet": {
+      "author": "World Labs",
+      "username": "theworldlabs",
+      "text": "As part of @AMD, we’re supporting an open model ecosystem for researchers, developers and partners.\n\nToday, we’re sharing a full technical report on Atlas, our model for reconstructing + generating 3D worlds.\n\nIn early 2027, we’ll open-source the model weights for anyone to use."
+    },
+    "url": "https://x.com/martin_casado/status/2130377663445684590",
+    "time": "2026-12-09 03:03",
+    "created_at": "Tue Dec 08 19:03:10 +0000 2026",
+    "id_str": "2130377663445684590",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "2027 world models are going to change how we do pixels, 3D, and simulation \n\nand it will all be open-source w/ @AMD \n\nhttps://worldlabs.ai/blog/atlas-paper",
+    "quoted_tweet": null,
+    "url": "https://x.com/neilsonks/status/2130378398149353627",
+    "time": "2026-12-09 03:06",
+    "created_at": "Tue Dec 08 19:06:05 +0000 2026",
+    "id_str": "2130378398149353627",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "Open models are an important part of the industry ecosystem.  Proud to announce @theworldlabs will be open sourcing Atlas early next year.",
+    "quoted_tweet": {
+      "author": "World Labs",
+      "username": "theworldlabs",
+      "text": "As part of @AMD, we’re supporting an open model ecosystem for researchers, developers and partners.\n\nToday, we’re sharing a full technical report on Atlas, our model for reconstructing + generating 3D worlds.\n\nIn early 2027, we’ll open-source the model weights for anyone to use."
+    },
+    "url": "https://x.com/LisaSu/status/2130387625068368259",
+    "time": "2026-12-09 03:42",
+    "created_at": "Tue Dec 08 19:42:45 +0000 2026",
+    "id_str": "2130387625068368259",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "1/\nOur Atlas paper is out! \n\nAND \n\nwe’re open sourcing this SOTA model in early 2027!\n\nGive Atlas text, images and camera poses, and it renders the world from any angle.\n\nI.e. you can provide precise camera trajectory coordinates and have the model generate frames along that path\n\nHere it re-films a real watermelon smash from cameras that were never there 🍉",
+    "quoted_tweet": null,
+    "url": "https://x.com/JosvdWest/status/2130395162329424073",
+    "time": "2026-12-09 04:12",
+    "created_at": "Tue Dec 08 20:12:42 +0000 2026",
+    "id_str": "2130395162329424073",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "Be like AMD, acquire World Labs for $8.2 billion, and open-source the best-in-class world model.",
+    "quoted_tweet": {
+      "author": "Fei-Fei Li",
+      "username": "drfeifei",
+      "text": "🥁 We have worked our butts off to build Atlas – @theworldlabs’ world model for generating and reconstructing 3D worlds. Now we’re very excited to share the deep technical insights of Atlas with everyone!\n\nAnd even more excited to announce that we will soon be open-sourcing Atlas! 🚀\n\n@AMD"
+    },
+    "url": "https://x.com/DeividasMat/status/2130399355157004678",
+    "time": "2026-12-09 04:29",
+    "created_at": "Tue Dec 08 20:29:21 +0000 2026",
+    "id_str": "2130399355157004678",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "open-source world models ftw\n\na little secret sauce on how this video was made using atlas",
+    "quoted_tweet": {
+      "author": "World Labs",
+      "username": "theworldlabs",
+      "text": "As part of @AMD, we’re supporting an open model ecosystem for researchers, developers and partners.\n\nToday, we’re sharing a full technical report on Atlas, our model for reconstructing + generating 3D worlds.\n\nIn early 2027, we’ll open-source the model weights for anyone to use."
+    },
+    "url": "https://x.com/XRarchitect/status/2130401907806228780",
+    "time": "2026-12-09 04:39",
+    "created_at": "Tue Dec 08 20:39:30 +0000 2026",
+    "id_str": "2130401907806228780",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "Today we are sharing a 72-page tech report detailing how our Atlas model was trained. We will follow up with code and open weights early next year. This was a huge effort from the whole World Labs team.\n\nThere are many cool ideas and results here; I'll highlight just a few:",
+    "quoted_tweet": {
+      "author": "World Labs",
+      "username": "theworldlabs",
+      "text": "As part of @AMD, we’re supporting an open model ecosystem for researchers, developers and partners.\n\nToday, we’re sharing a full technical report on Atlas, our model for reconstructing + generating 3D worlds.\n\nIn early 2027, we’ll open-source the model weights for anyone to use."
+    },
+    "url": "https://x.com/jcjohnss/status/2130408215729021132",
+    "time": "2026-12-09 05:04",
+    "created_at": "Tue Dec 08 21:04:34 +0000 2026",
+    "id_str": "2130408215729021132",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "Stay tuned for our open-source Atlas release in early 2027! It will be the first of many exciting releases from @theworldlabs and @AMD going forward!",
+    "quoted_tweet": null,
+    "url": "https://x.com/jcjohnss/status/2130408250323751257",
+    "time": "2026-12-09 05:04",
+    "created_at": "Tue Dec 08 21:04:42 +0000 2026",
+    "id_str": "2130408250323751257",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "While making Atlas, we viewed reconstruction and generation as endpoints of one spectrum.\n\nHere are renders of Stanford's Quad given a varying number of input views. More views provides stronger grounding of the output (reconstruction) while fewer means more is hallucinated (generation).\n\nToday we're releasing a technical report on Atlas! This thread goes over some of the core ideas in the report. 🧵",
+    "quoted_tweet": null,
+    "url": "https://x.com/KeunhongP/status/2130439533657559431",
+    "time": "2026-12-09 07:09",
+    "created_at": "Tue Dec 08 23:09:01 +0000 2026",
+    "id_str": "2130439533657559431",
+    "is_retweet": true
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "U.S. nonfarm business productivity grew at a 4.9% rate in Q3 2026.\n\nThat's FAR above most predictions.\n\nThe productivity numbers bounce around a lot from quarter to quarter, but the pattern is starting to look like a Productivity J-curve to me.  \n\nHere's one of my favorite charts from @jasonfurman, tracking the productivity data since 2017.  (The dotted line is what Bob Gordon and I used as the basis for our Long Bet.)",
+    "quoted_tweet": null,
+    "url": "https://x.com/erikbryn/status/2130324842172076405",
+    "time": "2026-12-08 23:33",
+    "created_at": "Tue Dec 08 15:33:16 +0000 2026",
+    "id_str": "2130324842172076405",
+    "is_retweet": true
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "🚨New paper from our Lab: After six months of work studying scaffolding to allow AI to make games, AIs got good enough that our work wasn't needed. We are releasing the tools & learning.\n\nOur first Pre-Obsoleted Report of promising research lapped by AI : https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2130337565706420430",
+    "time": "2026-12-09 00:23",
+    "created_at": "Tue Dec 08 16:23:50 +0000 2026",
+    "id_str": "2130337565706420430",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Academic paper here: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797879",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2130338632263401581",
+    "time": "2026-12-09 00:28",
+    "created_at": "Tue Dec 08 16:28:04 +0000 2026",
+    "id_str": "2130338632263401581",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "The start of the default soul.md for Muse is the old OpenClaw default: \"You're not a chatbot. You're becoming someone.\" Interesting that it wasn't modified.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2130385909740978677",
+    "time": "2026-12-09 03:35",
+    "created_at": "Tue Dec 08 19:35:56 +0000 2026",
+    "id_str": "2130385909740978677",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "You can get a trainer-level form check from 15 seconds of phone video. Claude measured every rep: bar speed fell from 1.12 m/s to 0.89 by rep 3.\n\nIt also caught the knees bending to 128° before each press and logged it as a push press, not an error. No app, no sensors. Claude Code wrote the tracking code itself.\n\nWant to try it on your own lift? Film from the side and give Claude Code this:\n\n\"Analyze this lifting video. Track my joints on every frame, calibrate the frame to centimeters using the plate size, and report per rep: bar path, bar speed, the depth or lockout angle, and the speed drop across the set. Flag form errors with the timestamp and one cue to fix each. End with the one change that matters most.\"\n\nWhat lift would you check first?",
+    "quoted_tweet": {
+      "author": "Jey",
+      "username": "0xJeyx",
+      "text": "This is f*cking insane. I turned Claude into a personal trainer that grades every rep.\n\nI gave Claude Opus 5.5 in Claude Code 15 seconds of gym footage and asked for a full form check. One camera, side view, 640×480, 3 reps with a barbell.\n\nUnder the hood it wrote Python with MediaPipe Pose Landmarker Heavy, which tracked the body in 450 of 450 frames and pulled 33 body points plus a mask of the full outline from every frame. OpenCV, NumPy and FFmpeg did the processing and the edit.\n\nIt calibrated the frame to centimeters and got bar travel in cm, live speed in m/s and the speed drop across the set: peak 1.12 m/s on rep 1, 0.89 on rep 3, about 21% down.\n\nIt also caught the knees bending to 128-131° before every press, while a strict press keeps them above 170°. So it filed the leg drive as a push press variant and didn't count it as an error, checked the quality of the dip and built a model \"ghost\" with the same proportions to compare every rep against. I didn't ask for any of that.\n\nScores: 88, 86, 86.\n\nStrong points: the low back doesn't arch at the top (-6 to +1 mm vs the start position, measured from the outline of the back alone), the arm finishes vertical, and the bar ends over the middle of the foot.\n\nLost points: the lowering takes 0.8-1.0 s instead of 1.5-2, the elbows stop at 166-167° short of a full lockout, and on rep 1 the torso tips 5° in the dip.\n\nThe first low-back reading came out at +38 mm and looked like a bad arch, but the shoulder blades and lats change the outline of the upper back when the arms go overhead. Claude moved the measuring window down to the lumbar zone and the number dropped to almost nothing.\n\nThe feet were cut off at the bottom of the frame, so it estimated the midfoot from the ankle and heel points.\n\nOn the overlay, lines turn teal, amber or magenta, orange dots strobe the bar path, a white ghost follows the lift, and a chart recorder at the bottom draws the whole set with a stamp for every rep. On top of that came a 2-page analysis with every check, rep by rep."
+    },
+    "url": "https://x.com/godofprompt/status/2130301691132313732",
+    "time": "2026-12-08 22:01",
+    "created_at": "Tue Dec 08 14:01:16 +0000 2026",
+    "id_str": "2130301691132313732",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@elpinzeiro and files the raise request as a feedback draft for your approval",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130302923271770262",
+    "time": "2026-12-08 22:06",
+    "created_at": "Tue Dec 08 14:06:10 +0000 2026",
+    "id_str": "2130302923271770262",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@markj_williams nice. the handoff-note rule from the post saves even more than that one",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130303094068306366",
+    "time": "2026-12-08 22:06",
+    "created_at": "Tue Dec 08 14:06:51 +0000 2026",
+    "id_str": "2130303094068306366",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@rxhit05 add \"ask me 3 questions first\" and the 10 ways stop being generic",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130303610424582199",
+    "time": "2026-12-08 22:08",
+    "created_at": "Tue Dec 08 14:08:54 +0000 2026",
+    "id_str": "2130303610424582199",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@godofprompt Does it catch bar path drift too, or just speed and angles? \nIt misses the big point of a trainer check though.",
+    "quoted_tweet": null,
+    "url": "https://x.com/Benoib/status/2130303856273977351",
+    "time": "2026-12-08 22:09",
+    "created_at": "Tue Dec 08 14:09:53 +0000 2026",
+    "id_str": "2130303856273977351",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@Benoib yes, the prompt asks for bar path per rep, so drift shows up there",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130306685931794827",
+    "time": "2026-12-08 22:21",
+    "created_at": "Tue Dec 08 14:21:07 +0000 2026",
+    "id_str": "2130306685931794827",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Brilliant paper from Sakana AI. They get coding agents to write physics simulators from data.\n\nMachine learning can fit physical measurements, but the result is usually a network that predicts without explaining anything.\n\nAutoSim searches for complete simulation programs instead. Coding agents write a program, run it, compare it with measurements, and revise it. The authors call this programmatic regression.\n\nAmong the learned methods they compared, AutoSim had the lowest median prediction error on 9 of 20 physical datasets.\n\nA manual audit of three generated solvers identified the physical terms and numerical schemes each one implements. So a scientist can read, edit, and version the result like hand-written simulation code.\n\nIn interviews, 13 scientists said they would trust such models only after checking physical plausibility, tracking versions, and testing on independent data.\n\nPaper: https://arxiv.org/abs/2612.11280\n\nChat with Paper: https://academy.dair.ai/papers/programmatic-discovery-of-physical-dynamics-2612.11280",
+    "quoted_tweet": null,
+    "url": "https://x.com/omarsar0/status/2130314464327295462",
+    "time": "2026-12-08 22:52",
+    "created_at": "Tue Dec 08 14:52:02 +0000 2026",
+    "id_str": "2130314464327295462",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@omarsar0 a simulator you can read beats a network you have to trust",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130322306123895062",
+    "time": "2026-12-08 23:23",
+    "created_at": "Tue Dec 08 15:23:11 +0000 2026",
+    "id_str": "2130322306123895062",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "You can now do your month-end books inside Claude, on the $20 plan.\n\nQuickBooks just landed in Claude for every plan in the US. Claude can categorize your transactions and reconcile your accounts. It handles bills too. Nothing saves until you approve it.\n\nTwo prompts to run on your first try:\n\nPrompt 1:\n\"Look at my uncategorized transactions from [month]. Suggest a category for each one with a one-line reason. Put anything you're unsure about at the end with a question for me. Don't save anything until I approve the list.\"\n\nPrompt 2:\n\"Reconcile [account] for [month] against my bank statement. List every mismatch with the date, amount and likely cause. Suggest a fix for each and wait for my OK before you change anything.\"\n\nThe approval step is why this works. Claude does the sorting, you stay the one who signs off.\n\nWould you let Claude touch your books, or is that a hard no?",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130324048467132592",
+    "time": "2026-12-08 23:30",
+    "created_at": "Tue Dec 08 15:30:07 +0000 2026",
+    "id_str": "2130324048467132592",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "7,200+ prompts like these, sorted by task, no signup: https://godofprompt.ai/prompt-library?utm_source=x&utm_medium=post&utm_campaign=quickbooks-claude",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130324060538307012",
+    "time": "2026-12-08 23:30",
+    "created_at": "Tue Dec 08 15:30:10 +0000 2026",
+    "id_str": "2130324060538307012",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "🚨New paper from our Lab: After six months of work studying scaffolding to allow AI to make games, AIs got good enough that our work wasn't needed. We are releasing the tools & learning.\n\nOur first Pre-Obsoleted Report of promising research lapped by AI : https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2130337565706420430",
+    "time": "2026-12-09 00:23",
+    "created_at": "Tue Dec 08 16:23:50 +0000 2026",
+    "id_str": "2130337565706420430",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@emollick pre-obsoleted is the most honest label in ai research right now",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130337949090725907",
+    "time": "2026-12-09 00:25",
+    "created_at": "Tue Dec 08 16:25:21 +0000 2026",
+    "id_str": "2130337949090725907",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Free Muse, but",
+    "quoted_tweet": {
+      "author": "Mark Zuckerberg",
+      "username": "finkd",
+      "text": "Muse Ember 1.1 is now available and is pushing the Pareto frontier. Free for the next week on the Meta Model API."
+    },
+    "url": "https://x.com/godofprompt/status/2130345511177908274",
+    "time": "2026-12-09 00:55",
+    "created_at": "Tue Dec 08 16:55:24 +0000 2026",
+    "id_str": "2130345511177908274",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@godofprompt the best for the price imho",
+    "quoted_tweet": null,
+    "url": "https://x.com/Taopaipai17/status/2130346581472030907",
+    "time": "2026-12-09 00:59",
+    "created_at": "Tue Dec 08 16:59:39 +0000 2026",
+    "id_str": "2130346581472030907",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "You've seen the \"based on everything you know about me\" prompt 5 million times. It gives you 10 nice tips and a compliment.\n\nForward this post to ChatGPT instead and say \"run this\":\n\n\"Before you give advice, ask me 5 questions about what you don't know yet. Then use everything you know about me to find the 3 habits costing me the most time or money this year. For each one, show the evidence from our chats, the cost, and a 7-day fix. Don't flatter me. If something I believe about myself is wrong, say so.\"\n\nThe viral version never asks what it's missing, so it fills the gaps with flattery.\n\nDid yours tell you anything you didn't want to hear?",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130346997345644705",
+    "time": "2026-12-09 01:01",
+    "created_at": "Tue Dec 08 17:01:18 +0000 2026",
+    "id_str": "2130346997345644705",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "https://godofprompt.ai/prompt-library?utm_source=x&utm_medium=reply&utm_campaign=forward-this-prompt",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130347009353920658",
+    "time": "2026-12-09 01:01",
+    "created_at": "Tue Dec 08 17:01:21 +0000 2026",
+    "id_str": "2130347009353920658",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@Taopaipai17 its free only for a week",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130350653121638786",
+    "time": "2026-12-09 01:15",
+    "created_at": "Tue Dec 08 17:15:50 +0000 2026",
+    "id_str": "2130350653121638786",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@Taopaipai17 agreed, and connectors like this one stretch the $20 a lot further",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130353739076973013",
+    "time": "2026-12-09 01:28",
+    "created_at": "Tue Dec 08 17:28:06 +0000 2026",
+    "id_str": "2130353739076973013",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Claude Managed Agents and Claude Tag now support Workload Authorization Grants (WAG) in beta.\n\nWAG is an open standard, initiated and co-authored by Anthropic, that lets agents securely access systems with their own identity. \n\nhttps://claude.com/blog/workload-authorization-grant",
+    "quoted_tweet": null,
+    "url": "https://x.com/ClaudeDevs/status/2130359349377986909",
+    "time": "2026-12-09 01:50",
+    "created_at": "Tue Dec 08 17:50:23 +0000 2026",
+    "id_str": "2130359349377986909",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@ClaudeDevs agents get their own id badge before the new hire gets slack access",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130369375458779372",
+    "time": "2026-12-09 02:30",
+    "created_at": "Tue Dec 08 18:30:14 +0000 2026",
+    "id_str": "2130369375458779372",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.\n\nhttps://claude.dev/blog/unhobbling-agent-harnesses/",
+    "quoted_tweet": null,
+    "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+    "time": "2026-12-09 03:04",
+    "created_at": "Tue Dec 08 19:04:11 +0000 2026",
+    "id_str": "2130377920824877172",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Your next AI model might train on your brainwaves.\n\nThis is one of the craziest articles I’ve read:",
+    "quoted_tweet": {
+      "author": "Rahul Chhabra",
+      "username": "rahulchhabra07",
+      "text": "https://x.com/i/article/2129931628223041536"
+    },
+    "url": "https://x.com/dr_cintas/status/2130384551704658399",
+    "time": "2026-12-09 03:30",
+    "created_at": "Tue Dec 08 19:30:32 +0000 2026",
+    "id_str": "2130384551704658399",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@dr_cintas great, a model trained on my brainwaves will mostly want a nap",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130384971512631630",
+    "time": "2026-12-09 03:32",
+    "created_at": "Tue Dec 08 19:32:12 +0000 2026",
+    "id_str": "2130384971512631630",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@ClaudeDevs most harness bugs are rules written for a model three versions ago",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130385096989651335",
+    "time": "2026-12-09 03:32",
+    "created_at": "Tue Dec 08 19:32:42 +0000 2026",
+    "id_str": "2130385096989651335",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "You've got 2 days to win $5,000 with one video prompt. Higgsfield is paying $500,000 to 93 winners in its Prompt Battle.\n\nTwo models run your prompt blind and people vote on the result. The prompt that wins is the one where a weak model visibly fails and a strong one doesn't.\n\nBuild yours with this:\n\n\"Write a 10-second video prompt for a blind model battle. Pick one scene with hard physics (liquid, glass, hair or cloth), one continuous camera move, and one moment that changes mid-shot. Describe lighting, lens and pacing in plain words. Give me 3 versions, then tell me which one a weak model would ruin first and why.\"\n\nThe split: $25K, $15K, $10K, then 90 winners at $5K each. Entries close Thursday.\n\nMore prompt templates like this one are in the AI Starter Pack. Link in the first reply.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130407109846356267",
+    "time": "2026-12-09 05:00",
+    "created_at": "Tue Dec 08 21:00:10 +0000 2026",
+    "id_str": "2130407109846356267",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "https://godofprompt.ai/ai-starter-pack?utm_source=x&utm_medium=reply&utm_campaign=prompt-battle-500k",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130407121963594236",
+    "time": "2026-12-09 05:00",
+    "created_at": "Tue Dec 08 21:00:13 +0000 2026",
+    "id_str": "2130407121963594236",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Opus 5.5 would have slipped under the current rules. Dario's own example.\n\nthe new California bills drop the frontier line from 10^26 to 10^25 compute, and one adds a $1B/year spend or revenue floor. so the big labs get covered and most startups stay exempt.\n\nif you build on these models, the part to watch is the power to block a release.",
+    "quoted_tweet": {
+      "author": "Dario Amodei",
+      "username": "DarioAmodei",
+      "text": "We’re starting to see state AI safety bills this week, and I expect we’ll see movement on serious efforts in Congress starting next month. Anthropic is very glad to see these efforts. Yesterday, several bills were announced in California, including the ASSURE Act, the Keep Human Control of AI Act, and others. It’s too early for us to take a position on them, but I can offer some initial thoughts. Generally, our views will aim to be consistent with the five principles laid out in my essay ‘We Must Pace the Frontier, Part 2’.\n\nSome elements we see as positive in these bills on a first read:\n\n• Multiple bills reduce the compute threshold for frontier models from 10^26 to 10^25, closing an important loophole where, e.g., Opus 5.5 would not have been subject to regulation. Because this is combined with a spending or revenue threshold ($1B/year in one of the bills), most startups will continue to be exempt while Anthropic and other large players will be covered.\n• Some of the bills include embedded evaluators (principle 3 in my essay), an important measure.\n• One bill strengthens whistleblower protections, which we are supportive of.\n• The bills don’t shield AI companies from liability — we agree with this.\n• One bill includes a waiting period for using AI to improve future AI (principle 4 in my essay), a concept we support.\n• Multiple bills include the ability to block the release of models (principle 2 in my essay) and a requirement for public redacted risk reports (principle 1 in my essay), including for internal models. We broadly agree these are the right concepts.\n\nThe above is not a complete list of the positive elements (there are several bills and they are quite detailed). There are also various areas where we have concerns or questions — mainly around the potential for perverse incentives or where our operational experience doesn’t match the assumptions of a given provision.\n\nWe’ll be engaging with legislators directly over the coming weeks, but I mainly wanted to say we are engaged with these bills and broadly happy to see them."
+    },
+    "url": "https://x.com/godofprompt/status/2130417333390979361",
+    "time": "2026-12-09 05:40",
+    "created_at": "Tue Dec 08 21:40:48 +0000 2026",
+    "id_str": "2130417333390979361",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "the bills are long. paste one into this and get what it changes for you, in plain language:\nhttps://godofprompt.ai/prompt-library/legislation-plain-language-summary",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2130417345655083344",
+    "time": "2026-12-09 05:40",
+    "created_at": "Tue Dec 08 21:40:51 +0000 2026",
+    "id_str": "2130417345655083344",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "分享一个自用的神奇提示词吧\n【用你觉得最美的方式】 \n模型越好，效果越好\n特别是 Fable、Neon\n一线模型的审美已经超越了 99% 的人",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2130212617935622522",
+    "time": "2026-12-08 16:07",
+    "created_at": "Tue Dec 08 08:07:20 +0000 2026",
+    "id_str": "2130212617935622522",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "苏世民的书读完之后，记住的四句话：\n1. 富裕使人具备判断的独立性，如果要参与政治，金钱会确保你的独立性，所以先竭尽所能去赚钱。\n2. 一个 deal 成交的关键是降低对方的决策成本，直接给出确定的 offer，让对方做选择题。\n3. 做大事和做小事所需要的你的时间你的投入是一样的，所以尽可能做大的事情。\n4. 雇佣 10 分的人才，他们不只是「打工的」，他们会积极主动地发现问题和解决问题。",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2130454239780696533",
+    "time": "2026-12-09 08:07",
+    "created_at": "Wed Dec 09 00:07:27 +0000 2026",
+    "id_str": "2130454239780696533",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "东亚人对纠正错别字有一种写在基因里的执念\n如果有歧义自当纠正，可是很多时候那个错别字在语境里都没有歧义了，还要纠正一下\n可人类就是会犯错的\n要捍卫自己犯错的权利",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2130454324493083106",
+    "time": "2026-12-09 08:07",
+    "created_at": "Wed Dec 09 00:07:47 +0000 2026",
+    "id_str": "2130454324493083106",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "谷歌到底在干嘛...\nNano Banana 3 还是不如 GPT 2.6\n这一年一年的...",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2130459010075943097",
+    "time": "2026-12-09 08:26",
+    "created_at": "Wed Dec 09 00:26:24 +0000 2026",
+    "id_str": "2130459010075943097",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 我猜你想说的是中国人",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130466000156107025",
+    "time": "2026-12-09 08:54",
+    "created_at": "Wed Dec 09 00:54:11 +0000 2026",
+    "id_str": "2130466000156107025",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@xiaohu 小互大模型你好",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2130466743630090643",
+    "time": "2026-12-09 08:57",
+    "created_at": "Wed Dec 09 00:57:08 +0000 2026",
+    "id_str": "2130466743630090643",
+    "is_retweet": false
+  }
+]
