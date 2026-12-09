@@ -1613,5 +1613,592 @@
     "created_at": "Tue Dec 08 17:49:57 +0000 2026",
     "id_str": "2130359238245626243",
     "is_retweet": false
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "ai is indeed magical. this popped into my head for some reason last night and chatgpt found the Tamil couplet I was looking for!",
+    "quoted_tweet": null,
+    "url": "https://x.com/RamaswmySridhar/status/2130285782292427235",
+    "time": "2026-12-08 20:58",
+    "created_at": "Tue Dec 08 12:58:03 +0000 2026",
+    "id_str": "2130285782292427235",
+    "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "@RamaswmySridhar 🩵\n\nmy very first \"whoa this is crazy\" moment with chatgpt was when it found a song from my childhood i could only remember some approximate lyrics and the beat from",
+    "quoted_tweet": null,
+    "url": "https://x.com/sama/status/2130437180019638711",
+    "time": "2026-12-09 06:59",
+    "created_at": "Tue Dec 08 22:59:39 +0000 2026",
+    "id_str": "2130437180019638711",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "写文章要研究标题\n\n做视频要研究 3s 开头\n\n做游戏要打磨第一关\n\n连发个推特都得掌握起手式\n\n我们都要跟日趋紧张的注意力供给作战，持续作战",
+    "quoted_tweet": null,
+    "url": "https://x.com/threeaus/status/2130193854293012894",
+    "time": "2026-12-08 14:52",
+    "created_at": "Tue Dec 08 06:52:46 +0000 2026",
+    "id_str": "2130193854293012894",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "很好的 Gemini Decisions API 应用案例，原推花 1.5 美分，让 AI 看完 160 段视频、做完 1440 次判断，挑出最合适的 7 段。\n\ngemini-decision-1 是 Google 发布的类似于 Jev 的快速决策模型，可以根据输入快速给出一组问题回复（是或否、多选一、按等级打分），Google 的这个能支持多模态，所以除了文本，视频、图片都没问题。\n\n5.8TB 素材，4.6 万多个视频和照片。以前想找一段特定镜头，只能一小时一小时地拖进度条，跳过黑乎乎的房间、晃糊的镜头、台上放幻灯片的演讲。这次按一个具体的选片要求给每段视频设了 9 个检查项，160 段 x 9 项 = 1440 次判断，模型一遍看完，直接选出前 7 名。\n\n按这个价格，全部 11,479 个视频各打约 60 个标签，总共只要 1 到 6 美元，每 TB 不到 1 美元，几年没法搜的素材一夜之间变成能查询的数据库。\n\n如果你用 Google AI Studio 的话，可以免费试用，API 也有免费额度用来做原型。\n\n不想写代码，可以直接让能操作文件的 AI Agent（比如 Claude Code、Codex） 帮你做：\n\"我有一个文件夹的视频（或通话录音、照片、PDF）。用 Gemini Decisions API 对每个文件回答这 10 个是/否问题：【你的问题列表】。把答案放进表格，拿不准的标出来让我核对。先跑 20 个文件，先给我看成本。\"\n\n能做的事很多，凡是那种你需要反复做并且结果只要回答是否或者打分的事都可以试试。\n\n比如：\n手机相册几万张照片，逐张问：是不是糊了、有没有人闭眼、是不是截图等等，一次清掉废片。\n\n公司报销，对每张发票 PDF 问：抬头对不对、金额有没有超标、是不是餐饮类。\n\n客服中心的通话录音，逐条问：客服有没有道歉、客户有没有提退款、挂电话前是不是还不满意。\n\n餐馆后厨监控，按时段问：厨师有没有戴帽子和手套、地上有没有积水。\n\n签合同前，对一摞合同问：有没有自动续约条款、违约金是不是超过合同金额的 20%。",
+    "quoted_tweet": {
+      "author": "timour kosters",
+      "username": "timourxyz",
+      "text": "Google's new Gemini Decisions API is pretty amazing. I just used it to clean up our whole media archive. \n\nAt @JoinEdgeCity we have 5.8 TB of footage (46,000+ videos and photos) scattered across years of gatherings, projects, incubations, etc., and finding one specific clip usually means scrubbing through hours of dark rooms, blurry pans, and people on stage with slides.\n\nInstead of generating text, gemini-decision-1 watches clips in a single pass and outputs calibrated yes/no scores with 0 output tokens; here it scanned 160 real clips across 9 checks each (1,440 visual decisions) for a specific brief and pulled the top 7 matches for 1.5 cents total.\n\nAt these rates, pre-tagging all 11,479 videos in our 5.8 TB archive with ~60 structured visual tags costs roughly $1 to $6 total (under $1 per terabyte), which basically turns years of unsearchable footage into a live database overnight.\n\nDoing the full archive pass next; curious what else people are throwing at this!"
+    },
+    "url": "https://x.com/dotey/status/2130395451685851206",
+    "time": "2026-12-09 04:13",
+    "created_at": "Tue Dec 08 20:13:51 +0000 2026",
+    "id_str": "2130395451685851206",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "让 Agent 通过 Timeline 剪辑视频是一条歪路，是人操作视频剪辑软件的惯性思维。\n\nAgent 用代码和命令行直接剪辑视频才是正道。\n\n人也不需要用 Timeline 编辑器去审查编辑结果，视频播放器加标记工具就足够了。",
+    "quoted_tweet": {
+      "author": "冰河",
+      "username": "binghe",
+      "text": "WeftCut 是一款把整条剪辑时间线开放给 AI 操作的开源剪辑器，支持 macOS、Windows、Linux 三大桌面系统。\n\n它和常见剪辑软件的区别在于：其他软件通常只给 AI 留一个按钮，而 WeftCut 通过本地 MCP 服务，把放置、裁剪、分割、加字幕、混音、保存检查点这些真实剪辑动作都给 AI。\n\n你开着哪个 AI 智能体，它就能直接改你正在看的那条时间线，播放中也能实时生效。\n\n语音和视觉引擎按需下载，AI 能力全部来自外部 agent，项目本身开源。\n\nhttps://github.com/WeftCut/WeftCut"
+    },
+    "url": "https://x.com/dotey/status/2130458764897828934",
+    "time": "2026-12-09 08:25",
+    "created_at": "Wed Dec 09 00:25:26 +0000 2026",
+    "id_str": "2130458764897828934",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "https://x.com/dotey/status/2120254102097526953",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "关于如何尽早让人可以评估确认视频结果，我在做 BaoCut 时的经验是：\n\n1. 第一级确认是脚本（可选）\n\n先写Script，确认 Script 是否满足要求，不过文本的 Script 这个不太直观，而且需要人有耐心。\n\n其实有改进优化的余地，就是生成可视化的 HTML 分镜草稿，可以图形化的方式看到要做出来的视频的样子。对于现在的模型能力来说已经不是什么问题了。\n\n2. 第二级是生成 HTML 版本视频或者类似可视化的内容\n\n现在 Opus 5.5 做的视频基本都是 HTML + JS 的，也就是说网页就可以预览，没必要截屏录制生成视频后才能确认。\n\n我在baocut中是定义了一套类似于hyperframe的格式，可以兼容html，也就是视频在生成好一部分后第一时间就可以通过播放器预览，不需要全部生成完成，不需要等待漫长的截屏录制过程\n\n3. 第三级才是最终视频\n当前面的结果都确认完了，才让它导出成最终视频。\n\nhttps://x.com/JY960516/status/2120250168025170181?a=Swgs6nF9PywY0UZFGrM&s=20"
+    },
+    "url": "https://x.com/dotey/status/2130459081110638697",
+    "time": "2026-12-09 08:26",
+    "created_at": "Wed Dec 09 00:26:41 +0000 2026",
+    "id_str": "2130459081110638697",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 我总觉得还是让agent搞完之后，扔到达芬奇去给人review，我比较传统",
+    "quoted_tweet": null,
+    "url": "https://x.com/Mindhikers/status/2130472117368197181",
+    "time": "2026-12-09 09:18",
+    "created_at": "Wed Dec 09 01:18:29 +0000 2026",
+    "id_str": "2130472117368197181",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 用时间轴是方便人手动修改一些小地方吧。",
+    "quoted_tweet": null,
+    "url": "https://x.com/youyidev/status/2130475096301302175",
+    "time": "2026-12-09 09:30",
+    "created_at": "Wed Dec 09 01:30:19 +0000 2026",
+    "id_str": "2130475096301302175",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@youyidev 还是因为惯性，慢慢的连小修改你可能都不想自己改了",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2130477722766041417",
+    "time": "2026-12-09 09:40",
+    "created_at": "Wed Dec 09 01:40:46 +0000 2026",
+    "id_str": "2130477722766041417",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@Mindhikers 主要还是因为习惯了，慢慢的等 Agent 能力越来越强，需要自己修改的越来越少，就不需要达芬奇了",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2130477923312582913",
+    "time": "2026-12-09 09:41",
+    "created_at": "Wed Dec 09 01:41:33 +0000 2026",
+    "id_str": "2130477923312582913",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "每天打开 X 满屏的 Orca vs T3 Code vs Mira vs Paseo…\n\n一代人有一代人的咸/甜豆腐脑。",
+    "quoted_tweet": null,
+    "url": "https://x.com/dingyi/status/2130481813592445208",
+    "time": "2026-12-09 09:57",
+    "created_at": "Wed Dec 09 01:57:01 +0000 2026",
+    "id_str": "2130481813592445208",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 之所以发这种牢骚，其实是源于我的真实项目经历。\n是客户要求改一点点，如果在这之外你修改了其他部分，客户会暴躁、狂怒、骂街。\n他会说，我没有让你改这个公文包，你凭什么要改公文包？谁允许你动这个公文包了？重做！把它给我改回去!",
+    "quoted_tweet": null,
+    "url": "https://x.com/GoshPavi/status/2130496462190690436",
+    "time": "2026-12-09 10:55",
+    "created_at": "Wed Dec 09 02:55:13 +0000 2026",
+    "id_str": "2130496462190690436",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@GoshPavi 感谢分享🙏\n\n丝毫不怀疑你经历的真实性，不过我的观点是没问题的，只是需要一点前提和时间：模型的进化（Opus 5.5 及以上能力模型）、更适合 AI 的视频编辑格式",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2130501124042236067",
+    "time": "2026-12-09 11:13",
+    "created_at": "Wed Dec 09 03:13:45 +0000 2026",
+    "id_str": "2130501124042236067",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 代码剪完 最后还是得自己看一遍画面吧",
+    "quoted_tweet": null,
+    "url": "https://x.com/henrysecondlook/status/2130502090430492776",
+    "time": "2026-12-09 11:17",
+    "created_at": "Wed Dec 09 03:17:35 +0000 2026",
+    "id_str": "2130502090430492776",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Addy 的文章我都很喜欢读，写得都特别好，你能感受得到他的每一篇文章都是反复斟酌修改后的结果，他的这一篇就是谈如何写好文章的，不管你用 AI 还是不用 AI。\n\n好的文章有三条标准：有价值、清晰、是你自己的观点。\n\n1. 对读者有价值\n\n这有点像做产品，要先有目标用户画像，写文章也一样，先想清楚目标读者是谁，这才能知道什么样的信息对你的读者是有价值的。\n\n> 每一篇成功的非虚构写作，都应该给读者留下一个他此前没有过的、发人深省的念头。不是两个，也不是五个，就一个——威廉·津瑟\n\n删废话的办法：问问自己这段话能不能直接复制粘贴到别人写同个话题的文章里，如果放进去也不违和，写得再漂亮也是套话，直接砍掉，只留你自己测出的数据、亲身经历和独有的判断。\n\n顺便补充点个人经验：\n1) 价值不一定只是知识价值，情绪价值也算价值\n2) 你的目标读者越是小众阅读量越小\n3) 越是知识价值越小众，越是情绪价值越大众\n\n2. 清晰\n\n写东西要具体，宁可判断有错，也别写得模棱两可让人没法验证。少拿“研究表明”“专家认为”当挡箭牌，要么直接给出来源，要么大方说这是你个人的看法。写人写事也别藏主语，“发版延期了”只是在陈述现象，“我低估了迁移时间，把发版拖慢了”才看得出具体的人和原因。\n\n> 宁取具体而弃笼统，宁取明确而弃含糊，宁取具象而弃抽象——斯特伦克与怀特\n\n用词和造句也是越简单越好，一句只讲一层意思。文字写得绕来绕去、爱堆花哨的比喻，多半是因为自己还没想明白。像“至关重要”“颠覆性”这种大词基本没用，把具体发生了什么写清楚，重不重要让读者自己判断。\n（AI 就特别喜欢用大词，也是 AI 味的一个来源）\n\n> 能用短词的时候，绝不用长词——乔治·奥威尔\n\n另外还要小心一种常见的“假推理”：把两句没交代关系的话硬放一起，比如“评测分数刷满了”和“模型上线还是翻车了”，看着像在讲道理，细看不知道谁导致了谁。试着往中间塞个“因为”“虽然”或“所以”，塞不进去说明这两句本来就没逻辑。\n（AI 也特别喜欢强行不是而是虽然所以）\n\n3. 是你自己的观点\n\n前面两条 AI 已经能帮上很多忙，唯独这一条替代不了你。读者想看的是有依据的鲜明观点，两边都不得罪的骑墙话没人爱看。直接亮出你的真实立场，哪怕承认自己有偏见、有些问题还没想通也没关系，总比没有态度的正确废话强。\n\n> 绝不要在文章里写任何你在日常交谈中会觉得别扭的话——威廉·津瑟\n\n写文章说到底就是跟人面对面聊天，平时吃午饭怎么跟朋友聊，落笔就怎么写，不用端着架子。发稿前自己出声读一遍，眼睛扫过去容易漏掉拗口的长句，只要嘴上读磕巴了，那句话就得改。\n\n---\n\n有几点我觉得可以应用在 AI Agent 辅助写作上的技巧：\n\n1. 把这篇文章给你的 Agent，让它做一个检查写作的 Skill，可以根据文章中的理论来检查你的稿子，帮你指出其中问题。比如专门挑出能贴进别人文章的套话、缺了连接词的假推理、“至关重要”这类空洞大词，让它只挑刺、别替你重写（Addy 自己也开源了一个叫 Clarity 的写作 Skill 干这件事）。\n\n2. 自己写初稿，让 AI 调整骨架结构，这样既能保持你的写作风格，又可以让文章结构更清晰。Addy 说真正的改稿是挪骨头，比如调换段落顺序、砍掉跑题的部分，别让 AI 给句子过度“磨皮”，不然容易把原本鲜活的表达润色成平庸的套话。\n\n3. 用语音口述出初稿，再让 Agent 帮忙清理口水话。对着空白文档打字很容易端着，不如打开语音输入像聊天一样把想法直接说出来，录完交给 Agent 删掉重复的口头禅、理顺断句，不做大改，既能留住你自己的说话腔调，也比让 AI 先生成全文再去抠掉 AI 味省事得多。",
+    "quoted_tweet": {
+      "author": "Addy Osmani",
+      "username": "addyosmani",
+      "text": "https://x.com/i/article/2130096228415455232"
+    },
+    "url": "https://x.com/dotey/status/2130503882073665827",
+    "time": "2026-12-09 11:24",
+    "created_at": "Wed Dec 09 03:24:42 +0000 2026",
+    "id_str": "2130503882073665827",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 喔哇，宝玉老师就是宝藏老师。想请教一下，这种能力应该不止Gemini Decisions能做吧，比如让GROKBOT做，是效率比不上代价更高么。",
+    "quoted_tweet": null,
+    "url": "https://x.com/cqhuanghuang/status/2130504081588547950",
+    "time": "2026-12-09 11:25",
+    "created_at": "Wed Dec 09 03:25:30 +0000 2026",
+    "id_str": "2130504081588547950",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@henrysecondlook 要看，所以我在 2 楼补充了",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2130505105459777730",
+    "time": "2026-12-09 11:29",
+    "created_at": "Wed Dec 09 03:29:34 +0000 2026",
+    "id_str": "2130505105459777730",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@cqhuanghuang 多模态 Decisions API 都可以做，据我所知 Grokbot 没有集成 Decisions，但是你可以给它 Gemini API Key（不要明文给），让它调用 Gemini 的",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2130505438366212300",
+    "time": "2026-12-09 11:30",
+    "created_at": "Wed Dec 09 03:30:54 +0000 2026",
+    "id_str": "2130505438366212300",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "去年写的，一年过去了，还可以再看看\n《AI 与自动化的讽刺》",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "今天看了篇文章，叫：《AI 与自动化的讽刺》，内容跟当前 AI 的发展很应景。\n\n1983年，一位认知心理学家 Lisanne Bainbridge 写了篇论文，题目叫《自动化的讽刺》。四十多年后的今天，这篇论文上预言的问题，正一字一句地在 AI Agent 身上应验。\n\n当年她研究的是工厂自动化：机器干活，人类监督。\n\n今天我们面对的是AI Agent自动化：AI干活，人类监督。场景变了，但底层逻辑一模一样。而她当时在论文中指出的那些问题，又重新来了一遍。\n\n论文中都提到了哪些问题呢？\n\n1. 技能退化困境：不用就会忘，专家变监工后技能会萎缩\n\n用进废退，这四个字我们都懂。但放到AI时代，它有个更残酷的版本。\n\n以前你是某个领域的专家，天天做这件事，手到擒来。现在公司说，让AI Agent来做吧，你负责盯着它，出了问题再介入。\n\n听起来很美好对不对？从打工升级成监工，岂不是更轻松？\n\n问题来了：你不做这件事了，但你的技能不止不会进步，甚至还会退化。\n\n像我这样天天用 AI 写代码的，我能感觉得到这两年是没啥进步，而且对 AI 有依赖，很多以前信手拈来随手就可以写出来的代码，现在没有 AI 就啥都不想干了。\n\n真的是有点用进废退了。\n\n无论是 OpenAI 还是 Anthropic 都在吹他们的 Coding Agent 多厉害，他们的员工只要验证 AI 写的结果就好了，但是他们故意没提的是，这些人都是万里挑一的高手，他们有足够的经验判断AI对不对。但如果他们接下来几年都只是验证 AI 做的对不对，那么他们的技能会慢慢倒退。\n\n像我们这一代老程序员还好，更要命的是下一代。\n\n今天的老程序员们好歹是从实战中成长起来的。明天的程序员呢？他们从入行第一天就在盯AI，没怎么亲手做过。他们既没有技能，也没有机会学。那他们怎么判断AI对不对？\n\n论文原话是：\n> 当前这代自动化系统，正在吃老一代操作员的技能老本。下一代操作员不可能有这些技能。\n\n这个问题今天看不出来，三五年后可能就会凸显出来了。\n\n2. 记忆提取困境：不常用的知识，调取速度也会变慢\n\n还有个问题就是相关技能的记忆也会退化。\n\n想想我们高中时哪些滚瓜烂熟的公式，现在还能想起来几个了。放到 AI 监督的场景，随着 AI 能力越来越强，大部分时候都是对的，这意味着大多数时候不需要用到你的知识，随着你的知识越用越少，相关的记忆就会退化。\n\n3. 实践悖论：理论培训没用，必须实战才能学会，但AI在干活人没机会练\n\n这时候你可能会想：那培训是不是有用？\n但是《自动化的讽刺》论文中的结论是：培训并没有太大用。\n\n因为专业技能不是听课听出来的，是在真实场景里靠实战锻炼出来的。课堂上学的理论，如果没有配套的实战练习，你很可能听不懂，因为没有相应的经验框架。就算当时懂了，很快也会忘，因为没有和真实任务绑定的记忆提取路径。\n\n要保持监督AI的能力，你得定期亲自干活。但如果公司追求的是让 AI 自动化运转以提升效率，那人就没多少机会练手。\n\n这是个死循环。\n\n就像论文里面说的：\n> 我们训练操作员按指令行事，然后把他们放进系统，指望他们提供智慧。\n\n你不能指望平时不需要怎么思考和练习的人类，在关键时刻能想出什么好办法。\n\n4. 监控疲劳：人类无法长时间对\"很少出错\"的系统保持警觉\n\n心理学研究早就发现，人类无法对一个很少出问题的目标保持长时间警觉，半小时是极限。这不是意志力的问题，这是生理结构决定的。\n\n从进化角度看，这其实是个生存优势：如果你盯着一个地方什么都没发生，大脑会自动降低警觉，把注意力资源省下来应对真正的威胁。但放到监控场景里，这就成了问题。\n\nAI Agent大部分时候是对的，偶尔会犯错。这恰好是最难监控的模式。如果它经常出错，你会保持警惕。如果它从不出错，你不用监控。但它很少出错这种情况，正好落在人类注意力的盲区里。\n\n更糟的是，AI Agent犯错的方式特别隐蔽。它不会说\"我不确定\"，它会用一种极其自信的语气告诉你它的计划，洋洋洒洒几十上百行。错误可能藏在第87行的一个小前提里，比如\"因为2大于3，所以我们应该……\"。被那么多看起来正确的内容包裹着，被那种自信满满的语气麻痹着，你很难注意到。\n\n那加个自动报警系统呢？\n\n论文说：谁来监控报警系统？如果报警系统本身出了问题，操作员不会注意到，因为报警系统已经正常运转了很久。\n\n那让人做记录呢？\n\n论文说：人可以机械地抄数字而完全没注意数字是什么。\n\n所有试图对抗监控疲劳的手段，都会撞上同一堵墙：人类的注意力就是无法长时间锁定在一个很少出事的目标上。这是硬件限制，不是软件问题。\n\n5. 地位问题：从专家降级为监工，心理冲击和社会地位下降\n\n你曾经是专家，公司里有什么难题找你，同事尊重你，你自己也有职业认同感。现在你是AI的看门人。\n\n技能层面的损失是一回事，心理层面的冲击是另一回事。从专家降级为监工，从创造者变成审核员，从被需要变成备胎。这种转变对很多人来说是很难接受的。\n\n论文里说，被这样降级的人会出现各种复杂的应对反应，有些看起来甚至是自相矛盾的。这部分内容展开讲太长，有兴趣的可以去读原论文。\n\n6. 糟糕的UI：当前AI Agent界面是最差的监控设计\n\n工业自动化领域花了几十年时间优化控制室设计：显示屏怎么布局能让操作员最快发现异常，急停按钮为什么是红色的、为什么那么大、为什么放在那个位置。每一个细节都是用事故和教训换来的。\n\n现在看看AI Agent的界面？\n\n一堆自信满满的长文本，一个接一个的多步骤计划，几十上百行洋洋洒洒的解释。你要在这些文字里找出那个藏着的错误。\n\n这大概是人类设计过的最糟糕的异常检测界面。\n\n7. 训练悖论：越成功的自动化系统，越需要投资培训人类\n\n论文中谈到自动化带来的训练问题：\n> 如果不能让操作员定期接管工作亲自干，就得用模拟器训练。但模拟器有个根本问题：你只能模拟你能预见的故障。未知的故障模拟不出来，已知但没经历过的故障也很难准确模拟。\n\n那怎么办？\n\n> 只能培训通用策略而不是具体应对方法。但这又带来新问题：你不能指望操作员光靠查操作手册来应对异常，因为手册不可能涵盖所有情况。\n\n> 越是成功的自动化系统，越少需要人工干预，反而越需要在人员培训上投入巨资。\n因为干预越少，人的技能退化越快，应对罕见异常的能力越弱，每次培训的成本就越高。\n\n决策者想用AI省钱，但省下的人力成本可能得加倍投入到培训成本里。\n\n8. 领导力困境：监督AI不只是被动看，还要主动\"领导\"它们\n\n监督AI Agent不只是被动地盯着看，还得主动地指挥它们。告诉它们做什么、不做什么、分几步做、怎么调整方向。\n\n这其实是一种领导技能。\n\n为什么LinkedIn上夸AI Agent最起劲的往往是管理者？因为他们本来就习惯间接工作：设定目标、分配任务、给反馈、调方向，但不亲自动手。对他们来说，指挥AI Agent和指挥下属没有本质区别。\n\n但对于一直亲自干活的执行者来说，这是一个巨大的角色转换。你得从一个做事的人，变成一个让别人做事的人。这不是改几条 prompt就能解决的，这是一整套技能体系的重建。\n\n公司会给新晋经理做领导力培训。但有谁见过公司给AI监督者做领导力培训？\n\n四十年前那篇论文的结尾是这样的：\n> 没有时间压力时，人类可以是令人印象深刻的问题解决者。困难在于，一旦有时间压力，效率就会大打折扣。我希望这篇论文说清楚了两件事：第一，自动化不一定会消除困难，这是讽刺所在；第二，解决这些问题需要的技术创造力，可能比自动化本身还要大。\n\n四十年后，我们换了个场景，但面对的是同一组问题。\n\nAI Agent的能力在进步，但人类的认知结构没变。监控疲劳还是半小时，技能退化还是用进废退，注意力盲区还在那里。这些是硬件限制，不是软件更新能解决的。\n\n推荐阅读原文：\n《Ironies of Automation》：https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf\n《AI and the ironies of automation - Part 1》 https://www.ufried.com/blog/ironies_of_ai_1/\n《AI and the ironies of automation - Part 2》 https://www.ufried.com/blog/ironies_of_ai_2/"
+    },
+    "url": "https://x.com/dotey/status/2130511034788073555",
+    "time": "2026-12-09 11:53",
+    "created_at": "Wed Dec 09 03:53:08 +0000 2026",
+    "id_str": "2130511034788073555",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey @dingyi 据我所观察，宝哥甚至从来不谈论大陆模型😁",
+    "quoted_tweet": null,
+    "url": "https://x.com/LinearUncle/status/2130512224309616660",
+    "time": "2026-12-09 11:57",
+    "created_at": "Wed Dec 09 03:57:51 +0000 2026",
+    "id_str": "2130512224309616660",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@LinearUncle @dingyi 也没有，还夸过，主要是用的相对少",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2130514263911604445",
+    "time": "2026-12-09 12:05",
+    "created_at": "Wed Dec 09 04:05:58 +0000 2026",
+    "id_str": "2130514263911604445",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@threeaus 唯一有效的秘诀是多发",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2130515090126348755",
+    "time": "2026-12-09 12:09",
+    "created_at": "Wed Dec 09 04:09:15 +0000 2026",
+    "id_str": "2130515090126348755",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Anthropic 禁止用 Claude 研究破解常用密码，给 App 加密、修密码漏洞照常能用\n\n从 12 月 8 日起，Anthropic 的使用政策多了一条：不许用 Claude 开发新的或更强的方法，去破解现实中广泛使用的密码，也不许用它攻克这些密码赖以安全的数学难题。\n\n配套的拦截机制已经在 Opus 5.5、Fable 5.2、Mythos 5.2 上线。Anthropic 估计，Opus 上受影响的会话不到 0.006%，相当于每 100 万次里不到 60 次。\n\n这是 12 月 5 日 Anthropic 和 OpenAI 联合声明里那句承诺的落地。两家当时说，各自在测试未发布模型时发现了现行密码学的数学弱点，会给模型加防护，防止它们帮人开发针对常用密码的新攻击。\n\n【普通开发者：基本不受影响】\n\nAnthropic 列了几类照常能做的事：给 App 加加密功能，在密码相关代码里找 bug，把网站还在用的老旧加密组合换掉，修掉“弱随机种子”（生成密钥用的随机数不够随机、容易被猜中），按当前最佳实践更新代码。跟密码学无关的量子算法也不受限。\n\n换句话说，用密码、修密码都没问题，被管住的是“找新办法破密码”。\n\n【做数学和密码研究的人：规则允许，但可能被误拦】\n\n被拦的是这几类研究：攻击今天的标准算法、攻击正在替代它们的后量子算法、攻击安全通信协议的设计。使用政策原文还写明，已经淘汰的老算法也算在内。按这个范围，像 Anthropic 自己 11 月 30 日公布的那类后量子格密码攻击研究，外部用户再拿 Claude 做，就在禁止之列。\n\n使用政策同时写明不禁止这些事：学习、教学、讲解已发表的成果，使用和实现密码，设计新的密码方案，以及无关的数学研究，前提是不拿去做前面禁止的事。\n\n麻烦在执行层。Anthropic 承认，拦截机制可能误伤设计新密码，以及跟它重叠的数学研究，比如数论和计算复杂性理论（研究一个问题最少要算多久的学科）。也就是说，政策上允许的事，实际用的时候可能被挡住。被误拦可以在 Claude Code 里用 /feedback 反馈，Anthropic 说会持续调整、减少误判。\n\n【安全认证也不豁免】\n\nAnthropic 有个“网络安全验证计划”（Cyber Verification Program），做渗透测试、验证漏洞的安全人员通过审核后，平时能少被网络安全拦截打断。这次的密码分析拦截对这些客户同样生效。Anthropic 还说，被拦的请求很快会单独归到“密码分析”（cryptanalysis）类别下显示。\n\n【这三周发生了什么】\n\n11 月 30 日：Anthropic 公布四篇格密码论文，Claude 找到了攻击后量子标准的量子算法，理论上成立，实际需要的算力是天文数字。同一天，The Information 报道 OpenAI 首席研究官 Mark Chen 让研究员别再用公司模型攻密码学难题。\n\n12 月 2 日：美国国家安全局（NSA）等三部门说，前沿 AI 公司私下披露了影响现行密码的发现，NSA 发了紧急迁移指引。\n\n12 月 5 日：Anthropic 和 OpenAI 发联合声明，确认发现来自两家，说弱点和格密码论文无关、不影响后量子标准，并承诺加防护。\n\n12 月 8 日：Anthropic 改使用政策、上线拦截。\n\n0.006% 是 Anthropic 自己的估计，只针对 Opus。Sonnet 5.5 和 Haiku 是否也上了这套拦截，官方没说。OpenAI 的使用政策页面（11 月 20 日生效版）目前还没有类似条款。\n\n更新说明：https://claude.com/changelog/cyber-safeguards-cryptanalysis\n使用政策：https://www.anthropic.com/legal/aup\n12 月 5 日联合声明：https://www.anthropic.com/news/joint-statement-cryptography\n网络安全验证计划：https://support.claude.com/en/articles/14604842",
+    "quoted_tweet": {
+      "author": "Sam McCandlish",
+      "username": "Sam_McCandlish",
+      "text": "We've expanded our cybersecurity safeguards for Fable 5.2, Opus 5.5, and Mythos 5.2, and we're updating our usage policy. We aim to stop Claude from being used to advance methods to break the cryptography that the world's digital infrastructure depends on.\n\nAI's capabilities in math and cryptography are improving rapidly, and our safeguards need to keep pace. Our goal is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of defenders.\n\nWe expect the new safeguards will block some cryptography and math research that doesn't violate our policies. We are working hard to lower the false positive rate. Please report issues as you find them with /feedback in Claude Code, and this will help us make further refinements.\n\nThese changes aren't intended to restrict defensive work, such as auditing cryptography code for bugs, replacing outdated cipher suites, and adding encryption to apps.\n\nClaude is playing a major role in cyber defense. Thousands of organizations use our most advanced models to find and fix vulnerabilities. I view it as an imperative to give defenders a long-term edge over attackers, and we'll continue to update and strengthen our classifiers as these risks evolve.\n\nhttps://claude.com/changelog/cyber-safeguards-cryptanalysis"
+    },
+    "url": "https://x.com/dotey/status/2130516947401953601",
+    "time": "2026-12-09 12:16",
+    "created_at": "Wed Dec 09 04:16:38 +0000 2026",
+    "id_str": "2130516947401953601",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey @dingyi 大佬 请教下 数据分析 股票这些 御三家哪个更适合",
+    "quoted_tweet": null,
+    "url": "https://x.com/milanzise/status/2130517250784498167",
+    "time": "2026-12-09 12:17",
+    "created_at": "Wed Dec 09 04:17:50 +0000 2026",
+    "id_str": "2130517250784498167",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "原来 ADE 就是 agent development environment 的意思，Paseo、Orca、t3code 这些都算",
+    "quoted_tweet": {
+      "author": "Ayaka Atelier",
+      "username": "AyakaAteliers",
+      "text": "以防你们不知道 GitHub 上 ADE 的开源项目有多少，作为一个大善人+反对造轮子的程序员，我帮你们把表格拉好了，足足有 8 页\n\n下次造轮子之前问一下自己的 Claude，GitHub 上同类的产品大概有多少，拉一个表格，如果一个赛道有超过 50 个同类产品的话就没有必要造轮子了，一窝蜂在一条赛道上真的挺浪费时间的......\n\nps：12月10号 claude 有一张 reset 卡到期，需要烧 token 用户的除外。“/goal 帮我开发一个 ADE，要求有下表所有 ADE 的功能”"
+    },
+    "url": "https://x.com/dotey/status/2130518226824245433",
+    "time": "2026-12-09 12:21",
+    "created_at": "Wed Dec 09 04:21:43 +0000 2026",
+    "id_str": "2130518226824245433",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@milanzise @dingyi 可以试试 Claude 的 Data Artifact",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2130518404842885503",
+    "time": "2026-12-09 12:22",
+    "created_at": "Wed Dec 09 04:22:25 +0000 2026",
+    "id_str": "2130518404842885503",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "这个小工具不错，可以从参考图片做游戏精灵图，尤其是适合游戏开发\n\n最重要的是如何用提示词创作这样的工具，具体提示词看原推",
+    "quoted_tweet": {
+      "author": "fofr",
+      "username": "fofrAI",
+      "text": "You can use Neon plus Nano Banana 3 to make sprites for games from a reference image. Here's a prompt to make an app that does that:\n\n> Build a fast, simple, finessed web app showcasing Nano Banana 3 (gemini-nano-banana-3) native 4-channel RGBA transparency (response_format.background: 'transparent', mime_type: 'image/png') and multi-frame character consistency. Let people upload any photo as the basis of the sprite. Tuck a few fresh, non-cliche examples behind an Examples drawer, not the main nav. Allow users to pick a view (platformer, isometric, top-down) and an action (\"jump\"), generate a crisp transparent multi-frame sprite sheet in parallel, test it on a clean interactive canvas (no game graphics or scenery), and export the transparent PNG sheet plus JSON atlas."
+    },
+    "url": "https://x.com/dotey/status/2130526870047490411",
+    "time": "2026-12-09 12:56",
+    "created_at": "Wed Dec 09 04:56:03 +0000 2026",
+    "id_str": "2130526870047490411",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "我们以为的 AI 转型 vs 实际的 AI 转型",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2130534627404030273",
+    "time": "2026-12-09 13:26",
+    "created_at": "Wed Dec 09 05:26:53 +0000 2026",
+    "id_str": "2130534627404030273",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey @dingyi 那你咋在不同模型间交接工作的",
+    "quoted_tweet": null,
+    "url": "https://x.com/noahacgn/status/2130537434194784386",
+    "time": "2026-12-09 13:38",
+    "created_at": "Wed Dec 09 05:38:02 +0000 2026",
+    "id_str": "2130537434194784386",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@noahacgn @dingyi 文档就够了",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2130538094084477307",
+    "time": "2026-12-09 13:40",
+    "created_at": "Wed Dec 09 05:40:39 +0000 2026",
+    "id_str": "2130538094084477307",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Bun 还能把 TypeScript 代码预编译为原生代码？\n\nClaude Code 通过使用 Bun 预编译为原生代码后性能大幅提升。",
+    "quoted_tweet": {
+      "author": "Jarred Sumner",
+      "username": "jarredsumner",
+      "text": "Claude Code is now compiled ahead of time to native code with Bun\n\n- 40% less memory\n- 40% less CPU\n- 20% faster startup\n- 22% smaller binary"
+    },
+    "url": "https://x.com/dotey/status/2130539386123026490",
+    "time": "2026-12-09 13:45",
+    "created_at": "Wed Dec 09 05:45:47 +0000 2026",
+    "id_str": "2130539386123026490",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "FYI \nhttps://x.com/lawson_ste3476/status/2130539809592795146?a=9dQq-XFkhg0rbVWCUwk&s=20",
+    "quoted_tweet": {
+      "author": "太初",
+      "username": "lawson_ste3476",
+      "text": "@dotey 严格说不是编成原生机器码。bun build --compile 是把 JS 代码和 Bun 运行时一起打进一个可执行文件，再加 --bytecode 会提前转成 JSC 字节码，省掉启动时的解析。所以快主要快在冷启动，跑起来还是 JIT 那套。命令行工具最在乎的正好就是启动这几百毫秒。"
+    },
+    "url": "https://x.com/dotey/status/2130542358030627322",
+    "time": "2026-12-09 13:57",
+    "created_at": "Wed Dec 09 05:57:36 +0000 2026",
+    "id_str": "2130542358030627322",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "The typical company spends about $16/month per employee on AI, and the top 1% spend $10,000. a16z's Alex Immerman on why that gap makes him bullish on AI apps:\n\n\"I think it's still really hard. It's way easier than it's ever been to build software, but if you're gonna build software that your whole company's gonna rely on, it requires staffing against it and maintenance.\"\n\n\"The reason I am so bullish on the application layer is the diffusion of AI is still so early. The recent Ramp data was the typical company is spending $15, $16 per employee. A top 10% company is spending $800... A top 1% is spending $10,000 per employee.\"\n\n\"I think it's a hard time to be really simple software... But I think for entrepreneurs that are going after the hardest problems with the deepest workflows, greatest complexity, just like maximum ambition, there's never been a better time.\"\n\n@aleximm on Trailblazers with @Erica_Wenger",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16z/status/2130422514472075551",
+    "time": "2026-12-09 06:01",
+    "created_at": "Tue Dec 08 22:01:23 +0000 2026",
+    "id_str": "2130422514472075551",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Palmer Luckey on why a tech founder's job is to build the company, not the technology:\n\n\"Your job is to hire people who are better than you at everything, not just the things that you hate doing... You have to be the guy who hires someone who's better than you at doing the things you like doing.\"\n\n\"There was a time at Oculus where I was the best and only optomechanical engineer. And I realized as time went on that as much as I liked working on the optical systems and as much as I liked designing hardware, that I was basically playing house.\"\n\n\"And that was really painful to go through, to realize that the job of a tech company founder is not to build the technology. It's to build the company.\"\n\n@PalmerLuckey with Logan Bartlett (2022)",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16z/status/2130437380851237194",
+    "time": "2026-12-09 07:00",
+    "created_at": "Tue Dec 08 23:00:27 +0000 2026",
+    "id_str": "2130437380851237194",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Vlad Tenev on how Robinhood got its name:\n\n\"My girlfriend at the time, now wife, and she was trying to explain to her friends what I was doing. And she'd be like, 'Oh, well, my boyfriend Vlad, he's in finance.' And then they'd kind of groan.\"\n\n\"And then she'd say, 'No, no, no, they're kind of the Robinhood of finance. They're trying to build something new for the little guy.'\"\n\n\"[My co-founder] Baiju and I had a couple of ideas for the name, and we asked some of our employees, but both of us just kind of liked Robinhood. We thought that it stood for something very powerful.\"\n\n@vladtenev on Earn Your Leisure (2021)",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16z/status/2130452429275906101",
+    "time": "2026-12-09 08:00",
+    "created_at": "Wed Dec 09 00:00:15 +0000 2026",
+    "id_str": "2130452429275906101",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "In 2010, Aaron Levie made a bet with just one data point, Steve Jobs, and it became one of Box's biggest growth drivers:\n\n\"I think everybody in this room was probably watching the [iPad] keynote... Within about two or three hours, we were in a brainstorm session that we called to say, 'What is our iPad app going to look like?'\"\n\n\"Listen, if f***ing Steve Jobs is betting his company on this device, don't you think we could put two engineers on this problem?\"\n\n\"Executives in all of these old school enterprises went out and bought an iPad, and they were like, 'I can't get to my files from my iPad.' So they started downloading Box... And that was one of our biggest drivers of growth from about 2010 to 2013.\"\n\n\"It was two engineers to build an iPad app just based on no data other than this is probably the future, and if it's not, we're just betting on the world's best product person of all time.\"\n\n@levie with Dan Olsen at the Product Leader Summit (2017)",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16z/status/2130467625214132664",
+    "time": "2026-12-09 09:00",
+    "created_at": "Wed Dec 09 01:00:38 +0000 2026",
+    "id_str": "2130467625214132664",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "很好的 Gemini Decisions API 应用案例，原推花 1.5 美分，让 AI 看完 160 段视频、做完 1440 次判断，挑出最合适的 7 段。\n\ngemini-decision-1 是 Google 发布的类似于 Jev 的快速决策模型，可以根据输入快速给出一组问题回复（是或否、多选一、按等级打分），Google 的这个能支持多模态，所以除了文本，视频、图片都没问题。\n\n5.8TB 素材，4.6 万多个视频和照片。以前想找一段特定镜头，只能一小时一小时地拖进度条，跳过黑乎乎的房间、晃糊的镜头、台上放幻灯片的演讲。这次按一个具体的选片要求给每段视频设了 9 个检查项，160 段 x 9 项 = 1440 次判断，模型一遍看完，直接选出前 7 名。\n\n按这个价格，全部 11,479 个视频各打约 60 个标签，总共只要 1 到 6 美元，每 TB 不到 1 美元，几年没法搜的素材一夜之间变成能查询的数据库。\n\n如果你用 Google AI Studio 的话，可以免费试用，API 也有免费额度用来做原型。\n\n不想写代码，可以直接让能操作文件的 AI Agent（比如 Claude Code、Codex） 帮你做：\n\"我有一个文件夹的视频（或通话录音、照片、PDF）。用 Gemini Decisions API 对每个文件回答这 10 个是/否问题：【你的问题列表】。把答案放进表格，拿不准的标出来让我核对。先跑 20 个文件，先给我看成本。\"\n\n能做的事很多，凡是那种你需要反复做并且结果只要回答是否或者打分的事都可以试试。\n\n比如：\n手机相册几万张照片，逐张问：是不是糊了、有没有人闭眼、是不是截图等等，一次清掉废片。\n\n公司报销，对每张发票 PDF 问：抬头对不对、金额有没有超标、是不是餐饮类。\n\n客服中心的通话录音，逐条问：客服有没有道歉、客户有没有提退款、挂电话前是不是还不满意。\n\n餐馆后厨监控，按时段问：厨师有没有戴帽子和手套、地上有没有积水。\n\n签合同前，对一摞合同问：有没有自动续约条款、违约金是不是超过合同金额的 20%。",
+    "quoted_tweet": {
+      "author": "timour kosters",
+      "username": "timourxyz",
+      "text": "Google's new Gemini Decisions API is pretty amazing. I just used it to clean up our whole media archive. \n\nAt @JoinEdgeCity we have 5.8 TB of footage (46,000+ videos and photos) scattered across years of gatherings, projects, incubations, etc., and finding one specific clip usually means scrubbing through hours of dark rooms, blurry pans, and people on stage with slides.\n\nInstead of generating text, gemini-decision-1 watches clips in a single pass and outputs calibrated yes/no scores with 0 output tokens; here it scanned 160 real clips across 9 checks each (1,440 visual decisions) for a specific brief and pulled the top 7 matches for 1.5 cents total.\n\nAt these rates, pre-tagging all 11,479 videos in our 5.8 TB archive with ~60 structured visual tags costs roughly $1 to $6 total (under $1 per terabyte), which basically turns years of unsearchable footage into a live database overnight.\n\nDoing the full archive pass next; curious what else people are throwing at this!"
+    },
+    "url": "https://x.com/dotey/status/2130395451685851206",
+    "time": "2026-12-09 04:13",
+    "created_at": "Tue Dec 08 20:13:51 +0000 2026",
+    "id_str": "2130395451685851206",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@dotey 我已经在用了 非常好用，节约了我大量的内容筛选自动分类并派活的问题",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130439847521468578",
+    "time": "2026-12-09 07:10",
+    "created_at": "Tue Dec 08 23:10:15 +0000 2026",
+    "id_str": "2130439847521468578",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "The longer you spend in China. \nThe more futuremaxxing you get.",
+    "quoted_tweet": null,
+    "url": "https://x.com/LinusEkenstam/status/2130450211948343805",
+    "time": "2026-12-09 07:51",
+    "created_at": "Tue Dec 08 23:51:27 +0000 2026",
+    "id_str": "2130450211948343805",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "东亚人对纠正错别字有一种写在基因里的执念\n如果有歧义自当纠正，可是很多时候那个错别字在语境里都没有歧义了，还要纠正一下\n可人类就是会犯错的\n要捍卫自己犯错的权利",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2130454324493083106",
+    "time": "2026-12-09 08:07",
+    "created_at": "Wed Dec 09 00:07:47 +0000 2026",
+    "id_str": "2130454324493083106",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "Google 发布 Nano Banana 3：\n原生透明底、可拆图层、最高放大到 8K，API 还没涨价 \n\nhttps://xiaohu.ai/article/nano-banana-3/\n\nNano Banana 3 官方提示词指南：https://xiaohu.ai/article/nano-banana-prompting-guide/",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130460308007469369",
+    "time": "2026-12-09 08:31",
+    "created_at": "Wed Dec 09 00:31:34 +0000 2026",
+    "id_str": "2130460308007469369",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@oran_ge 我猜你想说的是中国人",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130466000156107025",
+    "time": "2026-12-09 08:54",
+    "created_at": "Wed Dec 09 00:54:11 +0000 2026",
+    "id_str": "2130466000156107025",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "一大早\n雄起了...",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130466619738759446",
+    "time": "2026-12-09 08:56",
+    "created_at": "Wed Dec 09 00:56:38 +0000 2026",
+    "id_str": "2130466619738759446",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "Antigravity 的所有套餐都支持Nano banana 3\n可以在执行任务中让模型直接出图\n\n奥特曼哭晕在厕所，被抄家了",
+    "quoted_tweet": {
+      "author": "小互",
+      "username": "xiaohu",
+      "text": "Google 发布 Nano Banana 3：\n原生透明底、可拆图层、最高放大到 8K，API 还没涨价 \n\nhttps://xiaohu.ai/article/nano-banana-3/\n\nNano Banana 3 官方提示词指南：https://xiaohu.ai/article/nano-banana-prompting-guide/"
+    },
+    "url": "https://x.com/xiaohu/status/2130470197442334997",
+    "time": "2026-12-09 09:10",
+    "created_at": "Wed Dec 09 01:10:51 +0000 2026",
+    "id_str": "2130470197442334997",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@LinusEkenstam 看多了就会觉得很土鳖\n审美很差",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130482188638671331",
+    "time": "2026-12-09 09:58",
+    "created_at": "Wed Dec 09 01:58:30 +0000 2026",
+    "id_str": "2130482188638671331",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "FDE 入门第一课：\n用评测让企业敢把 Agent 放进真实业务\nhttps://xiaohu.ai/article/fde-evals-101/",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130482640855945622",
+    "time": "2026-12-09 10:00",
+    "created_at": "Wed Dec 09 02:00:18 +0000 2026",
+    "id_str": "2130482640855945622",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "小互AI日报 12.09 升级版本\n\n换了新的演播室和新的动态效果，画面更加干净，动画效果更好...😂\n\n今天几件大事：\n\nNano Banana 3 发布，一键换图\nMeta 小模型成本减半，干活能力提升\n阿里爸爸模型入驻字节产品？\nAnthropic 禁止用Claude破解密码\nOpenRouter 年度报告：开源模型 token 占比今年从约三成涨到近八成\n多伦多博士生用 Claude 发现了一个矮行星",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2130534537428173156",
+    "time": "2026-12-09 13:26",
+    "created_at": "Wed Dec 09 05:26:31 +0000 2026",
+    "id_str": "2130534537428173156",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "New Gemini Nano Banana 3 is released in Firefly! 🎉 \n\nYou can generate separate layers, rotate parts of the image and more 🤯 https://t.co/dd2DkCM3gh",
+    "quoted_tweet": null,
+    "url": "https://twitter.com/icreatelife/status/2130409684985397578",
+    "time": "2026-12-09 05:10",
+    "created_at": "Tue Dec 08 21:10:24 +0000 2026",
+    "id_str": "2130409684985397578",
+    "is_retweet": false
+  },
+  {
+    "username": "pmarca",
+    "nickname": "Marc Andreessen",
+    "text": "I had a dream in 2022 that someone had invented a machine that could make anything. \n\nTo my horror everyone was using it to send emails.",
+    "quoted_tweet": null,
+    "url": "https://x.com/tupacabra/status/2130326966758941126",
+    "time": "2026-12-08 23:41",
+    "created_at": "Tue Dec 08 15:41:43 +0000 2026",
+    "id_str": "2130326966758941126",
+    "is_retweet": true
   }
 ]
