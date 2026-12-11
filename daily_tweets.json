@@ -384,5 +384,16 @@
     "created_at": "Fri Dec 11 05:02:10 +0000 2026",
     "id_str": "2131253183884525650",
     "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "today General Compute is launching http://abliterated.com: ultrafast inference for cyber defense, built for red and blue teams.\n\nhere's what it is, and why we built it 🧵…\n\n1/ http://abliterated.com pairs abliterated models (open-weights models with their refusals stripped out, so they'll probe your systems the way a real attacker would) with ultrafast inference by General Compute.\n\n2/ the harness runs locally in your terminal. point it at your own infra, let the red team agent swarm attacks, then let the blue team agent help you ship the fixes.\n\n3/ when you're under attack, seconds count. the blue team runs on ultra fast inference. this gives you the competitive edge to ship fixes fast.\n\n4/ everyone who signs up today gets $500 in credits to test their infra and ship fixes.\n\n5/ so why did we build this? real cybersecurity has been a luxury for elite enterprises. the rest of us relied on built in security features and hoped for the best. clearly this is now broken and attackers are breaking through at unprecedented rates.\n\n6/ in the last two weeks alone: nestlé got hit with an $80M ransomware demand, foxconn confirmed a $15M extortion hack, and lifestance had 2.1M patient records exposed.\n\nyou're on x, you know how bad it is.\n\n7/ the cat is out of the bag. attackers already have open-weights agentic models probing 100 weak points at once. the only answer is defensive scaling.\n\n8/ fortunately, engineers have evolved too. with coding agents, any regular dev can now actively defend their own infra, as long as they have the ai and tooling. that's the gap @GoodisonJason and @FPuklowski set out to close.\n\n9/ abliterated won't solve everything overnight. but the future of the web isn't static: we are moving to a world where sites will continuously adapt, monitor risk, and defend themselves. we're building to get there before the next wave of breaches hits.\n\nclaim your $500 and try it at http://abliterated.com.\n\ndisclaimer: we run strict KYC so our ultrafast infra is only for verified defenders. We operate on zero data retention and never train on your data. once design partner testing wraps, we're open-sourcing the harness so you can run it on local GPUs.",
+    "quoted_tweet": null,
+    "url": "https://x.com/general_compute/status/2131437732064825700",
+    "time": "2026-12-12 01:15",
+    "created_at": "Fri Dec 11 17:15:30 +0000 2026",
+    "id_str": "2131437732064825700",
+    "is_retweet": true
   }
 ]
