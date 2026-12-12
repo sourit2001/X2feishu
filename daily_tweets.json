@@ -1,1 +1,777 @@
-[]
+[
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "I'm such a massive fan of the Raycast keyboard with built in voice. Better than wispr flow imo.",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131642875310145929",
+    "time": "2026-12-12 14:50",
+    "created_at": "Sat Dec 12 06:50:40 +0000 2026",
+    "id_str": "2131642875310145929",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "homie was on to something!",
+    "quoted_tweet": {
+      "author": "Andrew Ambrosino",
+      "username": "ajambrosino",
+      "text": "@rileybrown get ready for the renaissance"
+    },
+    "url": "https://x.com/rileybrown/status/2131647138665013604",
+    "time": "2026-12-12 15:07",
+    "created_at": "Sat Dec 12 07:07:36 +0000 2026",
+    "id_str": "2131647138665013604",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "Just got done evaporating the rest of my tokens, tomorrow we’re taking a leap forward. I’m putting everything I’ve learned so far (nothing) to the test and will try to make a traditional game using exclusively rageprompting and swarming. Zero knowledge, Zero lines of code",
+    "quoted_tweet": null,
+    "url": "https://x.com/xQc/status/2131734152277905910",
+    "time": "2026-12-12 20:53",
+    "created_at": "Sat Dec 12 12:53:22 +0000 2026",
+    "id_str": "2131734152277905910",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "Streamers are about to make banks from big lab sponsorships. \n\nI’m thinking 10M $ a year for @xQc and unlimited tokens",
+    "quoted_tweet": null,
+    "url": "https://x.com/hthieblot/status/2131812207285669961",
+    "time": "2026-12-13 02:03",
+    "created_at": "Sat Dec 12 18:03:32 +0000 2026",
+    "id_str": "2131812207285669961",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "Mark my words December 26th - Jan 4 will be the biggest mass onboarding/hysteria for AI. \n\nxQc is vibe coding high quality games live on stream... everyone is starting to feel threatened at work. Anyone with a Chatgpt subscription now has access to the best frontier model.\n\nThis time of year, everyone has time to test new things and post on social media.\n\nLast year it was Karpathy's \"I've never felt this far behind as a programmer\" tweet that caused Anthropic / Claude Code to go viral on all platforms. This year will be like that x10. \n\nWill be watching closely.",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131815877729263664",
+    "time": "2026-12-13 02:18",
+    "created_at": "Sat Dec 12 18:18:07 +0000 2026",
+    "id_str": "2131815877729263664",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@rileybrown ON YOUR LAST STREAM YOU LITERALLY PREDICTED IT i still remember that stream from November",
+    "quoted_tweet": null,
+    "url": "https://x.com/eback_4u/status/2131816776979620342",
+    "time": "2026-12-13 02:21",
+    "created_at": "Sat Dec 12 18:21:41 +0000 2026",
+    "id_str": "2131816776979620342",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@rileybrown @xQc If it becomes something that gets streamed often after the initial rush  I could see it",
+    "quoted_tweet": null,
+    "url": "https://x.com/hthieblot/status/2131816867425869928",
+    "time": "2026-12-13 02:22",
+    "created_at": "Sat Dec 12 18:22:03 +0000 2026",
+    "id_str": "2131816867425869928",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@hthieblot @xQc yeah depends on frequency, but if he was serious about it and went to all the labs at once and there was a bidding war it could get insane.",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131817800637304978",
+    "time": "2026-12-13 02:25",
+    "created_at": "Sat Dec 12 18:25:45 +0000 2026",
+    "id_str": "2131817800637304978",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "\"There's no reason a streamer can't create a full gaming company\"\n\nMy Predictions about \"AI Gaming\" from early november.",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131830894382223864",
+    "time": "2026-12-13 03:17",
+    "created_at": "Sat Dec 12 19:17:47 +0000 2026",
+    "id_str": "2131830894382223864",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "more about what i thought 3 months ago.https://x.com/rileybrown/status/2096722060546601159?a=jK1mZGNXxJHkKrLuoD8&s=20",
+    "quoted_tweet": {
+      "author": "Riley Brown",
+      "username": "rileybrown",
+      "text": "Startup Idea: Make a platform that hosts video games and makes them multiplayer. \n\nDon't build an agent that builds video games. \nWaste of time. \n\nBuild an agent native app that allows me to go to your site, copy a link, paste it into codex, claude or grok and say... \"Please make this game multiplayer so i can play it with my friends\"\n\nAnd their agent will look at your docs and efficiently host and list the game on your platform. \n\nAny type of game, just get the little things right like real time db, latency, and any other small details that make the games more fun. \n\nHave a little friction as possible. And make it free. \n\nAfter you get enough people on the platform implement a GAMEBUCKS... or something and let people add purchases to their games, and take a cut of that. \n\nYou'll find ways to monetize. \n\nBut only do games, and make the games on the platform discoverable."
+    },
+    "url": "https://x.com/rileybrown/status/2131831346075160766",
+    "time": "2026-12-13 03:19",
+    "created_at": "Sat Dec 12 19:19:35 +0000 2026",
+    "id_str": "2131831346075160766",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "https://x.com/eback_4u/status/2131816776979620342?a=s7oiDEdNxGl5jQu2crY&s=20",
+    "quoted_tweet": {
+      "author": "E20life☆ | Video Editor",
+      "username": "eback_4u",
+      "text": "@rileybrown ON YOUR LAST STREAM YOU LITERALLY PREDICTED IT i still remember that stream from November"
+    },
+    "url": "https://x.com/rileybrown/status/2131831783025164779",
+    "time": "2026-12-13 03:21",
+    "created_at": "Sat Dec 12 19:21:19 +0000 2026",
+    "id_str": "2131831783025164779",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "People underestimate how fast people are going to get used to doing ALL their work inside chatGPT and Claude. \n\nLast year, someone in my family looked at me crazy when I told them about AI. This year they told me they literally don't use anything at work besides claude.\n\nEmail... Claude\nCompany information... Claude\nBasically any task that involves a computer... First, try Claude. \n\nWe are in inning 1 of agents... And AI has this weird effect where once you try it for one thing, you can't help but ask \"What else can I use this for\". \n\nBefore u know it everyone will be using it for everything. \nPlan accordingly.",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131856809191436710",
+    "time": "2026-12-13 05:00",
+    "created_at": "Sat Dec 12 21:00:45 +0000 2026",
+    "id_str": "2131856809191436710",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@venturetwins Unreal 4 had this kind of detail 11 years ago. It's been available for a while, just not used as much as it could have been. The automation is still neat though.\n\nhttps://youtu.be/Y6PQ19BEE24?is=C3vsQfwopTALLuUa",
+    "quoted_tweet": null,
+    "url": "https://x.com/foley2k2/status/2131626083401220258",
+    "time": "2026-12-12 13:43",
+    "created_at": "Sat Dec 12 05:43:56 +0000 2026",
+    "id_str": "2131626083401220258",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@venturetwins and did you have to prompt Astra to make the sound adjust to the room type?",
+    "quoted_tweet": null,
+    "url": "https://x.com/lolknicks/status/2131631877299572806",
+    "time": "2026-12-12 14:06",
+    "created_at": "Sat Dec 12 06:06:58 +0000 2026",
+    "id_str": "2131631877299572806",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@venturetwins So does it do purely in code, or does it use Blender as well, or just code, including 3JS or without 3JS?",
+    "quoted_tweet": null,
+    "url": "https://x.com/skyzer4ever/status/2131632218506404341",
+    "time": "2026-12-12 14:08",
+    "created_at": "Sat Dec 12 06:08:19 +0000 2026",
+    "id_str": "2131632218506404341",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@venturetwins I have tried a virtual tour where you can walk around the house but the result is still too plastic and nothing like this. What did you say to have this photorealism ?",
+    "quoted_tweet": null,
+    "url": "https://x.com/kevinfetiveau/status/2131635812206813592",
+    "time": "2026-12-12 14:22",
+    "created_at": "Sat Dec 12 06:22:36 +0000 2026",
+    "id_str": "2131635812206813592",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@lolknicks No!!! That’s the cool part",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131637781202088143",
+    "time": "2026-12-12 14:30",
+    "created_at": "Sat Dec 12 06:30:25 +0000 2026",
+    "id_str": "2131637781202088143",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@foley2k2 Yeah unfortunately there is no way I could do this on my own 😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131637866396836295",
+    "time": "2026-12-12 14:30",
+    "created_at": "Sat Dec 12 06:30:45 +0000 2026",
+    "id_str": "2131637866396836295",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@venturetwins What's the prompt you're using?",
+    "quoted_tweet": null,
+    "url": "https://x.com/adonisautomates/status/2131638027747475562",
+    "time": "2026-12-12 14:31",
+    "created_at": "Sat Dec 12 06:31:24 +0000 2026",
+    "id_str": "2131638027747475562",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "Okay first prompt was “use this Zillow listing - including the photos and the floor plan to make a photorealistic 3D walkthrough of this house.” \n\nThen next: “this still looks too fake and 3D render, try again on all the textures and stuff” \n\nAnd then: “okay better, but can you film it as a 9:16 video and do a voiceover from the perspective of a realtor showing the house?”",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131638049901822442",
+    "time": "2026-12-12 14:31",
+    "created_at": "Sat Dec 12 06:31:29 +0000 2026",
+    "id_str": "2131638049901822442",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@skyzer4ever I asked, here’s the response:\n\n“Purely in code! It wrote a custom C++ ray tracer using Intel Embree, reconstructed the geometry from the floor plan, and used the listing photos for textures. No Three.js or Blender rendering”",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131638378135486906",
+    "time": "2026-12-12 14:32",
+    "created_at": "Sat Dec 12 06:32:47 +0000 2026",
+    "id_str": "2131638378135486906",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@adonisautomates https://x.com/venturetwins/status/2131638049901822442?a=_UYrzmrAkk8gYeY5ZGI&s=46",
+    "quoted_tweet": {
+      "author": "Justine Moore",
+      "username": "venturetwins",
+      "text": "Okay first prompt was “use this Zillow listing - including the photos and the floor plan to make a photorealistic 3D walkthrough of this house.” \n\nThen next: “this still looks too fake and 3D render, try again on all the textures and stuff” \n\nAnd then: “okay better, but can you film it as a 9:16 video and do a voiceover from the perspective of a realtor showing the house?”"
+    },
+    "url": "https://x.com/venturetwins/status/2131638542443114925",
+    "time": "2026-12-12 14:33",
+    "created_at": "Sat Dec 12 06:33:27 +0000 2026",
+    "id_str": "2131638542443114925",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@venturetwins Thank you ! You never used blender ? Because I do use blender, maybe not the right way to do it anymore.",
+    "quoted_tweet": null,
+    "url": "https://x.com/kevinfetiveau/status/2131638691571306832",
+    "time": "2026-12-12 14:34",
+    "created_at": "Sat Dec 12 06:34:02 +0000 2026",
+    "id_str": "2131638691571306832",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@kevinfetiveau No! https://x.com/venturetwins/status/2131638378135486906?a=Zn_OQEeNVvlcWs_5sEg&s=46",
+    "quoted_tweet": {
+      "author": "Justine Moore",
+      "username": "venturetwins",
+      "text": "@skyzer4ever I asked, here’s the response:\n\n“Purely in code! It wrote a custom C++ ray tracer using Intel Embree, reconstructed the geometry from the floor plan, and used the listing photos for textures. No Three.js or Blender rendering”"
+    },
+    "url": "https://x.com/venturetwins/status/2131639062637498731",
+    "time": "2026-12-12 14:35",
+    "created_at": "Sat Dec 12 06:35:31 +0000 2026",
+    "id_str": "2131639062637498731",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@venturetwins I also did this with a random house we saw on Zillow. It’s 95% accurate. My prompt was SUPER SUPER VAGUE. So I consider this a win",
+    "quoted_tweet": null,
+    "url": "https://x.com/AISupplyGuy1/status/2131800516787347649",
+    "time": "2026-12-13 01:17",
+    "created_at": "Sat Dec 12 17:17:04 +0000 2026",
+    "id_str": "2131800516787347649",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@AISupplyGuy1 Nice!!!",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131801979689283657",
+    "time": "2026-12-13 01:22",
+    "created_at": "Sat Dec 12 17:22:53 +0000 2026",
+    "id_str": "2131801979689283657",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "putting models aside, anyone who is wanting to get into creative & tasteful experimentation/pushing LLMs with multimedia, the @fal creative engineers are truly setting the bar. such a breath of fresh air on my timeline every time I see their work.",
+    "quoted_tweet": null,
+    "url": "https://x.com/vamsibatchuk/status/2131820579460383118",
+    "time": "2026-12-13 02:36",
+    "created_at": "Sat Dec 12 18:36:48 +0000 2026",
+    "id_str": "2131820579460383118",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@vamsibatchuk @fal 💯",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131826783502893483",
+    "time": "2026-12-13 03:01",
+    "created_at": "Sat Dec 12 19:01:27 +0000 2026",
+    "id_str": "2131826783502893483",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": {
+      "text": "https://t.co/KlhGyiqOXY",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "2131831801794732032",
+          "display": "pic.x.com/KlhGyiqOXY",
+          "original": "https://t.co/KlhGyiqOXY",
+          "replacement": "https://x.com/venturetwins/status/2131831808996360594/photo/1"
+        }
+      ]
+    },
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131831808996360594",
+    "time": "2026-12-13 03:21",
+    "created_at": "Sat Dec 12 19:21:25 +0000 2026",
+    "id_str": "2131831808996360594",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "GPT-6.3 Astra feels like someone I would actually enjoy doing a group project with - an honor I have only bestowed on one human in my lifetime",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131836119910400411",
+    "time": "2026-12-13 03:38",
+    "created_at": "Sat Dec 12 19:38:33 +0000 2026",
+    "id_str": "2131836119910400411",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@venturetwins Olivia mentioned????",
+    "quoted_tweet": null,
+    "url": "https://x.com/omooretweets/status/2131836612451721614",
+    "time": "2026-12-13 03:40",
+    "created_at": "Sat Dec 12 19:40:30 +0000 2026",
+    "id_str": "2131836612451721614",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@venturetwins and I’m guessing that human had the same genome",
+    "quoted_tweet": null,
+    "url": "https://x.com/RDMellish/status/2131843016885477498",
+    "time": "2026-12-13 04:05",
+    "created_at": "Sat Dec 12 20:05:57 +0000 2026",
+    "id_str": "2131843016885477498",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@venturetwins Because of the personality or the capacity or both?",
+    "quoted_tweet": null,
+    "url": "https://x.com/dl_insider/status/2131845772366778509",
+    "time": "2026-12-13 04:16",
+    "created_at": "Sat Dec 12 20:16:54 +0000 2026",
+    "id_str": "2131845772366778509",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@omooretweets Yes!!!",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131849779655434340",
+    "time": "2026-12-13 04:32",
+    "created_at": "Sat Dec 12 20:32:49 +0000 2026",
+    "id_str": "2131849779655434340",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@RDMellish 😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131849814673613269",
+    "time": "2026-12-13 04:32",
+    "created_at": "Sat Dec 12 20:32:58 +0000 2026",
+    "id_str": "2131849814673613269",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@dl_insider Both!",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131849839038410760",
+    "time": "2026-12-13 04:33",
+    "created_at": "Sat Dec 12 20:33:04 +0000 2026",
+    "id_str": "2131849839038410760",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "Man GPT-6.3 Astra is really good at video editing. \n\nI asked it to watch viral hype videos on TikTok and make one for Jensen.\n\nIt pulled and downloaded all of these clips itself, fit them to the lyrics, and nailed the pacing.\n\nI've NEVER had a model be able to do this.",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131858940925448696",
+    "time": "2026-12-13 05:09",
+    "created_at": "Sat Dec 12 21:09:14 +0000 2026",
+    "id_str": "2131858940925448696",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@venturetwins every new model demo makes it look one-shot, then your first five tries look nothing like it",
+    "quoted_tweet": null,
+    "url": "https://x.com/musingit/status/2131860814415999395",
+    "time": "2026-12-13 05:16",
+    "created_at": "Sat Dec 12 21:16:40 +0000 2026",
+    "id_str": "2131860814415999395",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@venturetwins does it go this hard for Lisa Su",
+    "quoted_tweet": null,
+    "url": "https://x.com/okfineitslucas/status/2131862179494174935",
+    "time": "2026-12-13 05:22",
+    "created_at": "Sat Dec 12 21:22:06 +0000 2026",
+    "id_str": "2131862179494174935",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@musingit I think you’d be surprised how good this one is from the beginning, particularly if you provide references on what you’re looking for.",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131862316065108044",
+    "time": "2026-12-13 05:22",
+    "created_at": "Sat Dec 12 21:22:38 +0000 2026",
+    "id_str": "2131862316065108044",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@okfineitslucas Try it out and let us know!",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131862802797310212",
+    "time": "2026-12-13 05:24",
+    "created_at": "Sat Dec 12 21:24:34 +0000 2026",
+    "id_str": "2131862802797310212",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@venturetwins did it need any hand-holding finding the clips?",
+    "quoted_tweet": null,
+    "url": "https://x.com/galdayan1895/status/2131862843989635292",
+    "time": "2026-12-13 05:24",
+    "created_at": "Sat Dec 12 21:24:44 +0000 2026",
+    "id_str": "2131862843989635292",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@venturetwins im really curious, how did you prompt it ? mine just makes pwerpoint presentations :(",
+    "quoted_tweet": null,
+    "url": "https://x.com/Peacerful/status/2131864026527207599",
+    "time": "2026-12-13 05:29",
+    "created_at": "Sat Dec 12 21:29:26 +0000 2026",
+    "id_str": "2131864026527207599",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@venturetwins Wow, do you know where it downloaded clips from primarily? I guess YouTube?",
+    "quoted_tweet": null,
+    "url": "https://x.com/timourxyz/status/2131867811815571848",
+    "time": "2026-12-13 05:44",
+    "created_at": "Sat Dec 12 21:44:29 +0000 2026",
+    "id_str": "2131867811815571848",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "Getting a lot of Qs on prompt so figured I’d share here.\n\nThe key is providing reference material. If your ChatGPT has access to a browser with logged in TikTok or IG, you can let it search there with some guidance (e.g. “high energy hype video” or even ‘Thunder’ song).\n\nIf not, I would upload a few references of videos you like to give it a sense of your preferred style. \n\nThen ask to make a similar video for whatever your preferred person / topic is. I told it to search the Internet broadly for clips (including YouTube) and to feel free to use whatever browser based tools it needed to download. \n\nIf you wanted, you could provide the audio to use or you can just give it time duration (e.g. 30 second video) and it will cut audio for you.",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131874344767000895",
+    "time": "2026-12-13 06:10",
+    "created_at": "Sat Dec 12 22:10:26 +0000 2026",
+    "id_str": "2131874344767000895",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@Peacerful https://x.com/venturetwins/status/2131874344767000895?a=N5ClV6aOZ33znhGagOA&s=46",
+    "quoted_tweet": {
+      "author": "Justine Moore",
+      "username": "venturetwins",
+      "text": "Getting a lot of Qs on prompt so figured I’d share here.\n\nThe key is providing reference material. If your ChatGPT has access to a browser with logged in TikTok or IG, you can let it search there with some guidance (e.g. “high energy hype video” or even ‘Thunder’ song).\n\nIf not, I would upload a few references of videos you like to give it a sense of your preferred style. \n\nThen ask to make a similar video for whatever your preferred person / topic is. I told it to search the Internet broadly for clips (including YouTube) and to feel free to use whatever browser based tools it needed to download. \n\nIf you wanted, you could provide the audio to use or you can just give it time duration (e.g. 30 second video) and it will cut audio for you."
+    },
+    "url": "https://x.com/venturetwins/status/2131874419375226981",
+    "time": "2026-12-13 06:10",
+    "created_at": "Sat Dec 12 22:10:44 +0000 2026",
+    "id_str": "2131874419375226981",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@galdayan1895 No which is good because I’m lazy today and wouldn’t have been willing to help 😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131874564728869336",
+    "time": "2026-12-13 06:11",
+    "created_at": "Sat Dec 12 22:11:19 +0000 2026",
+    "id_str": "2131874564728869336",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@timourxyz Ok just asked! \n\n\"Most of the footage came directly from CBS’s website, NVIDIA’s official media and blog assets, and Taiwanese news sites. I downloaded those directly, without going through YouTube. Three archival clips are from YouTube.\"",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131878962972553481",
+    "time": "2026-12-13 06:28",
+    "created_at": "Sat Dec 12 22:28:47 +0000 2026",
+    "id_str": "2131878962972553481",
+    "is_retweet": false
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "One developer, five months of work, and 10 million plays in just two months on YouTube Playables.\nA great reminder that finding the right audience can change everything.\nThanks for sharing this story and recommending Playgama, Tom! 💜",
+    "quoted_tweet": {
+      "author": "Tom Huang",
+      "username": "tuturetom",
+      "text": "太离谱了🤯 被 Poki 拒掉的赛车小游戏，交给 Playgama 上了 YouTube，两个月游玩破 1000 万次\n\n一个人做了 5 个月，Poki 审了一周，拒了💔\n放到 Yandex，平均一局能玩 8 分钟，可一天只有 500–1000 人玩，挣的钱只够买杯咖啡☕️\n交给 Playgama 后，前 3 个月在各个网页平台攒了 20 万玩家\n上了 YouTube 小游戏，第一个月 600 万次游玩，两个月破 1000 万，全平台收入一个月涨了 20 倍💰\n\nPlaygama 怎么用、广告怎么放，整理在评论区👇"
+    },
+    "url": "https://x.com/PlaygamaCom/status/2130985471954014710",
+    "time": "2026-12-10 19:18",
+    "created_at": "Thu Dec 10 11:18:22 +0000 2026",
+    "id_str": "2130985471954014710",
+    "is_retweet": true
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "Introducing the OpenDesign Go Affiliate Program.\n\nHelp your audience use 100+ AI models with one API key. You earn a commission when they pay.\n\n• 10% of their first payment\n• 5% of their repeat payments for 12 months\n\nNo cap. Monthly payouts.\n\nApply in the first reply 👇",
+    "quoted_tweet": null,
+    "url": "https://x.com/OpenDesignHQ/status/2130991457255518217",
+    "time": "2026-12-10 19:42",
+    "created_at": "Thu Dec 10 11:42:09 +0000 2026",
+    "id_str": "2130991457255518217",
+    "is_retweet": true
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "OpenDesign Go 的推广合伙人计划上线了。\n\n一个 API Key 就能调用 100+ 个 AI 模型。下次给朋友推荐 OpenDesign Go，记得带上你的专属链接。\n\n• 对方首次付款，你拿 10%\n• 接下来 12 个月，对方每次付款，你拿 5%\n\n佣金无上限，每月结算。\n想加入的话，链接在首条回复👇",
+    "quoted_tweet": {
+      "author": "OpenDesign",
+      "username": "OpenDesignHQ",
+      "text": "Introducing the OpenDesign Go Affiliate Program.\n\nHelp your audience use 100+ AI models with one API key. You earn a commission when they pay.\n\n• 10% of their first payment\n• 5% of their repeat payments for 12 months\n\nNo cap. Monthly payouts.\n\nApply in the first reply 👇"
+    },
+    "url": "https://x.com/tuturetom/status/2130993907303649396",
+    "time": "2026-12-10 19:51",
+    "created_at": "Thu Dec 10 11:51:54 +0000 2026",
+    "id_str": "2130993907303649396",
+    "is_retweet": false
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "申请成为 OpenDesign Go 推广合伙人👇\nhttps://open-design.ai/affiliates/?utm_source=x&utm_medium=social&utm_campaign=affiliate_launch&utm_content=official_post",
+    "quoted_tweet": null,
+    "url": "https://x.com/tuturetom/status/2130993909744717891",
+    "time": "2026-12-10 19:51",
+    "created_at": "Thu Dec 10 11:51:54 +0000 2026",
+    "id_str": "2130993909744717891",
+    "is_retweet": false
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "OpenDesign Goのアフィリエイトプログラム、始めました。\n\nAPIキー1つで100以上のAIモデルが使えます。友だちに勧めるなら、紹介リンクで。相手が支払うと、あなたに報酬が入ります。\n\n・初回の支払い額の10%\n・その後12か月は、支払いのたびに5%\n\n報酬は上限なし、月払い。\n申し込みはリプから👇",
+    "quoted_tweet": {
+      "author": "OpenDesign",
+      "username": "OpenDesignHQ",
+      "text": "Introducing the OpenDesign Go Affiliate Program.\n\nHelp your audience use 100+ AI models with one API key. You earn a commission when they pay.\n\n• 10% of their first payment\n• 5% of their repeat payments for 12 months\n\nNo cap. Monthly payouts.\n\nApply in the first reply 👇"
+    },
+    "url": "https://x.com/OpenDesignDevs/status/2130994041601077345",
+    "time": "2026-12-10 19:52",
+    "created_at": "Thu Dec 10 11:52:26 +0000 2026",
+    "id_str": "2130994041601077345",
+    "is_retweet": true
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "@tuturetom 10% 加 12 个月分成其实挺良心的，我觉得关键还是产品得好用，不然推荐给朋友也尴尬。我们做水浒手游《好汉重头来》也在找 AI 工具，对吧",
+    "quoted_tweet": null,
+    "url": "https://x.com/swordBluesy/status/2130996576227320025",
+    "time": "2026-12-10 20:02",
+    "created_at": "Thu Dec 10 12:02:30 +0000 2026",
+    "id_str": "2130996576227320025",
+    "is_retweet": true
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "@tuturetom 首付10%、续费5%连抽12个月，这个结构比一次性返利健康。推广者愿意长期维护，用户续费才有钱分；前提是一个Key调100+模型的稳定性别掉链子。",
+    "quoted_tweet": null,
+    "url": "https://x.com/0x110119/status/2130996961075732502",
+    "time": "2026-12-10 20:04",
+    "created_at": "Thu Dec 10 12:04:02 +0000 2026",
+    "id_str": "2130996961075732502",
+    "is_retweet": true
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "我们已经发了 1.1 万美元返佣！榜一拿了 $1,223.56，前三全破千🔥\n\nOpenDesign Go 推广合伙人计划来了！一个 API Key 调 100+ 个 AI 模型。下次给朋友安利，直接甩你的专属链接！\n\n• 对方首笔付款，你拿 10%\n• 首付后 12 个月内，每笔后续付款你拿 5%\n\n返佣月结不封顶！速速上车，链接在首条回复👇",
+    "quoted_tweet": {
+      "author": "OpenDesign",
+      "username": "OpenDesignHQ",
+      "text": "Introducing the OpenDesign Go Affiliate Program.\n\nHelp your audience use 100+ AI models with one API key. You earn a commission when they pay.\n\n• 10% of their first payment\n• 5% of their repeat payments for 12 months\n\nNo cap. Monthly payouts.\n\nApply in the first reply 👇"
+    },
+    "url": "https://x.com/tuturetom/status/2131002397459902581",
+    "time": "2026-12-10 20:25",
+    "created_at": "Thu Dec 10 12:25:38 +0000 2026",
+    "id_str": "2131002397459902581",
+    "is_retweet": false
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "速速上车👇\nhttps://open-design.ai/affiliates/?utm_source=x&utm_medium=social&utm_campaign=affiliate_launch&utm_content=official_post",
+    "quoted_tweet": null,
+    "url": "https://x.com/tuturetom/status/2131002402212045217",
+    "time": "2026-12-10 20:25",
+    "created_at": "Thu Dec 10 12:25:39 +0000 2026",
+    "id_str": "2131002402212045217",
+    "is_retweet": false
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "@0x110119 感谢支持🙏，我们持续做好稳定性维护",
+    "quoted_tweet": null,
+    "url": "https://x.com/tuturetom/status/2131003042858487977",
+    "time": "2026-12-10 20:28",
+    "created_at": "Thu Dec 10 12:28:12 +0000 2026",
+    "id_str": "2131003042858487977",
+    "is_retweet": false
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "@swordBluesy 感谢支持🙏",
+    "quoted_tweet": null,
+    "url": "https://x.com/tuturetom/status/2131003174911983668",
+    "time": "2026-12-10 20:28",
+    "created_at": "Thu Dec 10 12:28:43 +0000 2026",
+    "id_str": "2131003174911983668",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "https://B.AI 也上 6.3 了，希望这把能开出来金色传说",
+    "quoted_tweet": {
+      "author": "B.AI",
+      "username": "BAI_AGI",
+      "text": "📢 GPT-6.3 Astra 现已登陆 http://B.AI\n\n作为 @OpenAI 最新发布的旗舰推理模型，GPT-6.3 Astra 专为软件工程、视觉设计与研究任务打造。模型具备代码迁移、视觉原型生成及音视频理解能力，支持 1,050,000 Token 超长上下文、五档推理强度及最长 24 小时的持续推理窗口，在大型代码库重构、多模态研究综合与复杂任务自动化场景展现卓越性能。\n\nhttp://B.AI API 与 Chat 双端同步开放，欢迎体验！\n\n👉 体验入口：https://chat.b.ai/chat\n🔗 了解更多：https://docs.b.ai/zh-Hans/llmservice/models/gpt-6-3-astra/"
+    },
+    "url": "https://x.com/justinsuntron/status/2131700189425766689",
+    "time": "2026-12-12 18:38",
+    "created_at": "Sat Dec 12 10:38:24 +0000 2026",
+    "id_str": "2131700189425766689",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "@RyanLeeMiniMax @BitTorrent 🤝🤝🤝",
+    "quoted_tweet": null,
+    "url": "https://x.com/justinsuntron/status/2131702249084813521",
+    "time": "2026-12-12 18:46",
+    "created_at": "Sat Dec 12 10:46:35 +0000 2026",
+    "id_str": "2131702249084813521",
+    "is_retweet": false
+  },
+  {
+    "username": "johnternus",
+    "nickname": "John Ternus",
+    "text": "YOU are the inspiring one! Thanks for sharing your stories from space with me.",
+    "quoted_tweet": {
+      "author": "Adenot Sophie",
+      "username": "Soph_astro",
+      "text": "[🇫🇷 version FR👇] A wonderful meeting this morning with @johnternus, CEO of Apple, sharing a passion for curiosity and innovation. What an inspiring person!\n--\nUne belle rencontre ce matin avec John Ternus, CEO d’Apple, sous le signe de la curiosité et de l’innovation. Quelle personnalité inspirante !"
+    },
+    "url": "https://x.com/johnternus/status/2130971236054479117",
+    "time": "2026-12-10 18:21",
+    "created_at": "Thu Dec 10 10:21:48 +0000 2026",
+    "id_str": "2130971236054479117",
+    "is_retweet": false
+  },
+  {
+    "username": "johnternus",
+    "nickname": "John Ternus",
+    "text": "Thanks for the tour, @Inoxtag! Loved seeing how you and your team use Mac, iPhone, and iPad in your creative process.",
+    "quoted_tweet": null,
+    "url": "https://x.com/johnternus/status/2131047690457035092",
+    "time": "2026-12-10 23:25",
+    "created_at": "Thu Dec 10 15:25:37 +0000 2026",
+    "id_str": "2131047690457035092",
+    "is_retweet": false
+  },
+  {
+    "username": "johnternus",
+    "nickname": "John Ternus",
+    "text": "A pint with Hannah was a London highlight!",
+    "quoted_tweet": {
+      "author": "Hannah Waddingham.",
+      "username": "hanwaddingham",
+      "text": "Sometimes you’ve just gotta have a Christmas catch up London stylee with ya big boss man! 🎄✨@johnternus @Apple @AppleTV"
+    },
+    "url": "https://x.com/johnternus/status/2131475312957407417",
+    "time": "2026-12-12 03:44",
+    "created_at": "Fri Dec 11 19:44:50 +0000 2026",
+    "id_str": "2131475312957407417",
+    "is_retweet": false
+  }
+]
