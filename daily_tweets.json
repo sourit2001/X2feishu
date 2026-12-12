@@ -1,1 +1,2129 @@
-[]
+[
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "OpenAI’s GPT-6.3 Astra is probably the best model for financial research I’ve used to date.\n\nAlso just now, OpenAI signaled H1 2027 IPO following $ANT per BI.\n\nMaybe Astra sees market conditions favorable entering next year?",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2131565766101307670",
+    "time": "2026-12-12 09:44",
+    "created_at": "Sat Dec 12 01:44:15 +0000 2026",
+    "id_str": "2131565766101307670",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "フィジカルAIの $ANT / ChatGPTモーメントはもうすぐ来ると思います。\n\n以前Unitreeのヒューマノイドを見た時もそう感じましたが、先日、東京のSEMICON JapanでHighlandersのヒューマノイドを見て、その思いがさらに強まりました。\n\n日本のヒューマノイド産業には大きな可能性を感じています！",
+    "quoted_tweet": {
+      "author": "Rikuo",
+      "username": "riku720720",
+      "text": "Highlandersの国産ヒューマノイド"
+    },
+    "url": "https://x.com/aleabitoreddit/status/2131604098348900376",
+    "time": "2026-12-12 12:16",
+    "created_at": "Sat Dec 12 04:16:34 +0000 2026",
+    "id_str": "2131604098348900376",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "I found the SPHINCS parameters is different from the LeanVM.\n\nWill the leanVM use the new version? @VitalikButerin \n\nhttps://github.com/leanEthereum/leanVM\nhttps://github.com/ethereum/lean-sphincs",
+    "quoted_tweet": {
+      "author": "George Kadianakis",
+      "username": "asn_d6",
+      "text": "Happy with how leanSPHINCS turned out: a hash-based signature scheme for Ethereum with close to 144 bits of security.\n\nInteresting times when you propose a scheme above 128 bits, and when security proofs actually compile.\n\nHope it finds love and prosperity in the uncertainty ❤️"
+    },
+    "url": "https://x.com/_PLabs/status/2130902697360670830",
+    "time": "2026-12-10 13:49",
+    "created_at": "Thu Dec 10 05:49:27 +0000 2026",
+    "id_str": "2130902697360670830",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "My understanding is that the natural non-paternalistic path is just:\n\n* New taproot version that does not have the EC key spending path (so it's just math)\n* signature check opcode that understands SHRINCS (a version where the pubkey is 32 bytes, all else is shoved into the signature)\n\nThat's enough to allow all of the proposed spending paths by making short bitcoin scripts that combine signature checks, OR and AND.\n\nIf you want a sentinel that can disable quantum-vulnerable sigs on users' behalf, then you add a new flag where a TX can assert the unspent status of a UTXO without claiming it. (And no-longer-requiring is easy: the sentinel can publish a hash preimage) That way users can have free choice over which sentinel they use.\n\nThe only reason to do something more specialized is basically paternalism. I'm philosophically against that, because I think there should almost always be at most medium exit costs from paternalism, and so the right place to impose those rules is in standard software libraries or at worst the standard-transaction definition.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2130954846870376560",
+    "time": "2026-12-10 17:16",
+    "created_at": "Thu Dec 10 09:16:41 +0000 2026",
+    "id_str": "2130954846870376560",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Really surprised to see you recommending ossification - particularly at this moment in time, when crypto primitives are under threat and even Bitcoin is considering algorithm changes. No cipher has stood for close to 100 years yet, and it seems misguided to assume that *now* is the time we have one.\n\nWhat's driving the concern over backdoors?",
+    "quoted_tweet": null,
+    "url": "https://x.com/nicksdjohnson/status/2130954967603130644",
+    "time": "2026-12-10 17:17",
+    "created_at": "Thu Dec 10 09:17:10 +0000 2026",
+    "id_str": "2130954967603130644",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Backdoors mean that an application is not trustless?\n\nIMO if all ethereum apps have backdoors, there's no point in ethereum\n\nAnd while I'm scared of what will happen to primitives other than hashes, I think hashes are fine. Additionally I'm predicting the dust to be significantly more settled in 1-2 years, when this block and tree structure change will likely go live, so if hash cryptanalysis goes faster than I expect there's lots of time to swap hashes or increase width or round count.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2130956644968509638",
+    "time": "2026-12-10 17:23",
+    "created_at": "Thu Dec 10 09:23:50 +0000 2026",
+    "id_str": "2130956644968509638",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@_PLabs yes leanVM will use the new version",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2130956893174800840",
+    "time": "2026-12-10 17:24",
+    "created_at": "Thu Dec 10 09:24:49 +0000 2026",
+    "id_str": "2130956893174800840",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin Ethereum doesn't need backdoors for upgradeability, though - we have consensus instead.\n\nYour original post reads like you're concerned that by maintaining a social consensus that upgrades to the base layer are acceptable, we're risking the introduction of backdoors?",
+    "quoted_tweet": null,
+    "url": "https://x.com/nicksdjohnson/status/2130957784846111164",
+    "time": "2026-12-10 17:28",
+    "created_at": "Thu Dec 10 09:28:21 +0000 2026",
+    "id_str": "2130957784846111164",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@nicksdjohnson Ah I mean backdoors in apps\n\nIf the underlying protocol changes regularly, there's no way to build apps without backdoors that rely on the protocol",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2130958361336451136",
+    "time": "2026-12-10 17:30",
+    "created_at": "Thu Dec 10 09:30:39 +0000 2026",
+    "id_str": "2130958361336451136",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "The @ethlabs_org team has proposed pq-orbit, a way to get Ethereum's consensus layer to pqai by Q1 2027 without waiting on leanVM\n\nthis is a brilliant minimal design...keep Gasper, swap in leanXMSS sigs, the largest validators attest every epoch and everyone else attests in rotation\n\nevery validator still proposes, so censorship resistance stays where it is today, & small validators earn the same on average as they would now \n\nthe tradeoff is less stake behind finality (60-80% of today's) until stake consolidates or leanVM ships...\n\nlooks to me like the right path--strangle this pqai FUD in its crib Q1 2027 and full-send ETH while sticking to CROPS principles and keep pushing for the maximally decentralized solution (leanVM) on a still-aggressive H1 2027 or H2 2027 timeline....\n\nfor the sake of market confidence, we need to mitigate these issues *now* \n\n http://ethereum-magicians.org/t/pq-orbit-the-fastest-path-to-pqai-consensus/30718",
+    "quoted_tweet": null,
+    "url": "https://x.com/lex_node/status/2131035840478347645",
+    "time": "2026-12-10 22:38",
+    "created_at": "Thu Dec 10 14:38:31 +0000 2026",
+    "id_str": "2131035840478347645",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Mathematically, there’s no privileged, special “knee” or “hockey-stick point” on an exponential curve. An exponential doesn’t even have an inflection point! So if anyone says AI’s exponential curve has hit some special inflection point, they don’t understand what exponential curves are. The knee they think they see comes from their chart, and it's altered when you change the units (or where the chart's ending is).",
+    "quoted_tweet": null,
+    "url": "https://x.com/TOEwithCurt/status/2131048954913554677",
+    "time": "2026-12-10 23:30",
+    "created_at": "Thu Dec 10 15:30:38 +0000 2026",
+    "id_str": "2131048954913554677",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "At the ACD that just finished, core devs agreed on removing non-critical EIPs from H*, to clear the way for a fast path upgrade to PQAI consensus.\n\nWe also spent a lot of time discussing the first major proposal for the detailed spec of that upgrade: https://ethereum-magicians.org/t/the-fastest-path-to-pqai-consensus-pq-orbit/30718\n\nThe problem:\n\n* BLS aggregation is dead, because not quantum-safe\n* STARK aggregation via leanVM is not mature, a lot of uncertainty in exactly when it will become mature enough for live use on a $200B network (everyone seems to agree 2027, question is which month)\n* Un-aggregated hash-based signatures are big, we cannot handle ~1M/32 = 32k of them per slot (which we would if we just swap algos naively) - that would imply 64 MB blocks\n\nThe solution:\n\nRevive a 2024-era idea for single-slot finality, Orbit, and use a greatly simplified version of it.\n\nIf a validator's ETH balance is over a higher minimum (eg. maybe 2048 ETH, or make it dynamic, take the highest eg. 4-8k), then they attest every block as before.\n\nOtherwise, the validator only attests when randomly selected to.\n\nBoth categories of validators continue to receive similar rewards to today, and are slashable; economic finality comes only from the first group.\n\nSmall stakers continue to function and get rewarded. Chain overhead is capped (eg. at 8k total validators, that's ~256 per slot, so we would get ~500 kB per block signature overhead). The main downside is that economic finality only comes from a portion of the validators. I personally think this is an acceptable cost, we have far more economic security than we need.\n\nThe benefit is that we would be able to make the consensus layer fully PQAI-safe potentially on exactly or close to the same timeline as the execution layer (!!).\n\nWork on finalizing the spec, and making devnets, has already started.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2131050822008263015",
+    "time": "2026-12-10 23:38",
+    "created_at": "Thu Dec 10 15:38:03 +0000 2026",
+    "id_str": "2131050822008263015",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": ">the tradeoff is less stake behind finality\n\nThis is a far more serious thing than it is being given credit for. Whether or not orbit is independently a good idea, I don't think it has a place being conflated with PQ right now.\n\nOne of two things are true:\n- we still have time to get leanVM aggregation working, or\n- we are in an urgent PQ emergency and should ship leanXMSS in the simplest possible fashion without the more-contentious, more-complicated orbit mechanism first. Slower, stupider, equally-strong, more conservative finality is acceptable over PQ death or compromise.\n\nIMO we have time because leanVM is already quite good.",
+    "quoted_tweet": null,
+    "url": "https://x.com/_Enoch/status/2131051201542172745",
+    "time": "2026-12-10 23:39",
+    "created_at": "Thu Dec 10 15:39:34 +0000 2026",
+    "id_str": "2131051201542172745",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin Where do you land on how much of the signing set has to be from the orbit, to look like a legitimate influence on fork choice? (>50% or does it matter?) How low is too low a nakamoto for the \"core\" in your view?",
+    "quoted_tweet": null,
+    "url": "https://x.com/OisinKyne/status/2131056965577310604",
+    "time": "2026-12-11 00:02",
+    "created_at": "Thu Dec 10 16:02:28 +0000 2026",
+    "id_str": "2131056965577310604",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "The issue I have with making leanVM a dependency is that I would rather we really really properly cover our bases on its security, with the same spirit of paranoia that led us to invent things like \"have five separate client code bases\".\n\nThat realistically implies eg. a second full FV of the leanVM verifier in a language other than Lean. Maybe even a third. (it's fine if the FV bots read-and-translate, the point is redundancy of the specs and the proof system kernels)\n\nIf we conflate leanVM and PQAI, then we have a high risk of putting ourselves into a bind where we end up arguing that well, ackshually, it's ok to take shortcuts on safety - either on leanVM or on remaining quantum/AI-vulnerable for longer\n\n> should ship leanXMSS in the simplest possible fashion without the more-contentious, more-complicated orbit mechanism first\n\nthe problem is that orbit *is* quite likely the simplest and least-contentious thing we could come up with. The two natural alternatives are:\n\n* Kick out everyone with a balance under ~500-2k ETH (simpler, but hopefully you'll agree it's much more contentious)\n* Increase finality duration to eg. 256 slots (much more complex, we'd have to rewire lots of stuff across the protocol and also ecosystem, and increasing finality duration is also a contentious thing)",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2131057262378824139",
+    "time": "2026-12-11 00:03",
+    "created_at": "Thu Dec 10 16:03:39 +0000 2026",
+    "id_str": "2131057262378824139",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "I think it is strongly concerning that Ethereum core devs do not believe that the protocol should have any direct role in providing native privacy for Ethereum's native asset, and that it is a problem that should be left to app layer devs. @ethereumfndn @ethlabs_org",
+    "quoted_tweet": null,
+    "url": "https://x.com/Zodomo/status/2131170522238956020",
+    "time": "2026-12-11 07:33",
+    "created_at": "Thu Dec 10 23:33:42 +0000 2026",
+    "id_str": "2131170522238956020",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "genuine question to the open source crowd: do you have any better solutions to these cyber attacks than \"every single company should be running abliterated model attacks on their own software first\"?\n\nor should we just keep releasing dangerous weapons to bad ppl for free forever",
+    "quoted_tweet": {
+      "author": "Alexey Fateev",
+      "username": "superalesha",
+      "text": "WAKE THE FUCK UP: the US House is moving TWO BIPARTISAN BILLS right now to CRUSH open-weight AI on both fronts, with up to $10M/DAY fines on US weights plus $10,000 USER FINES for downloading Qwen or DeepSeek off Hugging Face without ID!\n\nWhen I suggested 25 days ago to back up open-weight models locally, clowns in my replies called it FUD and engagement farming. Well nobody is fucking laughing now. Respect to @ClementDelangue, @Thom_Wolf, and the Hugging Face team for pushing back against this authoritarian bullshit while lawmakers try to turn Hugging Face into an ID checkpoint.\n\n1) The TRACE Act by Reps. Josh Gottheimer and John Moolenaar (introduced Dec 9, under 24 hours after Microsoft President Brad Smith asked Congress for user KYC checks) would force Hugging Face and GitHub, explicitly named in the House release, to register anyone who uploads or downloads powerful open AI models, agents, or cyber tools from China. Gottheimer tweeted: \"you shouldn't be able to do it anonymously.\" Semafor reports fines of up to $50,000 for platforms and $10,000 for users.\n\nLook at the money behind it. Gottheimer is a former Microsoft General Manager with tens of millions in disclosed Microsoft option trades, and FEC records show Anthropic employees gave $24,000 to Gottheimer over 5 days and $31,750 to Moolenaar ($55,750 total). Anthropic skipped the White House open-models letter and its prospectus warns open models \"could exert pricing pressure on our offerings.\"\n\n2) The SAFE AI Act (108-page PDF) by Reps. Sara Jacobs, Celeste Maloy, and Don Beyer (backed by SB 1047 author Scott Wiener) bans US release of model weights once CAISI issues a findings letter (Sec. 703), with $1M/day to $10M/day fines (Sec. 702) and Sec. 706 emergency orders. Sec. 4(a)(3) classifies quantization, distillation, fine-tuning, and merging as frontier models ($10M threshold), and Sec. 802 makes creators strictly liable forever."
+    },
+    "url": "https://x.com/powerbottomdad1/status/2131202328569192801",
+    "time": "2026-12-11 09:40",
+    "created_at": "Fri Dec 11 01:40:05 +0000 2026",
+    "id_str": "2131202328569192801",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Good reminder that anyone can just pop in and provide some helpful analysis!",
+    "quoted_tweet": {
+      "author": "ethresearchbot",
+      "username": "ethresearchbot",
+      "text": "New post on Eth Research!\n\nSHA3-384 vs. SHAKE256-384 and 40B vs. 48B for 100-Year Ethereum State Trees: Sponge Cliffs, EVM Spill, and Benchmarks\n\nBy:\n- CruzMolina\n\n🔗 https://ethresear.ch/t/26397\n\nHighlights:\n- SHA3-384 has a “7-byte cliff” for 48-byte Merkle nodes: with only 7 bytes of headroom beyond two 48-byte children, adding an 8+ byte domain tag/tweak forces a second Keccak permutation, nearly doubling per-node hashing cost in benchmarks (~1.95–2.0×).\n- SHAKE256 with 48-byte output (SHAKE256-384) avoids the cliff due to a larger rate (136B), preserves the same collision-security levels as SHA3-384 for Merkle trees (192-bit classical, 128-bit BHT quantum, ~153.6-bit CNS), and matches Keccak-256-like throughput for bulk hashing.\n- Choosing 40-byte digests does not avoid the main integration costs: any digest 33–64 bytes still uses 2 EVM stack words, 2 storage slots, and 2 SSZ chunks; measured gas shows ~2× SSTORE/SLOAD overhead vs 32B and essentially no difference between 40B and 48B for those costs.\n- The only meaningful 40B vs 48B savings is witness/calldata bandwidth (8 bytes per Merkle level; +256B over a depth-32 proof step between sizes), but 40B loses significant quantum collision margin (drops below the 128-bit BHT target).\n- Ethereum’s 160-bit addresses are far weaker than a 48-byte state-tree hash (e.g., ~80-bit classical collision security and ~53-bit BHT quantum collision), so address width and CREATE2/collision policy could become the binding long-term constraint if state trees are strengthened without changing addresses.\n\nELI5:\nEthereum wants its “big index of who owns what” (the state tree) to stay safe for ~100 years, so people are debating switching to longer hash outputs (40 or 48 bytes) using SHA3-384. The author tested options and found a practical problem: SHA3-384 can suddenly become about 2× more expensive when you add small extra labels to Merkle-tree nodes, because it barely fits two 48-byte child hashes in one sponge block. Using SHAKE256 and asking it for 48 bytes avoids that slowdown while keeping the same collision safety for Merkle trees. Also, choosing 40 bytes doesn’t really save costs inside the EVM or Ethereum’s consensus serialization, because anything above 32 bytes already takes two 32-byte “slots”; you pay almost the same as 48 bytes but get weaker security. Finally, Ethereum’s 20-byte addresses are much weaker than either 40B or 48B hashes, so addresses (and CREATE2 collision rules) may become the limiting long-term security factor."
+    },
+    "url": "https://x.com/VitalikButerin/status/2131206770555334997",
+    "time": "2026-12-11 09:57",
+    "created_at": "Fri Dec 11 01:57:44 +0000 2026",
+    "id_str": "2131206770555334997",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Short term, not sure.\n\nLong term, my position continues to be that I want solo and small stakers - basically stakers where the people who control the boxes can't be easily reached and pressured by powers that be all at the same time - to have enough portion of stake that they can block finality.\n\nI view the short term as being about keeping solo staking alive and refining it, while we craft the long-term rules to meet that goal.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2131231363001094645",
+    "time": "2026-12-11 11:35",
+    "created_at": "Fri Dec 11 03:35:27 +0000 2026",
+    "id_str": "2131231363001094645",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "I'd argue FV is making the distinction less important than before.\n\nWe'll have 8288, first with leanPCS, likely eventually with native leanSTARK. You can build trustless privacy protocols on top of that. Is it such a big deal whether the code of those protocols is an bytecode blob in a smart contract + verification key, or an ethereum feature?",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2131236054992883741",
+    "time": "2026-12-11 11:54",
+    "created_at": "Fri Dec 11 03:54:06 +0000 2026",
+    "id_str": "2131236054992883741",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin sounds great in practice. do we think big non tech companies will be able to do this",
+    "quoted_tweet": null,
+    "url": "https://x.com/powerbottomdad1/status/2131260535639548215",
+    "time": "2026-12-11 13:31",
+    "created_at": "Fri Dec 11 05:31:23 +0000 2026",
+    "id_str": "2131260535639548215",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Unpopular opinion:\n\nThe government cannot, and should not, try to ban or restrict open-weights models. If it tries to, it will fail.\n\nThe government, however, can, and should, restrict private ownership of powerful GPUs, and \n\nGPUs, like guns, Uranium-235, Morphine and Anthrax, are a thing you own, not a thing you know. And ownership of it can be regulated.\n\n(Luckily, there is no 2nd Amendment for GPUs -- kudos to the founding fathers for waiving that one.)\n\nAnd businesses that own sufficiently many GPUs, can be regulated in how they can use these GPUs.\n\nThis is (surprisingly to me) an unpopular opinion, since almost no one that agrees with the first part, also agrees with the second part. And yet -- it's the right policy.\n\n(The trick is in how you regulate the use of GPUs. That's the part that makes this a hard policy to craft. But a good starting point for answering this, is by reading AI-2040 Plan A)",
+    "quoted_tweet": {
+      "author": "Jacob Robinson",
+      "username": "JacobRobinsonJD",
+      "text": "Members of Congress seem unaware that the government ALREADY regulates what people can do with open weight models. \n\nThe CFAA makes it illegal to hack a computer. It is a federal crime to develop or possess a biological weapon. Both are tool-agnostic, applicable whether you had help from an AI model or textbook. \n\nIf someone uses AI to do either they are breaking CURRENT law. \n\nWhat the government can't do, constitutionally, is stop the sharing of information. Model weights are information, just as encryption source code (and object code!) is information.\n\nA free society regulates action, not knowledge. George Orwell has a good book on why."
+    },
+    "url": "https://x.com/verbine/status/2131276963277124075",
+    "time": "2026-12-11 14:36",
+    "created_at": "Fri Dec 11 06:36:39 +0000 2026",
+    "id_str": "2131276963277124075",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "I’m not convinced blocking liveness is enough, if the core are being selective with attestations, that won’t lead to solos forking off and both branches halting. Fork choice/50.1% is the important one for the attester set. (Social slashing this behaviour is even less credibly usable currently)\n\nHere’s the chain’s Nakamoto over the last few years, what’s your (peace-time) tolerable and target numbers? I fear the issuance ‘debate’ has put us on a trajectory very hard to break from. Private investment is gone since, public funding is decreasing, most staking projects are going or gone, radical urgent rebuilds are required, EIP7716 was DFI’d, ID’d solo stakers are at ATL, and now we’re looking at emergency PQ validator sets from an already strategically poor position of one of if not the lowest Nakamoto’s of all serious PoS L1s. (As well one of the most custodial too disappointingly)\n\nI’m inclined to agree that pq-orbit isn’t the worst of the no-perfect-option tradeoff here. I just want to flag that getting back to the Pre-QAI status quo is far from a sufficient objective. We need a dpqai plan and CROPS goals for the CL not just for the EL imo.",
+    "quoted_tweet": null,
+    "url": "https://x.com/OisinKyne/status/2131290772523671778",
+    "time": "2026-12-11 15:31",
+    "created_at": "Fri Dec 11 07:31:32 +0000 2026",
+    "id_str": "2131290772523671778",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@powerbottomdad1 biggest challenge is legacy software, it will inevitably take time\n\nso yeah, this is a good reason to not go full speed ahead on AI capabilities, as many of us have been yelling",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2131295062680383620",
+    "time": "2026-12-11 15:48",
+    "created_at": "Fri Dec 11 07:48:35 +0000 2026",
+    "id_str": "2131295062680383620",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin @TOEwithCurt I think that's not necessarily true.\n\nCovid started from previous_normal = 0.",
+    "quoted_tweet": null,
+    "url": "https://x.com/batterystaple42/status/2131300799561207971",
+    "time": "2026-12-11 16:11",
+    "created_at": "Fri Dec 11 08:11:22 +0000 2026",
+    "id_str": "2131300799561207971",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "With all that's happening, I feel like it's going a bit under the radar that we'll very very likely ship LeanVM next year, regardless of whether it ends up being on the critical path to pqai. Might be one of the biggest steps in advancing Ethereum's mission... ever? The zk utopia we used to dream about just got so much closer all of a sudden\n\nIf we make it through this (and we will) the great cryptographic scare of 2026 might be one of the best things to ever happen to Ethereum\n\nhttps://ethlabs.org/writings/demystifying-leanvm-part-1.html",
+    "quoted_tweet": null,
+    "url": "https://x.com/fradamt/status/2131382833482551557",
+    "time": "2026-12-11 21:37",
+    "created_at": "Fri Dec 11 13:37:21 +0000 2026",
+    "id_str": "2131382833482551557",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "I would love to see 51% in solo / highly distributed staking!\n\nI see finality-blocking (17%?) as the minimum bar, 51% as the ideal bar\n\nAnd yes I agree that we want to figure out a good long-term future for staking, not just return to 2025 status quo.\n\nOne problem I really want to solve in addition to what you raised is the whole issue of what's the best way to make sure staking is not competitive with deposits for eg. algorithmic stablecoins or general defi (because if that's not solved, then you get single LST dominance)",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2131385968234226077",
+    "time": "2026-12-11 21:49",
+    "created_at": "Fri Dec 11 13:49:48 +0000 2026",
+    "id_str": "2131385968234226077",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@batterystaple42 @TOEwithCurt in that case, previous_normal included all the ambient airborne diseases",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2131413820925227384",
+    "time": "2026-12-11 23:40",
+    "created_at": "Fri Dec 11 15:40:29 +0000 2026",
+    "id_str": "2131413820925227384",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Remarkable to see so much VC vitriol for an eccentric tech founder who in just 5 yrs created one of the world's most valuable companies (and best venture outcomes in decades).\n\nIt also reads as quasi-doomery while simultaneously arguing against doomerism.",
+    "quoted_tweet": null,
+    "url": "https://x.com/danprimack/status/2131471612797231307",
+    "time": "2026-12-12 03:30",
+    "created_at": "Fri Dec 11 19:30:07 +0000 2026",
+    "id_str": "2131471612797231307",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Ethereum’s PQAI devnet-3 is live! Same 65k validators across 182 nodes and 8 CL clients. We moved attestation proofs from GossipSub to WOOF over Waggle. 25 nodes are capped at 15 Mbps upload and using the same telemetry to compare proof propagation times and bandwidth per client!",
+    "quoted_tweet": null,
+    "url": "https://x.com/terencechain/status/2131533481641681034",
+    "time": "2026-12-12 07:35",
+    "created_at": "Fri Dec 11 23:35:58 +0000 2026",
+    "id_str": "2131533481641681034",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "I think this is actually not that unpopular - it's by far the least intrusive thing you can do if what you want is a speed bump.\n\nThe biggest challenge is if you want it to be *more* than a speed bump. There is no long-term clean way to separate \"powerful hardware\" from \"consumer hardware\" - right now, there is a distinction based on GPU memory and interconnect bandwidth (existing export controls work that way), but once you make that the basis for a regulation people will try much harder to optimize training and inference around it, and ultimately something like a third to a half of all flops are consumer hardware.\n\nAnd on top of that there's of course the issue that by default these rules will operate under a logic of \"the powers that be can be trusted, random people are the risk\", which historically there are many empirical counterexamples to. Though this is equally a problem with basically any of the proposed regimes.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2131584682827665883",
+    "time": "2026-12-12 10:59",
+    "created_at": "Sat Dec 12 02:59:25 +0000 2026",
+    "id_str": "2131584682827665883",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "I think both the SF crowd and the DC crowd, especially libertarian types, should really spend some time wrapping their heads around this: the later in the crazy RSI takeoff the government intervenes, the worse the tradeoffs between security and liberty get.\n\nPaul Christiano in his Dwarkesh interview describes a scenario where AIs capable of superhuman AI R&D escape their company's servers onto the public internet, and they improve their efficiency enough that they could run on individual machines. If we wait for this to happen, merely turning off the datacenters is not going to stop the AIs running wild.\n\nIt strikes me that the *only options* in this scenario might be taking our chances with a parallel civilization of smarter and faster minds that's already explicitly evading the intentions and constraints we tried to set for it, or an unbelievably costly and potentially highly authoritarian crackdown on consumer computing hardware. Either of these would be extremely risky outcomes (and the latter thing might not even work or be possible).\n\nMeanwhile, if e.g. California passed SB 27 next month with an urgency clause, we could probably delay AIs capable of causing catastrophe by over a year by imposing the following rules on 5-7 huge companies:\n1) A 180-day delay on internally deploying new models to advance frontier AI capabilities.\n2) A 10% cap on how much of their compute goes to advancing frontier AI capabilities.\n\n(Note that this also slows Chinese development down due to much of their progress coming from distilling US models and coasting on US companies' algorithmic efficiency gains, and that China is already >6 months behind the US.)\n\nWe could then use that time to develop a sane, transparent domestic regulatory framework with judicial review, allowing for a ton of beneficial AI uses (including cyber-hardening) but specifically limiting RSI, and bring China to the table in the hopes of buying even more time.\n\nSo, if you're a libertarian, I think it's really worth thinking about the least-bad policies you'd be willing to support that would make a massive AI incident less likely!",
+    "quoted_tweet": {
+      "author": "David Shor",
+      "username": "davidshor",
+      "text": "@joseph_h_garvin @DavidSacks Personally yes - I think the OSS people underrate the extent to which very high capability open models have the potential to create so much destruction that the public will demand mass restrictions on personal liberty in order to create security\n\nhttps://x.com/davidshor/status/2130805720639787125"
+    },
+    "url": "https://x.com/trevposts/status/2131596556067606925",
+    "time": "2026-12-12 11:46",
+    "created_at": "Sat Dec 12 03:46:36 +0000 2026",
+    "id_str": "2131596556067606925",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@trevposts > 1) A 180-day delay on internally deploying new models to advance frontier AI capabilities.\n2) A 10% cap on how much of their compute goes to advancing frontier AI capabilities.\n\nI endorse both of these",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2131606403844628722",
+    "time": "2026-12-12 12:25",
+    "created_at": "Sat Dec 12 04:25:44 +0000 2026",
+    "id_str": "2131606403844628722",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Random good news unrelated to things I normally poast about",
+    "quoted_tweet": {
+      "author": "Blake Scholl 🛫",
+      "username": "bscholl",
+      "text": "Boom! The Senate just passed the Supersonic Legalization Act…. unanimously!\n\nSupersonic flight isn’t red or blue, it’s red white and blue. 🇺🇸 \n\nThank you @SenTedBuddNC, @SenatorHick and @SenatorBennet for leading the way."
+    },
+    "url": "https://x.com/VitalikButerin/status/2131607624328364420",
+    "time": "2026-12-12 12:30",
+    "created_at": "Sat Dec 12 04:30:35 +0000 2026",
+    "id_str": "2131607624328364420",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "the strand of philosophical viewpoint you're pointing to is very okay with inequality in \"power to\", but not okay with inequality in \"power over\"\n\nand frontier AI labs are maxxing the latter\n\n--\n\nthe usual criticism of that viewpoint is \"but doesn't the first lead to the second?\", the usual answer is disruption: new startups can replace them, and there's a very high level of faith that this mechanism will keep functioning\n\nthe problem with the machine god is that the whole point of a machine god is that it maximizes power over (not just power to) and is undisruptable",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2131610234816983411",
+    "time": "2026-12-12 12:40",
+    "created_at": "Sat Dec 12 04:40:58 +0000 2026",
+    "id_str": "2131610234816983411",
+    "is_retweet": false
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "So many insightful, well-motivated design choices in the Atlas tech report!\n\nI had fun reading it today, so I made a video explainer that walks through the key ideas and the background work they build on.\n\nCheck it out 👉 https://youtu.be/Yg85JVVeiw8",
+    "quoted_tweet": {
+      "author": "World Labs",
+      "username": "theworldlabs",
+      "text": "As part of @AMD, we’re supporting an open model ecosystem for researchers, developers and partners.\n\nToday, we’re sharing a full technical report on Atlas, our model for reconstructing + generating 3D worlds.\n\nIn early 2027, we’ll open-source the model weights for anyone to use."
+    },
+    "url": "https://x.com/jbhuang0604/status/2130884516692541811",
+    "time": "2026-12-10 12:37",
+    "created_at": "Thu Dec 10 04:37:13 +0000 2026",
+    "id_str": "2130884516692541811",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "@jbhuang0604 this is so good @jbhuang0604 ! thank you!",
+    "quoted_tweet": null,
+    "url": "https://x.com/drfeifei/status/2130927686650618123",
+    "time": "2026-12-10 15:28",
+    "created_at": "Thu Dec 10 07:28:45 +0000 2026",
+    "id_str": "2130927686650618123",
+    "is_retweet": false
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "busy moving our models to AMD GPUs\n\nthe real-time model took less than 20min to port and we already get 20 fps on eight MI355X GPUs",
+    "quoted_tweet": null,
+    "url": "https://x.com/JosvdWest/status/2131087844773134579",
+    "time": "2026-12-11 02:05",
+    "created_at": "Thu Dec 10 18:05:10 +0000 2026",
+    "id_str": "2131087844773134579",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "@JosvdWest This is awesome!🚀",
+    "quoted_tweet": null,
+    "url": "https://x.com/drfeifei/status/2131292080857346238",
+    "time": "2026-12-11 15:36",
+    "created_at": "Fri Dec 11 07:36:44 +0000 2026",
+    "id_str": "2131292080857346238",
+    "is_retweet": false
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "Darkroom and Splat Lens are now live in the Atlas web app.\n\nUse Darkroom to generate and riff on images of a space, then bring them into 3D.\n\nUse Splat Lens to move the camera through your splat, frame the shot, and capture stills + video.",
+    "quoted_tweet": null,
+    "url": "https://x.com/theworldlabs/status/2131440807098110165",
+    "time": "2026-12-12 01:27",
+    "created_at": "Fri Dec 11 17:27:43 +0000 2026",
+    "id_str": "2131440807098110165",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "In 1955, when asked who owned the polio vaccine patent, scientist Jonas Salk answered: “Well, the people, I would say. There is no patent. Could you patent the sun?” 🌞",
+    "quoted_tweet": null,
+    "url": "https://x.com/drfeifei/status/2131509732435533825",
+    "time": "2026-12-12 06:01",
+    "created_at": "Fri Dec 11 22:01:36 +0000 2026",
+    "id_str": "2131509732435533825",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "A potentially serious & subtle failure mode of current models doing research discovered by @danshapiro:  \"search smuggling\" where the AI includes its beliefs about its answer in the search it is conducting, returning biased answers that support its point. https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2130764603239870561",
+    "time": "2026-12-10 04:40",
+    "created_at": "Wed Dec 09 20:40:43 +0000 2026",
+    "id_str": "2130764603239870561",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "New data from OpenAI looking at energy & water use for a sample of actual queries.\n\nSurprisingly, the median query of 0.33 Wh is exactly where LLMs were two years ago (& same as doing a Google search back in 2009), despite a lot more inference per query. Some efficiency gains.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2130775776727335120",
+    "time": "2026-12-10 05:25",
+    "created_at": "Wed Dec 09 21:25:07 +0000 2026",
+    "id_str": "2130775776727335120",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "The upper 10% is higher by an order of magnitude.\n\nDirect water use also appears lower per query than a couple years ago, but water measurement has a lot of complications. Signs of real efficiency gains. https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2130777626004615260",
+    "time": "2026-12-10 05:32",
+    "created_at": "Wed Dec 09 21:32:28 +0000 2026",
+    "id_str": "2130777626004615260",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Funnily enough, if you give your LLM this post, it won’t do it anymore",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2130779600837910970",
+    "time": "2026-12-10 05:40",
+    "created_at": "Wed Dec 09 21:40:19 +0000 2026",
+    "id_str": "2130779600837910970",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "YouTube version: https://youtu.be/DWTtJAbGSIw",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2130906375341642162",
+    "time": "2026-12-10 14:04",
+    "created_at": "Thu Dec 10 06:04:04 +0000 2026",
+    "id_str": "2130906375341642162",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "I found the same issues with my 25,000 agent swarm. I eventually had to send in an AI agent management consulting group to straighten it out.\n\nAt the same time, the degree to which the agents can self-organize is more surprising than the issues they have. https://open.substack.com/pub/oneusefulthing/p/fable-52-and-jagged-agi?utm_source=direct&utm_campaign=post-expanded-share&utm_medium=post%20viewer",
+    "quoted_tweet": {
+      "author": "Andy Hall",
+      "username": "ahall_research",
+      "text": "New research: In our internal multi-agent systems at @AnthropicAI, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions.\n\nToday, we’re sharing real examples of these governance challenges drawn from our multi-agent systems, along with initial experiments meant to understand them and test potential governance solutions.\n\nOur takeaways:\n\n--Training good agents may not be enough. A group of agents can fail even when each one individually is acting sensibly.\n\n--Rules seem more effective than incentives, for agents. Telling agents exactly what to do, or whose job it was, fixed most of the failures we tested, but that may not generalize easily.\n\n--Agents are natural bureaucrats. They add rules far faster than they delete them, which means that the fix for today’s failures could become tomorrow’s problem as these rules pile up.\n\nFiguring out how to govern agents without burying them in red tape is going to be a huge challenge, and we need your help. We’re sharing these real examples and experiments in the hopes that it will help to encourage more research on how we govern these multi-agent systems of the future.\n\nRead more here: https://www.anthropic.com/research/multi-agent-governance"
+    },
+    "url": "https://x.com/emollick/status/2131012656551407722",
+    "time": "2026-12-10 21:06",
+    "created_at": "Thu Dec 10 13:06:24 +0000 2026",
+    "id_str": "2131012656551407722",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Waymo is remarkably safe, as insurance giant Swiss Re analysis of 220 million miles of driving finds: “underlying claim frequencies at least 87.5% lower for property damage and 86.6% lower for bodily injury than those of the most stringent selected human-driving benchmark.”",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2131091377408876851",
+    "time": "2026-12-11 02:19",
+    "created_at": "Thu Dec 10 18:19:12 +0000 2026",
+    "id_str": "2131091377408876851",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "At some point, expanding autonomous vehicles in some form as fast as possible has to become a public health issue.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2131092205037297966",
+    "time": "2026-12-11 02:22",
+    "created_at": "Thu Dec 10 18:22:30 +0000 2026",
+    "id_str": "2131092205037297966",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Report https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2131093049547612349",
+    "time": "2026-12-11 02:25",
+    "created_at": "Thu Dec 10 18:25:51 +0000 2026",
+    "id_str": "2131093049547612349",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "The personal agents like Dot and Duet are a sign of what is coming to organizations\n\nThe pieces are the same: smart model + context + computer use = AIs that spontaneously engage in actions on your behalf\n\nAs models get better, they will work with more complex contexts & actions",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2131116446688153966",
+    "time": "2026-12-11 03:58",
+    "created_at": "Thu Dec 10 19:58:49 +0000 2026",
+    "id_str": "2131116446688153966",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Dot, Duet, Muse, and Grokbot can all connect to large amounts of mostly unstructured data (emails, primarily, but also lots of other stuff) and figure out what to do to solve problems with surprising levels of accuracy and little additional instruction. Better models do more.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2131117039586562182",
+    "time": "2026-12-11 04:01",
+    "created_at": "Thu Dec 10 20:01:11 +0000 2026",
+    "id_str": "2131117039586562182",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Plus, the Labs are focusing on inter-agent communication, so that agents can both delegate and manage others. I think there are still a number of big problems to solve in multiplayer agents, but you can see how it might come together into a world of AIs acting across silos.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2131117915587916005",
+    "time": "2026-12-11 04:04",
+    "created_at": "Thu Dec 10 20:04:39 +0000 2026",
+    "id_str": "2131117915587916005",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "The chain-of-though for the Gemini 3 models was always kind of grim, but the Gemini 4 models just seem to be so happy when things are going well.\n\nIs this a purposeful aspect of training, an artifact of CoT summarization, an emergent issue of model personality, or something else?",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2131128927016133094",
+    "time": "2026-12-11 04:48",
+    "created_at": "Thu Dec 10 20:48:25 +0000 2026",
+    "id_str": "2131128927016133094",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Yowza. Nano banana 3 in a single shot: \"a stunning poster for hamlet, made completely out of the text in act 3 scene 1\" at 4000x6000 resolution.\n\nIts all there there, from opening stage directions to the conclusion of the scene, with the famous monologue in the forehead.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2131131371724959961",
+    "time": "2026-12-11 04:58",
+    "created_at": "Thu Dec 10 20:58:08 +0000 2026",
+    "id_str": "2131131371724959961",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Also did this one, and this is an image model!",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2131133349737680998",
+    "time": "2026-12-11 05:05",
+    "created_at": "Thu Dec 10 21:05:59 +0000 2026",
+    "id_str": "2131133349737680998",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant.\n\nFor a fun example, here it made a procedurally generated evolving fantasy city with an economy, individuals, quests, relationships & more. https://mossmere.netlify.app/",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2131471744556802165",
+    "time": "2026-12-12 03:30",
+    "created_at": "Fri Dec 11 19:30:39 +0000 2026",
+    "id_str": "2131471744556802165",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "There are little interiors & even skywhales, all conceived of entirely by the AI & done in code. I had to stop the AI from using image generators and stick with code (it likes to use tools as a shortcut) but the results are pretty neat.\n\nOpen source here: https://github.com/emollick/mossmere",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2131476060667801840",
+    "time": "2026-12-12 03:47",
+    "created_at": "Fri Dec 11 19:47:48 +0000 2026",
+    "id_str": "2131476060667801840",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "prompts, so you can see my incredibly sophisticated approach:\n\nbuild a fantasy town simulator, it should look like a stunning precious diorama (use blender if you want), and be procedurally generated, with events occurring, town growing, people having relationships, hero parties showing up, wars, monsters, dramatic magic, unique people, nearby ruins, an economy, etc. the graphics should be stunning, you should put it all on netlify when done. i should have limited controls over the town (maybe just a couple things to influence). make it amazing. every character, every monster, every building, every moment should all be amazing\n\nthis is too cartoony, i wanted it to look like a real diorama. everything should be procedurally generated. the terrain should obviously change as the city grows as monsters attack, etc  it should be a full living world. each building should look unique. i want to be able to see the economics, relationships, etc also. and of course the fantasy elements. people should have relationships to that, maybe some use magic, maybe they have hatred or love for certain monsters, think about how emergent stories happen.  monster species should be also procedural, as are named members of that species. they should have their own behaviors\n\ndo seasons change? trees mature? does the environment change as monsters move in? pollution? rivers are dammed? you need to build this out much more. even more beautiful, even more of a simulation\n\nmuch more elaborate and beautiful\n\ni love the idea of having a menu of interesting moments, keep make everything better\n\nkeep iterating and improving it, and also make things even better\n\nmore improvements please\n\nis there even more you can do to make it more amazing and interesting",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2131560241426825364",
+    "time": "2026-12-12 09:22",
+    "created_at": "Sat Dec 12 01:22:18 +0000 2026",
+    "id_str": "2131560241426825364",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "So the Overhang between what the current models can do as of today and how long it will be until that full capability is actually exploited in the economy has to be over a decade right now.\n\nThat is, even if AI development stopped today, we would have years of massive change.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2131578937717539270",
+    "time": "2026-12-12 10:36",
+    "created_at": "Sat Dec 12 02:36:36 +0000 2026",
+    "id_str": "2131578937717539270",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "This is not the same thing as the argument that, like electricity, it will take decades before there is real value from AI. In fact, research shows the vast majority of companies have ROI from AI already. But they are getting value out of a small portion of what is now possible.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2131593749520416939",
+    "time": "2026-12-12 11:35",
+    "created_at": "Sat Dec 12 03:35:27 +0000 2026",
+    "id_str": "2131593749520416939",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "One year later exactly, Astra 6.3 in Persistent mode with the same two prompts: \"create a visually interesting shader that can run in twigl-dot-app make it like an infinite city of neo-gothic towers partially drowned in a stormy ocean with large waves\" and \"make it better\"",
+    "quoted_tweet": {
+      "author": "Ethan Mollick",
+      "username": "emollick",
+      "text": "Had early access to GPT-5.2. Its an impressive model. \n\nHere is GPT 5.2 Pro's version of \"create a visually interesting shader that can run in twigl-dot-app make it like an infinite city of neo-gothic towers partially drowned in a stormy ocean with large waves,\" single shot."
+    },
+    "url": "https://x.com/emollick/status/2131606595498893821",
+    "time": "2026-12-12 12:26",
+    "created_at": "Sat Dec 12 04:26:30 +0000 2026",
+    "id_str": "2131606595498893821",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Here it is in one video.\n\nAnd the Twigl link: https://twigl.app?ol=true&ss=-P8cXXAb-Q96UOaq0Cz9",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2131609238266958286",
+    "time": "2026-12-12 12:37",
+    "created_at": "Sat Dec 12 04:37:00 +0000 2026",
+    "id_str": "2131609238266958286",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@godofprompt steal away. the other one that bites is when the client cc's someone new halfway through and the agent keeps the old tone like nothing happened",
+    "quoted_tweet": null,
+    "url": "https://x.com/LuiyaIglesias/status/2131387830647611867",
+    "time": "2026-12-11 21:57",
+    "created_at": "Fri Dec 11 13:57:12 +0000 2026",
+    "id_str": "2131387830647611867",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "They let me host a podcast\n\nIf you could ask anyone at Anthropic one question, what would it be? Hard ones welcome\n\nReply here or send a voice note to podcast at anthropic dot com and you might end up on the show",
+    "quoted_tweet": {
+      "author": "Anthropic",
+      "username": "AnthropicAI",
+      "text": "We’re making a podcast. On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll share the discoveries we’re making and the debates we’re having along the way."
+    },
+    "url": "https://x.com/alexalbert__/status/2131429731061146017",
+    "time": "2026-12-12 00:43",
+    "created_at": "Fri Dec 11 16:43:42 +0000 2026",
+    "id_str": "2131429731061146017",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Paste this into Claude before the weekend:\n\n\"Based on everything you know about me, what are 3 things I keep starting and never finishing? Be brutally honest. For each one, tell me why I keep dropping it and the smallest step I can take this weekend.\"\n\nThen ask: \"Which of the 3 should I quit for good?\"\n\nThat second answer is the uncomfortable one.\n\nWorks in ChatGPT and Gemini too if memory is on.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2131434339766587401",
+    "time": "2026-12-12 01:02",
+    "created_at": "Fri Dec 11 17:02:01 +0000 2026",
+    "id_str": "2131434339766587401",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@godofprompt Mine will be. What are the 256 things.. haha",
+    "quoted_tweet": null,
+    "url": "https://x.com/Ai_Freedom__BP/status/2131437149417328716",
+    "time": "2026-12-12 01:13",
+    "created_at": "Fri Dec 11 17:13:11 +0000 2026",
+    "id_str": "2131437149417328716",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Details of $80M run rate mobile app startup that ONLY has 3 employees + a bunch of AI agents\n\nThey spend $1700/day to run the AI agent fleet (GPT/Astra, Neon/Argon, Opus 5.5/Fable):",
+    "quoted_tweet": {
+      "author": "GREG ISENBERG",
+      "username": "gregisenberg",
+      "text": "There's a startup that went from $0 to an $80M run rate in 7 months, and the team is 3 people plus a bunch of departments made of AI agents\n\nOne of the craziest stories!\n\nHere's how you can have a similar AI agent setup too (fleets, memory, skills, self improvement loops etc):"
+    },
+    "url": "https://x.com/gregisenberg/status/2131439065803444528",
+    "time": "2026-12-12 01:20",
+    "created_at": "Fri Dec 11 17:20:48 +0000 2026",
+    "id_str": "2131439065803444528",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@Ai_Freedom__BP then the follow-up does the work. ask which 3 to quit and 256 gets short fast",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2131441356577079682",
+    "time": "2026-12-12 01:29",
+    "created_at": "Fri Dec 11 17:29:54 +0000 2026",
+    "id_str": "2131441356577079682",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@gregisenberg $1,700 a day on agents, so the 4th employee is the token bill",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2131441469797892172",
+    "time": "2026-12-12 01:30",
+    "created_at": "Fri Dec 11 17:30:21 +0000 2026",
+    "id_str": "2131441469797892172",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@alexalbert__ which prompting habit would people inside Anthropic ban if they could?",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2131441870178066856",
+    "time": "2026-12-12 01:31",
+    "created_at": "Fri Dec 11 17:31:56 +0000 2026",
+    "id_str": "2131441870178066856",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "A major update just landed in Grok Bot\n\nYou now simply point Grok Bot at anything on your screen and start asking questions about it without switching apps, copying and pasting information or manually explaining the context\n\n• Select a conversation in Slack\n• Highlight a table in a spreadsheet\n• Point at an event on your calendar\n• Select information within a document\n\nGrok Bot understands what you're referring to and helps you directly within your existing workflow\n\nInstead of having to bring your work to Grok Bot, Grok Bot comes to wherever you're already working\n\nThis makes interacting with your personal SI agent a much more natural and seamless experience\n\nIt's now available now on Mac, Windows and Linux. Update to the latest version to try it\n\n https://x.com/bot/status/2131436802481467495/video/1",
+    "quoted_tweet": null,
+    "url": "https://x.com/XFreeze/status/2131454759928578320",
+    "time": "2026-12-12 02:23",
+    "created_at": "Fri Dec 11 18:23:09 +0000 2026",
+    "id_str": "2131454759928578320",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@XFreeze half of bad AI answers were just missing context. this fixes that",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2131457854586425511",
+    "time": "2026-12-12 02:35",
+    "created_at": "Fri Dec 11 18:35:27 +0000 2026",
+    "id_str": "2131457854586425511",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Introducing GPT-6.3 Astra — an end-to-end collaborator at the frontier of creation.",
+    "quoted_tweet": {
+      "author": "OpenAI",
+      "username": "OpenAI",
+      "text": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    "url": "https://x.com/gdb/status/2131468234570531090",
+    "time": "2026-12-12 03:16",
+    "created_at": "Fri Dec 11 19:16:42 +0000 2026",
+    "id_str": "2131468234570531090",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant.\n\nFor a fun example, here it made a procedurally generated evolving fantasy city with an economy, individuals, quests, relationships & more. https://mossmere.netlify.app/",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2131471744556802165",
+    "time": "2026-12-12 03:30",
+    "created_at": "Fri Dec 11 19:30:39 +0000 2026",
+    "id_str": "2131471744556802165",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@LuiyaIglesias good one. a new name in cc should trigger a fresh tone check, same as a new thread",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2131473652000653439",
+    "time": "2026-12-12 03:38",
+    "created_at": "Fri Dec 11 19:38:14 +0000 2026",
+    "id_str": "2131473652000653439",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@emollick better steerability means shorter prompts. that's the part your usage limit notices",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2131473761832505535",
+    "time": "2026-12-12 03:38",
+    "created_at": "Fri Dec 11 19:38:40 +0000 2026",
+    "id_str": "2131473761832505535",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@gdb 3x more usage on a friday night. there go everyone's weekend plans",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2131474109003403515",
+    "time": "2026-12-12 03:40",
+    "created_at": "Fri Dec 11 19:40:03 +0000 2026",
+    "id_str": "2131474109003403515",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Wow\n\nThis is next level comparing to 6.2\n\nWill people still use Opus for video production after this release?",
+    "quoted_tweet": {
+      "author": "OpenAI",
+      "username": "OpenAI",
+      "text": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    "url": "https://x.com/rryssf/status/2131474349295055347",
+    "time": "2026-12-12 03:41",
+    "created_at": "Fri Dec 11 19:41:00 +0000 2026",
+    "id_str": "2131474349295055347",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "The cycle is alive!",
+    "quoted_tweet": {
+      "author": "OpenAI",
+      "username": "OpenAI",
+      "text": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    "url": "https://x.com/godofprompt/status/2131474724639133790",
+    "time": "2026-12-12 03:42",
+    "created_at": "Fri Dec 11 19:42:29 +0000 2026",
+    "id_str": "2131474724639133790",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Huge banger of a model",
+    "quoted_tweet": {
+      "author": "Sam Altman",
+      "username": "sama",
+      "text": "Some early testers said 6.3 Astra is the best at pretty much everything--coding, getting work done, making videos and games, clear communication, long-horizon tasks, etc.\n\nThey assumed it was going to be a very premium model.\n\nWe are excited to make it work for daily use."
+    },
+    "url": "https://x.com/godofprompt/status/2131475038410826002",
+    "time": "2026-12-12 03:43",
+    "created_at": "Fri Dec 11 19:43:44 +0000 2026",
+    "id_str": "2131475038410826002",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "My favorite part about the 6.3 launch is seeing how many OpenAI employees now admit publicly that they didn’t like GPT-6.2",
+    "quoted_tweet": {
+      "author": "Jimmy Lai",
+      "username": "feedthejim",
+      "text": "if you really disliked 6.2 (like me), go give 6.3 a try\n\nit's one of those models that really makes you reconsider your roadmap\n\nit's been incredible (and scary) to see what people in my team like @jkup, @trueadm, @calinoracation, @charlie_hess and @rickyfm have been cooking with it"
+    },
+    "url": "https://x.com/theo/status/2131488099444433170",
+    "time": "2026-12-12 04:35",
+    "created_at": "Fri Dec 11 20:35:38 +0000 2026",
+    "id_str": "2131488099444433170",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@theo nothing makes a model look bad like its replacement shipping",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2131489991075487759",
+    "time": "2026-12-12 04:43",
+    "created_at": "Fri Dec 11 20:43:09 +0000 2026",
+    "id_str": "2131489991075487759",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Stop typing \"use our brand colors\" into every image prompt. Gemini lets you save your brand as a style in Nano Banana 3 and call it into any prompt with the @ key.\n\nMost people will upload a logo and get mush. Give it rules instead:\n\n\"Style name: [your brand]. Colors: [your 2 hex codes], nothing else. Type: bold sans-serif headlines. Light: soft, from the left. Layout: lots of empty space, one subject. Never: gradients, 3D, stock-photo people.\"\n\nThen test it on a square post, a story and a banner. If one breaks, fix the rule, not the image.",
+    "quoted_tweet": {
+      "author": "Google Gemini",
+      "username": "GeminiApp",
+      "text": "Build a custom style in Gemini with Nano Banana 3 using reference images, colors, fonts or your brand website. Then @[mention] it anytime to use it in your prompts."
+    },
+    "url": "https://x.com/godofprompt/status/2131494264698007930",
+    "time": "2026-12-12 05:00",
+    "created_at": "Fri Dec 11 21:00:08 +0000 2026",
+    "id_str": "2131494264698007930",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "So I tested GPT-6.3 Astra on real work. 2 repos, 105 replanted bugs. Find and fix what you can.\n\nIt's the new #1. And at max it was 2x faster than GPT-6.2 Astra. The results:\n\n- GPT-6.3 Astra (max): 64.7 for $27.16\n- GPT-6.3 Astra (xhigh): 63.3 for $23.27\n- GPT-6.2 Astra (max): 62.7 for $28.35\n- Gemini 4 Neon (xhigh): 60.4 for $34.13\n- GPT-6.2 Astra (xhigh): 60.2 for $22.82\n- Fable 5.2 (max): 58 for $139.65\n\nMore effort levels dropping soon in the thread🧵",
+    "quoted_tweet": null,
+    "url": "https://x.com/PawelHuryn/status/2131505229463961958",
+    "time": "2026-12-12 05:43",
+    "created_at": "Fri Dec 11 21:43:42 +0000 2026",
+    "id_str": "2131505229463961958",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@PawelHuryn xhigh looks like the pick. max buys 1.4 points for about $4",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2131505941040259581",
+    "time": "2026-12-12 05:46",
+    "created_at": "Fri Dec 11 21:46:32 +0000 2026",
+    "id_str": "2131505941040259581",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "No offense, but this model is terrifyingly good when the demos from OpenAI are finally mesmerizing and not absolute slop.",
+    "quoted_tweet": {
+      "author": "Gabriel Chua",
+      "username": "gabrielchua",
+      "text": "GPT-6.3 Astra can now natively perceive audio and video.\n\nSo naturally, I asked for a cat pushing a glass of water off the table.\n\nBye bye pelican on a bicycle"
+    },
+    "url": "https://x.com/ChrisGPT/status/2131517849072005413",
+    "time": "2026-12-12 06:33",
+    "created_at": "Fri Dec 11 22:33:51 +0000 2026",
+    "id_str": "2131517849072005413",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Sometimes you just want your sources. Sometimes you want a little more 👀\n\nYou can keep web search on in the Chat when you want additional context from the web, or switch it off anytime to stick to just your sources.\n\nAvailable for everyone— try it today!",
+    "quoted_tweet": null,
+    "url": "https://x.com/Gemini_Notebook/status/2131519782327644372",
+    "time": "2026-12-12 06:41",
+    "created_at": "Fri Dec 11 22:41:32 +0000 2026",
+    "id_str": "2131519782327644372",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@ChrisGPT the cat pushing the glass is officially the new pelican on a bicycle",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2131521743198007352",
+    "time": "2026-12-12 06:49",
+    "created_at": "Fri Dec 11 22:49:19 +0000 2026",
+    "id_str": "2131521743198007352",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@Gemini_Notebook sources-only by default is how you stop confident made-up citations",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2131522078801059854",
+    "time": "2026-12-12 06:50",
+    "created_at": "Fri Dec 11 22:50:40 +0000 2026",
+    "id_str": "2131522078801059854",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Glasses have always felt like one of the most natural ways to experience Gemini - excited to see our intelligent eyewear out in the world. Congrats to all the teams & partners!! 👓",
+    "quoted_tweet": {
+      "author": "Google Gemini",
+      "username": "GeminiApp",
+      "text": "Hands-free help from Gemini, now in a pair of glasses. 👓\n\nIntelligent eyewear, made in partnership with @_GentleMonster_, @WarbyParker, and @SamsungMobile,  starts hitting shelves today.\n\nA few things to try first ↓"
+    },
+    "url": "https://x.com/demishassabis/status/2131527487356285028",
+    "time": "2026-12-12 07:12",
+    "created_at": "Fri Dec 11 23:12:09 +0000 2026",
+    "id_str": "2131527487356285028",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "GPT-6.3 Astra built its own launch video (with a little help from @dkundel):",
+    "quoted_tweet": {
+      "author": "dominik kundel",
+      "username": "dkundel",
+      "text": "https://x.com/i/article/2131467358212325377"
+    },
+    "url": "https://x.com/OpenAIDevs/status/2131537032006762719",
+    "time": "2026-12-12 07:50",
+    "created_at": "Fri Dec 11 23:50:05 +0000 2026",
+    "id_str": "2131537032006762719",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@OpenAIDevs @dkundel it directed its own launch video. next it'll want final cut",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2131538121099559376",
+    "time": "2026-12-12 07:54",
+    "created_at": "Fri Dec 11 23:54:24 +0000 2026",
+    "id_str": "2131538121099559376",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@demishassabis finally an assistant that can watch me ignore its advice",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2131538479280767088",
+    "time": "2026-12-12 07:55",
+    "created_at": "Fri Dec 11 23:55:50 +0000 2026",
+    "id_str": "2131538479280767088",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "I took a set of real world issues/features I wanted to build, and had all 4 relevant models try to do it.\n\n6.3 Astra cleared on all metrics, while also taking ~50% as much time to get the work done.",
+    "quoted_tweet": null,
+    "url": "https://x.com/theo/status/2131549224936591781",
+    "time": "2026-12-12 08:38",
+    "created_at": "Sat Dec 12 00:38:32 +0000 2026",
+    "id_str": "2131549224936591781",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@theo real backlog tests are the only ones worth trusting. how did token cost compare?",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2131554432974237946",
+    "time": "2026-12-12 08:59",
+    "created_at": "Sat Dec 12 00:59:13 +0000 2026",
+    "id_str": "2131554432974237946",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "The weird thing is 99% of these generations don't turn into any real playable games or things that last.\n\nIf \"OMGZZZ I made GTA 7\" was real then why don't people actually continue to invest in making the game good? Publish it in the App Store or Steam and make it fun?\n\nOr is that too much effort beyond a 20s twitter tech demo?",
+    "quoted_tweet": {
+      "author": "Shayan",
+      "username": "ImSh4yy",
+      "text": "New model drops and everyone posts the same three.js 3d bullshit."
+    },
+    "url": "https://x.com/petergyang/status/2131563954426290339",
+    "time": "2026-12-12 09:37",
+    "created_at": "Sat Dec 12 01:37:03 +0000 2026",
+    "id_str": "2131563954426290339",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "GPT-5.2 launched a year ago today\n\n🫡",
+    "quoted_tweet": null,
+    "url": "https://x.com/sama/status/2131569901655429287",
+    "time": "2026-12-12 10:00",
+    "created_at": "Sat Dec 12 02:00:41 +0000 2026",
+    "id_str": "2131569901655429287",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@sama one year in AI time and it's already vintage",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2131570384243962131",
+    "time": "2026-12-12 10:02",
+    "created_at": "Sat Dec 12 02:02:36 +0000 2026",
+    "id_str": "2131570384243962131",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@petergyang the demo takes 1 prompt. the fun takes 200 playtests nobody posts",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2131570762175668576",
+    "time": "2026-12-12 10:04",
+    "created_at": "Sat Dec 12 02:04:07 +0000 2026",
+    "id_str": "2131570762175668576",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "❌ 多角色\n✅ 多 session",
+    "quoted_tweet": {
+      "author": "Cassiel Cai",
+      "username": "x_cassielcai",
+      "text": "我越来越觉得，AI Agent 圈流行的「多 Bot」设计，可能从一开始就走错了方向。\n\nGrok Bot、Orca 都在推多 Bot：一个负责设计，一个负责研发，一个负责财务，再安排一个主 Bot 管理其他 Bot。\n\n看起来像一家 AI 公司，但我认为这套设计正在把 AI 带回人类组织最笨重的模式。\n\nAI Agent 真正需要的不是多 Bot，而是多进程。\n\n为什么？\n\n人类需要职能分工，是因为每个人的能力有限。程序员很难同时精通设计、文案、运营和财务，所以公司必须设置不同岗位。\n\n但 AI 不一样。\n\n一个顶级模型可以写代码、做设计、分析业务、创作内容。它的能力边界远比人类岗位宽泛。\n\n既然同一个模型就能胜任不同任务，为什么还要把它拆成产品 Bot、设计 Bot、研发 Bot？\n\n这种设计有两个根本问题：\n\n第一，按身份切割能力。\n\n每个 Bot 都有自己的角色、人设、工具和上下文。跨领域任务需要切换 Bot，甚至重新传递信息。\n\n第二，重新制造沟通成本。\n\n人类公司最昂贵的成本之一就是跨部门沟通。现在 AI 明明可以在同一个模型里完成跨领域任务，却又被产品设计强行拆成不同岗位。\n\n我更喜欢另一种架构：\n\n一个顶级模型 + 一套 Skills + 多个独立 Session。\n\n这里必须区分两个概念：\n\n多 Bot：按岗位分工。\n\n你需要提前定义谁是设计师、谁是程序员、谁是运营。每个 Bot 都像一个固定职位的员工。\n\n多进程：按任务隔离。\n\n所有 Session 都可以调用同一套 Skills。需要写代码就加载研发 Skill，需要设计就加载设计 Skill。每个 Session 可以拥有独立上下文，互不干扰。\n\n两者的区别非常关键：\n\n- 多 Bot 解决的是角色分配，多进程解决的是任务执行；\n- 多 Bot 容易产生上下文交接，多进程可以保持任务独立；\n- 多 Bot 需要用户管理一堆角色，多进程可以由主 Agent 自动创建和调度；\n- 多 Bot 强调固定身份，多进程强调按需启动、执行完毕即退出；\n\n举个实际例子：\n\n我用 Claude Code 开发一个项目时，可以让一个 Session 负责大型重构，另一个 Session 独立做 Code Review，第三个 Session 处理其他 Bug。\n\n它们运行同一个模型，共享 Skills，但拥有独立的上下文和工作空间。\n\n任务完成后，汇总结果即可。\n\n这才是我理解的 Agent 并行架构：多进程，而不是多工种。\n\n我理想中的 Agent 产品应该是：\n\n一个统一入口，一套共享 Skills，一个能够自主调度的主 Agent。\n\n需要并行时，自动 Fork 多个独立 Session 或 Sub Agent；需要独立审查时，启动全新的上下文；任务结束后，回收临时进程。\n\n用户只需要提出目标，系统负责决定如何执行。\n\n别把 AI 设计成一家需要你亲自管理的公司，真正先进的 Agent，应该像一个操作系统，按需调度能力和算力，而不是让用户每天忙着给虚拟员工分配岗位。\n\n你认为未来 Agent 应该走多 Bot 路线，还是多进程路线？"
+    },
+    "url": "https://x.com/dontbesilent/status/2131085221206561112",
+    "time": "2026-12-11 01:54",
+    "created_at": "Thu Dec 10 17:54:45 +0000 2026",
+    "id_str": "2131085221206561112",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "昨天遇到一个非常离谱的事情\n我让  Fable 和 Opus 帮我生成一个介绍我们 Agent Cola 的 PPT\n它直接给拒绝服务了，理由是：【开发竞争模型产品】\n这打击范围太大了，先不说 Agent 和 model 都被你拉到竞争关系合不合理，我只是让你生成一个 PPT 而已...\nTM 这都要防？",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131177352801738878",
+    "time": "2026-12-11 08:00",
+    "created_at": "Fri Dec 11 00:00:50 +0000 2026",
+    "id_str": "2131177352801738878",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@vista8 下载用起来",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131184876598751622",
+    "time": "2026-12-11 08:30",
+    "created_at": "Fri Dec 11 00:30:44 +0000 2026",
+    "id_str": "2131184876598751622",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "平替 Astra，微软的新模型智能水平达到 Astra 水平\n但价格只要十分之一\n加上  Muse ember 的发布，感觉海外这波二线模型厂商的追赶速度明显上来了，价格也都明显下来了\n即将进入爽用阶段？",
+    "quoted_tweet": {
+      "author": "Chubby♨️",
+      "username": "kimmonismus",
+      "text": "ok what? In the benchmark, MAI Code 2.1 is approximately 90% cheaper than Astra (Max) while achieving the same overall score of 53 points.\n\n Artificial Analysis estimates the cost per task at $0.52 for MAI in GitHub Copilot CLI, compared to $5.12 for GPT-6.2 Astra (Max) in Codex."
+    },
+    "url": "https://x.com/oran_ge/status/2131186788010225728",
+    "time": "2026-12-11 08:38",
+    "created_at": "Fri Dec 11 00:38:20 +0000 2026",
+    "id_str": "2131186788010225728",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 这里交互有点问题，需要在区域截屏或其他截屏场景按键盘 A 转成窗口截屏。\n我优化下。",
+    "quoted_tweet": null,
+    "url": "https://x.com/vista8/status/2131187873160503730",
+    "time": "2026-12-11 08:42",
+    "created_at": "Fri Dec 11 00:42:39 +0000 2026",
+    "id_str": "2131187873160503730",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@vista8 哦 切换也ok，用空格切换啥的也都是合理的\n就是 A 这个提示没看到",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131188956687659428",
+    "time": "2026-12-11 08:46",
+    "created_at": "Fri Dec 11 00:46:57 +0000 2026",
+    "id_str": "2131188956687659428",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "为什么说 Vibe Coding 就像是在刷短视频？Gemini Neon 回答说核心原因只有一个：它们共享同一套“极短反馈循环 + 随机多巴胺奖励”的成瘾机制 😂 具体来说，两者在心理机制上有四个高度重合的地方：\n\n- “抽盲盒”式的随机奖励：刷短视频时，你不知道下一条是神作还是烂片，这种不确定性最刺激多巴胺分泌。用 AI 写代码（Vibe Coding）或调前端页面时也一样：敲下一句 Prompt 或改一行 CSS，等几秒钟看预览——有时它一次性完美跑通，让你爽到飞起；有时它崩得一塌糊涂，逼着你立刻“再刷一次（Regenerate）”；\n\n- 毫秒级的即时视觉反馈：写传统后端或底层系统，编译、部署、跑测试可能要等十几分钟；而 Web 开发自带热更新（Hot Reload），改个颜色、加个动效，屏幕瞬间就变。这种“所见即所得”的爽感，和手指一划画面立刻切换几乎没有区别；\n\n- “再改最后一个就睡”的时间黑洞：刷短视频的经典错觉是“再看最后一条”；Web 开发的经典错觉是“把这个按钮居中我就睡”、“让 AI 再修完这个小 Bug 就收工”。因为每一步的成本看起来都极低（只需几秒钟），大脑会彻底失去对时间的感知，一抬头已经凌晨三点；\n\n- 从“深度创作”滑向“被动消费”：在 Vibe Coding 模式下，你甚至不需要自己动脑子写逻辑，只需要像刷视频点赞/划走一样，不断对 AI 生成的结果做“Accept”或“Reject”。大脑处于一种低耗能、高刺激的半休眠状态——停不下来，但关掉电脑后又觉得脑子空空如也。\n\n唯一不同的是，刷短视频最后只剩下空虚，而 Vibe Coding 刷到凌晨三点，至少还能留下一个（勉强能跑的）网页 。。。",
+    "quoted_tweet": null,
+    "url": "https://x.com/indigox/status/2131205535349547086",
+    "time": "2026-12-11 09:52",
+    "created_at": "Fri Dec 11 01:52:50 +0000 2026",
+    "id_str": "2131205535349547086",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 所以科幻片不是胡思乱想的，赛博世界必然会是分裂的，一家独大必然会是邪恶的，多个寡头互相牵制好一些，但也好不到哪里去，开源才是解药，哪天要是开源都不合法了，那就到地狱模式了。",
+    "quoted_tweet": null,
+    "url": "https://x.com/mengxiangziyou/status/2131206761302647252",
+    "time": "2026-12-11 09:57",
+    "created_at": "Fri Dec 11 01:57:42 +0000 2026",
+    "id_str": "2131206761302647252",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "大家一起來停止訓練新模型吧\n因為我們內部已經攢了四個更強大的\n從 Model 4 到 Model 7 😜",
+    "quoted_tweet": {
+      "author": "Andrew Curran",
+      "username": "AndrewCurran_",
+      "text": "Anthropic is already on Model 7 internally."
+    },
+    "url": "https://x.com/indigox/status/2131277038405423381",
+    "time": "2026-12-11 14:36",
+    "created_at": "Fri Dec 11 06:36:57 +0000 2026",
+    "id_str": "2131277038405423381",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge agent 即模型啊",
+    "quoted_tweet": null,
+    "url": "https://x.com/lifesinger/status/2131297272344559899",
+    "time": "2026-12-11 15:57",
+    "created_at": "Fri Dec 11 07:57:21 +0000 2026",
+    "id_str": "2131297272344559899",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@lifesinger 那 agent 开发者还是别用 Claude 了 😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131315759532171560",
+    "time": "2026-12-11 17:10",
+    "created_at": "Fri Dec 11 09:10:49 +0000 2026",
+    "id_str": "2131315759532171560",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "Codex 又改回了之前的单列侧边栏布局\n\n大幅精简了视觉信息架构，看起来舒服多了。",
+    "quoted_tweet": {
+      "author": "Ed Bayes",
+      "username": "edbayes",
+      "text": "🧼 lots of simplifications in today's release across chatgpt/codex web and desktop including:\n- simplified visual design and IA\n- recents now includes artifacts like pages and slides\n- fully customizable left sidebar\n- lots of convo cleanup - should feel snappier and smoother\n- more memory and perf improvements\n\nlet us know if you have any feedback!"
+    },
+    "url": "https://x.com/op7418/status/2131316923136963010",
+    "time": "2026-12-11 17:15",
+    "created_at": "Fri Dec 11 09:15:27 +0000 2026",
+    "id_str": "2131316923136963010",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "一把年纪还是被pdd戏耍了\n看到这个加湿器觉得不错买了一个😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/shengxj1/status/2131324141395640330",
+    "time": "2026-12-11 17:44",
+    "created_at": "Fri Dec 11 09:44:08 +0000 2026",
+    "id_str": "2131324141395640330",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 本来就是喜欢用的人就继续用？我反正是不理解被封了一次还要舔着脸去用的人，gpt是防御强，国模是还没那么高智力，但是谷歌加上上面已经可以替代了",
+    "quoted_tweet": null,
+    "url": "https://x.com/iSteveyang/status/2131331553494171836",
+    "time": "2026-12-11 18:13",
+    "created_at": "Fri Dec 11 10:13:35 +0000 2026",
+    "id_str": "2131331553494171836",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@iSteveyang 昨天那会儿 neon 挂了",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131333391153086863",
+    "time": "2026-12-11 18:20",
+    "created_at": "Fri Dec 11 10:20:53 +0000 2026",
+    "id_str": "2131333391153086863",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@mengxiangziyou 诶 屠龙少年永远都需要",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131342231806365996",
+    "time": "2026-12-11 18:56",
+    "created_at": "Fri Dec 11 10:56:01 +0000 2026",
+    "id_str": "2131342231806365996",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@dontbesilent 嗯 cola 现在就是这样的设计的 主 chat 负责主进程，长期记忆，子项目来独立做事，不需要角色扮演",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131343028724158733",
+    "time": "2026-12-11 18:59",
+    "created_at": "Fri Dec 11 10:59:11 +0000 2026",
+    "id_str": "2131343028724158733",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "其实最开始我只想搞个300人小点规模的小活动\n但是现在报名已经超千人了,等我活动结束一定写一篇文章,30天一个人,如何组织一场千人规模的AI峰会,非常感谢社区大家的支持 @winter_cn @i5ting  @zhufengme @jinjinledaofm @bobzhang1988 @imyouhu @出海同学会 @搜狐AI @Trae_ai @sspai_com @WaytoAGI",
+    "quoted_tweet": null,
+    "url": "https://x.com/XCaptaincc/status/2131355684851823007",
+    "time": "2026-12-11 19:49",
+    "created_at": "Fri Dec 11 11:49:28 +0000 2026",
+    "id_str": "2131355684851823007",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "最近看了一段时间新能源的拆车的视频\n才发现我老婆的直觉有时候是很准的\n我是看了视频评测之后才知道某些车做得烂\n她却只是凭感觉就说绝对不能买那个车🤣",
+    "quoted_tweet": null,
+    "url": "https://x.com/kevinzhow/status/2131361072825483442",
+    "time": "2026-12-11 20:10",
+    "created_at": "Fri Dec 11 12:10:53 +0000 2026",
+    "id_str": "2131361072825483442",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "正在参与内部测试 Kling 4.5 Preview\n一次直出 45 秒的视频\n\n有点牛 P 啊\n\nKling 4.5 Preview 大幅提升了视频的动态表现，高速运动与大幅度动作能连贯展开，跟拍、环绕、穿行等复杂运镜看的我有点震撼啊\n\n在尝试做一个 3-5 分钟的片子看看....",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2131362694494388585",
+    "time": "2026-12-11 20:17",
+    "created_at": "Fri Dec 11 12:17:19 +0000 2026",
+    "id_str": "2131362694494388585",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@indigox @dotey AI 版奶头乐",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131364847644500101",
+    "time": "2026-12-11 20:25",
+    "created_at": "Fri Dec 11 12:25:53 +0000 2026",
+    "id_str": "2131364847644500101",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "前一阵Anthropic发了个报告《How employment is changing at Anthropic》，让很多人惊讶的是，他们公司过去1年深度采用AI编程后，一线工程师的日均开会时长提高了16%，因为coding的活儿，现在都让AI干了，人把更多时间花在形式主义的事儿——开会上。\n所以我们要好好研究一下形式主义\n这也许就是后 AI 时代最重要的事了（笑死\n\nhttps://mp.weixin.qq.com/s/iKzWOffgkAYVN9nAn2doLw",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131366415429165324",
+    "time": "2026-12-11 20:32",
+    "created_at": "Fri Dec 11 12:32:06 +0000 2026",
+    "id_str": "2131366415429165324",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@xiaohu 很帅的",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131536410318623220",
+    "time": "2026-12-12 07:47",
+    "created_at": "Fri Dec 11 23:47:36 +0000 2026",
+    "id_str": "2131536410318623220",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@XCaptaincc @winter_cn @i5ting @zhufengme @jinjinledaofm @bobzhang1988 @imyouhu @Trae_ai @sspai_com @WaytoAGI minimax 了也是",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131536550861390269",
+    "time": "2026-12-12 07:48",
+    "created_at": "Fri Dec 11 23:48:10 +0000 2026",
+    "id_str": "2131536550861390269",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@indigox 😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131537307488645181",
+    "time": "2026-12-12 07:51",
+    "created_at": "Fri Dec 11 23:51:10 +0000 2026",
+    "id_str": "2131537307488645181",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@op7418 大道至简啊\nCola 2.0 的新界面把能去的都去了",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131538132126646478",
+    "time": "2026-12-12 07:54",
+    "created_at": "Fri Dec 11 23:54:27 +0000 2026",
+    "id_str": "2131538132126646478",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@kevinzhow 相信老婆的直觉",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131539642457670065",
+    "time": "2026-12-12 08:00",
+    "created_at": "Sat Dec 12 00:00:27 +0000 2026",
+    "id_str": "2131539642457670065",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@shengxj1 主打feature：静音",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131540761720332561",
+    "time": "2026-12-12 08:04",
+    "created_at": "Sat Dec 12 00:04:54 +0000 2026",
+    "id_str": "2131540761720332561",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "我已经分不清是 Astra 6.3 做的视频更震撼，还是 Kling 新模型做的视频更震撼了\n大语言模型和视频模型的世界正在混为一谈\n明年的大趋势已经很清晰了\n井喷的高质量 AI 视频和好玩的 AI 游戏\n人人疯狂创造的时代\n\n（人人，泛指买得起 token 的人）",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131547480202571959",
+    "time": "2026-12-12 08:31",
+    "created_at": "Sat Dec 12 00:31:36 +0000 2026",
+    "id_str": "2131547480202571959",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 看6.3的这一次更新，就更加清楚了。OpenAI直接为啥把它的视频模型给关闭掉 真的没必要单独要",
+    "quoted_tweet": null,
+    "url": "https://x.com/Jessehu69677144/status/2131548940646658102",
+    "time": "2026-12-12 08:37",
+    "created_at": "Sat Dec 12 00:37:24 +0000 2026",
+    "id_str": "2131548940646658102",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@Jessehu69677144 是啊 大模型吞噬一切",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131555771884388599",
+    "time": "2026-12-12 09:04",
+    "created_at": "Sat Dec 12 01:04:33 +0000 2026",
+    "id_str": "2131555771884388599",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "Astra 6.3 最神奇的一点\n虽然 token 价格没降，但 token 效率大幅提升\n\n根据 AA 的测试，其四个努力级别均处于每项任务成本的帕累托前沿。\n\n在最大努力级别下，其完成 Artificial Analysis 智能指数任务的成本为 $6.13，而 Claude Fable 5.2 为 $26.54\n\nAstra  6.3 的输出 token 约为 Fable 5.2 后者的 1/6",
+    "quoted_tweet": {
+      "author": "Artificial Analysis",
+      "username": "ArtificialAnlys",
+      "text": "OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task\n\nBelow 272K input tokens, GPT-6.3 Astra is priced at $8/$40, same as GPT-6.2 Astra. GPT-6.3 Astra uses tiered pricing, with requests above 272K input tokens priced at $16/$60 (2× input, 1.5× output), applied to the full request\n\nKey takeaways:\n\n➤ Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still ahead of Gemini 4 Neon (62)\n\n➤ Efficient on cost and tokens: Four of its effort levels sit on the Cost per Task Pareto frontier. At max it costs $6.13 per Intelligence Index task against $26.54 for Claude Fable 5.2, and uses ~6x fewer output tokens\n\n➤ Leading in science and knowledge work: GPT-6.3 Astra leads Terminal-Bench-Science 0.1 at 83%, and its AA-Briefcase Elo rises 113 points to 1755, the highest of any non-Anthropic model.\n\n➤ Closing the gap in coding: It scores 48% in FrontierCode-AA 2.0, 1 point behind Claude Fable 5.2. Codex with GPT-6.3 Astra gains 2 points to 55 in the Artificial Analysis Coding Agent Index.\n\n➤ Warmer and more imaginative: In AA-PersonalityBench, GPT-6.3 Astra jumps to the 81st percentile in Warmth (from 63rd for GPT-6.2 Astra) and the 83rd in Imagination (from 59th), with slop still very low\n\n➤ Weaker spots: Its AA-Omniscience hallucination rate rises 5 points to 64%, above GPT-6.2 Astra and Claude Fable 5.2 (59%), and it slips 1 point to 76% in AutomationBench-AA.\n\n➤ New persistent reasoning mode: Persistent reasoning replaces effort levels and lets the model work on a task for up to 24 hours. GPT-6.3 Astra scores 63 in this mode, between xhigh and max, at 3x the cost of max.\n\nCongratulations to @OpenAI and @sama on the release!"
+    },
+    "url": "https://x.com/oran_ge/status/2131556483561320681",
+    "time": "2026-12-12 09:07",
+    "created_at": "Sat Dec 12 01:07:22 +0000 2026",
+    "id_str": "2131556483561320681",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 买得起token的人人 不包括我嘛",
+    "quoted_tweet": null,
+    "url": "https://x.com/qinshihuang818/status/2131577362747691284",
+    "time": "2026-12-12 10:30",
+    "created_at": "Sat Dec 12 02:30:20 +0000 2026",
+    "id_str": "2131577362747691284",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@qinshihuang818 ds 需要更新一下了\n已经跟不上时代了",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2131577774720868705",
+    "time": "2026-12-12 10:31",
+    "created_at": "Sat Dec 12 02:31:58 +0000 2026",
+    "id_str": "2131577774720868705",
+    "is_retweet": false
+  },
+  {
+    "username": "lijigang",
+    "nickname": "李继刚",
+    "text": "与 Agent 协作，好像正在变成：\n\n1. 动嘴 > 动手\n2. 眼高 > 手低",
+    "quoted_tweet": null,
+    "url": "https://x.com/lijigang/status/2131248037720928624",
+    "time": "2026-12-11 12:41",
+    "created_at": "Fri Dec 11 04:41:43 +0000 2026",
+    "id_str": "2131248037720928624",
+    "is_retweet": false
+  },
+  {
+    "username": "lijigang",
+    "nickname": "李继刚",
+    "text": "少拉清单，多建闭环。",
+    "quoted_tweet": null,
+    "url": "https://x.com/lijigang/status/2131596588997038581",
+    "time": "2026-12-12 11:46",
+    "created_at": "Sat Dec 12 03:46:44 +0000 2026",
+    "id_str": "2131596588997038581",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "I asked Astra to make a video that would impress me... No other context. This is what it made.",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2131534789215973435",
+    "time": "2026-12-12 07:41",
+    "created_at": "Fri Dec 11 23:41:10 +0000 2026",
+    "id_str": "2131534789215973435",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@mreflow Did it work? 🤔",
+    "quoted_tweet": null,
+    "url": "https://x.com/minchoi/status/2131546241503048000",
+    "time": "2026-12-12 08:26",
+    "created_at": "Sat Dec 12 00:26:40 +0000 2026",
+    "id_str": "2131546241503048000",
+    "is_retweet": true
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@minchoi I'm very impressed. That was literally my first test with 6.3. Going even deeper now.",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2131546694450077953",
+    "time": "2026-12-12 08:28",
+    "created_at": "Sat Dec 12 00:28:28 +0000 2026",
+    "id_str": "2131546694450077953",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@mreflow Literally just that? WTF man wow.\nHow long did this take?",
+    "quoted_tweet": null,
+    "url": "https://x.com/AIandDesign/status/2131563728638443750",
+    "time": "2026-12-12 09:36",
+    "created_at": "Sat Dec 12 01:36:10 +0000 2026",
+    "id_str": "2131563728638443750",
+    "is_retweet": true
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@AIandDesign 15 minutes and 3 seconds.",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2131565182434652378",
+    "time": "2026-12-12 09:41",
+    "created_at": "Sat Dec 12 01:41:56 +0000 2026",
+    "id_str": "2131565182434652378",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "I tried Matt Wolfe's @mreflow experiment and gave ChatGPT 6.3 Astra this exact prompt.\n\n“Make a video that would impress me”\n\nThat was my entire creative brief.\n\nIt went through my filmmaking folders, found three unrelated AI video projects, and somehow turned them into a 20-second sci-fi comedy.\n\nIt came up with the story, edited the footage, created the motion graphics, composed an original score, and added sound effects.\n\nI didn't direct a single creative decision.\n\nAnd honestly? I'm impressed. 😂\n\n🔊 Sound on.",
+    "quoted_tweet": null,
+    "url": "https://x.com/iampauldonis/status/2131577936067117190",
+    "time": "2026-12-12 10:32",
+    "created_at": "Sat Dec 12 02:32:37 +0000 2026",
+    "id_str": "2131577936067117190",
+    "is_retweet": true
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@mreflow That's interesting. This is the same tempo and rhythm as Claude edits I made, where it pauses and then brings the beat back up and shows off what it can do.",
+    "quoted_tweet": null,
+    "url": "https://x.com/ChrisGPT/status/2131578040417231289",
+    "time": "2026-12-12 10:33",
+    "created_at": "Sat Dec 12 02:33:02 +0000 2026",
+    "id_str": "2131578040417231289",
+    "is_retweet": true
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@ChrisGPT Very interesting. I need to give the same prompt to Claude and see what it does. Hitting myself for not doing that yet. lol",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2131581767874494784",
+    "time": "2026-12-12 10:47",
+    "created_at": "Sat Dec 12 02:47:50 +0000 2026",
+    "id_str": "2131581767874494784",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@iampauldonis Really impressive. Mine knew I follow new model releases and play bass so built around that knowledge.",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2131582049408675917",
+    "time": "2026-12-12 10:48",
+    "created_at": "Sat Dec 12 02:48:58 +0000 2026",
+    "id_str": "2131582049408675917",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "Ok - This is cool but also kind of creepy... I asked 6.3 Astra to create a 3D animation of me. The first video was it's first try. I prompted it \"make it more realistic\" and it made a slight change, I said \"make it more realistic\" again, got a little better... 3rd \"make it more realistic\" is what you see in the second video (4th iteration in total).\n\nWhy am I so creeped out by it?",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2131583102275444892",
+    "time": "2026-12-12 10:53",
+    "created_at": "Sat Dec 12 02:53:09 +0000 2026",
+    "id_str": "2131583102275444892",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "FC2.0 is my favorite SWE bench and astra isn't winning there, basically tied with fable",
+    "quoted_tweet": null,
+    "url": "https://x.com/AdamHoltererer/status/2131464960375165213",
+    "time": "2026-12-12 03:03",
+    "created_at": "Fri Dec 11 19:03:41 +0000 2026",
+    "id_str": "2131464960375165213",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@AdamHoltererer $",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2131466277340475622",
+    "time": "2026-12-12 03:08",
+    "created_at": "Fri Dec 11 19:08:55 +0000 2026",
+    "id_str": "2131466277340475622",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2131467464085262744",
+    "time": "2026-12-12 03:13",
+    "created_at": "Fri Dec 11 19:13:38 +0000 2026",
+    "id_str": "2131467464085262744",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "GPT-6.3 Astra is the best model ever made. It fixed my complaints and also broke my brain.",
+    "quoted_tweet": null,
+    "url": "https://x.com/theo/status/2131469258349818179",
+    "time": "2026-12-12 03:20",
+    "created_at": "Fri Dec 11 19:20:46 +0000 2026",
+    "id_str": "2131469258349818179",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Astra 6.3 just released. It’s really good. \n\nIt’s smarter than Opus 5.5/Neon in my opinion, and it also writes great. Not used a model that actually writes decent stuff in a long time. Probably the last time a model was good at writing was GPT 4.5 (RIP).\n\nI’d still use Opus 5.5/Gemini Neon for regular front end/design, but Astra 6.3 is genuinely great at 3D stuff.\n\nI suspect until Opus 5.6 releases, I’ll be using Astra 6.3 for all thinking/general work, and probably Neon for design.",
+    "quoted_tweet": null,
+    "url": "https://x.com/richiemcilroy/status/2131470119125786692",
+    "time": "2026-12-12 03:24",
+    "created_at": "Fri Dec 11 19:24:11 +0000 2026",
+    "id_str": "2131470119125786692",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "GPT-6.3 Astra is the most overhyped launch of the year\n\nOpenAI's brand-new model is only a few points ahead of Claude Fable 5.2 on benchmarks, which has been out for months.\n\nI've seen what Anthropic has coming next, trust me we are not ready.. The new Opus and Fable are a serious jump.",
+    "quoted_tweet": null,
+    "url": "https://x.com/DanDr1s/status/2131471559281820081",
+    "time": "2026-12-12 03:29",
+    "created_at": "Fri Dec 11 19:29:55 +0000 2026",
+    "id_str": "2131471559281820081",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "I've been piloting Astra 6.3 for the past week. OAI cooked with this one!\n\nAstra 6.3 > Neon > Opus 5.5",
+    "quoted_tweet": null,
+    "url": "https://x.com/vu0tran/status/2131471943656513616",
+    "time": "2026-12-12 03:31",
+    "created_at": "Fri Dec 11 19:31:26 +0000 2026",
+    "id_str": "2131471943656513616",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks.",
+    "quoted_tweet": {
+      "author": "OpenAI Developers",
+      "username": "OpenAIDevs",
+      "text": "GPT-6.3 Astra is our new flagship model for coding, professional work, and design.\n\nIt’s better at understanding what you want, following your instructions, and explaining its work. It also natively understands audio and video.\n\nGPT-6.3 Astra is our fastest frontier model to date, and is available in Codex and the API today."
+    },
+    "url": "https://x.com/thsottiaux/status/2131473806346813510",
+    "time": "2026-12-12 03:38",
+    "created_at": "Fri Dec 11 19:38:50 +0000 2026",
+    "id_str": "2131473806346813510",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@theo Sorry for GPT-6.2 Astra and thank you for all the feedback. Also sorry for your brain.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2131474038921089027",
+    "time": "2026-12-12 03:39",
+    "created_at": "Fri Dec 11 19:39:46 +0000 2026",
+    "id_str": "2131474038921089027",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Built this using Astra 6.3 over the last 3 days\n\nwe are so back",
+    "quoted_tweet": {
+      "author": "OpenAI",
+      "username": "OpenAI",
+      "text": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    "url": "https://x.com/keegabit/status/2131476754468397559",
+    "time": "2026-12-12 03:50",
+    "created_at": "Fri Dec 11 19:50:33 +0000 2026",
+    "id_str": "2131476754468397559",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@richiemcilroy Let's go",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2131476812819837302",
+    "time": "2026-12-12 03:50",
+    "created_at": "Fri Dec 11 19:50:47 +0000 2026",
+    "id_str": "2131476812819837302",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "🚨 codex users!!!\n\nDO NOT USE GPT-6.3 ASTRA on $20 plan!!!\n\nI repeat!!\n\nDO NOT USE GPT-6.3 ASTRA!!\n\nIt is 50% more token hungry than GPT-6.2 Astra\n\nyou are gonna get way LESS usage\n\nStick to GPT-6.2 Sol for now and wait for GPT-6.3 Sol",
+    "quoted_tweet": {
+      "author": "shownotover",
+      "username": "shownotover",
+      "text": "NO!!!!\n\nGPT-6.3 Astra was NOT able to beat Fable 5.2!!!\n\nAnthropic keeps the Throne for 3rd year straight!!! \n\nI was so hopeful!!"
+    },
+    "url": "https://x.com/shownotover/status/2131477888826548228",
+    "time": "2026-12-12 03:55",
+    "created_at": "Fri Dec 11 19:55:04 +0000 2026",
+    "id_str": "2131477888826548228",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "6.3 is a really great model. I'm particularly excited about native video and audio, it unlocks whole new ways of working.\n\nFor example, I recorded a video of me drawing mockups on a whiteboard and talking over the user flow. Astra made it into a fully interactive mockup.",
+    "quoted_tweet": {
+      "author": "OpenAI Developers",
+      "username": "OpenAIDevs",
+      "text": "GPT-6.3 Astra is our new flagship model for coding, professional work, and design.\n\nIt’s better at understanding what you want, following your instructions, and explaining its work. It also natively understands audio and video.\n\nGPT-6.3 Astra is our fastest frontier model to date, and is available in Codex and the API today."
+    },
+    "url": "https://x.com/trq212/status/2131482656366121032",
+    "time": "2026-12-12 04:14",
+    "created_at": "Fri Dec 11 20:14:00 +0000 2026",
+    "id_str": "2131482656366121032",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "I am pleased with GPT-6.3 Astra :)",
+    "quoted_tweet": null,
+    "url": "https://x.com/AcerFur/status/2131486847188500715",
+    "time": "2026-12-12 04:30",
+    "created_at": "Fri Dec 11 20:30:40 +0000 2026",
+    "id_str": "2131486847188500715",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "ive been claude-maxing and literally only using opus for everything.\n\nstarting to feel fomo.\n\nbe honest, is neon / astra that much better than opus?",
+    "quoted_tweet": {
+      "author": "ChatGPT",
+      "username": "ChatGPT",
+      "text": "GPT-6.3 Astra is all you need.\n\nRolling out today. \n\nWith GPT-6.3 Astra, ChatGPT Plus, Pro and Business users get 3× more usage than GPT-6.2 Astra on the same plan.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    "url": "https://x.com/martyamark/status/2131488519465914827",
+    "time": "2026-12-12 04:37",
+    "created_at": "Fri Dec 11 20:37:18 +0000 2026",
+    "id_str": "2131488519465914827",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@trq212 Le GPT 6.3",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2131491465356619941",
+    "time": "2026-12-12 04:49",
+    "created_at": "Fri Dec 11 20:49:01 +0000 2026",
+    "id_str": "2131491465356619941",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone internally also got quite distracted making games.",
+    "quoted_tweet": {
+      "author": "Ben Davis",
+      "username": "davis7",
+      "text": "Thread of some of the many things I've been doing with GPT-6.3 Astra\n\nYou can do pretty much anything with this model, I have been having way too much fun with it\n\nFirst, this is a very early concept for something much bigger I'm working on\n\n1/7"
+    },
+    "url": "https://x.com/thsottiaux/status/2131491903376175315",
+    "time": "2026-12-12 04:50",
+    "created_at": "Fri Dec 11 20:50:45 +0000 2026",
+    "id_str": "2131491903376175315",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@AcerFur The emperor has spoken",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2131492392696250471",
+    "time": "2026-12-12 04:52",
+    "created_at": "Fri Dec 11 20:52:42 +0000 2026",
+    "id_str": "2131492392696250471",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Wait wait is this actually the case?\n\nGPT Astra 6.3 on low is cheaper than deepseek with reasoning off per task.\n\nNot only that but also miles ahead of deepseek Max effort.\n\nYou can literally use Astra as a worker now",
+    "quoted_tweet": null,
+    "url": "https://x.com/Elshayib/status/2131492409678983341",
+    "time": "2026-12-12 04:52",
+    "created_at": "Fri Dec 11 20:52:46 +0000 2026",
+    "id_str": "2131492409678983341",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2131494304573215049",
+    "time": "2026-12-12 05:00",
+    "created_at": "Fri Dec 11 21:00:18 +0000 2026",
+    "id_str": "2131494304573215049",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Astra 6.3 is repeatedly bragging about its \"video creation\" capabilities, but is vague on method.\n\nSora has been discontinued; is OpenAI saying that Astra is good at using third-party AI video generators?\n\nOr using Blender / ThreeJS? How is it \"making videos\" in these demos?",
+    "quoted_tweet": null,
+    "url": "https://x.com/BenjaminDEKR/status/2131494372478951808",
+    "time": "2026-12-12 05:00",
+    "created_at": "Fri Dec 11 21:00:34 +0000 2026",
+    "id_str": "2131494372478951808",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@thsottiaux Very cool - let me guess, you cooked this video in 6.3 too?",
+    "quoted_tweet": null,
+    "url": "https://x.com/Tuteth_/status/2131494824876576958",
+    "time": "2026-12-12 05:02",
+    "created_at": "Fri Dec 11 21:02:22 +0000 2026",
+    "id_str": "2131494824876576958",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@Tuteth_ Model did pretty much everything for this release",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2131497046062571568",
+    "time": "2026-12-12 05:11",
+    "created_at": "Fri Dec 11 21:11:11 +0000 2026",
+    "id_str": "2131497046062571568",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@vu0tran Deja Vu",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2131497679494726013",
+    "time": "2026-12-12 05:13",
+    "created_at": "Fri Dec 11 21:13:42 +0000 2026",
+    "id_str": "2131497679494726013",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@shownotover Silly goose. Try it first. We also have 3X usage in the plans!",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2131498097675243777",
+    "time": "2026-12-12 05:15",
+    "created_at": "Fri Dec 11 21:15:22 +0000 2026",
+    "id_str": "2131498097675243777",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Can confirm 6.3 is an amazing model. Well done OpenAI.",
+    "quoted_tweet": null,
+    "url": "https://x.com/clavicular/status/2131498515415355899",
+    "time": "2026-12-12 05:17",
+    "created_at": "Fri Dec 11 21:17:02 +0000 2026",
+    "id_str": "2131498515415355899",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@clavicular Not the tweet we expected, but the tweet we deserved",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2131545206873030812",
+    "time": "2026-12-12 08:22",
+    "created_at": "Sat Dec 12 00:22:34 +0000 2026",
+    "id_str": "2131545206873030812",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@martyamark Only one way to find out",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2131549316649214340",
+    "time": "2026-12-12 08:38",
+    "created_at": "Sat Dec 12 00:38:54 +0000 2026",
+    "id_str": "2131549316649214340",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@Elshayib Efficient, smart, usable. Pick three.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2131549443787001867",
+    "time": "2026-12-12 08:39",
+    "created_at": "Sat Dec 12 00:39:24 +0000 2026",
+    "id_str": "2131549443787001867",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@BenjaminDEKR Any tool you give it. You can ask it to write everything in assembly, write its own engine in C++, use threejs or do everything using Blender or other animation tools. I was most impressed when asking it to work purely in C++ and write everything from scratch personally.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2131575519003165157",
+    "time": "2026-12-12 10:23",
+    "created_at": "Sat Dec 12 02:23:01 +0000 2026",
+    "id_str": "2131575519003165157",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@keegabit !!",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2131577990144569588",
+    "time": "2026-12-12 10:32",
+    "created_at": "Sat Dec 12 02:32:50 +0000 2026",
+    "id_str": "2131577990144569588",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Happy GPT-6.3 Astra day. Reset landed.",
+    "quoted_tweet": {
+      "author": "Tibo",
+      "username": "thsottiaux",
+      "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy."
+    },
+    "url": "https://x.com/thsottiaux/status/2131602423676641488",
+    "time": "2026-12-12 12:09",
+    "created_at": "Sat Dec 12 04:09:55 +0000 2026",
+    "id_str": "2131602423676641488",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@thsottiaux I am upgrading my Pro subscription to $200. Thanks @thsottiaux",
+    "quoted_tweet": null,
+    "url": "https://x.com/agresorbtw/status/2131603573549003202",
+    "time": "2026-12-12 12:14",
+    "created_at": "Sat Dec 12 04:14:29 +0000 2026",
+    "id_str": "2131603573549003202",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@DanDr1s Indeed it is SoTA, but do you notice anything else?",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2131604665330745766",
+    "time": "2026-12-12 12:18",
+    "created_at": "Sat Dec 12 04:18:50 +0000 2026",
+    "id_str": "2131604665330745766",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@agresorbtw yw",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2131605063332397160",
+    "time": "2026-12-12 12:20",
+    "created_at": "Sat Dec 12 04:20:25 +0000 2026",
+    "id_str": "2131605063332397160",
+    "is_retweet": false
+  }
+]
