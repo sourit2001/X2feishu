@@ -2125,5 +2125,1115 @@
     "created_at": "Sat Dec 12 04:20:25 +0000 2026",
     "id_str": "2131605063332397160",
     "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "super babies",
+    "quoted_tweet": {
+      "author": "Tom Brown",
+      "username": "NotTomBrown",
+      "text": "My wife Michelle (@_vltn) and I are honored to announce a gift of our personal Anthropic shares to nearly 20 million American children around the country. Every child born in 2022-2026 will be receiving a gift share through their Trump Accounts.\n \nMy grandfather was a car salesman, and my dad was the youngest of five kids in a family that had little money for savings but saved what they could. This would have meant a lot to his family.\n \nWe believe all Americans should benefit from this technology, which has the potential to grow the economy, cure diseases, and open new doors for the next generation of builders.\n \nThese accounts give every child a real financial stake in America’s future from the day that they’re born.\n \nThank you to everyone who made this program possible, and to @MichaelDell, @altcap, @Gwynne_Shotwell, @elonmusk, and others who went first. This is just the start of our giving, and we hope more leaders will join in."
+    },
+    "url": "https://x.com/_vltn/status/2131406912407449719",
+    "time": "2026-12-11 23:13",
+    "created_at": "Fri Dec 11 15:13:02 +0000 2026",
+    "id_str": "2131406912407449719",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "America’s warrior ⚔️\nTruth",
+    "quoted_tweet": null,
+    "url": "https://x.com/EvaLovesDesign/status/2131432874893013499",
+    "time": "2026-12-12 00:56",
+    "created_at": "Fri Dec 11 16:56:12 +0000 2026",
+    "id_str": "2131432874893013499",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "My SpaceX Raptor V3 bell just arrived. It's really nice.\n\n• 7\" tall\n• Weighs 2.6 lbs (1,180g)\n• Metal\n• 1:16 scale\n\n\"Created to celebrate the liftoff of SpaceX's historic IPO on June 12, 2026, the Raptor Bell commemorates SpaceX's achievements as the company building the infrastructure of the future-across space, connectivity, and Al-to extend the light of consciousness to the stars and make life multiplanetary.\"\n\nI ordered it on IPO day, but deliveries of it only started within the last day.",
+    "quoted_tweet": null,
+    "url": "https://x.com/SawyerMerritt/status/2131488513979752462",
+    "time": "2026-12-12 04:37",
+    "created_at": "Fri Dec 11 20:37:17 +0000 2026",
+    "id_str": "2131488513979752462",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Booster 23 Static Fire!",
+    "quoted_tweet": null,
+    "url": "https://x.com/RGVaerialphotos/status/2131501605635965157",
+    "time": "2026-12-12 05:29",
+    "created_at": "Fri Dec 11 21:29:18 +0000 2026",
+    "id_str": "2131501605635965157",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "SpaceX Super Heavy Booster 23 static fire!  🇺🇸🚀🛰️🧑‍🚀",
+    "quoted_tweet": null,
+    "url": "https://x.com/BoosterTribe/status/2131501871416164757",
+    "time": "2026-12-12 05:30",
+    "created_at": "Fri Dec 11 21:30:22 +0000 2026",
+    "id_str": "2131501871416164757",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "No, we don’t. Self-driving is here, you are going to be able to take an unsupervised cybercab to your destination well before the first railroad tie will be laid",
+    "quoted_tweet": {
+      "author": "Jarrod Lowery",
+      "username": "The_Real_JML",
+      "text": "I believe we need a passenger rail line between Charlotte-Wilmington. \nStops include- Monroe, Wadesboro, Rockingham, Laurinburg, Pembroke, Lumberton, Whiteville, Leland. #NCPOL"
+    },
+    "url": "https://x.com/willchamberlain/status/2131519418760843341",
+    "time": "2026-12-12 06:40",
+    "created_at": "Fri Dec 11 22:40:05 +0000 2026",
+    "id_str": "2131519418760843341",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "As I’ve posted here before: Elon was absolutely right on lidar/sensor-fusion, and I was absolutely wrong. Smart guy…",
+    "quoted_tweet": {
+      "author": "Brivael Le Pogam",
+      "username": "brivael",
+      "text": "What fascinates me watching this is the story of lidar.\n\nFor years, Elon was almost alone defending a crazy idea: you can build a self-driving car with cameras only.\n\nThe whole industry laughed at him.\n\nWhat he understood very early is scaling laws.\n\nLidar is just one more modality to train your model on.\n\nCameras give you images, so video. Lidar gives you a 3D representation of the scene. That's two modalities.\n\nA lot of average engineers looked at that and thought: \"More information = easier. With 3D, the car knows more.\"\n\nWrong.\n\nTwo modalities make the model much harder to train. You have to fuse them, align them, and decide which one to trust when they disagree.\n\nEvery extra sensor also makes each car more expensive. That means fewer cars on the road and less data.\n\nCameras are cheap. Put them on millions of cars and you get the one thing scaling laws reward: massive amounts of data.\n\nThen there's the simplest argument of all.\n\nMost humans drive just fine without sonar.\n\nWe're not bats. We don't echolocate. Two eyes and a brain are enough.\n\nHe kept repeating this against the entire industry.\n\nMeanwhile, lidar cars ended up being:\n\nextremely expensive\nextremely ugly (have you seen a Waymo?)\nextremely dumb, because they cost far more to train and to scale\n\nOnce again, he was right.\n\nLook at Musk's track record on technology bets over the last 20 years: reusable rockets, EVs, batteries, vision-only autonomy.\n\nOn superintelligence, we should listen to him.\n\nNot to Bill Gates, the guy who kept meeting Epstein after his conviction. https://x.com/teslaeurope/status/2131131404226593175/video/1"
+    },
+    "url": "https://x.com/StephenFleming/status/2131529932576874515",
+    "time": "2026-12-12 07:21",
+    "created_at": "Fri Dec 11 23:21:52 +0000 2026",
+    "id_str": "2131529932576874515",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "We stand with you Elon ⚔️🖤",
+    "quoted_tweet": null,
+    "url": "https://x.com/EvaLovesDesign/status/2131544905394598189",
+    "time": "2026-12-12 08:21",
+    "created_at": "Sat Dec 12 00:21:22 +0000 2026",
+    "id_str": "2131544905394598189",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "With tougher materials, a redesigned enclosure, and an IP67 rating, Mini 2 is built to keep you connected, with or without a power outlet. \n\nPreorders are now shipping. \n\nSign up for Residential Max to preorder yours, with a full year of Roam Unlimited included → http://starlink.com/mini-2",
+    "quoted_tweet": null,
+    "url": "https://x.com/Starlink/status/2131556266866847952",
+    "time": "2026-12-12 09:06",
+    "created_at": "Sat Dec 12 01:06:31 +0000 2026",
+    "id_str": "2131556266866847952",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Starlink Mini 2 gives you incredible Internet anywhere, powered by its built-in battery!",
+    "quoted_tweet": {
+      "author": "Starlink",
+      "username": "Starlink",
+      "text": "With tougher materials, a redesigned enclosure, and an IP67 rating, Mini 2 is built to keep you connected, with or without a power outlet. \n\nPreorders are now shipping. \n\nSign up for Residential Max to preorder yours, with a full year of Roam Unlimited included → http://starlink.com/mini-2"
+    },
+    "url": "https://x.com/elonmusk/status/2131564147037114842",
+    "time": "2026-12-12 09:37",
+    "created_at": "Sat Dec 12 01:37:49 +0000 2026",
+    "id_str": "2131564147037114842",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@EvaLovesDesign ❤️",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2131571267430240451",
+    "time": "2026-12-12 10:06",
+    "created_at": "Sat Dec 12 02:06:07 +0000 2026",
+    "id_str": "2131571267430240451",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@EvaLovesDesign ❤️🇺🇸",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2131572402014331382",
+    "time": "2026-12-12 10:10",
+    "created_at": "Sat Dec 12 02:10:37 +0000 2026",
+    "id_str": "2131572402014331382",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Boring Company adds two more stations in Vegas!",
+    "quoted_tweet": {
+      "author": "The Boring Company",
+      "username": "boringcompany",
+      "text": "Prufrock-1 has broken through in Vegas, completing its 8th tunnel!  \n\nWhen opened, this tunnel will add 2 additional stations to Vegas Loop, including the first on-property UNLV Station."
+    },
+    "url": "https://x.com/elonmusk/status/2131583150673322473",
+    "time": "2026-12-12 10:53",
+    "created_at": "Sat Dec 12 02:53:20 +0000 2026",
+    "id_str": "2131583150673322473",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@StephenFleming ❤️",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2131584203816919455",
+    "time": "2026-12-12 10:57",
+    "created_at": "Sat Dec 12 02:57:31 +0000 2026",
+    "id_str": "2131584203816919455",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@willchamberlain 💯",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2131587714382434728",
+    "time": "2026-12-12 11:11",
+    "created_at": "Sat Dec 12 03:11:28 +0000 2026",
+    "id_str": "2131587714382434728",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Starlink is awesome",
+    "quoted_tweet": {
+      "author": "Everyday Astronaut",
+      "username": "Erdayastronaut",
+      "text": "Having just flown from LAX to ORD on an @AmericanAir flight that had ZERO WiFi, I can’t wait to never have to think about my inflight WiFi not working in the future. It took 4 hours out of what could’ve been productivity 🫠"
+    },
+    "url": "https://x.com/elonmusk/status/2131587883739861226",
+    "time": "2026-12-12 11:12",
+    "created_at": "Sat Dec 12 03:12:09 +0000 2026",
+    "id_str": "2131587883739861226",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "How to find out which airlines have Starlink",
+    "quoted_tweet": {
+      "author": "Flo Crivello",
+      "username": "Altimor",
+      "text": "Built a Google Flights clone that only shows Starlink flights! \n\nhttps://starlinkfinder.flocrivello.com/"
+    },
+    "url": "https://x.com/elonmusk/status/2131600455297892381",
+    "time": "2026-12-12 12:02",
+    "created_at": "Sat Dec 12 04:02:06 +0000 2026",
+    "id_str": "2131600455297892381",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "True",
+    "quoted_tweet": {
+      "author": "Peter H. Diamandis, MD",
+      "username": "PeterDiamandis",
+      "text": "I think 2027 could be one of the most consequential inflection years in human history. What's extraordinary is that you don't need to be running a trillion-dollar company to participate in the discoveries and businesses emerging from it."
+    },
+    "url": "https://x.com/elonmusk/status/2131600744344404187",
+    "time": "2026-12-12 12:03",
+    "created_at": "Sat Dec 12 04:03:15 +0000 2026",
+    "id_str": "2131600744344404187",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "It’s not easy to get as many things wrong in one article as The Wrap did in today's piece called “How Disney Lost James Cameron…”  In this fact-free screed the most egregious error is the statement that I have clashed with Steve Asbell and somehow that was a driving factor behind me partnering with Skydance for my non-Avatar projects.  Steve and I are pals from the old Fox days and we have had an excellent working relationship, which includes not only the Avatar films, but also our most recent creative collaboration on Painter, a new Fox film for Hulu directed by my longtime second unit director Garrett Warren.  Steve and I steered a major rewrite of the script on that film, and worked together closely to guarantee a successful shoot for my friend Garrett.  No one spoke with me for Taylor’s article, or I would have debunked any rumors that I have anything but the most respectful and collaborative relationship with Disney on the Avatar sequels, and that includes the continuation of that saga when the time is right.  My enthusiasm for my new deal with Skydance is accurately expressed in yesterday’s press release, and I’d like to make clear that it’s not necessary to have bad blood at one studio to pursue new opportunities with another.",
+    "quoted_tweet": null,
+    "url": "https://x.com/JimCameron/status/2131604535181500878",
+    "time": "2026-12-12 12:18",
+    "created_at": "Sat Dec 12 04:18:19 +0000 2026",
+    "id_str": "2131604535181500878",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@JimCameron How are you feeling about AI/SI these days?",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2131616103574966279",
+    "time": "2026-12-12 13:04",
+    "created_at": "Sat Dec 12 05:04:17 +0000 2026",
+    "id_str": "2131616103574966279",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@JimCameron",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2131617206693777835",
+    "time": "2026-12-12 13:08",
+    "created_at": "Sat Dec 12 05:08:40 +0000 2026",
+    "id_str": "2131617206693777835",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@_vltn Bravo!",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2131617700577448443",
+    "time": "2026-12-12 13:10",
+    "created_at": "Sat Dec 12 05:10:38 +0000 2026",
+    "id_str": "2131617700577448443",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "Thanks for your patience.  Worth the wait?",
+    "quoted_tweet": null,
+    "url": "https://x.com/TheRealAdamG/status/2131492947933995390",
+    "time": "2026-12-12 04:54",
+    "created_at": "Fri Dec 11 20:54:54 +0000 2026",
+    "id_str": "2131492947933995390",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "Wow the video understanding is actually insane. \nOpenAI cooked. (Prompt Below)",
+    "quoted_tweet": {
+      "author": "Clavicular",
+      "username": "clavicular",
+      "text": "Can confirm 6.3 is an amazing model. Well done OpenAI."
+    },
+    "url": "https://x.com/rileybrown/status/2131499580244045836",
+    "time": "2026-12-12 05:21",
+    "created_at": "Fri Dec 11 21:21:15 +0000 2026",
+    "id_str": "2131499580244045836",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "Sam, Theo, Clavicular and I agree that this GPT 6.3 Astra is, without a doubt, the model of the year.",
+    "quoted_tweet": {
+      "author": "Theo - t3.gg",
+      "username": "theo",
+      "text": "Theo 🤝 Clavicular\n\nThis timeline is so weird"
+    },
+    "url": "https://x.com/rileybrown/status/2131509573936910811",
+    "time": "2026-12-12 06:00",
+    "created_at": "Fri Dec 11 22:00:58 +0000 2026",
+    "id_str": "2131509573936910811",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@rileybrown me when i get 3b",
+    "quoted_tweet": null,
+    "url": "https://x.com/HoodieAllen/status/2131510069712072751",
+    "time": "2026-12-12 06:02",
+    "created_at": "Fri Dec 11 22:02:56 +0000 2026",
+    "id_str": "2131510069712072751",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "Okay maybe GTA 7 will be a ChatGPT Site.",
+    "quoted_tweet": {
+      "author": "Riley Brown",
+      "username": "rileybrown",
+      "text": "GTA 7 will be a claude artifact"
+    },
+    "url": "https://x.com/rileybrown/status/2131510492518867261",
+    "time": "2026-12-12 06:04",
+    "created_at": "Fri Dec 11 22:04:37 +0000 2026",
+    "id_str": "2131510492518867261",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@rileybrown Wasn't Gemini 4 Neon the Model of the Year.... like yesterday? 🤣🤣",
+    "quoted_tweet": null,
+    "url": "https://x.com/surafel_HQ/status/2131510740268040621",
+    "time": "2026-12-12 06:05",
+    "created_at": "Fri Dec 11 22:05:36 +0000 2026",
+    "id_str": "2131510740268040621",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@HoodieAllen We should use this tech to track your emotions throughout a session.",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131510997156245657",
+    "time": "2026-12-12 06:06",
+    "created_at": "Fri Dec 11 22:06:37 +0000 2026",
+    "id_str": "2131510997156245657",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@surafel_HQ @Suhail was wrong (maybe)",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131511352434807203",
+    "time": "2026-12-12 06:08",
+    "created_at": "Fri Dec 11 22:08:02 +0000 2026",
+    "id_str": "2131511352434807203",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "I challenge OpenAI to take this momentum and try and create as little new product surfaces as possible. \n\nJust make the existing surfaces within the ChatGPT app better.\n\n- Make GPT Sites easier to use and share. Make multiplayer games easy to create - biggest growth lever imo. \n- Make handing off a chatgpt session to a codex session much easier\n- Make real time voice more reliable (It's currently the best by far, just needs reliability)\n- Make Slides Perfect - The built in slides always look like a similar style. Too rigid. \n- Make it easier to open google slides, sheets, docs in the Codex Browser, and make it more intuitive.\n- Make video editing default skill better so people get better results on their first try. (Second biggest growth lever imo)\n- Axe GPT Work\n- Make the PDF's / Docs created by Codex / ChatGPT better (These have not improved meaningfully since June)\n\nFor dots: \n- Make dots easier to understand... better visibility into what it's doing in real time\n- Make dots a better coordinator (Controlling Codex should be more intuitive)\n- Make automations ALWAYS fire so that we can depend on them with full confidence\n- Make it easier to keep track of the many responsibilities your dot is doing. I like the suggested tasks page.\n- Have dots voice personality more dynamic to each user so it feels easier to work with.\n\nAstra 6.3 is absurd. I can't imagine how good the chatgpt app could get if they just focus. \n\nBetter Models\nbetter outputs\nsimpler interface\n\nThat's it.",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131516396047933654",
+    "time": "2026-12-12 06:28",
+    "created_at": "Fri Dec 11 22:28:05 +0000 2026",
+    "id_str": "2131516396047933654",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@TheRealAdamG good job",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131517206739767717",
+    "time": "2026-12-12 06:31",
+    "created_at": "Fri Dec 11 22:31:18 +0000 2026",
+    "id_str": "2131517206739767717",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "Absolutely cooking. If you use davinci you can do this, but if you don't know davinci, you don't need the mcp to edit videos. Just tell codex to use the best method for the style of video you're trying to create.",
+    "quoted_tweet": {
+      "author": "Future Brian",
+      "username": "ForwardEditor",
+      "text": "GPT-6.3 Astra in DaVinci via MCP."
+    },
+    "url": "https://x.com/rileybrown/status/2131531981146259788",
+    "time": "2026-12-12 07:30",
+    "created_at": "Fri Dec 11 23:30:00 +0000 2026",
+    "id_str": "2131531981146259788",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "Increase your ambition.",
+    "quoted_tweet": {
+      "author": "Daniel Steigman",
+      "username": "trekedge",
+      "text": "I recommend you ask GPT 6.3 for something you never thought was possible. You might be surprised by the result."
+    },
+    "url": "https://x.com/rileybrown/status/2131532125920965083",
+    "time": "2026-12-12 07:30",
+    "created_at": "Fri Dec 11 23:30:35 +0000 2026",
+    "id_str": "2131532125920965083",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@rileybrown @surafel_HQ cannot declare anything until you wait 1 week after the post-model-launch smell wears off",
+    "quoted_tweet": null,
+    "url": "https://x.com/Suhail/status/2131534529429123153",
+    "time": "2026-12-12 07:40",
+    "created_at": "Fri Dec 11 23:40:08 +0000 2026",
+    "id_str": "2131534529429123153",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@Suhail @surafel_HQ agreed",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131534895126356106",
+    "time": "2026-12-12 07:41",
+    "created_at": "Fri Dec 11 23:41:35 +0000 2026",
+    "id_str": "2131534895126356106",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "This was a single prompt with GPT-6.3 Astra on Persistent and a 6h budget. The entire renderer is built from scratch.\n\n👇 Full prompt 👇\n\nCan you render a 40 second clip of driving through a sparse forest it was shot from the inside of a car from the POV of the driver. The sun is low at sunset from the left side. The scene should be photorealistic and cinematic with proper reflects and light artifacts created by the anamorphic lens. Make the scenery as awe inspiring as possible. Create your own custom renderer in C++ or Rust to render on GPUs. Work on this for 6h to get the best possible result you can achieve.",
+    "quoted_tweet": null,
+    "url": "https://x.com/dkundel/status/2131537806073684464",
+    "time": "2026-12-12 07:53",
+    "created_at": "Fri Dec 11 23:53:09 +0000 2026",
+    "id_str": "2131537806073684464",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@dkundel what gpu you render it on?",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131540380206403610",
+    "time": "2026-12-12 08:03",
+    "created_at": "Sat Dec 12 00:03:23 +0000 2026",
+    "id_str": "2131540380206403610",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@rileybrown - Let skills sync between web and desktop.",
+    "quoted_tweet": null,
+    "url": "https://x.com/CoreyNoles/status/2131543498193334713",
+    "time": "2026-12-12 08:15",
+    "created_at": "Sat Dec 12 00:15:46 +0000 2026",
+    "id_str": "2131543498193334713",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "Comparing GPT-6.3 Astra vs Claude Opus 5.5 for animations\n\nAll I can say is... Wow...\n\nHere's a couple tips/things I learned for GPT 6.3 while comparing them:\n\n1.  Video isn't an input, it's a tool. video_understanding in Codex (video_read in the API). The model picks a time range and frame rate, and gets back frames plus the matching audio. Only 6.3 supports it.\n\n2. The frames and sound come back together, so it can tell what you said while something happened on screen. OpenAI also compresses similar frames, so it can look at more of them.\n\n3. Audio is a real new input. In Codex it calls audio() to play a clip to itself, so it picks music and sound effects by listening and checks its own mix by ear.\n\n4. It used that to listen to its own mix and caught a quiet swear Whisper missed. It also picked sound effects by listening to them.\n\n5. Use at least High effort! It doesn't always reach for these! It still used Whisper for my 12 min transcript, which makes sense because you need exact word timings to cut. It started listening on its own, but it only used the video tool after I asked.",
+    "quoted_tweet": null,
+    "url": "https://x.com/zulali/status/2131545161901719744",
+    "time": "2026-12-12 08:22",
+    "created_at": "Sat Dec 12 00:22:23 +0000 2026",
+    "id_str": "2131545161901719744",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@zulali ur smart",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131547252737155412",
+    "time": "2026-12-12 08:30",
+    "created_at": "Sat Dec 12 00:30:41 +0000 2026",
+    "id_str": "2131547252737155412",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@CoreyNoles aboslutley",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131548241523003763",
+    "time": "2026-12-12 08:34",
+    "created_at": "Sat Dec 12 00:34:37 +0000 2026",
+    "id_str": "2131548241523003763",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "SUCH a cool visualizer wow",
+    "quoted_tweet": {
+      "author": "Riley Brown",
+      "username": "rileybrown",
+      "text": "Wow the video understanding is actually insane. \nOpenAI cooked. (Prompt Below)"
+    },
+    "url": "https://x.com/SteveMoraco/status/2131550197826359780",
+    "time": "2026-12-12 08:42",
+    "created_at": "Sat Dec 12 00:42:24 +0000 2026",
+    "id_str": "2131550197826359780",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "Soon Sunglasses at PokerTables will be banned.\n\nThere will be contact scanners too.",
+    "quoted_tweet": {
+      "author": "Riley Brown",
+      "username": "rileybrown",
+      "text": "Wow the video understanding is actually insane. \nOpenAI cooked. (Prompt Below)"
+    },
+    "url": "https://x.com/OddStockTrader/status/2131556951922553034",
+    "time": "2026-12-12 09:09",
+    "created_at": "Sat Dec 12 01:09:14 +0000 2026",
+    "id_str": "2131556951922553034",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@OddStockTrader yep",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131558376203047164",
+    "time": "2026-12-12 09:14",
+    "created_at": "Sat Dec 12 01:14:53 +0000 2026",
+    "id_str": "2131558376203047164",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "Noob question - how to get AI to use Blender without it constantly crashing?",
+    "quoted_tweet": null,
+    "url": "https://x.com/petergyang/status/2131561346894635344",
+    "time": "2026-12-12 09:26",
+    "created_at": "Sat Dec 12 01:26:42 +0000 2026",
+    "id_str": "2131561346894635344",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@petergyang ask ai where blender is crashing send me result",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131566467338686634",
+    "time": "2026-12-12 09:47",
+    "created_at": "Sat Dec 12 01:47:03 +0000 2026",
+    "id_str": "2131566467338686634",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "omg... i can't believe how good GPT 6.3 Astra is. \n\nHere are the 7 ways this model blew my mind. \n\n00:00 Intro\n00:56 1. Video Editing (edited intro down below)\n05:24 2. Native Video Understanding\n07:58 3. 3D Models & Blender\n11:02 4. Video Games\n14:15 5. Web Design & Mobile Apps\n16:27 6. Dot Controlling Codex\n19:04 7. You Can Do Anything",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131611927335858415",
+    "time": "2026-12-12 12:47",
+    "created_at": "Sat Dec 12 04:47:41 +0000 2026",
+    "id_str": "2131611927335858415",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "All versions of the intro we edited during this video. You can copy this link into your codex to copy this style exactly. https://v2.video/riley/gpt-6-3-astra-seven-ways-it-blew-me-away/v3",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131612223537893547",
+    "time": "2026-12-12 12:48",
+    "created_at": "Sat Dec 12 04:48:52 +0000 2026",
+    "id_str": "2131612223537893547",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "My wife Michelle (@_vltn) and I are honored to announce a gift of our personal Anthropic shares to nearly 20 million American children around the country. Every child born in 2022-2026 will be receiving a gift share through their Trump Accounts.\n \nMy grandfather was a car salesman, and my dad was the youngest of five kids in a family that had little money for savings but saved what they could. This would have meant a lot to his family.\n \nWe believe all Americans should benefit from this technology, which has the potential to grow the economy, cure diseases, and open new doors for the next generation of builders.\n \nThese accounts give every child a real financial stake in America’s future from the day that they’re born.\n \nThank you to everyone who made this program possible, and to @MichaelDell, @altcap, @Gwynne_Shotwell, @elonmusk, and others who went first. This is just the start of our giving, and we hope more leaders will join in.",
+    "quoted_tweet": null,
+    "url": "https://x.com/NotTomBrown/status/2131402783832056235",
+    "time": "2026-12-11 22:56",
+    "created_at": "Fri Dec 11 14:56:37 +0000 2026",
+    "id_str": "2131402783832056235",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@NotTomBrown @_vltn Wow very cool!!",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131431914632585436",
+    "time": "2026-12-12 00:52",
+    "created_at": "Fri Dec 11 16:52:23 +0000 2026",
+    "id_str": "2131431914632585436",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "This guy woke up and decided to EA extra hard today. \n\nGiving money to kids in the US is bad because ... there are poorer kids elsewhere.",
+    "quoted_tweet": null,
+    "url": "https://x.com/martin_casado/status/2131453420276257103",
+    "time": "2026-12-12 02:17",
+    "created_at": "Fri Dec 11 18:17:50 +0000 2026",
+    "id_str": "2131453420276257103",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@martin_casado there is no winning with these folks!",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131456315159699506",
+    "time": "2026-12-12 02:29",
+    "created_at": "Fri Dec 11 18:29:20 +0000 2026",
+    "id_str": "2131456315159699506",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "I made a 3D animated short with GPT-6.3 Astra! \n\nThis model is such a leap as a creative collaborator. Being able to iterate together, with persistent mode and audio and video understanding, was so much fun.\n\nCan't wait to see what you create!",
+    "quoted_tweet": null,
+    "url": "https://x.com/pvncher/status/2131468714155622405",
+    "time": "2026-12-12 03:18",
+    "created_at": "Fri Dec 11 19:18:36 +0000 2026",
+    "id_str": "2131468714155622405",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "“Consumers hate AI” \n\nAnd yet, the most downloaded apps of the year…",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131478409704579433",
+    "time": "2026-12-12 03:57",
+    "created_at": "Fri Dec 11 19:57:08 +0000 2026",
+    "id_str": "2131478409704579433",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "You do understand conceptually that download data is not necessarily correlated to public sentiment, correct?\n\nThis app itself has a ton of downloads, but if you go ask the average person on the street what they think of it, they'll tell you it's toxic as fuck.\n\nQualitative and quantitative data can't just be conceptually intermingled like this. Using this as a pure market signal is missing the forest for the trees, respectfully.",
+    "quoted_tweet": null,
+    "url": "https://x.com/depressivehacks/status/2131479311341195629",
+    "time": "2026-12-12 04:00",
+    "created_at": "Fri Dec 11 20:00:43 +0000 2026",
+    "id_str": "2131479311341195629",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@pvncher So cool!!",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131479390207037492",
+    "time": "2026-12-12 04:01",
+    "created_at": "Fri Dec 11 20:01:02 +0000 2026",
+    "id_str": "2131479390207037492",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "I'm gonna wait until later this weekend to share my complete thoughts on GPT 6.3 Astra. I've been using it for a bit now, and all I have to say is ..... i'm in shock. blown away. \n\nPay attention to the fact that this is the first OpenAI model with \"video understanding\"...\n\nPreviously, with older models. GPT would extract screenshots from a video and transcribe the audio to figure out what was happening. \n\nThe new model can process motion and sound together, understand how they relate over time, and revisit specific moments at a higher frame rate.  \n\nIt can now understand things like:\n- if animation is synchronized with a sound effect.\n- if someone's tone of voice is sarcastic or serious.\n- whether a transition feels abrupt.\n- whether what's happening on screen matches the narration.\n- whether a camera movement is too fast for viewers to read something.\n\nClaude can't do this, but Gemini Models can.\n\nBut from what I can tell so far the new OpenAI models might be better at it. I had 6.3 astra going in a video editing loop where it would edit, render, then watch, then edit again, and it's SOOO good at catching all the areas it can improve an edit. Even subtle things like sound, pacing, etc... \n\nThis was also useful when doing design work because it can record itself using the app in a browser then watch that video back finding areas for improvement. It's great for 3D design because it can again, record a video and analyze the blender shots. \n\nI know what i'm doing this weekend. More soon.",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2131481953459138863",
+    "time": "2026-12-12 04:11",
+    "created_at": "Fri Dec 11 20:11:13 +0000 2026",
+    "id_str": "2131481953459138863",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@depressivehacks Oh I think they can! What this data tells me is that a vocal minority of people are loudly proclaiming they hate it, but the truth is the population as a whole is downloading and using AI apps at a massive scale.",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131513165024567599",
+    "time": "2026-12-12 06:15",
+    "created_at": "Fri Dec 11 22:15:14 +0000 2026",
+    "id_str": "2131513165024567599",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "Is this radiology's Deep Blue moment?\n\nI tested GPT-6.3 Astra on our hardest set of radiology images. It got all 20 cases right, the first model we've tested to do that.\n\nIt also beat all 230 radiologists who took the same test.\n\nRadiologists, try it on your toughest cases. I'd love to hear where it gets them right and where it misses. You can try it at http://aperture.scribemd.ai",
+    "quoted_tweet": null,
+    "url": "https://x.com/elietoubiana/status/2131530157823594789",
+    "time": "2026-12-12 07:22",
+    "created_at": "Fri Dec 11 23:22:46 +0000 2026",
+    "id_str": "2131530157823594789",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@rileybrown @CoffeeVectors This is so needed, very excited to try!!!",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131530333074173998",
+    "time": "2026-12-12 07:23",
+    "created_at": "Fri Dec 11 23:23:27 +0000 2026",
+    "id_str": "2131530333074173998",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "Wow, this is pretty remarkable. Astra 6.3 has native video understanding, so it looked through our entire archive of footage from Edge City and used shots that had continuous links from one to the next. \n\nSomeone throws a ball in California, it becomes the sun in India, etc",
+    "quoted_tweet": {
+      "author": "OpenAI",
+      "username": "OpenAI",
+      "text": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    "url": "https://x.com/timourxyz/status/2131535063884218515",
+    "time": "2026-12-12 07:42",
+    "created_at": "Fri Dec 11 23:42:15 +0000 2026",
+    "id_str": "2131535063884218515",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "Early GPT-6.3 Astra review",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131540526918959533",
+    "time": "2026-12-12 08:03",
+    "created_at": "Sat Dec 12 00:03:58 +0000 2026",
+    "id_str": "2131540526918959533",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "why do i have a feeling @venturetwins is behind this account lol\nhttps://x.com/claudeligula",
+    "quoted_tweet": null,
+    "url": "https://x.com/0xayk/status/2131557373210939418",
+    "time": "2026-12-12 09:10",
+    "created_at": "Sat Dec 12 01:10:54 +0000 2026",
+    "id_str": "2131557373210939418",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@0xayk I wish!!!",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131572142248763643",
+    "time": "2026-12-12 10:09",
+    "created_at": "Sat Dec 12 02:09:36 +0000 2026",
+    "id_str": "2131572142248763643",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@elietoubiana Lfggggggggg",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131579703618338829",
+    "time": "2026-12-12 10:39",
+    "created_at": "Sat Dec 12 02:39:38 +0000 2026",
+    "id_str": "2131579703618338829",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "GPT-6.3 Astra lets you render things that you used to have to film.\n\nI gave it a Zillow link and asked for a house walk-through video with audio.\n\nI’ve tried this prompt on pretty much every new model - and 6.3 is the only one to nail it.\n\nA couple of things are particularly impressive here:\n\n1) It can take a 2D floor plan and correctly arrange the rooms in space.\n\n2) The narration timing makes sense with what we’re seeing in the walk-through. I can’t tell you how many models fail at this!\n\n3) It reviews its own work and actually finds and corrects errors - multiple times, it saw something that didn’t make sense in the video and went back to edit the 3D render itself before bringing it back to me.",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131605814012154240",
+    "time": "2026-12-12 12:23",
+    "created_at": "Sat Dec 12 04:23:24 +0000 2026",
+    "id_str": "2131605814012154240",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@venturetwins Video walkthrough were possible to pull out with diffusion models as well, and with much more pace and camera motion. We should try 6.3 on a floor plan, no real pictures.",
+    "quoted_tweet": null,
+    "url": "https://x.com/eeelsi/status/2131614600529637755",
+    "time": "2026-12-12 12:58",
+    "created_at": "Sat Dec 12 04:58:18 +0000 2026",
+    "id_str": "2131614600529637755",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@eeelsi I have never gotten a diffusion model to accurately render a path through a house with the correct order of rooms, hallway in between, etc. Even when providing the floor plan!",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131616617889202501",
+    "time": "2026-12-12 13:06",
+    "created_at": "Sat Dec 12 05:06:19 +0000 2026",
+    "id_str": "2131616617889202501",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@venturetwins Is Astra 6.3 out to the public yet?",
+    "quoted_tweet": null,
+    "url": "https://x.com/degens/status/2131616856083472473",
+    "time": "2026-12-12 13:07",
+    "created_at": "Sat Dec 12 05:07:16 +0000 2026",
+    "id_str": "2131616856083472473",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@degens Yup",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131617224503009364",
+    "time": "2026-12-12 13:08",
+    "created_at": "Sat Dec 12 05:08:44 +0000 2026",
+    "id_str": "2131617224503009364",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "@timourxyz @JoinEdgeCity Oh I like this! Cool",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2131619624626323462",
+    "time": "2026-12-12 13:18",
+    "created_at": "Sat Dec 12 05:18:16 +0000 2026",
+    "id_str": "2131619624626323462",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "我的团队已经与@RoofKorean7 取得联系，并且正在积极的跟当地组织和志愿者沟通协调。一切已经串起来了，请关注我们最后的行程安排，会尽快发出。 12/12 Jacky Day 谢谢\n\nMy team has connected with @RoofKorean7 and is actively coordinating with local organizations and volunteers. The arrangements are coming together, and we’ll share the finalized schedule once it’s confirmed very soon. 12/12 Jacky Day Thank you.",
+    "quoted_tweet": {
+      "author": "Michelle",
+      "username": "michelle_z21331",
+      "text": "好消息！Tony Moon的行程终于敲定了！\n\nTony @RoofKorean7 将参加本周六（12月12日）下午2点至4点在新泽西Princeton举行的集会，并将在现场发表讲话。美国东部，尤其是纽约、新泽西的网友们，想一睹当年“屋顶上的韩国人”风采的，可以去现场见见Tony真身。\n\n特别感谢孙宇晨@sunyuchentron 及其团队，负责Tony一行在纽约的住宿、餐饮及车辆安排。\n\n也特别感谢大老王（王吉州）@jizhouwang2026 负责帮Tony订机票。大佬想给Tony订头等舱，Tony却不领情，非要坐经济舱！\n\n我们还有电影人赵大勇@Dayana853 全程陪同拍摄，记录Tony此次东部之行。\n\n更要感谢今天所有私信我、主动提出帮忙接机、提供住宿和餐饮的热心网友们。你们发给我的一条条私信，真的让我看得热泪盈眶！\n\n等这件事情结束后，我会专门发一篇帖子，把这些热心网友的名字和发给我的私信一一呈现给大家。\n\n今天，我真真切切地感受到了我们华人的团结，也为自己是其中的一员而感到骄傲！"
+    },
+    "url": "https://x.com/justinsuntron/status/2130559745094476225",
+    "time": "2026-12-09 15:06",
+    "created_at": "Wed Dec 09 07:06:41 +0000 2026",
+    "id_str": "2130559745094476225",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "Let's just grab a beer on a rooftop together. Keep it chill. 🍻",
+    "quoted_tweet": {
+      "author": "Tony Moon",
+      "username": "RoofKorean7",
+      "text": "Hello Chinese Twitter, do you want me to go to NY for the 12/12 rally to say a few words? \nSend me a plane ticket, place to stay and cool people to hang out with."
+    },
+    "url": "https://x.com/justinsuntron/status/2130568280587034661",
+    "time": "2026-12-09 15:40",
+    "created_at": "Wed Dec 09 07:40:36 +0000 2026",
+    "id_str": "2130568280587034661",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "https://B.AI is teaming up with @Baidu_Inc !",
+    "quoted_tweet": {
+      "author": "Baidu Inc.",
+      "username": "Baidu_Inc",
+      "text": "Baidu AI Cloud is teaming up with @BAI_AGI, and there's plenty in the works 🤝"
+    },
+    "url": "https://x.com/justinsuntron/status/2130570091611996384",
+    "time": "2026-12-09 15:47",
+    "created_at": "Wed Dec 09 07:47:48 +0000 2026",
+    "id_str": "2130570091611996384",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "GasFree continues to see growth in stablecoin transfer activity on TRON.\n\nThe latest GasFree Snapshot highlights usage over the past seven days:\n\n⚡ 249,952 transfers completed (+11.1% WoW)\n💵 $4.44B in transfer volume\n👥 12,173 first-time users (+11.7% WoW)\n\nMaking stablecoin transfers on TRON simpler, without needing TRX for gas.",
+    "quoted_tweet": null,
+    "url": "https://x.com/DeFi_JUST/status/2130573168540856326",
+    "time": "2026-12-09 16:00",
+    "created_at": "Wed Dec 09 08:00:02 +0000 2026",
+    "id_str": "2130573168540856326",
+    "is_retweet": true
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "哪个模型优惠多力度大，一眼就看出来了",
+    "quoted_tweet": {
+      "author": "B.AI",
+      "username": "BAI_AGI",
+      "text": "🏷️ http://B.AI 模型排行榜再添新维度：「优惠排行」正式上线！\n\n继热门、调用、价格、智能四大维度后，http://B.AI 排行榜现已新增优惠排行，按价格优惠幅度从高到低直观排序，帮开发者第一时间锁定平台折扣模型，降低调用成本。\n\n🔥 当前优惠榜单速览：\n5 折精选：DeepSeek-V4.1-Flash、Hy4\n6 折主力：GLM-5.2、GLM-5.3-Flash\n8 折系列：MiniMax-H3-Image 系列、Qwen3.8-Flash\n更多折扣：GLM-5.4（8.5 折）、Qwen4-Max 和 GLM-5.3（9 折）、Hy4 flash（9.5 折）等多款主流模型同步在榜。\n\n进入榜单即可一站式对比热门模型的真实热度、性能与最新折扣力度，选型与控本一步到位！\n\n👉 立即查看最新优惠：https://chat.b.ai/leaderboard"
+    },
+    "url": "https://x.com/justinsuntron/status/2130617207369724132",
+    "time": "2026-12-09 18:55",
+    "created_at": "Wed Dec 09 10:55:01 +0000 2026",
+    "id_str": "2130617207369724132",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "419 million accounts. 🔻",
+    "quoted_tweet": {
+      "author": "TRONSCAN",
+      "username": "TRONSCAN_ORG",
+      "text": "🎉 TRON’s total accounts have surpassed 419 million!\n\nTRON ecosystem continues its rapid growth as we push forward on our mission to decentralize the future."
+    },
+    "url": "https://x.com/justinsuntron/status/2130881588183580982",
+    "time": "2026-12-10 12:25",
+    "created_at": "Thu Dec 10 04:25:35 +0000 2026",
+    "id_str": "2130881588183580982",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "Stablecoins on TRON. 🔻",
+    "quoted_tweet": {
+      "author": "Token Terminal 📊",
+      "username": "tokenterminal",
+      "text": "The market cap of stablecoins on Tron has grown by $10.5B over the past year\n\nHyperEVM and Arc follow with stablecoin market cap increases of $5.5B and $1.9B, respectively"
+    },
+    "url": "https://x.com/justinsuntron/status/2130946873343324448",
+    "time": "2026-12-10 16:45",
+    "created_at": "Thu Dec 10 08:45:00 +0000 2026",
+    "id_str": "2130946873343324448",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "从2018年坚持在全球做公益与慈善已经有八年时间了。",
+    "quoted_tweet": {
+      "author": "rtsky777",
+      "username": "rtsky7",
+      "text": "我一直觉得币圈评价一个人，可以有不同的立场，但有些事情还是应该客观看待。\n\n今天特意去翻了一下孙宇晨这些年的公益捐款记录。\n\n按照其官网披露的数据，累计公益投入已经超过 5270万美元，折合人民币约3.7亿元。\n\n有几笔确实让我印象挺深：\n\n2019年，456.79万美元拍下巴菲特慈善午餐。\n\n2021年，600万美元拍下环保公益NFT。\n\n2021年，2800万美元拍下蓝色起源太空船票，相关资金用于公益项目。\n\n还有这些年对灾区、教育、科研以及遇难者家属的援助。\n\n说实话孙宇晨在币圈一直是个争议很大的人，有人喜欢，有人不喜欢，这都正常。\n\n但我觉得一个人的争议归争议，做过的公益归公益，不能因为不喜欢这个人，就把他做过的好事全部抹掉。\n\n有人会说，他有钱，捐这点算什么？\n\n我倒觉得这种说法挺没意思的。\n\n有钱的人多了去了，愿意掏钱出来帮助别人的，又有多少？\n\n不管捐的是100块、1万块，还是1000万，只要是真实的善举，都值得被记录，也值得尊重。\n\n我们可以不认同一个人的所有行为，但没必要否定他做过的每一件好事。\n\n@justinsuntron @HTX_Molly"
+    },
+    "url": "https://x.com/justinsuntron/status/2130958822630207692",
+    "time": "2026-12-10 17:32",
+    "created_at": "Thu Dec 10 09:32:29 +0000 2026",
+    "id_str": "2130958822630207692",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "TIME’s new cover: Dario Amodei, the CEO of the world’s leading AI company Anthropic, is TIME’s 2026 Person of the Year. \n\nInterviews with more than 40 individuals paint a picture of a complex leader with a sense of history and morality; a CEO who places high-conviction bets on a strange and scary future, in spite of the risk of hastening its arrival. https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/?utm_source=twitter&utm_medium=social&utm_campaign=editorial&utm_content=101226",
+    "quoted_tweet": null,
+    "url": "https://x.com/TIME/status/2131006656469475441",
+    "time": "2026-12-10 20:42",
+    "created_at": "Thu Dec 10 12:42:33 +0000 2026",
+    "id_str": "2131006656469475441",
+    "is_retweet": true
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "What’s next for USDT on TRON? 🌐 \n\nThe integration with @aave App is just the beginning.\n\nExplore insights from @justinsuntron and @StaniKulechov on the future of stablecoins and onchain financial services. 👇 \n\nhttps://x.com/trondao/status/2128575889570992456?a=8gBcDoqu5uugunp7g5U&s=20",
+    "quoted_tweet": {
+      "author": "TRON DAO",
+      "username": "trondao",
+      "text": "https://x.com/i/article/2128242545654419456"
+    },
+    "url": "https://x.com/trondao/status/2131087481781338536",
+    "time": "2026-12-11 02:03",
+    "created_at": "Thu Dec 10 18:03:44 +0000 2026",
+    "id_str": "2131087481781338536",
+    "is_retweet": true
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "Today, the California federal court overseeing my case against World Liberty Financial said that World Liberty and its lawyers had been reckless in failing to disclose the company’s foreign citizenship, and ordered them to pay certain costs I incurred opposing their motion to compel arbitration.\n \nWhen I sued, the Court’s rules required World Liberty to disclose every one of its owners and their citizenship.  World Liberty identified only itself and its direct holding company and listed Florida as its sole citizenship, and its lawyers certified they were unaware of anyone else who needed to be disclosed.  For months, World Liberty litigated on that basis and tried to push my case into secret arbitration.  \n \nIn August, the Court signaled that much of my case would stay in open court.  Six days later, World Liberty “corrected” its disclosure, listing 22 members with citizenship in the UAE, Puerto Rico, Delaware, and Florida, and then argued that its foreign ownership stripped the federal court of jurisdiction over my case.\n \nWhen we asked how this happened, World Liberty and its lawyers refused to give any meaningful explanation.  Today, the Court pressed them on the same question, noting that the lawyers would have had to run World Liberty’s members through their own conflicts check.\n \nThe Court called the timing of the corrected disclosure “suspicious,” and observed that even that disclosure is still wrong because it does not identify who is a member of which LLC. \n \nThe Court said that the errors created a “mess” for everyone involved, and it ordered World Liberty and its lawyers to pay certain costs I incurred in connection with the arbitration hearing. \n \nI am grateful to the Court for holding World Liberty and its lawyers accountable, and I look forward to continuing my fight in California state court, where I have re-filed my claims.",
+    "quoted_tweet": null,
+    "url": "https://x.com/justinsuntron/status/2131188210223198663",
+    "time": "2026-12-11 08:43",
+    "created_at": "Fri Dec 11 00:43:59 +0000 2026",
+    "id_str": "2131188210223198663",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "美国联邦法官刚刚追究了 World Liberty Financial 及其律师的责任。\n\n今天，审理我案件的加州联邦法院认定：World Liberty 及其律师隐瞒公司的外国公民身份，属于鲁莽行为。他们曾想把我的案子强行推进秘密仲裁，法院命令他们赔付我为此花的费用。\n\n事情是这样的。\n\n我起诉时，规则要求 World Liberty 披露每一个所有者以及他们的公民身份。它只列了自己和控股公司，声称自己只是佛罗里达州公民；它的律师也签字保证，没有其他需要披露的人了。\n\n接下来几个月，World Liberty 一边拿这套说法打官司，一边想把我的案子埋进不公开的仲裁。\n\n8 月，法院明确表示，我的案子大部分会留在公开法庭审理。\n\n六天后，World Liberty 突然「更正」：成员共 22 名，公民身份涉及阿联酋、波多黎各、特拉华州和佛罗里达州。紧接着它就主张，因为有这些刚披露出来的外国所有者，联邦法院无权审理我的案子。\n\n我们问这是怎么回事，他们拒绝解释。\n\n今天法院也问了同样的问题，并指出：律师接案时本来就要拿每一位成员做利益冲突审查。法院说这个时机「可疑」，指出「更正」后的披露仍然有错，还说整件事搞成了「一团糟」。\n\nWorld Liberty 卖代币时以美国公司自居，一需要逃离美国法庭，就成了阿联酋公司。\n\n感谢法院。这场官司还远没结束：我已经在加州州法院重新起诉，我不会退缩。",
+    "quoted_tweet": null,
+    "url": "https://x.com/justinsuntron/status/2131188595478454666",
+    "time": "2026-12-11 08:45",
+    "created_at": "Fri Dec 11 00:45:31 +0000 2026",
+    "id_str": "2131188595478454666",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "Formal publication is not a prerequisite. #JustinSunPrize",
+    "quoted_tweet": {
+      "author": "The Justin Sun Prize",
+      "username": "JustinSunPrize",
+      "text": "Formal publication is not a prerequisite.\n\nA complete mathematical solution can be submitted on its own. A Lean formalization is a separate submission, with its own repository and checks.\n\n#JustinSunPrize FAQ 👇\nhttps://www.hejustinsun.com/prize/faq"
+    },
+    "url": "https://x.com/justinsuntron/status/2131280313292841449",
+    "time": "2026-12-11 14:49",
+    "created_at": "Fri Dec 11 06:49:58 +0000 2026",
+    "id_str": "2131280313292841449",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "The Pulse: Money Onchain, with @john3gan  and @0xPolygon.",
+    "quoted_tweet": {
+      "author": "TRON DAO",
+      "username": "trondao",
+      "text": "In the debut episode of The Pulse: Money Onchain, TRON DAO welcomed @JohnEgan, Chief Product Officer at @0xPolygon, to discuss global stablecoin payments, TRON’s integration with Polygon’s Open Money Stack (OMS), and more.\n\nTimestamps:\n\n0:52 Meet the Speakers\n6:16 Digital Assets and Wall Street\n8:35 Introducing Polygon’s Open Money Stack\n12:28 Polygon Trails and TRON Integration\n18:36 Simplifying Global Payments\n25:07 Stablecoins in Practice\n30:40 What’s Next for TRON and Polygon"
+    },
+    "url": "https://x.com/justinsuntron/status/2131305489514549420",
+    "time": "2026-12-11 16:30",
+    "created_at": "Fri Dec 11 08:30:01 +0000 2026",
+    "id_str": "2131305489514549420",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "USDD 的利率可能不是最高的，但可以说是最稳定持 久的，也是最没有套路的\n \n1）稳定。长时间稳定在7%-8%左右，一些活动刚出来的时候会更高。USDD 的收益结构分两层，基础收益负责稳定，活动激励负责弹性。基础层是 sUSDD 储蓄， sUSDD 年化近半年一直稳定在 4%。活动层是四个合作渠道。按 12 月 10 日 USDD Earn 页面的数据：\n——Pendle：PT sUSDD（2027 年 2 月 25 日到期）年化 8.75%，其中固定收益 3.5%，活动加成 5.25%\n——Binance Wallet：USDD Strategy 第 9 季，年化 7.94%\n——Gate DEX：BNB Chain 年化 7.50%，以太坊年化 7.49%\n——TRON DeFi Summer S4：年化 6.36%\n \n2）没有套路。USDD的APY一直是实标，没有文字游戏没有套路的。其他项目常见的套路有：①有赎回期，实际上会摊薄真实APY ②最开始APY看起来很高，进去之后快速下降 ③拿积分、代币充数，最后实际到手低很多，甚至有些项目发币也不了了之。 ④设置一堆乱七八糟的条件，比如存10w，有5wU高息，存5w，第4-5万才有补贴\n \n但USDD基本都是USDD本位收益，同时USDD通过PSM可以1：1兑换，很多池子还是没有锁仓期的，这一点很重要，最近几个月每次打新、大跌抄底、补保证金，我基本上都是从USDD理财里面挪一点，秒到账很方便。\n \n3）透明。所有Vault、PSM都是可以完整追溯的，现在也上了最新的Earn界面，包含了各个渠道的数据、收益，入口，可以按链、年化和协议筛选，一个页面看完所有信息，很方便：\nhttps://app.usdd.io/earn",
+    "quoted_tweet": {
+      "author": "DecentralizedUSD中文",
+      "username": "usddio_cn",
+      "text": "🔥 市场起伏不定，稳健显得尤为重要。\n\n即便在加密市场剧烈波动之际，#USDD 依然在多条公链上持续提供极具吸引力的生息机会，年化收益最高可达 11.92% 💚\n\n让你的稳定币持续为你高效生息：\n 🔹 @GateDEX | 双链收益机会\n· Ethereum：11.92% APY\n· BNB Chain：11.73% APY\n\n🔹 @BinanceWallet | USDD Strategy \n在币安钱包内直接赚取 8.75% APY。\n\n🔹 @pendle_fi | 灵活 DeFi 收益策略\n· YT：4.24% APY\n· PT：9.16% 隐含年化\n· LP：5.4% APY\n\n🔹 @DeFi_JUST × @BinanceWallet | TRON DeFi Summer S4\n 稳享 6.76% APY\n\n市场波动来去匆匆，让你的稳定币携手 #USDD 持续稳健增长。💚 \n🔗 http://usdd.io\n注：年化收益可能会随市场情况动态调整。"
+    },
+    "url": "https://x.com/0xLoki_Zeng/status/2131374171393233165",
+    "time": "2026-12-11 21:02",
+    "created_at": "Fri Dec 11 13:02:56 +0000 2026",
+    "id_str": "2131374171393233165",
+    "is_retweet": true
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "love from @BitTorrent",
+    "quoted_tweet": {
+      "author": "RyanLee",
+      "username": "RyanLeeMiniMax",
+      "text": "🧲 Save it. \n\nQwen4-35B-A3B: magnet:?xt=urn:btih:cf0e8badfd27dedc8df2fff7c4c2699a7ceb67c5\nQwen4-35B-A3B FP8: magnet:?xt=urn:btih:00db73630ec36dd5b370cd2bdf8ded1c2aa89a5f\nQwen4-35B-A3B UD-Q4_K_XL (Unsloth GGUF): magnet:?xt=urn:btih:1b5b00e56814fdcbf01ef0823cf410dac6725d8b\nQwen4-35B-A3B oQ4e-MTP (MLX): magnet:?xt=urn:btih:6032c4eafa7dfac2f4cbf19be201640d81d46bf9\nQwen4-35B-A3B IQ8R-RTN (StillDeadcode): magnet:?xt=urn:btih:4c80936ed91208e6475347d4575e30722ad2b837\n\nMiniMax H3 Turbo (LightX2V LoRA): magnet:?xt=urn:btih:517d413627b151c12dbe27b9191b6e8d1bb29cc3\nMiniMax H3 FL2VA (ComfyUI quant pack): magnet:?xt=urn:btih:dd860c6f9c32c3c6ee8da1f24757747f304df140\nMiniMax M3.1 Flash (infosave CMF quant pack): magnet:?xt=urn:btih:0e647c7622c5f27b7fc1cc080bc59a7f6bcb2d02\n\nInkling 2 Mini: magnet:?xt=urn:btih:e9e45fb00d9f78d14b1f479d097a30db8e655404\nDeepSeek V4.1 Flash: magnet:?xt=urn:btih:0e9914b1f1546cea4b100c0b1df8f24eff656ee9\nGLM-5.3-Flash: magnet:?xt=urn:btih:d6ce0fe52e7d15a933d6e8f27e5f07291fc1c9fa"
+    },
+    "url": "https://x.com/justinsuntron/status/2131560662111539612",
+    "time": "2026-12-12 09:23",
+    "created_at": "Sat Dec 12 01:23:58 +0000 2026",
+    "id_str": "2131560662111539612",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": ".@BitTorrent is the new Hugging Face of AI",
+    "quoted_tweet": {
+      "author": "Take Token",
+      "username": "taketokennn",
+      "text": "这一幕简直载入开源史册了：\n\n美国国会刚提交《TRACE法案》，打算在GitHub和Hugging Face搞实名认证（KYC）封杀中国开源模型； \n\n结果不到24小时，MiniMax的开源负责人直接下场，把磁力链接甩到了𝕏上，配文只有两个字：Save it。\n\n最燃的细节在于：他不光给自家模型做种，还把竞争对手阿里的 Qwen4、DeepSeek、GLM 全打包发了BT种子。\n\n大洋彼岸，闭源巨头背地里给议员塞钱，想靠立法把免费开源赶尽杀绝； 大洋这边，平时卷生卷死的竞争对手，面对封锁直接联手成了全人类的“赛博盗火者”。\n\n华盛顿越想靠封锁保护闭源巨头，反而越是亲手把全世界的硬核开发者推向了中国开源生态。😂"
+    },
+    "url": "https://x.com/justinsuntron/status/2131563119998861635",
+    "time": "2026-12-12 09:33",
+    "created_at": "Sat Dec 12 01:33:44 +0000 2026",
+    "id_str": "2131563119998861635",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "USDT across TRON, with @zerolore and @tenet_network. 🔻",
+    "quoted_tweet": {
+      "author": "TRON DAO",
+      "username": "trondao",
+      "text": "Connecting stablecoin liquidity across blockchain networks. 🌐\n\n@zerolore, Co-Founder of @tenet_network shares his perspective on the importance of interoperability and expanding access to USDT across the TRON ecosystem.\n\nListen to the highlight from our latest X Space below. 👇"
+    },
+    "url": "https://x.com/justinsuntron/status/2131630133911921035",
+    "time": "2026-12-12 14:00",
+    "created_at": "Sat Dec 12 06:00:02 +0000 2026",
+    "id_str": "2131630133911921035",
+    "is_retweet": false
   }
 ]
