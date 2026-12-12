@@ -3235,5 +3235,511 @@
     "created_at": "Sat Dec 12 06:00:02 +0000 2026",
     "id_str": "2131630133911921035",
     "is_retweet": false
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "https://x.com/i/article/2131455583412965376",
+    "quoted_tweet": null,
+    "url": "https://x.com/sound4movement/status/2131466762399162531",
+    "time": "2026-12-12 03:10",
+    "created_at": "Fri Dec 11 19:10:51 +0000 2026",
+    "id_str": "2131466762399162531",
+    "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task\n\nBelow 272K input tokens, GPT-6.3 Astra is priced at $8/$40, same as GPT-6.2 Astra. GPT-6.3 Astra uses tiered pricing, with requests above 272K input tokens priced at $16/$60 (2× input, 1.5× output), applied to the full request\n\nKey takeaways:\n\n➤ Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still ahead of Gemini 4 Neon (62)\n\n➤ Efficient on cost and tokens: Four of its effort levels sit on the Cost per Task Pareto frontier. At max it costs $6.13 per Intelligence Index task against $26.54 for Claude Fable 5.2, and uses ~6x fewer output tokens\n\n➤ Leading in science and knowledge work: GPT-6.3 Astra leads Terminal-Bench-Science 0.1 at 83%, and its AA-Briefcase Elo rises 113 points to 1755, the highest of any non-Anthropic model.\n\n➤ Closing the gap in coding: It scores 48% in FrontierCode-AA 2.0, 1 point behind Claude Fable 5.2. Codex with GPT-6.3 Astra gains 2 points to 55 in the Artificial Analysis Coding Agent Index.\n\n➤ Warmer and more imaginative: In AA-PersonalityBench, GPT-6.3 Astra jumps to the 81st percentile in Warmth (from 63rd for GPT-6.2 Astra) and the 83rd in Imagination (from 59th), with slop still very low\n\n➤ Weaker spots: Its AA-Omniscience hallucination rate rises 5 points to 64%, above GPT-6.2 Astra and Claude Fable 5.2 (59%), and it slips 1 point to 76% in AutomationBench-AA.\n\n➤ New persistent reasoning mode: Persistent reasoning replaces effort levels and lets the model work on a task for up to 24 hours. GPT-6.3 Astra scores 63 in this mode, between xhigh and max, at 3x the cost of max.\n\nCongratulations to @OpenAI and @sama on the release!",
+    "quoted_tweet": null,
+    "url": "https://x.com/ArtificialAnlys/status/2131467789378683090",
+    "time": "2026-12-12 03:14",
+    "created_at": "Fri Dec 11 19:14:56 +0000 2026",
+    "id_str": "2131467789378683090",
+    "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "I can't describe how powerful Astra 6.3 is.\nIt's so good it might as well be called GPT-7.\n\nIt can conjure almost anything you want. It's an LLM, but also a world model with native audio and video understanding.\n\nThis was built in one prompt with persistence mode over 24 hours.",
+    "quoted_tweet": null,
+    "url": "https://x.com/skirano/status/2131468244158726622",
+    "time": "2026-12-12 03:16",
+    "created_at": "Fri Dec 11 19:16:44 +0000 2026",
+    "id_str": "2131468244158726622",
+    "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "GPT-6.3 Astra is here!\n\nPlease forgive us for the last model. We are so back. Team really cooked.\n\nIt made its own launch video and I love it.",
+    "quoted_tweet": {
+      "author": "OpenAI",
+      "username": "OpenAI",
+      "text": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    "url": "https://x.com/sama/status/2131470192236515461",
+    "time": "2026-12-12 03:24",
+    "created_at": "Fri Dec 11 19:24:29 +0000 2026",
+    "id_str": "2131470192236515461",
+    "is_retweet": false
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "Everything comes together to let you build things end to end in a way we have never seen before. Give it something hard!\n\nTo help with that, we are 3x'ing subscription limits compared to GPT-6.2, and it's quite token efficient.",
+    "quoted_tweet": null,
+    "url": "https://x.com/sama/status/2131470545187221862",
+    "time": "2026-12-12 03:25",
+    "created_at": "Fri Dec 11 19:25:53 +0000 2026",
+    "id_str": "2131470545187221862",
+    "is_retweet": false
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "wait a second… I somehow got invited to @OpenAI's holiday party tonight 🤯 \n\nif I bump into Sam, what’s the one thing I have to ask him?",
+    "quoted_tweet": null,
+    "url": "https://x.com/JinjingLiang/status/2131470998214148584",
+    "time": "2026-12-12 03:27",
+    "created_at": "Fri Dec 11 19:27:41 +0000 2026",
+    "id_str": "2131470998214148584",
+    "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "i gave GPT 6.3 Astra a video of Messi's goal against Egypt and asked it to analyze where the Egyptian defense went wrong, grade each player and make a video explainer with arrows and a voiceover. it made this video 30 mins later! \n\nEverything you see in the video (the editing, splicing, player highlights, game analysis, distance calculation, voice over, original piano score, messi text overlay in the end) is all done by Astra!\n\nTry this today!",
+    "quoted_tweet": {
+      "author": "OpenAI",
+      "username": "OpenAI",
+      "text": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    "url": "https://x.com/TheMoustafa_/status/2131471102853722370",
+    "time": "2026-12-12 03:28",
+    "created_at": "Fri Dec 11 19:28:06 +0000 2026",
+    "id_str": "2131471102853722370",
+    "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "Some early testers said 6.3 Astra is the best at pretty much everything--coding, getting work done, making videos and games, clear communication, long-horizon tasks, etc.\n\nThey assumed it was going to be a very premium model.\n\nWe are excited to make it work for daily use.",
+    "quoted_tweet": null,
+    "url": "https://x.com/sama/status/2131471538729955377",
+    "time": "2026-12-12 03:29",
+    "created_at": "Fri Dec 11 19:29:50 +0000 2026",
+    "id_str": "2131471538729955377",
+    "is_retweet": false
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "Think how happy you'll be for actual GPT-7!",
+    "quoted_tweet": {
+      "author": "Theo - t3.gg",
+      "username": "theo",
+      "text": "GPT-6.3 Astra is, by far, the best model I have ever used. The only thing they did wrong here was name it GPT-6.3.\n\nThey should have called this GPT 7.\n\nOpenAI just leaped from 3rd place back to 1st. This is my default model for almost everything now."
+    },
+    "url": "https://x.com/sama/status/2131471874437841004",
+    "time": "2026-12-12 03:31",
+    "created_at": "Fri Dec 11 19:31:10 +0000 2026",
+    "id_str": "2131471874437841004",
+    "is_retweet": false
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "You have no idea how hard it's been to not vague post about this one, OpenAI is very back \n\nGPT-6.3 Astra is the best model ever made by a pretty wide margin. It's a step function improvement in coherence, code, swarming, 3D, design, and communication",
+    "quoted_tweet": null,
+    "url": "https://x.com/davis7/status/2131474143128567996",
+    "time": "2026-12-12 03:40",
+    "created_at": "Fri Dec 11 19:40:11 +0000 2026",
+    "id_str": "2131474143128567996",
+    "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "I have no idea how they turned it around this fast but I'm glad they did. Since getting access to this thing I haven't had any interest in using any other model for anything tbh",
+    "quoted_tweet": null,
+    "url": "https://x.com/davis7/status/2131474146756632999",
+    "time": "2026-12-12 03:40",
+    "created_at": "Fri Dec 11 19:40:12 +0000 2026",
+    "id_str": "2131474146756632999",
+    "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "GPT-6.3 Astra one-shotted this jaw-dropping destruction game.\n\nIt's fucking unreal. Watch this video.\n\nYou have to try it: https://www.spawn.co/@mattshumer/aftershock",
+    "quoted_tweet": {
+      "author": "Matt Shumer",
+      "username": "mattshumer_",
+      "text": "I called GPT-6.2 utterly unusable.\n\nThen OpenAI sent me GPT-6.3 Astra.\n\nI've spent a week testing it, and it absolutely blew my mind.\n\nWatch my review: https://www.youtube.com/watch?v=-pgxbOjHsNA"
+    },
+    "url": "https://x.com/mattshumer_/status/2131474253505573013",
+    "time": "2026-12-12 03:40",
+    "created_at": "Fri Dec 11 19:40:37 +0000 2026",
+    "id_str": "2131474253505573013",
+    "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone internally also got quite distracted making games.",
+    "quoted_tweet": {
+      "author": "Ben Davis",
+      "username": "davis7",
+      "text": "Thread of some of the many things I've been doing with GPT-6.3 Astra\n\nYou can do pretty much anything with this model, I have been having way too much fun with it\n\nFirst, this is a very early concept for something much bigger I'm working on\n\n1/7"
+    },
+    "url": "https://x.com/thsottiaux/status/2131491903376175315",
+    "time": "2026-12-12 04:50",
+    "created_at": "Fri Dec 11 20:50:45 +0000 2026",
+    "id_str": "2131491903376175315",
+    "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "Astra 6.3 is a very very very good model. In my early tests, it's the best model out right now. More soon.",
+    "quoted_tweet": null,
+    "url": "https://x.com/martin_casado/status/2131493721279738163",
+    "time": "2026-12-12 04:57",
+    "created_at": "Fri Dec 11 20:57:59 +0000 2026",
+    "id_str": "2131493721279738163",
+    "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "GPT-6.3 Astra is actually cracked\n\nThe best model at 3D by far, it's impeccable with sound, and they finally fixed design taste\n\nIt's also much nicer to work with, home run of a launch",
+    "quoted_tweet": null,
+    "url": "https://x.com/LuminaBench/status/2131497875796533381",
+    "time": "2026-12-12 05:14",
+    "created_at": "Fri Dec 11 21:14:29 +0000 2026",
+    "id_str": "2131497875796533381",
+    "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "Can confirm 6.3 is an amazing model. Well done OpenAI.",
+    "quoted_tweet": null,
+    "url": "https://x.com/clavicular/status/2131498515415355899",
+    "time": "2026-12-12 05:17",
+    "created_at": "Fri Dec 11 21:17:02 +0000 2026",
+    "id_str": "2131498515415355899",
+    "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "@clavicular !\n\nwe mogged",
+    "quoted_tweet": null,
+    "url": "https://x.com/sama/status/2131507140171030579",
+    "time": "2026-12-12 05:51",
+    "created_at": "Fri Dec 11 21:51:18 +0000 2026",
+    "id_str": "2131507140171030579",
+    "is_retweet": false
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "@JinjingLiang @OpenAI which researcher i think will do the best dj set",
+    "quoted_tweet": null,
+    "url": "https://x.com/sama/status/2131507496208748773",
+    "time": "2026-12-12 05:52",
+    "created_at": "Fri Dec 11 21:52:43 +0000 2026",
+    "id_str": "2131507496208748773",
+    "is_retweet": false
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "It's literally impossible to drain Pro 200 using GPT-6.3 Astra\n\nI'm using max reasoning effort for almost everything, with multiple subagents, and I still have 96% left\n\nIt's virtually unlimited",
+    "quoted_tweet": null,
+    "url": "https://x.com/Angaisb_/status/2131539777589854636",
+    "time": "2026-12-12 08:00",
+    "created_at": "Sat Dec 12 00:00:59 +0000 2026",
+    "id_str": "2131539777589854636",
+    "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "i love to see this",
+    "quoted_tweet": {
+      "author": "Adam Holter",
+      "username": "AdamHoltererer",
+      "text": "GPT-6.3 Astra makes a pretty good case for the $100 ChatGPT plan.\n\n$20 to $100 to $200"
+    },
+    "url": "https://x.com/sama/status/2131546209353634026",
+    "time": "2026-12-12 08:26",
+    "created_at": "Sat Dec 12 00:26:33 +0000 2026",
+    "id_str": "2131546209353634026",
+    "is_retweet": false
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "@martin_casado thank you!",
+    "quoted_tweet": null,
+    "url": "https://x.com/sama/status/2131547167768846578",
+    "time": "2026-12-12 08:30",
+    "created_at": "Sat Dec 12 00:30:21 +0000 2026",
+    "id_str": "2131547167768846578",
+    "is_retweet": false
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "@Angaisb_ this is disappointing\n\npromise you can do it\n\nthink bigger!",
+    "quoted_tweet": null,
+    "url": "https://x.com/sama/status/2131547253709873288",
+    "time": "2026-12-12 08:30",
+    "created_at": "Sat Dec 12 00:30:42 +0000 2026",
+    "id_str": "2131547253709873288",
+    "is_retweet": false
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "@LuminaBench P1 is a great car!",
+    "quoted_tweet": null,
+    "url": "https://x.com/sama/status/2131552311147208746",
+    "time": "2026-12-12 08:50",
+    "created_at": "Sat Dec 12 00:50:47 +0000 2026",
+    "id_str": "2131552311147208746",
+    "is_retweet": false
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "@davis7 🥺",
+    "quoted_tweet": null,
+    "url": "https://x.com/sama/status/2131559038760767817",
+    "time": "2026-12-12 09:17",
+    "created_at": "Sat Dec 12 01:17:31 +0000 2026",
+    "id_str": "2131559038760767817",
+    "is_retweet": false
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "GPT-5.2 launched a year ago today\n\n🫡",
+    "quoted_tweet": null,
+    "url": "https://x.com/sama/status/2131569901655429287",
+    "time": "2026-12-12 10:00",
+    "created_at": "Sat Dec 12 02:00:41 +0000 2026",
+    "id_str": "2131569901655429287",
+    "is_retweet": false
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "check out its wave simulation lol\n\nhttps://openai.com/index/introducing-gpt-5-2/",
+    "quoted_tweet": null,
+    "url": "https://x.com/sama/status/2131570395572842785",
+    "time": "2026-12-12 10:02",
+    "created_at": "Sat Dec 12 02:02:39 +0000 2026",
+    "id_str": "2131570395572842785",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "https://x.com/i/article/2088803484930039809",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2131514709157560367",
+    "time": "2026-12-12 06:21",
+    "created_at": "Fri Dec 11 22:21:22 +0000 2026",
+    "id_str": "2131514709157560367",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "A good nuance to draw for cross-functional leadership, when extrapolating ROI: besides negotiating token price, I feel a very important KPI is to log every time your team had to correct and agent",
+    "quoted_tweet": {
+      "author": "vas",
+      "username": "vasuman",
+      "text": "https://x.com/i/article/2088803484930039809"
+    },
+    "url": "https://x.com/thmslj/status/2131518771026383208",
+    "time": "2026-12-12 06:37",
+    "created_at": "Fri Dec 11 22:37:31 +0000 2026",
+    "id_str": "2131518771026383208",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@vasuman Hehe, I guess nothing sobers you up than realizing a vendor can deprecate your production brain on 60 days’ notice right before year-end close",
+    "quoted_tweet": null,
+    "url": "https://x.com/thmslj/status/2131518930598703153",
+    "time": "2026-12-12 06:38",
+    "created_at": "Fri Dec 11 22:38:09 +0000 2026",
+    "id_str": "2131518930598703153",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "Having a favorite model is p chill for consumers but boy oh boy is it bad risk management for enterprise",
+    "quoted_tweet": {
+      "author": "vas",
+      "username": "vasuman",
+      "text": "https://x.com/i/article/2088803484930039809"
+    },
+    "url": "https://x.com/motts_at_home/status/2131529488345551089",
+    "time": "2026-12-12 07:20",
+    "created_at": "Fri Dec 11 23:20:06 +0000 2026",
+    "id_str": "2131529488345551089",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "it's insane how companies aren't even a little hesitant to lock themselves into one platform...\n\nyou should own all your data & have the ability to switch to another provider with ease if a reason to comes up",
+    "quoted_tweet": {
+      "author": "vas",
+      "username": "vasuman",
+      "text": "https://x.com/i/article/2088803484930039809"
+    },
+    "url": "https://x.com/eptwts/status/2131530743784611927",
+    "time": "2026-12-12 07:25",
+    "created_at": "Fri Dec 11 23:25:05 +0000 2026",
+    "id_str": "2131530743784611927",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@vasuman banger",
+    "quoted_tweet": null,
+    "url": "https://x.com/eptwts/status/2131530768774246841",
+    "time": "2026-12-12 07:25",
+    "created_at": "Fri Dec 11 23:25:11 +0000 2026",
+    "id_str": "2131530768774246841",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@eptwts 🤝",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2131532843390255371",
+    "time": "2026-12-12 07:33",
+    "created_at": "Fri Dec 11 23:33:26 +0000 2026",
+    "id_str": "2131532843390255371",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@thmslj This is the truth",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2131532882036613568",
+    "time": "2026-12-12 07:33",
+    "created_at": "Fri Dec 11 23:33:35 +0000 2026",
+    "id_str": "2131532882036613568",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@eptwts Going to be the biggest enterprise issue of 2027",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2131535627858694256",
+    "time": "2026-12-12 07:44",
+    "created_at": "Fri Dec 11 23:44:30 +0000 2026",
+    "id_str": "2131535627858694256",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@vasuman Good stuff man",
+    "quoted_tweet": null,
+    "url": "https://x.com/coreyganim/status/2131536448671064072",
+    "time": "2026-12-12 07:47",
+    "created_at": "Fri Dec 11 23:47:46 +0000 2026",
+    "id_str": "2131536448671064072",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@coreyganim Appreciate it Corey!",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2131542169383288850",
+    "time": "2026-12-12 08:10",
+    "created_at": "Sat Dec 12 00:10:29 +0000 2026",
+    "id_str": "2131542169383288850",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@thmslj 100%",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2131542198470795567",
+    "time": "2026-12-12 08:10",
+    "created_at": "Sat Dec 12 00:10:36 +0000 2026",
+    "id_str": "2131542198470795567",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@motts_at_home 🔥",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2131542254905143404",
+    "time": "2026-12-12 08:10",
+    "created_at": "Sat Dec 12 00:10:50 +0000 2026",
+    "id_str": "2131542254905143404",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "Enterprise AI is anything but a solved problem.\n\nOn the one hand, there’s labs you can buy models (and agent builders, and memory, and evals, and connectors, and engineers) from.\n\nOn the other hand, there’s open source models that are almost good enough, and will be soon.\n\nBut committing to OpenAI or Anthropic means dealing with rate limits, price increases, quantization, distillation, and maybe even data egress (they get to train on your data).\n\nAnd then they kill off what you've built. The Evals API, stored prompts, Agent Builder, and all the rest went away at OpenAI on November 30th. (GPT-5 leaves its API today.)\n\nBefore engaging with any lab for 2027, ask them:\n\n1. Can I export all my prompts, traces, evals, graders, etc in an open format at any time?\n2. What happens to my agents when you retire the product I built them in?\n3. How much notice will you give me before retiring a model I'm running?\n4. Can I pin the model I'm running until a new one passes my evals?\n5. Can I train my own models on the outputs I've bought from you?\n6. Where is the data my people generate correcting the agents? Who can access it?\n7. What are my rate limits at the end of the quarter?\n8. What stops you from raising prices after the first year?\n9. Will you tell me when you change the model you sell me under the same name?\n10. Where's my report showing what I can move to another model within 30 days (in case my board asks)?\n\nIf they can't answer all those questions, rent the models and make sure you own everything else.\n\nI shared more about the concept of intelligence imprisonment in the article below.",
+    "quoted_tweet": {
+      "author": "vas",
+      "username": "vasuman",
+      "text": "https://x.com/i/article/2088803484930039809"
+    },
+    "url": "https://x.com/vasuman/status/2131554735304114430",
+    "time": "2026-12-12 09:00",
+    "created_at": "Sat Dec 12 01:00:25 +0000 2026",
+    "id_str": "2131554735304114430",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "this is a VERY important read",
+    "quoted_tweet": {
+      "author": "vas",
+      "username": "vasuman",
+      "text": "https://x.com/i/article/2088803484930039809"
+    },
+    "url": "https://x.com/EXM7777/status/2131590727868280862",
+    "time": "2026-12-12 11:23",
+    "created_at": "Sat Dec 12 03:23:27 +0000 2026",
+    "id_str": "2131590727868280862",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@EXM7777 🤝",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2131598996343050568",
+    "time": "2026-12-12 11:56",
+    "created_at": "Sat Dec 12 03:56:18 +0000 2026",
+    "id_str": "2131598996343050568",
+    "is_retweet": false
   }
 ]
