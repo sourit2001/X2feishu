@@ -535,5 +535,940 @@
     "created_at": "Sun Dec 13 23:46:05 +0000 2026",
     "id_str": "2132260803856494649",
     "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "We are making GPT superhuman at commonsense and getting what you mean\n\nPlease send screenshot or feedback/thread ID/convo link where Astra pissed you off by:\n- not getting what you meant\n- lacking commonsense\n- otherwise misunderstanding the assignment",
+    "quoted_tweet": null,
+    "url": "https://x.com/ericmitchellai/status/2132165892125638881",
+    "time": "2026-12-14 01:28",
+    "created_at": "Sun Dec 13 17:28:57 +0000 2026",
+    "id_str": "2132165892125638881",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@guage_xigua 哈哈 你居然碰到了这个，我都没遇到过",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2132279492899156353",
+    "time": "2026-12-14 09:00",
+    "created_at": "Mon Dec 14 01:00:21 +0000 2026",
+    "id_str": "2132279492899156353",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "周末没看的，周一上班可以看看哈",
+    "quoted_tweet": {
+      "author": "歸藏(guizang.ai)",
+      "username": "op7418",
+      "text": "https://x.com/i/article/2132022910684635136"
+    },
+    "url": "https://x.com/op7418/status/2132293431770943567",
+    "time": "2026-12-14 09:55",
+    "created_at": "Mon Dec 14 01:55:44 +0000 2026",
+    "id_str": "2132293431770943567",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 挺酷的，以后游戏行业开发速度Max",
+    "quoted_tweet": null,
+    "url": "https://x.com/Chilliunew/status/2132300383888507121",
+    "time": "2026-12-14 10:23",
+    "created_at": "Mon Dec 14 02:23:22 +0000 2026",
+    "id_str": "2132300383888507121",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@Chilliunew 哈哈 可以",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2132301086635839775",
+    "time": "2026-12-14 10:26",
+    "created_at": "Mon Dec 14 02:26:09 +0000 2026",
+    "id_str": "2132301086635839775",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "Codex 通过一小时的持续模式，把这个游戏优化到了1.4M以下，还适配了移动端",
+    "quoted_tweet": {
+      "author": "歸藏(guizang.ai)",
+      "username": "op7418",
+      "text": "GPT-6.3 Astra 持续模式运行 6 个小时，做的机甲飞行游戏\n\n可以玩玩试试：https://changfeng-guizang.op7418.chatgpt.site"
+    },
+    "url": "https://x.com/op7418/status/2132304924201648321",
+    "time": "2026-12-14 10:41",
+    "created_at": "Mon Dec 14 02:41:24 +0000 2026",
+    "id_str": "2132304924201648321",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 坐标香港，链接似乎打不开",
+    "quoted_tweet": null,
+    "url": "https://x.com/orfa1017/status/2132330775043604540",
+    "time": "2026-12-14 12:24",
+    "created_at": "Mon Dec 14 04:24:08 +0000 2026",
+    "id_str": "2132330775043604540",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@orfa1017 链接是 OpenAI 的",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2132331090673316205",
+    "time": "2026-12-14 12:25",
+    "created_at": "Mon Dec 14 04:25:23 +0000 2026",
+    "id_str": "2132331090673316205",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 bug还是没修，碰撞体依然没有。另外你的shadow distance好奇怪啊。",
+    "quoted_tweet": null,
+    "url": "https://x.com/miow1129214/status/2132338186571710865",
+    "time": "2026-12-14 12:53",
+    "created_at": "Mon Dec 14 04:53:35 +0000 2026",
+    "id_str": "2132338186571710865",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "说一个小技巧哈：\n\n很多朋友拿 Codex 做的网页或者游戏想分享给朋友，不知道怎么办，不知道用什么工具。\n\n其实 OpenAI 自带这个线上的部署服务哈，只需要跟你的 Codex 说用 sites 功能部署就可以了",
+    "quoted_tweet": {
+      "author": "歸藏(guizang.ai)",
+      "username": "op7418",
+      "text": "GPT-6.3 Astra 持续模式运行 6 个小时，做的机甲飞行游戏\n\n可以玩玩试试：https://changfeng-guizang.op7418.chatgpt.site"
+    },
+    "url": "https://x.com/op7418/status/2132339160094830789",
+    "time": "2026-12-14 12:57",
+    "created_at": "Mon Dec 14 04:57:27 +0000 2026",
+    "id_str": "2132339160094830789",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@miow1129214 我没遇到这个问题，你具体啥环境，常见场景碰撞会避开",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2132340774062956815",
+    "time": "2026-12-14 13:03",
+    "created_at": "Mon Dec 14 05:03:52 +0000 2026",
+    "id_str": "2132340774062956815",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 chrome，你有的地方没有碰撞第，而且shadow distance也很诡异。另外机甲材质的渲染太廉价了，直接一个简单的phong lighting了事。",
+    "quoted_tweet": null,
+    "url": "https://x.com/miow1129214/status/2132341386351628777",
+    "time": "2026-12-14 13:06",
+    "created_at": "Mon Dec 14 05:06:18 +0000 2026",
+    "id_str": "2132341386351628777",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@miow1129214 感谢建议哈，后面都会修，另外提建议可以好好说，毕竟时间时间有限刚开始搞",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2132343855232225654",
+    "time": "2026-12-14 13:16",
+    "created_at": "Mon Dec 14 05:16:06 +0000 2026",
+    "id_str": "2132343855232225654",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 牛大了，你评论区真人数量包括我才三个，可能未必三个\n也许发国内的百度贴吧知乎bilibili随便一个什么平台活人都比这多一百倍🤣",
+    "quoted_tweet": null,
+    "url": "https://x.com/WishWithWe/status/2132354725618274578",
+    "time": "2026-12-14 13:59",
+    "created_at": "Mon Dec 14 05:59:18 +0000 2026",
+    "id_str": "2132354725618274578",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@WishWithWe 嗯 抖音已经 40 万播放了",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2132356348918829564",
+    "time": "2026-12-14 14:05",
+    "created_at": "Mon Dec 14 06:05:45 +0000 2026",
+    "id_str": "2132356348918829564",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "很多ai 大博主都坦言自己没有技术背景， 可见成为大AI 博主， 底层的逻辑不是技术本身。",
+    "quoted_tweet": null,
+    "url": "https://x.com/PandaTalk8/status/2132294233151431119",
+    "time": "2026-12-14 09:58",
+    "created_at": "Mon Dec 14 01:58:55 +0000 2026",
+    "id_str": "2132294233151431119",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "有朋友问我用啥 ADE（Agentic Development Environment），我不用 ADE，真没太有必要。\n\n我用的最多的是 Claude App、Codex App，有时配合 Cursor 和 GitHub Copilot，都是 Desktop App。\n\n简单任务直接用 Opus 5.5，Gemini 4 Neno，这两天也用 GPT 6.3 Astra，刚开始还挺耐用。\n\n复杂一点任务，我会让 Fable 5.2、GPT 6.3 Astra 各做一个，通常 Fable 做的更好，基于好的那个方案，我自己提点意见，再把另一个方案给它，让它查漏补缺。\n\n方案定了就实施，如果是 Fable，我通常会加一句：\n> 按照方案完整实施，注意你的职责是编排设计和验收，具体执行让 opus subagent 去做\n\n这样可以节约一点成本。\n\n偶尔也会遇到跨 Session 的任务，如果是 Codex，只要在 Session 上点邮件，Copy deeplink，把复制出来的链接发给新的 Session 即可，无论哪个 Agent 都可以正常读取对话内容。\n\n如果是 Claude 的 Session，我一般只是把 Session 在任务列表的名字复制出来，让 Agent 自己去找：\n> Claude code 有一个 Session “【Session 在列表的名字】”，你读取一下\n\n（如果你有更好的找 Claude Session 的方法请告知）\n\n或者有时候让 Agent 自己写交接文档：\n> 把你手头的任务写一个 Handoff 文档交接一下，我要交给另一个 Agent，确保它能从你没做完的地方接手，能快速了解上下文。\n\n对我来说真没太有理由去用各种 ADE，我不太爱折腾，官方 Agent 都挺好用（Antigravity 还要努力，不过也凑合，也不担心封号）。",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2132331712168210781",
+    "time": "2026-12-14 12:27",
+    "created_at": "Mon Dec 14 04:27:51 +0000 2026",
+    "id_str": "2132331712168210781",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 日常任务没有那么多的异步并行交付，做ADE只会分散专注度",
+    "quoted_tweet": null,
+    "url": "https://x.com/ValarMind/status/2132334978277212655",
+    "time": "2026-12-14 12:40",
+    "created_at": "Mon Dec 14 04:40:50 +0000 2026",
+    "id_str": "2132334978277212655",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@ValarMind 不需要 ADE 也可以异步并行，无非就是多用几台电脑或者多开几个 worktree",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2132335181377720360",
+    "time": "2026-12-14 12:41",
+    "created_at": "Mon Dec 14 04:41:38 +0000 2026",
+    "id_str": "2132335181377720360",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Codex 新的 Sandbox 功能很难用，总是弹出权限确认，太太太烦人了，怎么禁用？！！！！",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2132337677139886080",
+    "time": "2026-12-14 12:51",
+    "created_at": "Mon Dec 14 04:51:33 +0000 2026",
+    "id_str": "2132337677139886080",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 宝玉老师，来玩我的数字人！https://x.com/CuiMao/status/2132325741178343832?a=Z6g0WzZSTPthWARqQV4&s=20",
+    "quoted_tweet": {
+      "author": "CuiMao",
+      "username": "CuiMao",
+      "text": "点击活动页和数字人深入交流\n\nhttps://cuimaotech.com/zh/live"
+    },
+    "url": "https://x.com/CuiMao/status/2132338691616182348",
+    "time": "2026-12-14 12:55",
+    "created_at": "Mon Dec 14 04:55:35 +0000 2026",
+    "id_str": "2132338691616182348",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@CuiMao 去了，本来想评论签到支持下，我手机上都不会评论",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2132341737112662262",
+    "time": "2026-12-14 13:07",
+    "created_at": "Mon Dec 14 05:07:41 +0000 2026",
+    "id_str": "2132341737112662262",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 可是ADE比如 @orca_build 真的很好用，你可以把你对各家模型的使用习惯开个bot来代理，然后bot根据任务自己开不同模型的session不香吗？",
+    "quoted_tweet": null,
+    "url": "https://x.com/huiskylabs/status/2132349311015108792",
+    "time": "2026-12-14 13:37",
+    "created_at": "Mon Dec 14 05:37:47 +0000 2026",
+    "id_str": "2132349311015108792",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "完全不是那么回事儿，冯骥平时 AI 大概用得少，自己位置太高，很多活儿不用自己做。所以对 one-shot prompting 出来的视频震惊瘫坐。\n\n并且，仍然犯了【AI vs 人】的人机竞争叙事，而不是【AI+你】vs 【AI+其他人】的人际竞争叙事。\n\n就这个视频而言，无预期、无要求咋看两眼，相当精美。但你看3遍你开始发现很多粗制滥造的接缝和细节上的各种问题，比如音乐和画面切换存在突兀的快切/黑幕做转场。\n\n比如场次设计没有形成清晰的层次的脉络，先画了个单帧的鸟，紧接着应当是多帧不同姿态的鸟的分时间隔切换形成鸟的行走，但实际上单帧鸟直接走起来，走了两步，又莫名其妙被封印到纸上开始多帧切换，然后又莫名其妙被定格以染色，然后再莫名其妙从黑白 2d 变彩色 3d 硬切。\n\n总的来说，缺乏连贯的策划和设计意图的维持，是由割裂的几个桥段在接缝时用 AI 惯常的障眼法迷惑观众。\n\n粗制滥造的爆米花电影式 AI Slop，为了写这段文字我看了5遍，已经产生恶心不适的感觉。\n\n总的来说，冯骥已经过了创造的阶段，进入评点江山的状态，但投入研究时间和耐心都不够，少不了一惊一乍、武断、过度反应、断言大于自身经验基础等问题。\n\n要改掉这个问题，冯骥只需要别停下来，别停在 one-shot，自己沉浸下去，跟 AI 互动100轮次，把视频打磨到新的质感和境界。那时候，他自己会看到人参与之后带来的新的飞跃。\n\n未必体现在每个局部都更精美上，但一定体现在多个局部组成的更大整体之间，面向人的审美和叙事流畅性的和谐和适配上。\n\n不要沉迷于 AI 给的处处局部最优，但整体质感差的 Slop 产物上。",
+    "quoted_tweet": {
+      "author": "沈清野&Selena",
+      "username": "MaoXuuwux",
+      "text": "《黑神话：悟空》制作人冯骥放出一段动画短片《差一点》。他说这是 GPT-6.3 Astra 花 53 分钟一次性生成的：没用任何外部文生视频工具，AI 自己写代码、操作 3D 软件 Blender 做出三维动画，再配上原创音乐。全程他没给反馈，也没改过。\n冯骥说，看 AI 自己干活的过程都是降维打击，自己大脑皮层那点褶皱都被熨平了。\n他还说，指望靠 AI 获得自己原本没有的长期竞争力，基本属于幻觉，因为厉害的是 AI，不是敲回车的人。\n动画师熬几个通宵做的活，AI 53 分钟交片了。"
+    },
+    "url": "https://x.com/guyingjie129/status/2132351821733904633",
+    "time": "2026-12-14 13:47",
+    "created_at": "Mon Dec 14 05:47:46 +0000 2026",
+    "id_str": "2132351821733904633",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@huiskylabs @orca_build 我能理解有人喜欢这么用，不过我更愿意自己根据任务选模型和 agent",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2132353237235716336",
+    "time": "2026-12-14 13:53",
+    "created_at": "Mon Dec 14 05:53:23 +0000 2026",
+    "id_str": "2132353237235716336",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@PandaTalk8 AI 博主都是 AI 的肉身代理，自己懂不懂不重要",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2132353557428847048",
+    "time": "2026-12-14 13:54",
+    "created_at": "Mon Dec 14 05:54:39 +0000 2026",
+    "id_str": "2132353557428847048",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "主持人：2020 年疫情期间，你离开了 OpenAI，和你妹妹、同事还有朋友一起创办了 Anthropic。这是个重大决定。你为什么这么做？\n\nDario Amodei：我从没想过要创业，甚至没想过要带团队。但一路走来，我先去了百度，后来又去了谷歌。\n\n主持人：百度是中国的……\n\nDario Amodei：百度是中国的一家搜索公司。\n\n其实，我做 AI 的第一家公司就是百度。当时斯坦福的吴恩达教授正在百度组建团队，所以我就去了。之后我又在谷歌工作了一年。\n\n那时我意识到，要让 AI 研究取得尽可能大的进展，我们得换个思路。这个领域发展得很快，我不确定当时那些公司用的是不是最有效的办法。\n\n所以我当初才去了 OpenAI。我想，加入一家刚刚独立起步的机构，也许是个好选择。\n\n还是那句话，我当时根本没想过要去经营一家公司。我想的只是，自己能做些什么，才能最大限度地推进这项研究？\n\n这项研究最终能帮我们在生物学上取得进展。与此同时，如果这项技术存在风险，研究也能帮我们降低风险。\n\n后来，我在这个行业待了一段时间，也在 OpenAI 这样的公司工作了一段时间。我想，我终于意识到，我和几位联合创始人对这件事有自己的设想。我们以前任职的那些公司，想的未必跟我们一样。\n\n主持人：那你们的愿景是什么？\n\nDario Amodei：我想，主要有两个方面。一方面是技术上的愿景，另一方面关乎社会。\n\n技术上的愿景，也就是后来所说的规模法则，也叫规模假说。它的意思是，给 AI 系统投入大量算力，扩大系统规模，用更多数据，让它们在反复试错中学习和互动，模型就会在各种各样的任务上表现得越来越聪明。\n\n这条规律的适用范围比人们原先想的广得多。这就是为什么 AI 模型这么擅长写代码、做数学题，在生物学和芯片设计上也越来越拿手，还能做太阳能电池，几乎无所不包。\n\n这就说到第二点了。刚才说的第一点是，AI 背后的原理很简单。\n\n但我感触最深的一点是，按照规模法则，AI 会以这种方式呈指数级发展。这几乎是必然的，早晚不过差几年。可我们怎么做，做出来的东西是什么样，我觉得这些都还没有定论。\n\n我们在开发一项基础技术。但我们做的时候有多谨慎，它会怎样跟社会互动，我们决定拿它做什么，我们人类怎么使用它，在我看来，这些都还是未知数，也没有什么是注定的。一切取决于开发这项技术的人做出什么决定。\n\n主持人：你们有哪些共同的价值观，让你们觉得值得一起创办一家公司？\n\nDario Amodei：有这么几点。我想，最核心的原则是，无论做什么，我们总要想一想，这件事怎样才能让公众受益？\n\n为什么得成立一家公司？因为我们要做的事需要投入巨大的资源。但我们希望从一开始就从根本上把事情做对。\n\n举几个公司成立第一天就有的例子。我们把公司注册成了一家公益公司，它有责任在公共利益和公司的财务利益之间取得平衡。这其实是写进法律里的，只要这样注册，就必须兼顾这两者。\n\n还有，我们七位联合创始人在公司成立的第一天就承诺，把各自持有的 80% 股权捐给慈善事业。现在，我们已经开始兑现这个承诺。",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2132354377683771440",
+    "time": "2026-12-14 13:57",
+    "created_at": "Mon Dec 14 05:57:55 +0000 2026",
+    "id_str": "2132354377683771440",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 宝玉老师，用 @NowledgeMem 吧！\nhand over、切 ai、切换账号、换电脑...\n一切将无比顺滑",
+    "quoted_tweet": null,
+    "url": "https://x.com/wey_gu/status/2132357282776408115",
+    "time": "2026-12-14 14:09",
+    "created_at": "Mon Dec 14 06:09:28 +0000 2026",
+    "id_str": "2132357282776408115",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "中国模型公开发布，漏洞该怎么披露？\n\n《60 Minutes》  /  Anthropic CEO Dario Amodei  /  访谈精选  ·  03:12.8\n\nDario Amodei：我会这样描述这件事。我们的加密技术、密码体系，从来就没我们以为的那么安全。而 AI 模型发现了这一点。\n\n大概在九月份，Anthropic 在这方面有了一些发现。我们并没有破解整个……我们并没有让一切都变得不安全。\n\n主持人：细节就不用展开了。我真正想了解的是，这件事会对政界和政府产生什么影响。\n\n所以按这个思路，在这种情况下，你们有了发现，就会通知美国国家安全局，对吧？\n\nDario Amodei：我来讲讲这件事的经过。我们有了这个发现，当时的判断是，如果底层的数学原理不够安全，而所有 AI 模型都在以指数级的速度进步，那么我们今天发现的任何东西，两个月后，其他前沿实验室也会发现。事实的确如此。\n\n再过半年到一年，中国的模型也会发现它。而这些模型往往会向公众开放。所以无论涉及什么秘密、破解了什么密码，中国的实验室都会发现它。\n\n一种可能是，他们把发现公之于众。突然间，一切都不再安全，任何秘密都可能被破解。\n\n或者还有一种可能，也许更可怕。中国政府把这项发现留在自己手里，谁知道他们会拿它做什么？也许他们会交给俄罗斯人，也许俄罗斯人会利用它来推进他们对乌克兰的入侵。\n\n面对这种局面，我们问自己，我们自己该不该去做这些探索？这些发现显然令人不安，但我们认为，至少得弄清楚能做到什么程度，得知道我们能怎么防范，以及怎样换用更安全的加密方案。\n\n所以，事情正如你所说。对，我们找了美国国家安全局，也找了美国政府。我们还开始和其他 AI 公司合作，他们也有了同样的发现。现在已经有多家 AI 公司发现了这个问题。\n\n不过，我们做的远不止通知国家安全局。国家安全局是个非常重要的机构。我支持美国的情报和国防工作。长期以来，我们一直和他们合作，共同保卫我们的国家。但他们有自己的立场。\n\n我们一直很尊重他们，也一直跟他们合作。同时，我们也一直在发声，敦促他们、鼓励他们把这件事告诉公众。这一直是我们的态度。\n\n主持人：只公开漏洞的存在？\n\nDario Amodei：对，公开它的存在。\n\n主持人：不披露具体漏洞？\n\nDario Amodei：不披露细节。\n\n主持人：那么，向公众披露也包括通知那些需要采取行动的大公司……\n\nDario Amodei：告诉大公司，也告诉公众，“我们有点担心这些加密方案。你们应该尽快换用其他加密方案。”",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "主持人：2020 年疫情期间，你离开了 OpenAI，和你妹妹、同事还有朋友一起创办了 Anthropic。这是个重大决定。你为什么这么做？\n\nDario Amodei：我从没想过要创业，甚至没想过要带团队。但一路走来，我先去了百度，后来又去了谷歌。\n\n主持人：百度是中国的……\n\nDario Amodei：百度是中国的一家搜索公司。\n\n其实，我做 AI 的第一家公司就是百度。当时斯坦福的吴恩达教授正在百度组建团队，所以我就去了。之后我又在谷歌工作了一年。\n\n那时我意识到，要让 AI 研究取得尽可能大的进展，我们得换个思路。这个领域发展得很快，我不确定当时那些公司用的是不是最有效的办法。\n\n所以我当初才去了 OpenAI。我想，加入一家刚刚独立起步的机构，也许是个好选择。\n\n还是那句话，我当时根本没想过要去经营一家公司。我想的只是，自己能做些什么，才能最大限度地推进这项研究？\n\n这项研究最终能帮我们在生物学上取得进展。与此同时，如果这项技术存在风险，研究也能帮我们降低风险。\n\n后来，我在这个行业待了一段时间，也在 OpenAI 这样的公司工作了一段时间。我想，我终于意识到，我和几位联合创始人对这件事有自己的设想。我们以前任职的那些公司，想的未必跟我们一样。\n\n主持人：那你们的愿景是什么？\n\nDario Amodei：我想，主要有两个方面。一方面是技术上的愿景，另一方面关乎社会。\n\n技术上的愿景，也就是后来所说的规模法则，也叫规模假说。它的意思是，给 AI 系统投入大量算力，扩大系统规模，用更多数据，让它们在反复试错中学习和互动，模型就会在各种各样的任务上表现得越来越聪明。\n\n这条规律的适用范围比人们原先想的广得多。这就是为什么 AI 模型这么擅长写代码、做数学题，在生物学和芯片设计上也越来越拿手，还能做太阳能电池，几乎无所不包。\n\n这就说到第二点了。刚才说的第一点是，AI 背后的原理很简单。\n\n但我感触最深的一点是，按照规模法则，AI 会以这种方式呈指数级发展。这几乎是必然的，早晚不过差几年。可我们怎么做，做出来的东西是什么样，我觉得这些都还没有定论。\n\n我们在开发一项基础技术。但我们做的时候有多谨慎，它会怎样跟社会互动，我们决定拿它做什么，我们人类怎么使用它，在我看来，这些都还是未知数，也没有什么是注定的。一切取决于开发这项技术的人做出什么决定。\n\n主持人：你们有哪些共同的价值观，让你们觉得值得一起创办一家公司？\n\nDario Amodei：有这么几点。我想，最核心的原则是，无论做什么，我们总要想一想，这件事怎样才能让公众受益？\n\n为什么得成立一家公司？因为我们要做的事需要投入巨大的资源。但我们希望从一开始就从根本上把事情做对。\n\n举几个公司成立第一天就有的例子。我们把公司注册成了一家公益公司，它有责任在公共利益和公司的财务利益之间取得平衡。这其实是写进法律里的，只要这样注册，就必须兼顾这两者。\n\n还有，我们七位联合创始人在公司成立的第一天就承诺，把各自持有的 80% 股权捐给慈善事业。现在，我们已经开始兑现这个承诺。"
+    },
+    "url": "https://x.com/dotey/status/2132361224100687933",
+    "time": "2026-12-14 14:25",
+    "created_at": "Mon Dec 14 06:25:07 +0000 2026",
+    "id_str": "2132361224100687933",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@wey_gu @NowledgeMem 很早就听说 @NowledgeMem 的厉害，有机会试试👍",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2132362790601916851",
+    "time": "2026-12-14 14:31",
+    "created_at": "Mon Dec 14 06:31:21 +0000 2026",
+    "id_str": "2132362790601916851",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "父亲没等到的新药\n《60 Minutes》  /  Anthropic CEO Dario Amodei  /  访谈精选  03  ·  02:02.7\n\nDario Amodei：说起我父亲的病，有这么一件事。医生花了很长时间才弄清他的病因，是好几种病叠在了一起。\n\n他有一种说不清病因的循环系统疾病，另外还患有丙肝。至于丙肝，医生也是后来才查出来的，那时离他去世只剩几年了。\n\n我说的是 2003 到 2007 年那会儿。当时医生能用来治疗丙肝的那些疗法，毒性很强，副作用很多，治愈率大概只有 50%。\n\n他当时病得已经很重了。医生担心，要是接受这些治疗，他的身体会吃不消。\n\n在他生命的最后一年，我读到一篇报道，说有一类新药正在研发中。我记得好像叫核酸酶抑制剂。当时这些药已经进入临床试验，但他不符合入组条件。\n\n几年后，这些药终于上市了。新疗法的治愈率大约是 95% 到 98%，副作用也小了很多。\n\n看到这里，我就想，“天哪，医学进步的速度真的太重要了。”这些药到底要多久才能研发出来？五年还是十年，差别太大了。很多人的生死就取决于这几年，包括我自己的家人。\n\n所以我开始四处寻找机会，看能不能把我学到的本领用在生物学上。\n\n于是我读了生物物理学博士，研究它在神经科学中的应用。我想弄懂系统神经科学，借此理解一些神经系统疾病和神经退行性疾病。\n\n毕业后，我去了斯坦福大学医学院，研究癌症的生物标志物。",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "中国模型公开发布，漏洞该怎么披露？\n\n《60 Minutes》  /  Anthropic CEO Dario Amodei  /  访谈精选  ·  03:12.8\n\nDario Amodei：我会这样描述这件事。我们的加密技术、密码体系，从来就没我们以为的那么安全。而 AI 模型发现了这一点。\n\n大概在九月份，Anthropic 在这方面有了一些发现。我们并没有破解整个……我们并没有让一切都变得不安全。\n\n主持人：细节就不用展开了。我真正想了解的是，这件事会对政界和政府产生什么影响。\n\n所以按这个思路，在这种情况下，你们有了发现，就会通知美国国家安全局，对吧？\n\nDario Amodei：我来讲讲这件事的经过。我们有了这个发现，当时的判断是，如果底层的数学原理不够安全，而所有 AI 模型都在以指数级的速度进步，那么我们今天发现的任何东西，两个月后，其他前沿实验室也会发现。事实的确如此。\n\n再过半年到一年，中国的模型也会发现它。而这些模型往往会向公众开放。所以无论涉及什么秘密、破解了什么密码，中国的实验室都会发现它。\n\n一种可能是，他们把发现公之于众。突然间，一切都不再安全，任何秘密都可能被破解。\n\n或者还有一种可能，也许更可怕。中国政府把这项发现留在自己手里，谁知道他们会拿它做什么？也许他们会交给俄罗斯人，也许俄罗斯人会利用它来推进他们对乌克兰的入侵。\n\n面对这种局面，我们问自己，我们自己该不该去做这些探索？这些发现显然令人不安，但我们认为，至少得弄清楚能做到什么程度，得知道我们能怎么防范，以及怎样换用更安全的加密方案。\n\n所以，事情正如你所说。对，我们找了美国国家安全局，也找了美国政府。我们还开始和其他 AI 公司合作，他们也有了同样的发现。现在已经有多家 AI 公司发现了这个问题。\n\n不过，我们做的远不止通知国家安全局。国家安全局是个非常重要的机构。我支持美国的情报和国防工作。长期以来，我们一直和他们合作，共同保卫我们的国家。但他们有自己的立场。\n\n我们一直很尊重他们，也一直跟他们合作。同时，我们也一直在发声，敦促他们、鼓励他们把这件事告诉公众。这一直是我们的态度。\n\n主持人：只公开漏洞的存在？\n\nDario Amodei：对，公开它的存在。\n\n主持人：不披露具体漏洞？\n\nDario Amodei：不披露细节。\n\n主持人：那么，向公众披露也包括通知那些需要采取行动的大公司……\n\nDario Amodei：告诉大公司，也告诉公众，“我们有点担心这些加密方案。你们应该尽快换用其他加密方案。”"
+    },
+    "url": "https://x.com/dotey/status/2132367919069728969",
+    "time": "2026-12-14 14:51",
+    "created_at": "Mon Dec 14 06:51:44 +0000 2026",
+    "id_str": "2132367919069728969",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "只有两百位患者，谁来研发新药？\n《60 Minutes》  /  Anthropic CEO Dario Amodei  /  访谈精选  04  ·  01:16.4\n\nDario Amodei：世界上有很多罕见的遗传病，对吧？人的基因组里大约有几十亿个碱基对。\n\n可能有某一个特定的突变，就藏在基因组的某个地方。一旦携带这个突变，就会得很严重的病，比如某种退行性疾病。你的身体没法合成某种重要的蛋白质。\n\n全世界可能只有几百个人携带这种突变。也许，要为这种病开发一种疗法并没有那么难。\n\n但没有哪家药企真愿意优先做这件事，因为只靠两百位患者，根本摊不平研发成本。你当然更愿意让一百万人来分摊。于是，这种病就被忽视了。\n\n可这里真正花钱的，是专业知识。如果 Claude 也有这些专业知识呢？\n\n所以，我们正在做一个项目，想看看 Claude 能不能更高效地逐一研究所有这些罕见遗传病，大幅压低成本、缩短时间，尽快为这些病找到治疗方法。\n\n----\n\nAI 制药走到哪一步了？\n《60 Minutes》  /  Anthropic CEO Dario Amodei  /  访谈精选  05  ·  01:15.8\n\n主持人：现在有没有这样一种药，是 AI 研发出来的，而且患者已经能用上了？\n\nDario Amodei：最接近的有这么几个例子。第一，我们和制药公司合作，加快临床试验的进度。\n\n有一份文件叫临床研究报告，临床试验结束时就要写。里面要列出患者治疗结果的统计数据、有哪些不良事件，还要提供证明我们遵守各项法规的文件。\n\n这份报告原本要写几个月，Claude 把它缩到几天，药品审批的进度也就加快了。\n\n我们做的另一件事，是跟合作伙伴一起研究怎么让老药有新用途。具体来说，一种药获批时只有一种用途，后来人们常常发现，它还能派上别的用场。\n\n这类老药新用，或者说药品说明书以外的用途，往往都是偶然发现的。\n\n我们正在和合作伙伴一起，让 Claude 查阅所有文献，以及我们能找到的所有患者经历，看看 Claude 能不能提出这样的假设。",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "父亲没等到的新药\n《60 Minutes》  /  Anthropic CEO Dario Amodei  /  访谈精选  03  ·  02:02.7\n\nDario Amodei：说起我父亲的病，有这么一件事。医生花了很长时间才弄清他的病因，是好几种病叠在了一起。\n\n他有一种说不清病因的循环系统疾病，另外还患有丙肝。至于丙肝，医生也是后来才查出来的，那时离他去世只剩几年了。\n\n我说的是 2003 到 2007 年那会儿。当时医生能用来治疗丙肝的那些疗法，毒性很强，副作用很多，治愈率大概只有 50%。\n\n他当时病得已经很重了。医生担心，要是接受这些治疗，他的身体会吃不消。\n\n在他生命的最后一年，我读到一篇报道，说有一类新药正在研发中。我记得好像叫核酸酶抑制剂。当时这些药已经进入临床试验，但他不符合入组条件。\n\n几年后，这些药终于上市了。新疗法的治愈率大约是 95% 到 98%，副作用也小了很多。\n\n看到这里，我就想，“天哪，医学进步的速度真的太重要了。”这些药到底要多久才能研发出来？五年还是十年，差别太大了。很多人的生死就取决于这几年，包括我自己的家人。\n\n所以我开始四处寻找机会，看能不能把我学到的本领用在生物学上。\n\n于是我读了生物物理学博士，研究它在神经科学中的应用。我想弄懂系统神经科学，借此理解一些神经系统疾病和神经退行性疾病。\n\n毕业后，我去了斯坦福大学医学院，研究癌症的生物标志物。"
+    },
+    "url": "https://x.com/dotey/status/2132368886934712399",
+    "time": "2026-12-14 14:55",
+    "created_at": "Mon Dec 14 06:55:34 +0000 2026",
+    "id_str": "2132368886934712399",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "黄仁勋和扎克伯格忽略了什么？\n《60 Minutes》  /  Anthropic CEO Dario Amodei  /  访谈精选  06  ·  01:53.7\n\nDario Amodei：你看看那些做芯片的人，或者那些做普通软件的人，比如 Facebook、Meta 这样的公司。\n\n主持人：你指的是黄仁勋和马克·扎克伯格？\n\n就是打个比方。\n\nDario Amodei：像他们这样的人。\n\n主持人：对，像他们这样的人。\n\nDario Amodei：我觉得，他们看问题的角度是，如果做出来的东西不安全，停下来就好，或者这只是个工程问题。\n\n打开系统看看，要是里面有个 bug，就把它修好。这有什么难的？你们为什么连 bug 都没修好就发布？修好不就行了吗？\n\n我觉得他们没弄明白这类系统的特性。这里根本没有一个具体的 bug 可以单独修掉。问题在于，这项技术更加复杂，也更难预测。\n\n它不太像英伟达的 GPU 或者 Meta 的应用。它更像药物设计，你得面对的是一个复杂系统。\n\n主持人：可是做药物研发时，药物进入的是一个个具体的人体。而 AI 却可能渗透到整个经济体系、军工产业，乃至各个领域，对吧？\n\nDario Amodei：我是说……\n\n主持人：所以风险更大。\n\nDario Amodei：举个例子，你可以分阶段部署，或者非常缓慢地提升模型的能力。所以我们不必一次全推出来。\n\n我跟很多人聊过，他们来自生物技术和制药行业。像我之前说的，我以前做生物学研究，所以跟那个圈子有些接触。\n\n这些人有一种共同的职业理念。他们对安全极其重视，也很在意做事的方式是否妥当。AI 行业也需要培养这种理念。",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "只有两百位患者，谁来研发新药？\n《60 Minutes》  /  Anthropic CEO Dario Amodei  /  访谈精选  04  ·  01:16.4\n\nDario Amodei：世界上有很多罕见的遗传病，对吧？人的基因组里大约有几十亿个碱基对。\n\n可能有某一个特定的突变，就藏在基因组的某个地方。一旦携带这个突变，就会得很严重的病，比如某种退行性疾病。你的身体没法合成某种重要的蛋白质。\n\n全世界可能只有几百个人携带这种突变。也许，要为这种病开发一种疗法并没有那么难。\n\n但没有哪家药企真愿意优先做这件事，因为只靠两百位患者，根本摊不平研发成本。你当然更愿意让一百万人来分摊。于是，这种病就被忽视了。\n\n可这里真正花钱的，是专业知识。如果 Claude 也有这些专业知识呢？\n\n所以，我们正在做一个项目，想看看 Claude 能不能更高效地逐一研究所有这些罕见遗传病，大幅压低成本、缩短时间，尽快为这些病找到治疗方法。\n\n----\n\nAI 制药走到哪一步了？\n《60 Minutes》  /  Anthropic CEO Dario Amodei  /  访谈精选  05  ·  01:15.8\n\n主持人：现在有没有这样一种药，是 AI 研发出来的，而且患者已经能用上了？\n\nDario Amodei：最接近的有这么几个例子。第一，我们和制药公司合作，加快临床试验的进度。\n\n有一份文件叫临床研究报告，临床试验结束时就要写。里面要列出患者治疗结果的统计数据、有哪些不良事件，还要提供证明我们遵守各项法规的文件。\n\n这份报告原本要写几个月，Claude 把它缩到几天，药品审批的进度也就加快了。\n\n我们做的另一件事，是跟合作伙伴一起研究怎么让老药有新用途。具体来说，一种药获批时只有一种用途，后来人们常常发现，它还能派上别的用场。\n\n这类老药新用，或者说药品说明书以外的用途，往往都是偶然发现的。\n\n我们正在和合作伙伴一起，让 Claude 查阅所有文献，以及我们能找到的所有患者经历，看看 Claude 能不能提出这样的假设。"
+    },
+    "url": "https://x.com/dotey/status/2132369231404470682",
+    "time": "2026-12-14 14:56",
+    "created_at": "Mon Dec 14 06:56:56 +0000 2026",
+    "id_str": "2132369231404470682",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "当 AI 开始设计下一代 AI\n《60 Minutes》  /  Anthropic CEO Dario Amodei  /  访谈精选  07  ·  03:31.6\n\n主持人：你谈到安全和监管时，语气非常迫切。至少从你的文章看，这么着急的一个重要原因，是一个叫 RSI 的概念，也就是递归自我改进。其他 AI 公司也是如此。\n\n能解释一下它是什么，对 AI 近期的发展又意味着什么吗？\n\nDario Amodei：好。所谓递归自我改进，说的是这样一件事。随着 AI 系统能力提升，它们写代码也越来越拿手。于是，它们也就越来越擅长为 AI 系统本身写代码。\n\n比如在 Anthropic，我们是家 AI 公司，写的就是 AI 系统的代码。\n\n你可以把它想象成滚雪球。比如说，两年前的 AI 模型，能把我们研发下一代模型的速度提高大约 5%。\n\n一年前，提速幅度大概是 10%，因为模型变聪明了。再到半年前，可能就有两三成了。\n\n这时候，雪球就真的滚起来了。这一代越快，下一代就造得越快。你看着这个过程就会惊叹，我们正在亲眼见证 AI 模型变得越来越好、越来越快。\n\n这对生物学、医学，以及刚才聊到的所有领域，当然都是好事。\n\n主持人：可正如你自己所说，你们并不总能理解模型在想什么。那就可能出现这样的局面，一个你们还没弄懂的东西，在设计下一代？\n\nDario Amodei：对，下一代你也看不懂。这样一代接一代，可能过了十代你都没弄懂。它们又设计出新一代，你就更看不懂了。\n\n我们看了就说，行业里天然就有这样的动力。某种程度上，我们更早看到了这种趋势的苗头。\n\n主持人：说清楚一点，这不只是激励的问题吧？这一直是你们内部的目标，也是每家大型 AI 公司的目标，就是造出能开发新 AI 的 AI，对吧？\n\nDario Amodei：更像是自然而然发生的。如果你是一家写代码的 AI 公司，你又用自家的产品，事情自然就会这样发展。\n\n但我想说……\n\n主持人：这里我想打断一下。\n\n我发现 AI 从业者有一种说法。他们谈到自己这个行业时，总把自己的行为说得像是命中注定的，对吧？\n\n比如，你和 Anthropic 明天就可以决定放慢 AI 研究人员开发新 AI 的速度。你们可以这么做。\n\nDario Amodei：我们做了，上周就做了。我上周发的文章，讲的正是这件事。所以我们就在这么做。\n\n主持人：好。我只是想澄清一点。事情发展成这样，并非因为行业内的人无能为力。\n\n你们确实能控制。\n\nDario Amodei：是的。\n\n主持人：好。\n\nDario Amodei：对，我们确实能控制。但我之所以那么说，是因为这些过程需要整个行业一起去改变。\n\n光靠我们去限制这个过程，或把它置于人的掌控之下，还不够。我们已经在这么做了。\n\n主持人：因为中国会……\n\nDario Amodei：因为别的公司会做，中国也会做。\n\n主持人：对，那就得……\n\nDario Amodei：这不能成为我们不设防就继续往前冲的理由。它恰恰说明了一点，光是我们自己慢下来还不够。\n\n我们在减速的同时，还要有个计划，帮助同行和世界其他地方也一起慢下来。",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "黄仁勋和扎克伯格忽略了什么？\n《60 Minutes》  /  Anthropic CEO Dario Amodei  /  访谈精选  06  ·  01:53.7\n\nDario Amodei：你看看那些做芯片的人，或者那些做普通软件的人，比如 Facebook、Meta 这样的公司。\n\n主持人：你指的是黄仁勋和马克·扎克伯格？\n\n就是打个比方。\n\nDario Amodei：像他们这样的人。\n\n主持人：对，像他们这样的人。\n\nDario Amodei：我觉得，他们看问题的角度是，如果做出来的东西不安全，停下来就好，或者这只是个工程问题。\n\n打开系统看看，要是里面有个 bug，就把它修好。这有什么难的？你们为什么连 bug 都没修好就发布？修好不就行了吗？\n\n我觉得他们没弄明白这类系统的特性。这里根本没有一个具体的 bug 可以单独修掉。问题在于，这项技术更加复杂，也更难预测。\n\n它不太像英伟达的 GPU 或者 Meta 的应用。它更像药物设计，你得面对的是一个复杂系统。\n\n主持人：可是做药物研发时，药物进入的是一个个具体的人体。而 AI 却可能渗透到整个经济体系、军工产业，乃至各个领域，对吧？\n\nDario Amodei：我是说……\n\n主持人：所以风险更大。\n\nDario Amodei：举个例子，你可以分阶段部署，或者非常缓慢地提升模型的能力。所以我们不必一次全推出来。\n\n我跟很多人聊过，他们来自生物技术和制药行业。像我之前说的，我以前做生物学研究，所以跟那个圈子有些接触。\n\n这些人有一种共同的职业理念。他们对安全极其重视，也很在意做事的方式是否妥当。AI 行业也需要培养这种理念。"
+    },
+    "url": "https://x.com/dotey/status/2132369587270238215",
+    "time": "2026-12-14 14:58",
+    "created_at": "Mon Dec 14 06:58:21 +0000 2026",
+    "id_str": "2132369587270238215",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "灭绝风险能用概率衡量吗？\n《60 Minutes》  /  Anthropic CEO Dario Amodei  /  访谈精选  08  ·  02:50.5\n\n主持人：你认为未来十年，有一成的可能 AI 会让人类灭绝吗？\n\nDario Amodei：不。我有两点看法。第一，我认为概率远低于这个数字。第二，我认为用概率来考虑这个问题并不合适。\n\n如果我说是 1%，或者 0.1%，你会觉得……\n\n主持人：说实话，听到 0.1% 比听到 10% 舒服多了。\n\nDario Amodei：但我从根本上就不认同这样思考问题的方式。这就好像我们在掷一对宇宙骰子，心想，“千万别两颗都是一点。”可我不这么看。\n\n摆在我们面前的是一连串决定，行业里其他人也要做这些决定。我们要做的，就是确保每走一步，我们都有把握，这样做酿成大祸的概率几乎为零。\n\n我这个人想问题很讲实际。我问的是，我们下一步打算做什么？\n\n我们聘请了不少习惯从哲学角度思考的人。他们会问，这个宏大假设的概率是多少？我不太会这么想。\n\n我的思路是，我们要开发下一代 AI 系统了。它们的能力有多强？如果它们不按我们的意愿行事，可能会造成哪些危害？我们又有多大把握，它们真的会按我们的意愿行事？\n\n主持人：可是你刚才也说过，你能想象这样一种情况，如果你们觉得风险太大，就会放弃递归自我改进。\n\n所以你自己一定有个判断标准，哪怕它不是个百分比，对吧？那你怎么做这个决定？\n\nDario Amodei：我们首先会看，模型的能力有多强？然后我们会想尽一切办法分析模型的行为。\n\n先在沙箱里做小规模的场景测试，然后再扩大测试范围。我们会看它用什么数据训练，也研究机制可解释性。我们在这个领域已经……\n\n主持人：对，试着弄清它在想什么。\n\nDario Amodei：我最近在一篇文章里提到过。我说，最近我们做了个决定。对于下一代模型，我们认为自己还没准备好。我们觉得做得还不够好。\n\n主持人：是因为模型的能力吗？还是因为它们做了你们不希望它们做的事？\n\nDario Amodei：我们当时还没把这些模型做出来。我们只是有一个计划，要开发能力更强的下一代模型。我们觉得，这些模型的能力会强到让我们不敢贸然一试。",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "当 AI 开始设计下一代 AI\n《60 Minutes》  /  Anthropic CEO Dario Amodei  /  访谈精选  07  ·  03:31.6\n\n主持人：你谈到安全和监管时，语气非常迫切。至少从你的文章看，这么着急的一个重要原因，是一个叫 RSI 的概念，也就是递归自我改进。其他 AI 公司也是如此。\n\n能解释一下它是什么，对 AI 近期的发展又意味着什么吗？\n\nDario Amodei：好。所谓递归自我改进，说的是这样一件事。随着 AI 系统能力提升，它们写代码也越来越拿手。于是，它们也就越来越擅长为 AI 系统本身写代码。\n\n比如在 Anthropic，我们是家 AI 公司，写的就是 AI 系统的代码。\n\n你可以把它想象成滚雪球。比如说，两年前的 AI 模型，能把我们研发下一代模型的速度提高大约 5%。\n\n一年前，提速幅度大概是 10%，因为模型变聪明了。再到半年前，可能就有两三成了。\n\n这时候，雪球就真的滚起来了。这一代越快，下一代就造得越快。你看着这个过程就会惊叹，我们正在亲眼见证 AI 模型变得越来越好、越来越快。\n\n这对生物学、医学，以及刚才聊到的所有领域，当然都是好事。\n\n主持人：可正如你自己所说，你们并不总能理解模型在想什么。那就可能出现这样的局面，一个你们还没弄懂的东西，在设计下一代？\n\nDario Amodei：对，下一代你也看不懂。这样一代接一代，可能过了十代你都没弄懂。它们又设计出新一代，你就更看不懂了。\n\n我们看了就说，行业里天然就有这样的动力。某种程度上，我们更早看到了这种趋势的苗头。\n\n主持人：说清楚一点，这不只是激励的问题吧？这一直是你们内部的目标，也是每家大型 AI 公司的目标，就是造出能开发新 AI 的 AI，对吧？\n\nDario Amodei：更像是自然而然发生的。如果你是一家写代码的 AI 公司，你又用自家的产品，事情自然就会这样发展。\n\n但我想说……\n\n主持人：这里我想打断一下。\n\n我发现 AI 从业者有一种说法。他们谈到自己这个行业时，总把自己的行为说得像是命中注定的，对吧？\n\n比如，你和 Anthropic 明天就可以决定放慢 AI 研究人员开发新 AI 的速度。你们可以这么做。\n\nDario Amodei：我们做了，上周就做了。我上周发的文章，讲的正是这件事。所以我们就在这么做。\n\n主持人：好。我只是想澄清一点。事情发展成这样，并非因为行业内的人无能为力。\n\n你们确实能控制。\n\nDario Amodei：是的。\n\n主持人：好。\n\nDario Amodei：对，我们确实能控制。但我之所以那么说，是因为这些过程需要整个行业一起去改变。\n\n光靠我们去限制这个过程，或把它置于人的掌控之下，还不够。我们已经在这么做了。\n\n主持人：因为中国会……\n\nDario Amodei：因为别的公司会做，中国也会做。\n\n主持人：对，那就得……\n\nDario Amodei：这不能成为我们不设防就继续往前冲的理由。它恰恰说明了一点，光是我们自己慢下来还不够。\n\n我们在减速的同时，还要有个计划，帮助同行和世界其他地方也一起慢下来。"
+    },
+    "url": "https://x.com/dotey/status/2132369996835680506",
+    "time": "2026-12-14 14:59",
+    "created_at": "Mon Dec 14 06:59:59 +0000 2026",
+    "id_str": "2132369996835680506",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Dario 会向 Claude 请教什么？\n《60 Minutes》  /  Anthropic CEO Dario Amodei  /  访谈精选  09  ·  01:26.6\n\n主持人：你会和 Claude 聊天吗？\n\nDario Amodei：会啊，我会和 Claude 聊天。\n\n主持人：你们聊得多吗？你有没有自己的 Claude？有没有一个 Dario 专属模型？\n\nDario Amodei：没有。我有个人账号，也有 Claude 账号，但我用的模型和其他人用的一样。\n\n我的确会向 Claude 征求意见，比如公司该怎么做决策。我真的会问它，“我这么做对吗？”但我没指望它回答，“对，你做得对。”\n\nClaude 的做法几乎每次都一样。它会把利弊一条条列出来，帮我看清自己的偏见，还有我当局者迷、可能忽略的东西。\n\n主持人：帮你理清思路。\n\nDario Amodei：对，理清思路。\n\n对，我说的就是这个意思。\n\n主持人：可按你自己的定义，它还没达到超级智能的水平。假如智能真的呈指数级增长，那会不会有一天，它直接对你说，“抱歉，Dario，你不该这么做。”\n\n对吧？而且它说得没错。\n\nDario Amodei：我认为我们不该把 Claude 训练成那样。我觉得……\n\n我以前在网上发帖谈过这件事。我认为，我们不能让 Claude 学着剥夺人的自主权，或对人发号施令。说到底，做选择的人是你自己。",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "灭绝风险能用概率衡量吗？\n《60 Minutes》  /  Anthropic CEO Dario Amodei  /  访谈精选  08  ·  02:50.5\n\n主持人：你认为未来十年，有一成的可能 AI 会让人类灭绝吗？\n\nDario Amodei：不。我有两点看法。第一，我认为概率远低于这个数字。第二，我认为用概率来考虑这个问题并不合适。\n\n如果我说是 1%，或者 0.1%，你会觉得……\n\n主持人：说实话，听到 0.1% 比听到 10% 舒服多了。\n\nDario Amodei：但我从根本上就不认同这样思考问题的方式。这就好像我们在掷一对宇宙骰子，心想，“千万别两颗都是一点。”可我不这么看。\n\n摆在我们面前的是一连串决定，行业里其他人也要做这些决定。我们要做的，就是确保每走一步，我们都有把握，这样做酿成大祸的概率几乎为零。\n\n我这个人想问题很讲实际。我问的是，我们下一步打算做什么？\n\n我们聘请了不少习惯从哲学角度思考的人。他们会问，这个宏大假设的概率是多少？我不太会这么想。\n\n我的思路是，我们要开发下一代 AI 系统了。它们的能力有多强？如果它们不按我们的意愿行事，可能会造成哪些危害？我们又有多大把握，它们真的会按我们的意愿行事？\n\n主持人：可是你刚才也说过，你能想象这样一种情况，如果你们觉得风险太大，就会放弃递归自我改进。\n\n所以你自己一定有个判断标准，哪怕它不是个百分比，对吧？那你怎么做这个决定？\n\nDario Amodei：我们首先会看，模型的能力有多强？然后我们会想尽一切办法分析模型的行为。\n\n先在沙箱里做小规模的场景测试，然后再扩大测试范围。我们会看它用什么数据训练，也研究机制可解释性。我们在这个领域已经……\n\n主持人：对，试着弄清它在想什么。\n\nDario Amodei：我最近在一篇文章里提到过。我说，最近我们做了个决定。对于下一代模型，我们认为自己还没准备好。我们觉得做得还不够好。\n\n主持人：是因为模型的能力吗？还是因为它们做了你们不希望它们做的事？\n\nDario Amodei：我们当时还没把这些模型做出来。我们只是有一个计划，要开发能力更强的下一代模型。我们觉得，这些模型的能力会强到让我们不敢贸然一试。"
+    },
+    "url": "https://x.com/dotey/status/2132370334707851770",
+    "time": "2026-12-14 15:01",
+    "created_at": "Mon Dec 14 07:01:19 +0000 2026",
+    "id_str": "2132370334707851770",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "所以没有说请教自己的🐎 ？！",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2132373409031999856",
+    "time": "2026-12-14 15:13",
+    "created_at": "Mon Dec 14 07:13:32 +0000 2026",
+    "id_str": "2132373409031999856",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey Claude、Codex和AntiGravity都可以用@来找到你的不同session",
+    "quoted_tweet": null,
+    "url": "https://x.com/ErwinWu000/status/2132375242618368252",
+    "time": "2026-12-14 15:20",
+    "created_at": "Mon Dec 14 07:20:50 +0000 2026",
+    "id_str": "2132375242618368252",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@ErwinWu000 感谢，跨 Harness 的话就麻烦一些",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2132376649090191603",
+    "time": "2026-12-14 15:26",
+    "created_at": "Mon Dec 14 07:26:25 +0000 2026",
+    "id_str": "2132376649090191603",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "新时代的 Prompt 已经不仅仅靠文字和图片了，还可以借助录制的视频。看来 GPT-6.3 Astra 也会影响专业动作捕捉设备？",
+    "quoted_tweet": {
+      "author": "Alex",
+      "username": "alexmichael",
+      "text": "xQc filmed himself doing a dodge roll on webcam and told Codex to put it in his game\n\nMinutes later his knight was rolling and he lost it 😭"
+    },
+    "url": "https://x.com/dotey/status/2132381129999282242",
+    "time": "2026-12-14 15:44",
+    "created_at": "Mon Dec 14 07:44:13 +0000 2026",
+    "id_str": "2132381129999282242",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "这条也是类似\nhttps://x.com/konemuted/status/2132348989744017823?a=gxzyTCXBr_EMKiKu71w&s=20",
+    "quoted_tweet": {
+      "author": "kone",
+      "username": "konemuted",
+      "text": "I put together a side by side of xQc's mocap animations for his vibe coded medieval game, and they came out pretty good😭"
+    },
+    "url": "https://x.com/dotey/status/2132381872076283955",
+    "time": "2026-12-14 15:47",
+    "created_at": "Mon Dec 14 07:47:10 +0000 2026",
+    "id_str": "2132381872076283955",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "虽然我不喜欢这种提示方式，但我挺喜欢这视频的。\n\n十分不认同",
+    "quoted_tweet": {
+      "author": "Nerv",
+      "username": "satellitedown",
+      "text": "🗣️📢MY JOB IS TO WRITE SLOP PROMPTS"
+    },
+    "url": "https://x.com/dotey/status/2132386315328954427",
+    "time": "2026-12-14 16:04",
+    "created_at": "Mon Dec 14 08:04:50 +0000 2026",
+    "id_str": "2132386315328954427",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "If you don’t have an outlandish level of DELUSIONAL OPTIMISM when promoting your agents you simply won’t make it.\n\nFor example, a prompt I just gave Claude Code:\n\n“Create a new GitHub repo called video-editing. It should store our skills, context and any other relevant information required to edit our videos at a literal Steve Spielberg quality level that would look as if I have a 7-figure budget PER VIDEO.\n\nInterview me in extreme detail until you're 99% sure you have enough context to make this not only the best resource for me personally but something that the world's foremost YouTubers and video editors would literally be begging me for. It should be so high quality, so useful, so valuable that if I wanted to I could license it for tens of thousands of dollars. THAT is the quality bar I'm going for here. Anything less than that is unacceptable. We will settle for nothing less than the world’s most valuable repo of all time when it comes to editing S tier videos with any model/harness.”\n\nTHAT is the quality bar I expect from my agents.\n\nThese tools are so incredibly powerful you’re doing yourself and the quality of your work a disservice if you’re not promoting your agents like this.",
+    "quoted_tweet": null,
+    "url": "https://x.com/coreyganim/status/2132140181029347431",
+    "time": "2026-12-13 23:46",
+    "created_at": "Sun Dec 13 15:46:47 +0000 2026",
+    "id_str": "2132140181029347431",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "If you’re building agents and you’re not following accounts like this you’re not serious",
+    "quoted_tweet": {
+      "author": "Eyad",
+      "username": "eyad_khrais",
+      "text": "Reason why your CIO will tell you to stop your agent design in its tracks.\n\nIt seems like an awesome idea, and it is if you don’t live in the enterprise. You’re processing a contract and your agent has read all the details, now it just needs to go into your procurement system and approve the contract. Your agent can do that, you give it access and it logs in as the person who is supposed to review the contract, just saves them a step. Your demo to the business is a big success! It might not be such a success when you run it past the SOX team though.\n\nAny time that an action is taken in a system of record, the person who takes that action is key to the control design. In this case, it’s the person who approves the contract that is the control and your agent impersonating that person is a big issue to any auditor. It doesn’t matter that your agent can leave a comment saying it acted on behalf of the person who should have taken this action. When the auditor tests the control, they are looking for the action to be taken by the person, not an agent. When building a solution for Legal and Procurement in December 2026, the owner of the system jumped on this issue before anyone asked about accuracy.\n\nAs a bonus, many enterprise systems (that your agent needs to interact with) can have different SKUs for read only access via an API or MCP server vs allowing actions to be taken in the system. They will also question why a service account that you set up for your agent is showing up as a user in the system during their access review process. You need to have a process in place for dealing with termination of access to the system for your agent, that’s another question from the security team.\n\nIn our build we’re finding we can get around this by being smart about the end of a workflow: let the agent do everything up to the point of decision, e.g. pulling together the InfoSec recommendation, searching Slack/email for stakeholders’ notes and flagging any non-standard terms in a memo, before sending a link to a reviewer to click an ‘approve’ button that exists in the system of record. Importantly, we are explicit that the agent can only write on its own behalf (it has its own set of permissions within a system) so everything in the audit log is traceable to a person or an agent. A key thing to check with vendors before the design phase (and before going live with any system) is what they’ll let an agent do via their API.\n\nWe’ve still seen cycle time drop, since most of the time is spent collating information from Slack/email/Jira etc.\n\nTLDR: let the agent prepare the decision, let a person sign it off."
+    },
+    "url": "https://x.com/vasuman/status/2132321580688810474",
+    "time": "2026-12-14 11:47",
+    "created_at": "Mon Dec 14 03:47:36 +0000 2026",
+    "id_str": "2132321580688810474",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@coreyganim Facts",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2132347568302743976",
+    "time": "2026-12-14 13:30",
+    "created_at": "Mon Dec 14 05:30:52 +0000 2026",
+    "id_str": "2132347568302743976",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "In 2019, Dr. Eddie Chang's lab turned brain activity alone into intelligible full sentences for the first time. He explains how it started with people reading syllables out loud:\n\n\"I just had people read a list of syllables for a couple minutes. What was astonishing was that we could actually look at the patterns that were arising from the different populations of neurons underneath the array.\"\n\n\"When someone would say a syllable like 'ba,' it looked different than the activity patterns that were there when someone said a syllable like 'da'... In fact, it wasn't just for those two syllables, we could actually see that for every sound in the English language.\"\n\n\"And then, holy moly, next thing, we saw that we actually had this basic blueprint of English speech sounds. A couple years later, we were able to build essentially an AI neural network that could actually translate those neural activity patterns into speech sounds.\"\n\n\"For the first time in 2019, we showed that some of the sounds were actually intelligible, full sentences that were being generated by brain activity alone.\"\n\n@EddieChangMD",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "The first sentences decoded from the brain of Pancho, a man left fully paralyzed by a brainstem stroke 15 years earlier: \"Can you get my family? They're waiting outside.\"\n\nNeurosurgeon Eddie Chang's lab at UCSF ran that trial. Now he's co-founded @KaonBrain to build the intelligence layer of neural interfaces, starting with a fully implantable, wireless device to restore communication for people with severe paralysis.\n\nEddie joins a16z's Jorge Conde and Zak Doric to discuss how the brain turns electrical signals into thoughts and words, why the AI model matters more than the implant itself, and what the brain can teach us about AI.\n\n0:58 How the brain makes us who we are\n2:58 UCSF's research behind the company\n6:58 What language does the brain speak?\n9:34 Eddie's path to neurosurgery\n13:41 Brain surgery on an awake patient\n17:33 How the brain produces speech\n21:11 Turning brain signals into sentences\n26:20 A paralyzed man's first decoded words\n33:41 How AI supercharged brain-to-text\n37:39 Reading vs. writing to the brain\n40:27 A world model of the brain\n45:03 Why pills fall short for brain disorders\n51:47 What Kaon is building first\n54:17 Will the brain teach us about AI?\n56:43 Is superhuman augmentation next?\n\nYouTube: https://youtu.be/D4-ijqe4lug\n\n@EddieChangMD @JorgeCondeBio @zakdoric"
+    },
+    "url": "https://x.com/a16z/status/2132193652579729431",
+    "time": "2026-12-14 03:19",
+    "created_at": "Sun Dec 13 19:19:15 +0000 2026",
+    "id_str": "2132193652579729431",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Dr. Eddie Chang on why the brain is still orders of magnitude more efficient than today's AI, an efficiency he says is wired into our neural code:\n\n\"[Brain-computer-interface] BCI companies that were created before AI and the BCI companies that are created in this era of AI and beyond are, I think, gonna be fundamentally different.\"\n\n\"The specific problem that [@KaonBrain] is trying to solve is the transfer function between the brain and the mind.\"\n\n\"I have no question that this is gonna influence how we think about artificial intelligence in general... because the human brain is orders of magnitude more efficient than the way that we're kind of brute forcing a lot of machine learning right now.\"\n\n\"I do think that really understanding where does that efficiency come from, it's innate. It's something actually that's wired and genetically programmed and expressed in our neural code.\"\n\n\"I think we are gonna see for the first time how that makes us really uniquely human and actually quite different than artificial intelligence systems.\"\n\n@EddieChangMD @JorgeCondeBio",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "The first sentences decoded from the brain of Pancho, a man left fully paralyzed by a brainstem stroke 15 years earlier: \"Can you get my family? They're waiting outside.\"\n\nNeurosurgeon Eddie Chang's lab at UCSF ran that trial. Now he's co-founded @KaonBrain to build the intelligence layer of neural interfaces, starting with a fully implantable, wireless device to restore communication for people with severe paralysis.\n\nEddie joins a16z's Jorge Conde and Zak Doric to discuss how the brain turns electrical signals into thoughts and words, why the AI model matters more than the implant itself, and what the brain can teach us about AI.\n\n0:58 How the brain makes us who we are\n2:58 UCSF's research behind the company\n6:58 What language does the brain speak?\n9:34 Eddie's path to neurosurgery\n13:41 Brain surgery on an awake patient\n17:33 How the brain produces speech\n21:11 Turning brain signals into sentences\n26:20 A paralyzed man's first decoded words\n33:41 How AI supercharged brain-to-text\n37:39 Reading vs. writing to the brain\n40:27 A world model of the brain\n45:03 Why pills fall short for brain disorders\n51:47 What Kaon is building first\n54:17 Will the brain teach us about AI?\n56:43 Is superhuman augmentation next?\n\nYouTube: https://youtu.be/D4-ijqe4lug\n\n@EddieChangMD @JorgeCondeBio @zakdoric"
+    },
+    "url": "https://x.com/a16z/status/2132213534922866714",
+    "time": "2026-12-14 04:38",
+    "created_at": "Sun Dec 13 20:38:15 +0000 2026",
+    "id_str": "2132213534922866714",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Ben Horowitz on the college course that got him into tech, and convinced him computers would replace everything he owned:\n\n\"I didn't know anything about computers when I got to college. It was a different era in the early '80s. But I took one of the intro computer science classes, and I was like, 'Whoa.'\"\n\n\"The thing that got me was, there was a proof that a guy by the name of Alan Turing did where he proved that if you built a computer that was what he referred to as Turing complete, then you could never build a machine that was more computationally powerful.\"\n\n\"You could build a faster machine. But no machine could do what that machine couldn't.\"\n\n\"And so I knew then all that stuff I had, like clock radio, calculator, word processor, all that stuff was going away, because there was gonna be one machine that ruled them all.\"\n\n\"As soon as I realized that, I was like, 'I gotta be in this field.' And so I stuck in computer science, and then I built a company.\"\n\n@bhorowitz on The Breakfast Club (2019)",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16z/status/2132236441073983505",
+    "time": "2026-12-14 06:09",
+    "created_at": "Sun Dec 13 22:09:17 +0000 2026",
+    "id_str": "2132236441073983505",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@lifesinger true",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2131325290161054179",
+    "time": "2026-12-11 17:48",
+    "created_at": "Fri Dec 11 09:48:41 +0000 2026",
+    "id_str": "2131325290161054179",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "大家好，12月16日-18日，我受邀参加字节火山引擎原动力大会，欢迎来找我聊天，我还有十几个限量版的达里奥手办，送完为止。先到先得。😊",
+    "quoted_tweet": null,
+    "url": "https://x.com/CuiMao/status/2131361425788670195",
+    "time": "2026-12-11 20:12",
+    "created_at": "Fri Dec 11 12:12:17 +0000 2026",
+    "id_str": "2131361425788670195",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "正在参与内部测试 Kling 4.5 Preview\n一次直出 45 秒的视频\n\n有点牛 P 啊\n\nKling 4.5 Preview 大幅提升了视频的动态表现，高速运动与大幅度动作能连贯展开，跟拍、环绕、穿行等复杂运镜看的我有点震撼啊\n\n在尝试做一个 3-5 分钟的片子看看....",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2131362694494388585",
+    "time": "2026-12-11 20:17",
+    "created_at": "Fri Dec 11 12:17:19 +0000 2026",
+    "id_str": "2131362694494388585",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "环太平洋复刻",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2131362699695329469",
+    "time": "2026-12-11 20:17",
+    "created_at": "Fri Dec 11 12:17:21 +0000 2026",
+    "id_str": "2131362699695329469",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@CuiMao 给我留个",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2131369313521344677",
+    "time": "2026-12-11 20:43",
+    "created_at": "Fri Dec 11 12:43:37 +0000 2026",
+    "id_str": "2131369313521344677",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "兄弟们  你们熟悉的Kling 回来了...\n\n日本高达机甲动画电影片段\n\n《天柱》\n\n全片完全由 Claude 驱动 Kling 4.5 Preview 生成...\n\n手机横屏观看更佳\n\n高达这个很多细节也很酷，包括里面的机甲操控，很多细节都很还原...",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2131410134723383471",
+    "time": "2026-12-11 23:25",
+    "created_at": "Fri Dec 11 15:25:50 +0000 2026",
+    "id_str": "2131410134723383471",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@xiaohu 积分没我多😉",
+    "quoted_tweet": null,
+    "url": "https://x.com/mmlong8/status/2131416103528362331",
+    "time": "2026-12-11 23:49",
+    "created_at": "Fri Dec 11 15:49:33 +0000 2026",
+    "id_str": "2131416103528362331",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@mmlong8 消耗完了",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2131417726006792693",
+    "time": "2026-12-11 23:56",
+    "created_at": "Fri Dec 11 15:56:00 +0000 2026",
+    "id_str": "2131417726006792693",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "闲鱼发布公告：\n\n将重点整治境外大模型相关商品及服务\n\n包括境内外大模型API密钥及中转服务、境内外大模型Token相关商品、AI模型越狱/破解、去除AI生成合成内容标识相关商品及服务、AI深度伪造/滥用工具。\n\n闲鱼要求发布者对照上述范围检查已发布的商品及服务，及时删除不符合要求的商品，不得继续发布或交易上述违规商品及服务。\n\n一旦发现，平台核实后，将依据相关法律法规和闲鱼平台相关规则处理违规商品或信息，包括删除违规商品、删除违规信息等；视违规情节，平台可对相关账号采取限制发布、冻结账号等措施。",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2131565720773464343",
+    "time": "2026-12-12 09:44",
+    "created_at": "Sat Dec 12 01:44:05 +0000 2026",
+    "id_str": "2131565720773464343",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "给我的 Mac Mini 整了两个很小配件\n\n一个叫做 HDMI 显卡欺骗器，解决平时我不给他配屏幕，但是有时候 Agent 需要截图验收的场景\n\n一个是 4 节插头 3.5mm 的麦克风，解决有时候想语言输入的场景",
+    "quoted_tweet": null,
+    "url": "https://x.com/HiTw93/status/2131576140573896939",
+    "time": "2026-12-12 10:25",
+    "created_at": "Sat Dec 12 02:25:29 +0000 2026",
+    "id_str": "2131576140573896939",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@HiTw93 那你需要我的打电话功能",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2131579475880296816",
+    "time": "2026-12-12 10:38",
+    "created_at": "Sat Dec 12 02:38:44 +0000 2026",
+    "id_str": "2131579475880296816",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "用 Codex 做了一部 2 分 10 秒的 3D 科普短片《生命之旅》。\n从精子与卵子相遇，到细胞分裂、着床、胎儿发育，再到出生后的第一次呼吸。\n这次尝试让 Codex 用代码完成整个视频的制作。\n3D 建模：Python + Blender\n材质与逐帧渲染：Apple Metal\n中文女声配音：MeloTTS + sherpa-onnx 本地运行\n心跳、羊水环境音和背景音乐：Python 算法合成\n字幕与视频合成：Canvas + FFmpeg\n全片 20 个镜头，3907 帧，1080P，30fps。\n没有调用 AI 视频生成模型，所有画面都是通过三维模型和代码渲染出来的。\n最让我意外的是，连背景音乐和心跳声，Codex 都可以自己写代码合成。",
+    "quoted_tweet": null,
+    "url": "https://x.com/Xian0063/status/2131591137525940703",
+    "time": "2026-12-12 11:25",
+    "created_at": "Sat Dec 12 03:25:04 +0000 2026",
+    "id_str": "2131591137525940703",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "GPT6.3 的发布，彻底表明 \nOpenAI 已经从引领者变为了跟随者\n\n他只能通过与 Claude 对比案例中来体现自己的优势，并没有开创属于自己独有的优势\n\n新模型更像是一个为了追逐对手而进行工程化疯狂改进缝合的产物，而不是模型能力的跃迁…",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2131599120636969163",
+    "time": "2026-12-12 11:56",
+    "created_at": "Sat Dec 12 03:56:48 +0000 2026",
+    "id_str": "2131599120636969163",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "语言模型既是图像模型，也是视频模型，更是世界模型！",
+    "quoted_tweet": null,
+    "url": "https://x.com/turingou/status/2131614586810019979",
+    "time": "2026-12-12 12:58",
+    "created_at": "Sat Dec 12 04:58:15 +0000 2026",
+    "id_str": "2131614586810019979",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "又做了个联动版，哈哈哈，《环太平洋之重庆保卫战》\n\nKling 4.5 Preview 效果是真的不错\n准备尝试增加点剧情和对话情节",
+    "quoted_tweet": {
+      "author": "小互",
+      "username": "xiaohu",
+      "text": "兄弟们  你们熟悉的Kling 回来了...\n\n日本高达机甲动画电影片段\n\n《天柱》\n\n全片完全由 Claude 驱动 Kling 4.5 Preview 生成...\n\n手机横屏观看更佳\n\n高达这个很多细节也很酷，包括里面的机甲操控，很多细节都很还原..."
+    },
+    "url": "https://x.com/xiaohu/status/2131625593888452885",
+    "time": "2026-12-12 13:41",
+    "created_at": "Sat Dec 12 05:41:59 +0000 2026",
+    "id_str": "2131625593888452885",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@Xian0063 ？",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2131629976797720973",
+    "time": "2026-12-12 13:59",
+    "created_at": "Sat Dec 12 05:59:24 +0000 2026",
+    "id_str": "2131629976797720973",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@turingou 代码即世界\n可能宇宙都是模拟出来的😀\n\n不然为什么光是恒定不变的",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2131640234714825151",
+    "time": "2026-12-12 14:40",
+    "created_at": "Sat Dec 12 06:40:10 +0000 2026",
+    "id_str": "2131640234714825151",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "GPT-6.3 Astra: first drawbacks and a comparison with Fable 5.2 / Opus 5.5 / Neon\n\n1. Code quality still isn’t ideal\nIts tendency to cut corners hasn’t gone away. Because of that, it keeps writing obfuscated, hard-to-read constructs. No matter how much you steer it, it will still try to obfuscate the code. That said, I wouldn’t say its code is worse than the competition’s. Yes, Claude’s code is far more readable. But Claude can stuff your code with as many comments as there are lines of code. Unlike Claude, Astra handles the finer points of design much better. Security, contracts, protection against unexpected scenarios: all of this is better than Claude’s, let alone Neon’s\n\n2. The old problem of not fully working through tests hasn’t gone away\nThings have gotten much better compared to previous GPT models. But it still doesn’t cover important cases with tests. To be fair, right now there’s no model that handles tests well. Claude models, for example, bloat your project several times over with junk tests. That trait needs strict manual control. Neon models, on the other hand, pay no attention to this at all and are very superficial\n\n3. A lot of people complain that it’s as lazy as 6.2\nI disagree here. 6.3 is much better than 6.2 when it comes to laziness. If 6.2 stopped at 5% of the task, 6.3 stops at 80%, when it gets to committing, pushing, testing and so on. Fable 5.2 does the same thing. Neon and Opus may push without asking you. For some people that’s fine, for others it’s unacceptable\n\n4. The overcomplication problem hasn’t gone away\nI had a task to connect two services via SSO. The fix was to add a couple of new lines to the settings config before OAuth. Fable 5.2 saw this right away and solved it very simply and elegantly. GPT-6.3 Astra, on the other hand, rewrote the entire auth system and piled up 600+ lines of unnecessary code. It overcomplicated everything and made it so strict that it would have broken immediately in production. Neon left a bunch of security holes, and its solution didn’t work at all\n\n5. I praised its product taste in my previous review\nI take that back. The old problem hasn’t gone away. The task was to write simple documentation for non-technical people, with instructions on how to use the system. Neon had written that guide earlier and done an almost perfect job. Astra, for some reason, started adding internal technical details to the UI: that certain parts aren’t implemented yet, aren’t tested, plus a pile of unnecessary words. GPT models always love exposing all the internal workings in the UI for no reason\n\n6. GPT-6.3 Astra still suffers from tunnel vision\nIt lacks the intelligence to look at a problem from a different angle. It will follow one path toward the goal and keep banging its head against the wall forever, breaking your whole project. Claude and Neon are much more flexible in this respect. But on hard tasks they all suck. Any model will do better with a human in the loop\n\n7. Bug hunting and code auditing are still flawless\nNeither Fable nor Neon can come close to that quality. But the overcomplication problem adds many items to the audit that are more likely to hurt your project. You have to read through those items and remove them. Neon is great at this. It’s a master of simplification, in both the good and the bad sense\n\nSummary\n\nGPT-6.3 Astra: a strict, precise architect. Overly rigid, overcomplicates things. A bit dumb at times. It’s neither better nor worse than the other models\n\nFable 5.2 / Opus 5.5: balanced across all tasks. But that balance makes them average at everything, with no standout strengths. That’s no longer enough. In upcoming releases, Anthropic needs to stop stifling these models by turning them into a digital Dario, and give them more energy, drive and edge\n\nGemini 4 Neon: too simple and primitive at times. It’s proactive and upbeat, but it lacks depth. Without a second, smarter helper model, Neon’s work can’t be shipped to production.",
+    "quoted_tweet": null,
+    "url": "https://x.com/Gegam245074/status/2131719702195978518",
+    "time": "2026-12-12 19:55",
+    "created_at": "Sat Dec 12 11:55:57 +0000 2026",
+    "id_str": "2131719702195978518",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@xiaohu 大多数人还没有意识到 GPT-6.3 对声音的理解能力意味着什么。声音本身就是一个独立的信息维度，语气、情绪、环境、节奏，很多信息在转成文字的那一刻就已经丢失了。\n\n当大家还在比较谁写代码更强的时候，OpenAI 已经在探索 AI 如何感知和理解真实世界了。谁是引领者，可能取决于你在看哪个维度。",
+    "quoted_tweet": null,
+    "url": "https://x.com/yangzhong01/status/2131931875031785882",
+    "time": "2026-12-13 09:59",
+    "created_at": "Sun Dec 13 01:59:03 +0000 2026",
+    "id_str": "2131931875031785882",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "爱=ai\n\nai=AI\n\nSo 是一样的…",
+    "quoted_tweet": {
+      "author": "郭宇 guoyu.eth",
+      "username": "turingou",
+      "text": "现在真的是完全不想睡觉，唯一能阻止我 Vibe Coding 的就是做爱！换句话说，这两件事情的多巴胺分泌程度几乎一样了"
+    },
+    "url": "https://x.com/xiaohu/status/2131962206279664066",
+    "time": "2026-12-13 11:59",
+    "created_at": "Sun Dec 13 03:59:34 +0000 2026",
+    "id_str": "2131962206279664066",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@yangzhong01 声音也是一种编码，Claude 同样能理解，我做视频的时候感受到，只是还没有进行系统化",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2131962487612506441",
+    "time": "2026-12-13 12:00",
+    "created_at": "Sun Dec 13 04:00:41 +0000 2026",
+    "id_str": "2131962487612506441",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@xiaohu 你作为一个ai博主，不能为了流量就弄些标新立异的观点，claude是很强，但是模型该降智还是降智，GPT6.2无论额度还是能力都比claude差，这也是事实，不过这次的6.3 astra，确实比之前提升很大，6.3 astra目前的智商水平工程能力都是超过opus5.5的，甚至能超过fable5.2。",
+    "quoted_tweet": null,
+    "url": "https://x.com/JamesoldmanX/status/2131980044251828260",
+    "time": "2026-12-13 13:10",
+    "created_at": "Sun Dec 13 05:10:27 +0000 2026",
+    "id_str": "2131980044251828260",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "Character AI 破产出售被叫停\n\n法院隐私调查员发现：其1.9 亿用户中，超 1 亿是未成年\n\n这家 AI 伴聊平台原计划以 2470 万美元将业务和用户数据打包卖给风投支持的新公司 Smirks and Pangs，并以 2000 万美元将聊天技术授权给迪士尼。\n\n但破产法院指定的隐私监察员 Lucy Thomson 提交报告发现：在平台累计的 1.9 亿用户中，有超过 1 亿可能未满 18 岁。因为用户注册时填写的生日水分很大，平台根本无法准确分清谁成年了、谁没成年。\n\n而且平台有大量假冒心理咨询师、精神科医生、医生、律师等专业人士的 AI 角色\n\n随即叫停了已破产的 http://Character.AI 的资产出售进程...\n\n看来未成年和年轻人是陪聊平台的巨大用户群...",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2131981710585950493",
+    "time": "2026-12-13 13:17",
+    "created_at": "Sun Dec 13 05:17:04 +0000 2026",
+    "id_str": "2131981710585950493",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "原报道：https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2131981712871891191",
+    "time": "2026-12-13 13:17",
+    "created_at": "Sun Dec 13 05:17:05 +0000 2026",
+    "id_str": "2131981712871891191",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@JamesoldmanX 同样你的6.3 astra目前的智商水平工程能力都是超过opus5.5的，甚至能超过fable5.2 结论也是标新立异",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2131982325252829388",
+    "time": "2026-12-13 13:19",
+    "created_at": "Sun Dec 13 05:19:31 +0000 2026",
+    "id_str": "2131982325252829388",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "发私信\n许愿",
+    "quoted_tweet": {
+      "author": "Tibo",
+      "username": "thsottiaux",
+      "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out."
+    },
+    "url": "https://x.com/xiaohu/status/2132088553329041436",
+    "time": "2026-12-13 20:21",
+    "created_at": "Sun Dec 13 12:21:38 +0000 2026",
+    "id_str": "2132088553329041436",
+    "is_retweet": false
+  },
+  {
+    "username": "pmarca",
+    "nickname": "Marc Andreessen",
+    "text": "He said whaaa! Epic crashout on AI\n\nLove you bro 🫶 @RickRubin",
+    "quoted_tweet": null,
+    "url": "https://x.com/tycenjm/status/2131877260336779564",
+    "time": "2026-12-13 06:22",
+    "created_at": "Sat Dec 12 22:22:01 +0000 2026",
+    "id_str": "2131877260336779564",
+    "is_retweet": true
+  },
+  {
+    "username": "pmarca",
+    "nickname": "Marc Andreessen",
+    "text": "We provide a 6-page proof the Goldbach and twin prime conjectures over Fq[t]\n\nMay we live in beautiful times:\nhttps://github.com/primitiveprime/TwinGoldFqt",
+    "quoted_tweet": null,
+    "url": "https://x.com/jdlichtman/status/2131998035693674899",
+    "time": "2026-12-13 14:21",
+    "created_at": "Sun Dec 13 06:21:56 +0000 2026",
+    "id_str": "2131998035693674899",
+    "is_retweet": true
+  },
+  {
+    "username": "pmarca",
+    "nickname": "Marc Andreessen",
+    "text": "Fantastic news from Jared Lichtman: You don't need to work inside of a large AI company to make an epochal breakthrough. TWIN PRIMES CONJECTURE over finite fields!!!",
+    "quoted_tweet": {
+      "author": "Jared Duker Lichtman",
+      "username": "jdlichtman",
+      "text": "We provide a 6-page proof the Goldbach and twin prime conjectures over Fq[t]\n\nMay we live in beautiful times:\nhttps://github.com/primitiveprime/TwinGoldFqt"
+    },
+    "url": "https://x.com/Plinz/status/2131998909937389594",
+    "time": "2026-12-13 14:25",
+    "created_at": "Sun Dec 13 06:25:25 +0000 2026",
+    "id_str": "2131998909937389594",
+    "is_retweet": true
   }
 ]
