@@ -745,5 +745,857 @@
     "created_at": "Wed Dec 16 11:31:05 +0000 2026",
     "id_str": "2133162998428778650",
     "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit @aleabitoreddit Serenity, I tend to agree with you regarding photonics section grow. What are your 5 most favourite for the next 2 years or so?",
+    "quoted_tweet": null,
+    "url": "https://x.com/GalV19634050/status/2133082905790300475",
+    "time": "2026-12-16 14:12",
+    "created_at": "Wed Dec 16 06:12:50 +0000 2026",
+    "id_str": "2133082905790300475",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "NFA, my personal 5 are $COHR / $SIVE. One established player with an unholy amount of diversification for Photonlink ($20B+ LTA already) \n\nAnd in Sivers with $1.5-$2B annual laser capacity to fill up, qualification cycle player. \n\n$AXTI for InP substrate + GaAs substrate ramp. \n\n$SOI for silicon photonics upstream monopoly.  \n\n$TSEM as a foundry with already long term visibility.  \n\n_\n\nIf $AAOI just financed their growth correctly, they'd be #1 at this valuation by a longshot, but management decisions have been infuriating.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2133085027705770138",
+    "time": "2026-12-16 14:21",
+    "created_at": "Wed Dec 16 06:21:16 +0000 2026",
+    "id_str": "2133085027705770138",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "Nothing about future prices, but I think $AAOI is a good lesson to public AI companies that how you finance growth matters just as much as underlying demand in this environment. \n\nAOI is a $2.8B company with: \n\n- $1.5B minimum 800G minimum comment for 2027 alone\n- $700m laser commitments for 2028-2029 (CPO/NPO)\n- $1B-$1.5B in new 1.6T LTAs\n- $10B+ in 4 year demand forecasted from 1 hyperscaler alone\n\nFrom just 1-2 quarters (with likely more coming). \n\nAs of December, customers were pressuring AOI to expand capacity faster. With additional tailwinds, like potential restrictions on 3.2T+ on Innolight / Eoptolink / Chinese companies that should give premiums to Western supply chains. \n\nThe underlying demand for optics and margin expansions looks  riduclous on paper, relative to valuations\n\nAnd it's a great read through on all the lasers, InP substrates, TIAs, DSPs, needed for all that transceiver fulfillment. \n\nBut compared to Coherent being financed through their own cash flow / $NVDA private placements / customer prepayments.  \n\nLumentum being financed $NVDA private placements / hyperscalers paying for capacity expansion / prepayments.  \n\nIt's frankly disappointing to look at AOI and see them transferring expansion risks to public markets, by repeatedly diluting -> running ATM offerings.\n\nEven AOI relies on prepayments to secure upstream component supply; but can't get them for their own laser/transceiver expansion. \n\nI think companies like $NBIS that moved to 100%+ capex prepayments starting Q3; companies like $COHR (with customer prepayments); certain laser suppliers (with customer equity investments for expansion); got this right. \n\nHow AI companies finance growth is going to be extremely selective moving forward in 2027 and it will probably be a large part of how public markets value companies (along with who the counterparty demand are coming from eg. hyperscalers).",
+    "quoted_tweet": {
+      "author": "jian",
+      "username": "Jianc_c",
+      "text": "@aleabitoreddit @GalV19634050 aaoi $10 stock"
+    },
+    "url": "https://x.com/aleabitoreddit/status/2133094156968874102",
+    "time": "2026-12-16 14:57",
+    "created_at": "Wed Dec 16 06:57:32 +0000 2026",
+    "id_str": "2133094156968874102",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "Including optics, I think we'll see acceleration in certain AI-adjacent bottlenecks despite valuation declines: \n\n- We're seeing increasing optical pump laser bottlenecks (eg. $CIEN confirmed price hikes + constraints recently) along with ceramics. \n\nWith players like RF Materials (327260) in KR that was speculated to be sole source to $LITE; heavily exposed to this sector.  RF also cited rising material costs, so you can go upstream further. \n\n- $TSM 10% mature node price hikes recently (Powerchip also following suit for 2027).  \n\n- MLCC pricing increase per Murata (Nikkei today), getting hiked further via distributors. \n\n- Glass cloth up 12-14% M/M (shortages across the board) for certain types. \n\n- Memory packaging substrates getting hiked further (eg. 15% for DDR5) despite certain DRAM spot declining. \n\n- And related ABF adjacent discussions into 2032 now (5Y from 2028), moreso demand visibility but they're also getting price hiked into 2027. \n\n- If you look at traditional PCB price hikes for some Taiwanese suppliers it's looks very silly. \n\nSo we'll likely see a divergence in certain components acceleration despite the overall selloff. \n\nWhen you're seeing LTAs in 2032 for ABF, LTAs into 2030 for UHP lasers, LTAs extending into 2035 for certain memory types; and then the look at the components used for them, implied durability of demand for those also gets extended (eg. InP substrates)\n\nOf course some bottlenecks ease over time, so capacity expansion dynamics are really nuanced. \n\nBut for ones that are hard to substitute out, I don't quite think it's all over in 2027 like what markets are indiscriminately pricing in now.\n\nAnd of course there's going to be newfound demand for stuff like GaAs substrates for certain VCSEL in 2028; glass substrates past 2028; and new supply chain bottlenecks emerge like maybe SOA idk. \n\nBut I expect nuances for more established ones will pronounced as certain earnings continue to accelerate.",
+    "quoted_tweet": {
+      "author": "Serenity",
+      "username": "aleabitoreddit",
+      "text": "Depends on sector; from what I’m seeing biotech discovery like $IAM and cybersecurity/PQC like $LAES or EMemory has outperformed.\n\nSpaceX supply chains I’ve tracked outperformed, while more popular space names AST/Planet Labs and others seem to be cratering.\n\nPhysical AI supply chains have shown signs of recovery, as seen with Agility, Taiwanese/Korean component suppliers, while the most interesting companies are still private.\n\nBut vast majority of the market as seen with bigger names from Netflix/Uber have seen multi-month selling, digital assets/certain fintech have seen a crash, compute buildout supply chains has been a disaster to watch.\n\n$NVDA collapsing 50% in the past 2 months this is pretty crazy, with some of their supply chains going down more\n\nYear end dynamics certainly accelerates selloffs from certain higher beta losers with tax harvesting. \n\nSubstantial parts of it feels like short term basket narrative trading + capitulation + deleveraging, over fundamental growth (with real risks involved, such as self-fulfilling issues with financing) \n\nSlap microfilm, cybersecurity onto Kodak and it gets added to the post quantum cryptography narrative.\n\nSlap “compute buildout” onto any stock that’s adjacent and you see further selling despite further acceleration.\n\nMarket is kinda swing trader + turn your brain off narrative trade heaven since nuances are going to be missed.\n\nBut in terms of underlying demand curves for next few years despite valuation collapse: \n\nI’d argue photonics still remains #1, largely dependent on how they finance growth.\n\nLong term robotics and space is where the future is heading."
+    },
+    "url": "https://x.com/aleabitoreddit/status/2133108103407362424",
+    "time": "2026-12-16 15:52",
+    "created_at": "Wed Dec 16 07:52:57 +0000 2026",
+    "id_str": "2133108103407362424",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit @aleabitoreddit  What  happened to XFab ? Still holding it , is it 2028 play ?",
+    "quoted_tweet": null,
+    "url": "https://x.com/TomaszDawi98421/status/2133108756649295882",
+    "time": "2026-12-16 15:55",
+    "created_at": "Wed Dec 16 07:55:33 +0000 2026",
+    "id_str": "2133108756649295882",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "I think $XFAB suffered from the broader AI selloff, and they have exposure to the automaker downturn (which I expect to reverse). \n\n$NVTS agreed to prepay XFAB $100m for SiC manufaturing expansion in the US yesterday; so it's a clearer upstream exposure to Nvidia's 800V push now. Compared to speculative mapping I did originally regarding Navitas being a customer. \n\nGovernments were also subsidizing their MEMS/photonics expansion (photonixfab + CPO); while they trade at .64 book value and heavy under-utilization. \n\nI think they hinted something adjacent to $GOOGL OCS architectures as a design win, but volume production is in 2028. \n\nMultiple things going for them 2028 onward; but no clue how markets want to price in recovery risk ahead of time.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2133113146940531076",
+    "time": "2026-12-16 16:13",
+    "created_at": "Wed Dec 16 08:13:00 +0000 2026",
+    "id_str": "2133113146940531076",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. \n\n-> STM announced the acquisition of Almae laser manufacturing capabilities today (a tiny EU optical company)\n\n-> Then goes and signs multi billion dollar laser agreement with Amazon LOL\n\nAnd... this is why I like $SIVE implications, when they say they're scaling to $1.5 - $2B in laser capacity. I did say hyperscaler procurement for lasers would accelerate. \n\nWe'll see what gets announced later but this is exciting!",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2133115598767014310",
+    "time": "2026-12-16 16:22",
+    "created_at": "Wed Dec 16 08:22:44 +0000 2026",
+    "id_str": "2133115598767014310",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit Was there an IQE link with STM?",
+    "quoted_tweet": null,
+    "url": "https://x.com/MrImpossibpez6/status/2133116131837608278",
+    "time": "2026-12-16 16:24",
+    "created_at": "Wed Dec 16 08:24:51 +0000 2026",
+    "id_str": "2133116131837608278",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit Great to see news like this in the optical space. Are you concerned about the prospect of $SIVE. being acquired at this valuation? Even a serious premium on the acquisition wouldn't be near the valuation we hope to see in coming years. Thanks",
+    "quoted_tweet": null,
+    "url": "https://x.com/JClaydog/status/2133118728615121200",
+    "time": "2026-12-16 16:35",
+    "created_at": "Wed Dec 16 08:35:10 +0000 2026",
+    "id_str": "2133118728615121200",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "Regarding this news, it's more that future growth implications on tiny laser suppliers are massive, since Almae was a tiny French company doing €10M annually. \n\nThen $STM buys it and goes and signs a multi-billion dollar CW laser agreement with $AMZN after buying its manufacturing capabilities. \n\nI wouldn't be surprised if companies like $SMTC are exploring acquiring Sivers, but I'd personally $SIVE to remain independent. \n\nEspecially if Amazon was the likely hyperscaler that approached $SIVE for 100mW lasers (hyperscalers definitely multisource)\n\nThe implications are moreso that tiny optical companies can scale to few billion in hyperscaler contracts if executed correctly. \n\nStrategic implications are just enormous on upstream laser companies.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2133122308092899579",
+    "time": "2026-12-16 16:49",
+    "created_at": "Wed Dec 16 08:49:24 +0000 2026",
+    "id_str": "2133122308092899579",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@MrImpossibpez6 $STM has internal epitaxy planned, so likely no $IQE here.\n\n$ALRIB and $AIXA are likely two beneficiaries in terms of STM’s expansion plans.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2133138197282799773",
+    "time": "2026-12-16 17:52",
+    "created_at": "Wed Dec 16 09:52:32 +0000 2026",
+    "id_str": "2133138197282799773",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit @aleabitoreddit THE CEO of POET had ALMAE on his desktop as a folder 1 year ago and they are also with lumilens who is suppliying  one of the top four hyperscalers, my guess it is aws...",
+    "quoted_tweet": null,
+    "url": "https://x.com/bxby_kush/status/2133144173037445557",
+    "time": "2026-12-16 18:16",
+    "created_at": "Wed Dec 16 10:16:17 +0000 2026",
+    "id_str": "2133144173037445557",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "So it's more nuanced: $STM looks like it's vertically integrating their own optical engine capabilities; Almae is doing a manufacturing transfer to $STM where STM expands laser capacity themselves. \n\n$POET was sourcing lasers from Almae. So now it's likely that $POET sources lasers from $STM. \n\nRather than $STM using $POET.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2133154607165739449",
+    "time": "2026-12-16 18:57",
+    "created_at": "Wed Dec 16 10:57:45 +0000 2026",
+    "id_str": "2133154607165739449",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "I think today's acquisition + subsequent Amazon multi-billion dollar LTA shows why the world's most strategically valuable + scalable companies sit inside upstream laser companies. \n\nThe vertical integration trend is unholy following $MRVL + $LITE. \n\nOmniVision -> Buys Casela for $1.2 Billion for 75mW, 100mW, 200mW capabilities in December (Chinese laser company with $5.6m 2025 revenue, valued at $279M in June):\n\nCombines TIAs, drivers + CW lasers into one company.\n\n$STM -> Buys Almae (70mW, 100mW) CW licenses + manufacturing capabilities in December for $300m ($11.9M in 2025 revenue):\n\nCombines modulators, TIAs, PDs, PIC design/testing, packaging + now CW lasers. \n\nThe hilarious thing was Almae was valued closer to ~$56m last year, but licensing their CW IP/manufacturing process commands much higher valuations than their actual business (not including their 100G EML side to Accelink)\n\nSince $STM proceeded to sign a multi-billion dollar contract agreements with AWS afterward for CW lasers (before they even have meaningful capacity online or qualified). \n\nAnd that multi-billion dollar Amazon deal as a speculative model generates ~$350m -> $700m revenue annually (off ~45%-50% gross margins). \n\n_\n\nAlso for the people saying $LITE / $COHR is now competing with $STM:\n\n$LITE / $COHR are focusing heavily toward 400mW+ and higher ranges, Coherent's $20B LTA was grounded in 400mW as on example. \n\nLower range, sure; but it's more likely Almae has 70mW-100mW CW lasers capabilities, and 200mW in development. But STM could head in that direction. \n\nTLDR:\n\n- Even likely before production qualification or capacity comes online, hyperscalers are signing multi-billion dollar LTAs just to secure future laser capacity coming online in a bottleneck. \n\n- Hyperscalers multi-source so this would likely be a growing trend for other suppliers \n\n- Upstream laser suppliers are more strategically valuable than what markets are pricing in, given either vertical integration potential + or potential to scale revenue independently (if they have financing for capacity expansion).",
+    "quoted_tweet": {
+      "author": "Serenity",
+      "username": "aleabitoreddit",
+      "text": "Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. \n\n-> STM announced the acquisition of Almae laser manufacturing capabilities today (a tiny EU optical company)\n\n-> Then goes and signs multi billion dollar laser agreement with Amazon LOL\n\nAnd... this is why I like $SIVE implications, when they say they're scaling to $1.5 - $2B in laser capacity. I did say hyperscaler procurement for lasers would accelerate. \n\nWe'll see what gets announced later but this is exciting!"
+    },
+    "url": "https://x.com/aleabitoreddit/status/2133165183002648984",
+    "time": "2026-12-16 19:39",
+    "created_at": "Wed Dec 16 11:39:46 +0000 2026",
+    "id_str": "2133165183002648984",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "LOL $JBL: FY27 AI-related revenue growth from +54% -> +92%\n\nUnholy guidance for their supply chain, where's the supposed AI slowdown?",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2133194978893722015",
+    "time": "2026-12-16 21:38",
+    "created_at": "Wed Dec 16 13:38:10 +0000 2026",
+    "id_str": "2133194978893722015",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "Trendforce: “EML and CW-DFB LD Chips Become Strategic Assets in the AI Era\n\n“Demand Set to Reach 4.95 Billion Units by 2031”, with CW DFBs making up 4.071B of that. \n\n$SIVE capacity expansion plan to 300m CW DFB lasers ($1.5-$2B annual laser capacity off 100mW blend), starts to make a lot more sense when you look at overwhelming demand projections?\n\nAlso, what a beautiful exponential looking chart to show the nuances of upstream laser supplier growth… despite moderating AI capex.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2133222552076243411",
+    "time": "2026-12-16 23:27",
+    "created_at": "Wed Dec 16 15:27:44 +0000 2026",
+    "id_str": "2133222552076243411",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit Can we stop posting about stuff like it matters In the current market environment? These are tiny details while there is a bear market going on. To be honest, these posts are extremely frustrating to read while the sky is falling",
+    "quoted_tweet": null,
+    "url": "https://x.com/I_Am_Bloateds/status/2133225144092967421",
+    "time": "2026-12-16 23:38",
+    "created_at": "Wed Dec 16 15:38:02 +0000 2026",
+    "id_str": "2133225144092967421",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "Current market environment is genuinely depressing for me too; believe me I'm not having much fun watching $NVDA sell off 50% along with everything around it. \n\nBut I have my own thesis that certain AI supply chains will see acceleration in spite of overall AI capex fears and finance tightening. And that markets miss that nuance. \n\nHaving Trendforce show 30x+ demand for CW lasers to 4B+ units into 2031 (which is substantially more aggressive than other research projections I've seen) does show that certain upstream optics demand is showing an exponential demand curve.\n\nEspecially with $AMZN multi-billion CW laser LTAs with $STM today (and I think this hyperscaler trend continues to accelerate). \n\nThere were also other negative posts questioning whether there's Chinese CW laser overflooding in the face of capacity expansion, and these Trendforce projections do address that.  \n\nNear-term I agree it doesn't really mean much in the face of market mechanics; but as companies continue to report earnings I personally do think things turn around in the long horizon.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2133228467995214188",
+    "time": "2026-12-16 23:51",
+    "created_at": "Wed Dec 16 15:51:14 +0000 2026",
+    "id_str": "2133228467995214188",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "$GOOGL just unveiled Gemini Titanium today for cyberdefense. \n\nThink we'll see a lot more domain specific frontier models emerge as seen with Titanium. \n\nBut nice to see Google team cooking vs. $ANT and OpenAI lately.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2133242861177200915",
+    "time": "2026-12-17 00:48",
+    "created_at": "Wed Dec 16 16:48:26 +0000 2026",
+    "id_str": "2133242861177200915",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit Sadly stock price looks dead until further notice 😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/allany888/status/2133243005364547909",
+    "time": "2026-12-17 00:49",
+    "created_at": "Wed Dec 16 16:49:00 +0000 2026",
+    "id_str": "2133243005364547909",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "Tbh, $AMZN is probably my favorite mag7 company since they can cut an overwhelming amount of opex with physical AI / AI, without figuring out scaling revenue from it like others. \n\nBut I'm not really sure why market doesn't like $GOOGL, frontier models are starting to get competitive with the labs; starting external TPU sales... \n\nI don't think Google has announced this yet, but they'll likely monetize Gemini down the road with ads (this was in new hiring pages). \n\nSo that might potentially be a catalyst",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2133245767708189072",
+    "time": "2026-12-17 00:59",
+    "created_at": "Wed Dec 16 16:59:59 +0000 2026",
+    "id_str": "2133245767708189072",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Ethereum’s Hegotá devnet-0 is live! \n\nOur first devnet testing post-quantum readiness across both the EL and CL\n\n- PQ transactions via leanSPHINCS\n- EOA migration away from ECDSA\n- PQ key registration for validators and builders",
+    "quoted_tweet": null,
+    "url": "https://x.com/terencechain/status/2132451055992791395",
+    "time": "2026-12-14 20:22",
+    "created_at": "Mon Dec 14 12:22:05 +0000 2026",
+    "id_str": "2132451055992791395",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@valkenburgh current open models (and closed models) are already sufficient to meet every educational need",
+    "quoted_tweet": null,
+    "url": "https://x.com/pourteaux/status/2132503188762685803",
+    "time": "2026-12-14 23:49",
+    "created_at": "Mon Dec 14 15:49:14 +0000 2026",
+    "id_str": "2132503188762685803",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "I notice a significant tier difference between opus/fable's ability to educate me about how crazy complicated frontier math and cryptography primitives work and that of GLM/deepseek\n\nit's getting closer and closer to being the only thing I use closed models for\n\nand from the perspective of a society that wants to be able to meaningfully participate in frontier math/science/tech, that's a very important type of education!",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2132513250122313868",
+    "time": "2026-12-15 00:29",
+    "created_at": "Mon Dec 14 16:29:13 +0000 2026",
+    "id_str": "2132513250122313868",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "I made this post on EthMag: Ethereum should settle on a target security level of 160 bits:\n\nhttps://ethereum-magicians.org/t/why-160-bits-should-be-ethereums-long-term-security-level/30775\n\nBeing able to not change parameters for a very long time is good for people and applications relying on the chain. 128 bits is not guaranteed to be future-proof, especially with the risk of AI-driven cryptanalysis advances going further than we think. Going above 128 bits has a cost; once we rip that bandaid off, we might as well get a lot out of it. Hence, 160 bits.\n\nWe already made this decision for leanSPHINCS and leanXMSS (the PQAI signature schemes), and we're making it for leanVM this month. So at this point, we are already locked in to either eventually upgrade other parts of Ethereum to 160 bits, or have inconsistent security levels.\n\nThis post argues that we should just upgrade other parts of Ethereum to 160 bit security, and make that Ethereum's long-term global security level. Not super urgently. Not today. But whenever we get around to making the next big revamp to some particular part of Ethereum, revamp it to be 160 bit secure along the way.\n\nThe main cost is ~25-50% greater data size and compute cost in some circumstances. In many cases, 40 byte hashes instead of 32 bytes. IMO very absorbable, especially given that in many cases AI-driven optimizations have already given us that level of size *reduction* over the last two months.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2132623515660779926",
+    "time": "2026-12-15 07:47",
+    "created_at": "Mon Dec 14 23:47:23 +0000 2026",
+    "id_str": "2132623515660779926",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Have been slowly improving lunarproxy lately (local AI proxy that does various privacy stuff incl zkapi so you can use remote models without revealing who the request came from)\n\nhttps://github.com/vbuterin/lunarproxy\n\nThis is what it looks like to use. Still very alpha software!",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2132693883742249316",
+    "time": "2026-12-15 12:27",
+    "created_at": "Tue Dec 15 04:27:00 +0000 2026",
+    "id_str": "2132693883742249316",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "For this reason, I think the concept of a rewriter is very insufficient for anonymization. Though a local-LLM prompt guard *is* a very good idea if you just care about not accidentally sending confidential info!\n\nIf you want anonymization, my current view is that you should just locally use qwen4:35b, and then that model can call into other more powerful models as a tool.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2132693892076318835",
+    "time": "2026-12-15 12:27",
+    "created_at": "Tue Dec 15 04:27:02 +0000 2026",
+    "id_str": "2132693892076318835",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "For the question \"why this and not TEE inference\", one very practical answer is: \"so far, all the closed models don't support TEE inference, except some limited support for enterprise customers\". I personally think this is shameful, but it's today's reality, and if you can't hide the content of a request from the provider, then the next best thing is to hide its origin - which is what lunarproxy optimizes for.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2132693894207070707",
+    "time": "2026-12-15 12:27",
+    "created_at": "Tue Dec 15 04:27:02 +0000 2026",
+    "id_str": "2132693894207070707",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "why dont you spend your time improving eth you goofy fucking moron",
+    "quoted_tweet": {
+      "author": "vitalik.eth",
+      "username": "VitalikButerin",
+      "text": "Have been slowly improving lunarproxy lately (local AI proxy that does various privacy stuff incl zkapi so you can use remote models without revealing who the request came from)\n\nhttps://github.com/vbuterin/lunarproxy\n\nThis is what it looks like to use. Still very alpha software!"
+    },
+    "url": "https://x.com/0xPeter/status/2132695502131237073",
+    "time": "2026-12-15 12:33",
+    "created_at": "Tue Dec 15 04:33:25 +0000 2026",
+    "id_str": "2132695502131237073",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@0xPeter brah, zkapi is using ethereum\n\nmaybe you should use a local qwen4:35b rewriter proxy to augment your mockery with higher-quality world knowledge?",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2132696581002670130",
+    "time": "2026-12-15 12:37",
+    "created_at": "Tue Dec 15 04:37:43 +0000 2026",
+    "id_str": "2132696581002670130",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "local qwen as the front door, bigger models called as tools. love this setup. but realistically, what hardware does a normal user need to run it today?",
+    "quoted_tweet": {
+      "author": "vitalik.eth",
+      "username": "VitalikButerin",
+      "text": "Have been slowly improving lunarproxy lately (local AI proxy that does various privacy stuff incl zkapi so you can use remote models without revealing who the request came from)\n\nhttps://github.com/vbuterin/lunarproxy\n\nThis is what it looks like to use. Still very alpha software!"
+    },
+    "url": "https://x.com/0x_nun/status/2132697392235593786",
+    "time": "2026-12-15 12:40",
+    "created_at": "Tue Dec 15 04:40:56 +0000 2026",
+    "id_str": "2132697392235593786",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "I normally only run remote models in a sandbox that's scoped to a directory specific to the project, so it doesn't see my private file paths\n\nthough granted there's currently a leak where it sees the current working directory and that's enough to deanonymize\n\nshould probably add to monkeybox ( https://github.com/vbuterin/monkeybox ) a mode where it exposes the current directory as just being home",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2132698564983947371",
+    "time": "2026-12-15 12:45",
+    "created_at": "Tue Dec 15 04:45:36 +0000 2026",
+    "id_str": "2132698564983947371",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@0x_nun We're getting to the point where even a medium-spec laptop can run it fast enough that it's not the bottleneck.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2132700402726609017",
+    "time": "2026-12-15 12:52",
+    "created_at": "Tue Dec 15 04:52:54 +0000 2026",
+    "id_str": "2132700402726609017",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin Can zkAPI credits be bought without KYC? If the payment rail links back to me, the Tor part doesn't save much.",
+    "quoted_tweet": null,
+    "url": "https://x.com/lorenzo_madeit/status/2132703230547173721",
+    "time": "2026-12-15 13:04",
+    "created_at": "Tue Dec 15 05:04:08 +0000 2026",
+    "id_str": "2132703230547173721",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin Why not just use e2ee models via Near/Maple/Venice? Don't trust it? \n\nI'm also working on something bigger around this idea, but with a private computer to go along with it.",
+    "quoted_tweet": null,
+    "url": "https://x.com/TomZarebczan/status/2132705953866768665",
+    "time": "2026-12-15 13:14",
+    "created_at": "Tue Dec 15 05:14:57 +0000 2026",
+    "id_str": "2132705953866768665",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@TomZarebczan for using models that don't have TEE inference available",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2132714305560973432",
+    "time": "2026-12-15 13:48",
+    "created_at": "Tue Dec 15 05:48:09 +0000 2026",
+    "id_str": "2132714305560973432",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@lorenzo_madeit yes that's kinda the whole point\n\nand each individual channel payment is (thanks to zk magic) unlinked from every other payment",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2132714471596704051",
+    "time": "2026-12-15 13:48",
+    "created_at": "Tue Dec 15 05:48:48 +0000 2026",
+    "id_str": "2132714471596704051",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@sol_caramel ok monkeybox has that mode now, --private",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2132742655457239208",
+    "time": "2026-12-15 15:40",
+    "created_at": "Tue Dec 15 07:40:48 +0000 2026",
+    "id_str": "2132742655457239208",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@GuyZys the biggest skeleton in the closet that very few people are even trying to solve right now is imo verifying lack of backdoors in a model\n\n(or, if possible, somehow fine tuning in a way that destroys backdoors that we presently know how to make)",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2132871886925357378",
+    "time": "2026-12-16 00:14",
+    "created_at": "Tue Dec 15 16:14:19 +0000 2026",
+    "id_str": "2132871886925357378",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@GuyZys I think risks from the agent doing the wrong thing via tool use should be mitigated primarily by doing almost all agent stuff inside sandboxes (eg. I have https://github.com/vbuterin/monkeybox )",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2132872115020038389",
+    "time": "2026-12-16 00:15",
+    "created_at": "Tue Dec 15 16:15:13 +0000 2026",
+    "id_str": "2132872115020038389",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Reminder that glamsterdam will enable ~3x gas limit rise.\n\nPQAI signatures will be considerably bigger and more expensive - only temporarily until 8288/leanPCS is here, but still - and so one valuable benefit of glam is that it sets us up to easily absorb this increase.",
+    "quoted_tweet": {
+      "author": "terence",
+      "username": "terencechain",
+      "text": "PQAI has taken up most of our attention lately, but let’s not forget to celebrate Glamsterdam, which just finalized on Hoodi! 🥳\n\nLast testnet down. Mainnet next, targeting January\n\nHuge shoutout to everyone who made this happen!"
+    },
+    "url": "https://x.com/VitalikButerin/status/2132980134206656588",
+    "time": "2026-12-16 07:24",
+    "created_at": "Tue Dec 15 23:24:27 +0000 2026",
+    "id_str": "2132980134206656588",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "GPT-6.3 can guess your phone password from a video\n\nThink of how many surveillance cameras have recorded you typing in your passwords\n\nThe singularity is here, privacy is dead",
+    "quoted_tweet": {
+      "author": "Intelligence (DesignArena)",
+      "username": "Intelligence_ai",
+      "text": "GPT-6.3 Astra can guess your phone password from a video.\n\nIn 4 out of 5 videos taken with the phone screen completely obscured, 6.3 Astra guessed the correct password within its first 10 tries."
+    },
+    "url": "https://x.com/AISafetyMemes/status/2133084070946930989",
+    "time": "2026-12-16 14:17",
+    "created_at": "Wed Dec 16 06:17:27 +0000 2026",
+    "id_str": "2133084070946930989",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@AISafetyMemes Alright, let's assume perfect informational symmetry: everyone knows everything about everyone else. What problems do you see in such a world?",
+    "quoted_tweet": null,
+    "url": "https://x.com/FayazsalimMoha/status/2133089364481814976",
+    "time": "2026-12-16 14:38",
+    "created_at": "Wed Dec 16 06:38:30 +0000 2026",
+    "id_str": "2133089364481814976",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@FayazsalimMoha @AISafetyMemes https://vitalik.eth.limo/general/2025/04/14/privacy.html",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2133097445446009116",
+    "time": "2026-12-16 15:10",
+    "created_at": "Wed Dec 16 07:10:36 +0000 2026",
+    "id_str": "2133097445446009116",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "There are countermeasures, but the problem is that anything defensive is bottlenecked by wide adoption but anything offensive can be deployed haphazardly\n\nHopefully it's clearer now why making top-end AI capabilities progress even faster is not in fact the pro-freedom position.",
+    "quoted_tweet": {
+      "author": "AI Notkilleveryoneism Memes ⏸️",
+      "username": "AISafetyMemes",
+      "text": "GPT-6.3 can guess your phone password from a video\n\nThink of how many surveillance cameras have recorded you typing in your passwords\n\nThe singularity is here, privacy is dead"
+    },
+    "url": "https://x.com/VitalikButerin/status/2133098391324459202",
+    "time": "2026-12-16 15:14",
+    "created_at": "Wed Dec 16 07:14:22 +0000 2026",
+    "id_str": "2133098391324459202",
+    "is_retweet": false
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "https://x.com/i/article/2132885397906837504",
+    "quoted_tweet": null,
+    "url": "https://x.com/drfeifei/status/2132898744165392806",
+    "time": "2026-12-16 02:01",
+    "created_at": "Tue Dec 15 18:01:02 +0000 2026",
+    "id_str": "2132898744165392806",
+    "is_retweet": false
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "We believe open-source AI is essential to enabling the next generation of scientific discoveries.\n\nProud to have @drfeifei and @theworldlabs team helping shape that future.",
+    "quoted_tweet": {
+      "author": "Fei-Fei Li",
+      "username": "drfeifei",
+      "text": "https://x.com/i/article/2132885397906837504"
+    },
+    "url": "https://x.com/AMD/status/2132899350799909310",
+    "time": "2026-12-16 02:03",
+    "created_at": "Tue Dec 15 18:03:27 +0000 2026",
+    "id_str": "2132899350799909310",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "As advances in AI race forward, and questions of access, safety, and accountability grow louder and more widespread, I find myself reflecting on the history of open science, and the future for AI models. As an AI scientist and researcher all my career, but also an entrepreneur and a chief scientist, I believe there must be a broader strategy that balances between private development and public oversight of AI models that offers tiered access to frontier technology to create a strong public lane for researchers and stakeholders outside of the big labs—creating an ecosystem where AI can be studied, run and built on. \n\nTime is of the essence. \n\nHow we get this done right will play a decisive role in unlocking the incredible human creativity and innovation in studying AI as a science, and using AI for all sciences, but also in governing and addressing the safety and security concerns of this powerful technology, for us and all of our future generations.\n\nhttps://drfeifei.substack.com/p/could-you-patent-the-sun-why-ai-must",
+    "quoted_tweet": null,
+    "url": "https://x.com/drfeifei/status/2132907169934942436",
+    "time": "2026-12-16 02:34",
+    "created_at": "Tue Dec 15 18:34:31 +0000 2026",
+    "id_str": "2132907169934942436",
+    "is_retweet": false
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "Open scholarship is academia’s core advantage. At @StanfordHAI, we begin with openness – in the research we conduct and in the models, datasets, software, benchmarks, and educational resources we share.",
+    "quoted_tweet": {
+      "author": "Fei-Fei Li",
+      "username": "drfeifei",
+      "text": "https://x.com/i/article/2132885397906837504"
+    },
+    "url": "https://x.com/StanfordHAI/status/2132913963528831173",
+    "time": "2026-12-16 03:01",
+    "created_at": "Tue Dec 15 19:01:31 +0000 2026",
+    "id_str": "2132913963528831173",
+    "is_retweet": true
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "A significant advance in Shakespeare scholarship discovered by a historian using Fable 5.2, just in case you thought sciences were the only field that would have a flow of new innovation.",
+    "quoted_tweet": {
+      "author": "Benjamin Breen",
+      "username": "ResObscura",
+      "text": "I can now announce a major new Shakespeare find! On Friday, I used Fable 5.2 and a digitized archive to locate a 1593 legal case suing a young William Shakespeare for debt — alongside Richard Burbage, the actor who would later play Hamlet. More here: https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack"
+    },
+    "url": "https://x.com/emollick/status/2133244264406823139",
+    "time": "2026-12-17 00:54",
+    "created_at": "Wed Dec 16 16:54:01 +0000 2026",
+    "id_str": "2133244264406823139",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "That was fast \n\nan open source alternative to Skydive just dropped \n\nhttps://github.com/Steelman-Labs/open-skydive\n\nin case you aren't paying $200 a month for ChatGPT",
+    "quoted_tweet": {
+      "author": "OpenAI",
+      "username": "OpenAI",
+      "text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere."
+    },
+    "url": "https://x.com/godofprompt/status/2133192669014958396",
+    "time": "2026-12-16 21:28",
+    "created_at": "Wed Dec 16 13:28:59 +0000 2026",
+    "id_str": "2133192669014958396",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "just a silicon proxy",
+    "quoted_tweet": {
+      "author": "EP",
+      "username": "eptwts",
+      "text": "my unpopular opinion is that computer use is a band-aid solution...\n\nit's a temporary solution for agents to interact with interfaces built for humans \n\nspending 20x more tokens so that your agent can control visuals for a task that could've been done through terminal is dumb\n\nthere is of course good use-cases for it, like for people with disabilities to be able to use a computer, or bypassing anti-bot systems\n\nbut all in all, it is still ultimately a temporary solution"
+    },
+    "url": "https://x.com/godofprompt/status/2133202786783572175",
+    "time": "2026-12-16 22:09",
+    "created_at": "Wed Dec 16 14:09:12 +0000 2026",
+    "id_str": "2133202786783572175",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "https://godofprompt.ai/subscribe",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133207292182945860",
+    "time": "2026-12-16 22:27",
+    "created_at": "Wed Dec 16 14:27:06 +0000 2026",
+    "id_str": "2133207292182945860",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "If you are generating product motion graphics, thank me later  \n\nhttps://godofprompt.ai/prompt-library/product-commercial-in-code-driven-motion-graphics",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133208403417977245",
+    "time": "2026-12-16 22:31",
+    "created_at": "Wed Dec 16 14:31:31 +0000 2026",
+    "id_str": "2133208403417977245",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Don't explain the same task to ChatGPT ever again.\n\nGrok Bot just started turning routines into reusable scripts. Same job, twice as fast, and 30% fewer tokens on complex tasks, per xAI's own announcement.\n\nMost of us do the opposite. Every Monday you re-explain the report. Every morning you re-paste the format for the client update. The model starts from zero each time, and you pay for it in tokens and in mistakes.\n\nYou can build the same thing by hand in Claude or ChatGPT. Do the task once, then run this:\n\n\"Turn the task we just did into a reusable template I can run every time without explaining it again.\n\n- List what changes each run (inputs) and what never changes (rules, tone, format)\n- Write the template with clear slots for the inputs, in [BRACKETS]\n- Add the exact output format, including length and structure\n- Add 3 checks you must run before giving me the result, based on mistakes you made or almost made today\n- End with a one-line instruction I can paste with new inputs to run it\"\n\nSave it as a project instruction or a custom GPT. Next week the whole job is one paste.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133216107813372279",
+    "time": "2026-12-16 23:02",
+    "created_at": "Wed Dec 16 15:02:07 +0000 2026",
+    "id_str": "2133216107813372279",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@godofprompt Never re-explaining the same task to ChatGPT again is a massive time saver",
+    "quoted_tweet": null,
+    "url": "https://x.com/AILibrary1/status/2133220551170855041",
+    "time": "2026-12-16 23:19",
+    "created_at": "Wed Dec 16 15:19:47 +0000 2026",
+    "id_str": "2133220551170855041",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@godofprompt do the saved scripts stay editable, or do you have to reteach it when the report format changes?",
+    "quoted_tweet": null,
+    "url": "https://x.com/themacintoshkid/status/2133220607110324318",
+    "time": "2026-12-16 23:20",
+    "created_at": "Wed Dec 16 15:20:00 +0000 2026",
+    "id_str": "2133220607110324318",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "GPT-6.3 Astra (Max) is the new #1 on the Arena 3D Leaderboard with 2070 pts, +156 pts ahead of #2 Claude Fable 5.2 (xHigh)!\n\nIt also reshapes the 3D Pareto frontier at a median cost of $9.42 per task, 22.5% lower than Fable’s $12.16. The model scores +214 pts higher than its predecessor, GPT-6.2 Astra (Max), which ranks #6 with 1856 pts.\n\nGPT-6.3 Astra excels in highly realistic, complex and creative generations. See 90 examples below in thread, along with its Pareto frontier placement and a category comparison with Fable 5.2 (xHigh). Dive in.\n\nCongrats again to the @OpenAI team on this huge release!",
+    "quoted_tweet": null,
+    "url": "https://x.com/arena/status/2133233688385318922",
+    "time": "2026-12-17 00:11",
+    "created_at": "Wed Dec 16 16:11:59 +0000 2026",
+    "id_str": "2133233688385318922",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "The best way to use AI to learn is Jane Street’s Socratic Tutor skill.\n\nInstead of learning by reading large blobs of text, you learn by answering and slowly upping your knowledge from what you know.\n\nBeen using it for 4hrs every week now. Aeons better than 99% of teachers.",
+    "quoted_tweet": null,
+    "url": "https://x.com/deedydas/status/2133234052027342865",
+    "time": "2026-12-17 00:13",
+    "created_at": "Wed Dec 16 16:13:26 +0000 2026",
+    "id_str": "2133234052027342865",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "AGI is already having an incredible impact on all fields not just software. \n\nLook at the strides in history by @ResObscura",
+    "quoted_tweet": {
+      "author": "Benjamin Breen",
+      "username": "ResObscura",
+      "text": "I can now announce a major new Shakespeare find! On Friday, I used Fable 5.2 and a digitized archive to locate a 1593 legal case suing a young William Shakespeare for debt — alongside Richard Burbage, the actor who would later play Hamlet. More here: https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack"
+    },
+    "url": "https://x.com/garrytan/status/2133234439698416061",
+    "time": "2026-12-17 00:14",
+    "created_at": "Wed Dec 16 16:14:58 +0000 2026",
+    "id_str": "2133234439698416061",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@themacintoshkid with the template version, yes. change the format section once and every run after uses the new one",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133236729700036665",
+    "time": "2026-12-17 00:24",
+    "created_at": "Wed Dec 16 16:24:04 +0000 2026",
+    "id_str": "2133236729700036665",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@AILibrary1 and every re-explain is a fresh chance for it to get the format wrong",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133236796687556993",
+    "time": "2026-12-17 00:24",
+    "created_at": "Wed Dec 16 16:24:20 +0000 2026",
+    "id_str": "2133236796687556993",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@garrytan @ResObscura shakespeare getting sued for debt is the most relatable thing an ai has found",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133237528723345681",
+    "time": "2026-12-17 00:27",
+    "created_at": "Wed Dec 16 16:27:15 +0000 2026",
+    "id_str": "2133237528723345681",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@deedydas tell it to hold the answer until you've guessed twice. that's where it sticks",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133237649301492125",
+    "time": "2026-12-17 00:27",
+    "created_at": "Wed Dec 16 16:27:43 +0000 2026",
+    "id_str": "2133237649301492125",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@arena $9.42 per task is the stat i'd actually screenshot",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133237738140811469",
+    "time": "2026-12-17 00:28",
+    "created_at": "Wed Dec 16 16:28:05 +0000 2026",
+    "id_str": "2133237738140811469",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Your next assistant has its own email address and costs $20 a month.\n\nChatGPT Plus users can now give their dot its own inbox. On Plus, Pro and Business, the dot can also email people on your behalf and get replies.\n\nUseful, and only as good as the rules you give it.\n\nBefore you switch it on, give it rules:\n\n\"You're going to handle email for me. Here are your rules. Ask me questions first if any of them are unclear.\n\n- You may reply on your own to: scheduling, confirmations, simple info requests, newsletters I want summarized\n- Always draft and wait for me on: money, prices, refunds, deadlines, promises, complaints, legal, or anything emotional\n- Never: accept a meeting time I haven't approved, share files, or reply to someone I've never emailed before\n- Tone: short, friendly, no exclamation marks, sign off as [name]\n- Every evening send me a digest: what you sent, what you're holding for me, and anything that looked off\"\n\nStart strict. Loosen one rule a week once you trust it.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133246319838048606",
+    "time": "2026-12-17 01:02",
+    "created_at": "Wed Dec 16 17:02:11 +0000 2026",
+    "id_str": "2133246319838048606",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all paid plans.\n\nWe've also added new redlining capabilities in Word, and faster deck building in PowerPoint.\n\nRead more: https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+    "quoted_tweet": null,
+    "url": "https://x.com/claudeai/status/2133249367868092649",
+    "time": "2026-12-17 01:14",
+    "created_at": "Wed Dec 16 17:14:17 +0000 2026",
+    "id_str": "2133249367868092649",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@claudeai my \"per my last email\" finally has backup",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133253434602365203",
+    "time": "2026-12-17 01:30",
+    "created_at": "Wed Dec 16 17:30:27 +0000 2026",
+    "id_str": "2133253434602365203",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "国产的 Skydive 这么快就要来了...\n今天有国内模型团队发布了 demo，宣称实现了 Skydive 的视频流极速推理，可以实时操控电脑\ndemo 里右侧是模型的思维链，可以看出速度非常快\n\nSkydive 在技术上其实是用视频流作为输入来预测 next token，速度是传统 computer use 的 10 -30 倍，同时加上语音输入和文字反馈，让体验非常丝滑\n\n目前有几个团队都号称逆向了 Skydive，但大多只是基于全双工语音方案进行了工程上的模拟\n真正做到模型层面的好像就这一个",
+    "quoted_tweet": {
+      "author": "NaiveAI",
+      "username": "naiveailab",
+      "text": "We've already solved Skydive.\n\nVision in. Action out.\n\nNaivePilot sees the world the way you do.\nAcross the digital and physical worlds. \n\nLaunching soon.\n\nPowered by an unreleased NaiveAI model."
+    },
+    "url": "https://x.com/oran_ge/status/2133119780685279703",
+    "time": "2026-12-16 16:39",
+    "created_at": "Wed Dec 16 08:39:21 +0000 2026",
+    "id_str": "2133119780685279703",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 这算是Kimi团队吗？",
+    "quoted_tweet": null,
+    "url": "https://x.com/Daklnl/status/2133132220030193997",
+    "time": "2026-12-16 17:28",
+    "created_at": "Wed Dec 16 09:28:47 +0000 2026",
+    "id_str": "2133132220030193997",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@Daklnl 不算吧",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2133142436440641715",
+    "time": "2026-12-16 18:09",
+    "created_at": "Wed Dec 16 10:09:23 +0000 2026",
+    "id_str": "2133142436440641715",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@DashHuang @cholf5 期待",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2133146889344417802",
+    "time": "2026-12-16 18:27",
+    "created_at": "Wed Dec 16 10:27:05 +0000 2026",
+    "id_str": "2133146889344417802",
+    "is_retweet": false
   }
 ]
