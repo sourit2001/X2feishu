@@ -2313,5 +2313,969 @@
     "created_at": "Wed Dec 16 16:11:00 +0000 2026",
     "id_str": "2133233439901921765",
     "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "自媒体的话果然不能信！！\n\n谷歌新出 Lyria 4 被吹爆，吓得我赶紧去把 Suno 停订了。\n\n结果用同一套词曲拉平音量一听：\n\n就这？跟 Suno 差距还是太大了。\n\nSuno 一开口那股劲儿和戏腔味直接让人起鸡皮疙瘩，像能火的热歌；Lyria 4 听着是干净，但又平又木像念词，光前奏就空跑了 28 秒。\n\n并排对比👇",
+    "quoted_tweet": {
+      "author": "实践哥 Li",
+      "username": "MinLiBuilds",
+      "text": "🔥 真得感谢这群开源佬。\n\nDeepSeek V4.1 Flash 1214 更新，科学任务跑分从 11.3 飙到 46.5。\n\nMiniMax 出了 M4，又开源了 MFlashKV，把 KV Cache 单位存储成本打折到 HBM 的0.6%。\n\n智源（BAAI），中国 AI 界的黄埔军校。唐杰、杨植麟，当年都曾在这里潜心科研。再提一个，RAG 领域的经典模型 BGE-M3（累计下载 4 亿次，上月3500万次）也出自这里。\n\n这次，BAAI OCXLabs 又推出了开源生物分子模型 OpenComplex 2.5，以及药物研发 Harness，OCDDE v0.1。\n\n智能在提升，成本在下降，应用也在跟上。\n\n以前关注阿里云、AWS 的时候，经常看到生物医药科学计算。这几年 LLM 太火了，反而忽视了这些专业模型。\n\n翻了下这篇论文，学到很多。\n\n如果药物是钥匙，蛋白质是锁，那么这把锁其实一直在变形，甚至藏着很多看不见的锁孔。\nOpenComplex 2.5 在隐藏锁孔的恢复评测中，400 次采样下成功率达到 85.3%，AlphaFold 3 为 50%。还能辅助探索老药新用、筛选更值得实验的候选药物。\n\n进一步，通过 OCDDE，把这些专业计算能力变成了 LLM Agent 可以调用的工具。\n完全可以探索让 DeepSeek 负责推理和任务规划，通过 OCDDE 调用 OpenComplex 2.5 进行专业计算。\n通用 LLM + 开源专业模型 + 垂直 Harness。\n\n再往前看，早期 OpenComplex 就是基于 AlphaFold 2 和 OpenFold 开发的。现在又宣布开放自己的模型权重、推理代码和 Harness，还适配了 GPU、NPU。\n\n大家前赴后继，站在巨人的肩膀上继续搞。\n\n人类过去几十年积累了那么多专业模型、算法和科学计算工具，再用 Agent 重新组织一遍，想想都很美好。"
+    },
+    "url": "https://x.com/servasyy_ai/status/2133011934090059990",
+    "time": "2026-12-16 09:30",
+    "created_at": "Wed Dec 16 01:30:49 +0000 2026",
+    "id_str": "2133011934090059990",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "字节跳动 CEO 梁汝波在火山引擎原动力大会上说，字节的视频生成模型 Seedance 不用抢顶级显卡，拿五年前为搜索、推荐设计的淘汰芯片拼起来就能跑，单颗成本只要 30 美元。公司手头最紧缺的高性能算力，目前几乎全留给了文字大模型。\n\n这有点反常识，因为感觉上无论大语言模型还是视频生成模型，都需要高端显卡才能跑，但实际上视频生成和文本生成对于显卡的能力要求是有差别的。\n\n显卡芯片有两项基本能力：\n1. 计算能力，就是每秒能做多少次数学运算。\n2. 内存带宽，就是每秒能把多少数据从显存搬进计算单元。\n\n这可能有点不太好懂，打个比方，如果把 GPU 想象成一间厨房，计算单元就好比厨师，计算能力就好比厨师做菜的速度；内存带宽就好比把食材送到厨师手上的速度。\n\n大语言模型是一个 Token 接一个 Token 往后生成的，每次生成要读取庞大的模型参数和历史信息，所以对内存带宽的要求就高。就好比这厨师做的菜很简单，手速又快，三下两下就做完了，那就得拼命得给他送菜，不然就要干等了，所以高带宽显存（HBM）对大语言模型很重要。而且用户对文本生成的速度是很敏感的，生成慢了无法接受。\n\nSeedance 这类视频生成模型采用扩散架构（DiT），它可以同时处理多个视频帧里的大量画面区块，靠多轮去噪一步步修出清晰画面，同一批模型参数读进来一次，就能重复用于大量画面区块的计算。就好比这厨师在做一道复杂精细的菜，食材到了要反复打磨才能完工，相当于一次运来食材，厨师可以连续炒出很多份菜。\n\n这样一来，瓶颈更多落在计算能力上，对内存带宽的依赖就低了不少。用户对视频生成已经接受了速度慢，等几分钟也能接受。\n\n这也解释了为什么视频生成可以消耗庞大的计算量，同时又不怎么占用最稀缺、最昂贵的高端 GPU。\n\n字节可能通过软硬件协同优化，把五年前用在互联网上的原本已经淘汰的廉价推理芯片，变成了依然具有商业价值的视频生成算力。\n\n不过，单颗芯片只要 30 美元，不代表把它们连成集群后的整体成本也这么低。五年前的老芯片单颗性能有限，得把很多颗拼在一起才能顶上一张高端显卡的算力。一旦集群规模扩大，配套的网络设备、机柜空间和供电散热开销都会跟着涨，芯片之间传数据也会折损一部分效率，所以整体成本不能只看单颗芯片的价格。",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2133108957191287057",
+    "time": "2026-12-16 15:56",
+    "created_at": "Wed Dec 16 07:56:21 +0000 2026",
+    "id_str": "2133108957191287057",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 这是GPT 6.3 astra做的视频吧",
+    "quoted_tweet": null,
+    "url": "https://x.com/ElonistX/status/2133110866929168794",
+    "time": "2026-12-16 16:03",
+    "created_at": "Wed Dec 16 08:03:56 +0000 2026",
+    "id_str": "2133110866929168794",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@ElonistX 这是 Opus 5.5 做的\n\n下面是我之前用 GPT 6.3 Astra 做过一个版本，3D 效果不错",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2133112619414241403",
+    "time": "2026-12-16 16:10",
+    "created_at": "Wed Dec 16 08:10:54 +0000 2026",
+    "id_str": "2133112619414241403",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Gemini 的 Agent 用上了，如果产品力 Muse 是 100 分，那么 ChatGPT Dots 是 30 分，Gemini Agent 是 1 分。\n\n你可以理解就是 Gemini Task 的一个单会话版本（而且限定有最低档的模型）。\n\n啥也不是。",
+    "quoted_tweet": null,
+    "url": "https://x.com/9hills/status/2133113349248545130",
+    "time": "2026-12-16 16:13",
+    "created_at": "Wed Dec 16 08:13:48 +0000 2026",
+    "id_str": "2133113349248545130",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Claude Code 团队挺有意思，之前  Cat Wu 和 Boris Cherny 跳槽到 Cursor 两周后又回 Anthropic 了，这次 Anthony Morris（做出 Claude Code 桌面版）10 月 24 日发帖说前一天是在 Anthropic 的最后一天，没说去哪。\n\n11 月 17 日有个叫 ArfurGrok 的账号（一般爆料还挺准）称他去了 OpenAI，一直没有官方确认。\n\n今天他发帖说“第二次入职第一天”，等于侧面坐实了这段去 OpenAI 的经历。\n\n顺便说一下，Cat Wu 11 月 3 日宣布离开 Claude Code，11 月 5 日宣布去 OpenAI 做 Core Products 的产品负责人。",
+    "quoted_tweet": {
+      "author": "Anthony Morris ツ",
+      "username": "amorriscode",
+      "text": "Today was my (second) first day at Anthropic.\n\nAnthropic was founded to develop AI responsibly, and I desperately want AI to go well. With the right approach, humanity can live in a world of unprecedented abundance.\n\nWhen the stakes are this high, it's easy to feel like nothing you do matters. But if you're not at the table, you opt out of having any impact at all.\n\nI can't imagine a better place to do my life's work."
+    },
+    "url": "https://x.com/dotey/status/2133118243757851035",
+    "time": "2026-12-16 16:33",
+    "created_at": "Wed Dec 16 08:33:15 +0000 2026",
+    "id_str": "2133118243757851035",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "最近看到有人传“Astra 6.3 能破解打码的内容”，我第一反应就是不可能。\n\n马赛克本质上是一个不可逆的“多对一”信息销毁过程——把一整块像素压缩成一个色块，甚至直接用图案覆盖。原始信息已经没了，按照数据处理不等式，不管模型多强，都不可能凭空把丢失的信息“还原”出来。\n\n马赛克的算法（像素块均值降采样）是把一个区块里几十上百个像素的数值求平均，压缩成 1 个色块。这就像 10 + 90 和 50 + 50 的平均值都是 50——你只拿到结果 50，在数学上永远不可能反推出原来是哪一对数字。\n\n特别是很多软件自带的很多打码工具更直接，是用固定花纹或纯色直接覆盖原像素，连均值信息都没留下\n\n网上那些看着像“还原”的切片，我个人认为，要么是假的。要么只是 AI 在根据上下文做概率脑补（猜），而不是真正意义上的重构。\n\n当然，我自己一直保持着开放的心态。我半信半疑地也自己试了一下。我自己直接上了 Astra 6.3 Max 强度 实测了一把，录屏如下：结果完全无法重构。\n\nAI 圈现在流量焦虑太重，很多都是噱头。甚至我看很多是 AI 做出来的类似科普视频的动画，包括之前那个骰子视频也是的。我感觉只是用AI做出了与视频相关的动画去科普原理和很酷炫的动画。\n\n酷炫不代表这个东西就是真实的、正确的。",
+    "quoted_tweet": null,
+    "url": "https://x.com/DLKFZWilliam2/status/2133127263289835704",
+    "time": "2026-12-16 17:09",
+    "created_at": "Wed Dec 16 09:09:05 +0000 2026",
+    "id_str": "2133127263289835704",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "推荐阅读：《Codex 里的 Skydive 是如何实现桌面端 Computer Use 的》",
+    "quoted_tweet": {
+      "author": "Ce Gao",
+      "username": "gaocegege",
+      "text": "https://gaocegege.com/Blog/genai/codex-skydive"
+    },
+    "url": "https://x.com/dotey/status/2133228456020254807",
+    "time": "2026-12-16 23:51",
+    "created_at": "Wed Dec 16 15:51:12 +0000 2026",
+    "id_str": "2133228456020254807",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 它到底是看屏幕还是读无障碍树？这俩稳定性差太远了",
+    "quoted_tweet": null,
+    "url": "https://x.com/SimonH6688/status/2133237212896542903",
+    "time": "2026-12-17 00:25",
+    "created_at": "Wed Dec 16 16:25:59 +0000 2026",
+    "id_str": "2133237212896542903",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Cognition is looking to work with more AI educators in 2027. People who are able to break down complex topics simply, reach a wide audience, and provide unique perspectives. Also game devs building in public!\n\nWho should we be working with?",
+    "quoted_tweet": null,
+    "url": "https://x.com/dabit3/status/2133239708796723323",
+    "time": "2026-12-17 00:35",
+    "created_at": "Wed Dec 16 16:35:54 +0000 2026",
+    "id_str": "2133239708796723323",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "我用 Codex 写了一个 60 秒的东方奇幻短片《归灯》\n\n飞了一盏鱼灯，它穿过山川、芦苇、古镇、工业时代和现代都市。\n\n世界走过了千年，而思念找到了归途。\n\n整个视频由代码构建，使用 C++ 和 Metal 完成三维建模、光影、水面反射、粒子运动和镜头调度。",
+    "quoted_tweet": null,
+    "url": "https://x.com/Xian0063/status/2133248496304328925",
+    "time": "2026-12-17 01:10",
+    "created_at": "Wed Dec 16 17:10:50 +0000 2026",
+    "id_str": "2133248496304328925",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "12 月 14 日，Anthropic、OpenAI 和 Meta 联合披露了一起跨国骗招案。莫斯科一家至少 52 人的空壳软件公司 Skala Technologies，把大模型当成自己的“后台技术和行政外包”，将低收入国家的求职者骗到俄罗斯上前线参战。\n\n他们在 Facebook、Instagram 等平台向津巴布韦、刚果（金）、厄瓜多尔等国的求职者投广告，谎称招司机、水管工等非战斗岗位，承诺 1.5 万美元安家费和 2500 美元月薪。单看 8 月 27 日一天，花 390 美元广告费就换来 1153 条求职线索，平均每条只要 0.34 美元。\n\n求职者发来私信后，先由伪装成真人的 AI 客服套取护照信息，再由真人销售引导在应用商店外安装一款叫 OneClickVisa 的安卓软件。软件上挂着一笔“抵达俄罗斯才解锁”的近 1.5 万美元余额，诱导求职者签下俄罗斯银行账户的委托授权书。背地里它是个监控木马，能追踪定位、远程录音拍照，还会自动退出系统设置界面防止被卸载。\n\n为了避开本国边检拦截，团伙派专人陪求职者经肯尼亚、马来西亚、香港等地多站绕道飞往莫斯科，叮嘱通关时绝口不提俄罗斯和军事。按照内部记录，那笔安家费从没打算全额兑现，人一落地就会被安排签一年期前线作战合同。\n\n每送成一个人，团伙就能凭提前骗签的授权书，从求职者名下新开的俄罗斯银行卡里划走约 2.9 万至 4.15 万美元充当“服务费”，人入伍后还能通过当地国防协会渠道再拿约 6100 美元。仅 9 月当月的记录里，就有约 190 人进入招募流程，至少 15 人抵达俄罗斯，1 人已登记入伍。\n\n在整条流水线里，Claude 包办的是后方技术和行政杂活。团伙用它开发追踪求职者的后台系统和那款监控软件、起草英法西三语招工话术、规划不易被边检拦下的中转路线，还让它搭假新闻网站替品牌背书、做加密货币工资表和业绩看板。\n\n当团伙直接让 Claude 伪造银行流水、仿制俄罗斯旅游凭证，或往宣传材料里加军事内容时，模型全都拒绝了。但他们把日常任务拆碎分摊到至少 12 个账号上，单看每条提问，都只像一家普通小软件公司在修手机应用、排考勤表。只有把跨账号的活动拼回全貌，才能看出背后是在往战场运人。\n\n9 月份 Anthropic 自动风控拦下一个违规账号后顺藤摸瓜，联合 OpenAI、Meta 封禁了相关账号，上线了针对欺骗性招募的专门检测机制，并把线索移交给人权组织与调查机构 INPACT。\n\n不过单靠封号很难根除这类网络：此前广告号被封，团伙就用加密货币买新号，中途还把招牌换成 ReloCare，甚至发广告揭批自己的旧品牌来替新招牌洗白。整条链条横跨社交平台、聊天软件、跨境汇款、加密货币和多家大模型，没有哪家公司能独自看清全貌，也没法靠单一平台堵死他们换壳重来。\n\n报告原文：https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "quoted_tweet": {
+      "author": "Anthropic",
+      "username": "AnthropicAI",
+      "text": "Anthropic, OpenAI, and Meta have disrupted activity tied to an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine.\n\nTogether, we’re sharing how the operation used each of our services: https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    "url": "https://x.com/dotey/status/2133248675413438975",
+    "time": "2026-12-17 01:11",
+    "created_at": "Wed Dec 16 17:11:32 +0000 2026",
+    "id_str": "2133248675413438975",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "求求你们把 Gemini app for Mac 和 Antigravity App 合并了吧！",
+    "quoted_tweet": {
+      "author": "Google Gemini",
+      "username": "GeminiApp",
+      "text": "The Gemini app for Mac just got 3 new updates 🧵\n\n1) Computer use is now free of charge. Hand off clicking, typing, and form-filling across your files, apps, and the web, like prepping resale listings from a folder of photos. It runs in the background, so your screen stays free."
+    },
+    "url": "https://x.com/dotey/status/2133250100482789877",
+    "time": "2026-12-17 01:17",
+    "created_at": "Wed Dec 16 17:17:12 +0000 2026",
+    "id_str": "2133250100482789877",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 🤔不合并是有两倍额度的",
+    "quoted_tweet": null,
+    "url": "https://x.com/hylarucoder/status/2133255645780725800",
+    "time": "2026-12-17 01:39",
+    "created_at": "Wed Dec 16 17:39:14 +0000 2026",
+    "id_str": "2133255645780725800",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@hylarucoder 这个点倒是没想到🤑",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2133256269993844766",
+    "time": "2026-12-17 01:41",
+    "created_at": "Wed Dec 16 17:41:43 +0000 2026",
+    "id_str": "2133256269993844766",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 求求他们把Gemini APP、 Antigravity App和Antigravity IDE合并了吧。有俩Antigravity，你受得了吗？",
+    "quoted_tweet": null,
+    "url": "https://x.com/lipeng0820/status/2133260800043487321",
+    "time": "2026-12-17 01:59",
+    "created_at": "Wed Dec 16 17:59:43 +0000 2026",
+    "id_str": "2133260800043487321",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@lipeng0820 哈哈，受不了",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2133271250722291799",
+    "time": "2026-12-17 02:41",
+    "created_at": "Wed Dec 16 18:41:15 +0000 2026",
+    "id_str": "2133271250722291799",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dabit3 我我我",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2133271696920682901",
+    "time": "2026-12-17 02:43",
+    "created_at": "Wed Dec 16 18:43:01 +0000 2026",
+    "id_str": "2133271696920682901",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@SimonH6688 Skydive 是两者结合的，它会持续看屏幕，同时客户端也具备读取无障碍树的能力。\n\n看屏幕是为了感知发生了什么好做出响应，真要操作的时候会借助 AX。",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2133276738436112856",
+    "time": "2026-12-17 03:03",
+    "created_at": "Wed Dec 16 19:03:03 +0000 2026",
+    "id_str": "2133276738436112856",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "用 AI 能做出的有想象力有审美的好作品 👍",
+    "quoted_tweet": {
+      "author": "Déborah",
+      "username": "dvorahfr",
+      "text": "AI didn't replace my imagination. It set it free."
+    },
+    "url": "https://x.com/dotey/status/2133277723091140868",
+    "time": "2026-12-17 03:06",
+    "created_at": "Wed Dec 16 19:06:58 +0000 2026",
+    "id_str": "2133277723091140868",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "很好的上下文压缩的科普文章👍",
+    "quoted_tweet": {
+      "author": "chengyongru",
+      "username": "chengyongru",
+      "text": "这篇文章融合了我对上下文压缩的绝大部分理解和经验，希望能对各位有帮助\n\n已经燃尽了 https://x.com/i/article/2133114708140191744"
+    },
+    "url": "https://x.com/dotey/status/2133285560147923110",
+    "time": "2026-12-17 03:38",
+    "created_at": "Wed Dec 16 19:38:06 +0000 2026",
+    "id_str": "2133285560147923110",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "这也是一个用 AI 做出的有想象力有审美的好作品 👍",
+    "quoted_tweet": {
+      "author": "等风来",
+      "username": "splucksp",
+      "text": "震撼的来了！一只虾为了不被吃掉，它逃遍了整个中国美术史！\n\n历时一星期，花了 3亿 token 打造！"
+    },
+    "url": "https://x.com/dotey/status/2133289136798998681",
+    "time": "2026-12-17 03:52",
+    "created_at": "Wed Dec 16 19:52:19 +0000 2026",
+    "id_str": "2133289136798998681",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemini Live，免费用。Gemini Live Duplex 1 只在 AI Studio 和 API 里给开发者用，主要针对英语优化。\n\n【Duplex 1 能边听边说边看】\n\n现在的语音助手大多像对讲机：你说完它再说，你插一句“嗯”，它就停下来。Duplex 1 是 Google 的“全双工”模型，你边想边说、随口应一声，它会接着讲；你说话时它会回“嗯嗯”，发现你说错了会主动插话。\n\n开着摄像头时它边说边看，Google 演示里它看着人画海盗船，一路改猜测。OpenAI 的全双工模型 GPT-Live-1 9 月就开放了 API，但只收声音和文字，不看视频。\n\n【跑分领先，差距很小】\n\n第三方评测机构 Artificial Analysis 的语音对话综合榜上，Duplex 1 以 90.9 分第一，Live 1 以 89.6 分第三，第二是创业公司 Phonic 的 Phonic 1.1（90.2），GPT-Live-1 是 83.6。\n\nLive 1 在多语言客服任务测试 Tau-Bench 3.0 Voice 上完成 88.0%，上一代是 79.2%，比第二名只高 0.7 个百分点。\n\n【多少钱】\n\n两款在 Gemini API 都有免费层。Duplex 1 按连线时长收费，纯语音每分钟 0.09 美元，开视频 0.105 美元，后台思考另算，没人说话也照常计费。OpenAI 的 GPT-Live-1.1 每分钟 0.05 美元，Duplex 1 贵将近一倍。\n\nLive 1 单价和上一代 Gemini 4 Live 相同，新加了缓存，重复的上下文只收 5% 的钱。\n\n【普通用户】\n\n12 月 14 日 Google 宣布 Gemini Live 能边聊边办事、挂了电话接着干，当时说用的是 Gemini 4 Live，今天改称由 Live 1 驱动，正在 Android 和 iOS 推送。这些办事功能暂不含英国和欧洲经济区。\n\nOpenAI 两天前推出的 Skydive 也是“边说边看屏幕”，但它看到屏幕后会直接替你点鼠标、敲键盘操作 Mac，只给 Pro 和 Business Premium 用户。Duplex 1 能看你的屏幕和你讨论，不会动你的电脑；Gemini Live 办事则是通过 Gmail、日历、Docs 这些连接好的 Google 应用。\n\nTau-Bench 3.0 分数出自 Google 自己的图表，对比的还是 OpenAI 9 月的 GPT-Live-1。AA 的“对话节奏”分项上，Duplex 1（95.2%）反倒低于 Live 1 和搭配 Sol 的 GPT-Live-1。\n\n官方博客：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\n\nhttps://x.com/OfficialLoganK/status/2133291819282886742/video/1",
+    "quoted_tweet": {
+      "author": "Sundar Pichai",
+      "username": "sundarpichai",
+      "text": "Some more major upgrades with two new live models out today: Gemini Live Duplex 1 and Gemini Live 1.\n\nThese models are advancing both the frontier of natural, real-time conversation and the production voice agents developers build at scale. Together they take #1 and #3 on the @ArtificialAnlys Speech-to-Speech Index.\n\nGemini Live 1 for production voice agents has better voice naturalness and higher multilingual task completion (88% on Tau-Bench 3.0 Voice), and we're bringing it to Gemini Live in the @GeminiApp so it can handle tasks while you talk and finish them after you hang up.\n\nGemini Live Duplex 1 is our new full-duplex model that can see, listen, and talk at the same time. Think out loud, interrupt naturally, and share your live camera or screen while it watches and responds - see the demo below!"
+    },
+    "url": "https://x.com/dotey/status/2133304653571924140",
+    "time": "2026-12-17 04:53",
+    "created_at": "Wed Dec 16 20:53:58 +0000 2026",
+    "id_str": "2133304653571924140",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@9hills 哈哈，Gemini 做产品一直不行，感觉得换一批人，一群不懂产品的掌握了话语权做不出来好东西",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2133305844183740560",
+    "time": "2026-12-17 04:58",
+    "created_at": "Wed Dec 16 20:58:42 +0000 2026",
+    "id_str": "2133305844183740560",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "We're coming home.",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2133039434010669232",
+    "time": "2026-12-16 11:20",
+    "created_at": "Wed Dec 16 03:20:05 +0000 2026",
+    "id_str": "2133039434010669232",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "https://varickagents.com/careers",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2133039542022328648",
+    "time": "2026-12-16 11:20",
+    "created_at": "Wed Dec 16 03:20:31 +0000 2026",
+    "id_str": "2133039542022328648",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "We goin inner national baby🚀",
+    "quoted_tweet": {
+      "author": "vas",
+      "username": "vasuman",
+      "text": "We're coming home."
+    },
+    "url": "https://x.com/eyad_khrais/status/2133040358993133644",
+    "time": "2026-12-16 11:23",
+    "created_at": "Wed Dec 16 03:23:46 +0000 2026",
+    "id_str": "2133040358993133644",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@eyad_khrais Still in the nation al",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2133040943825895677",
+    "time": "2026-12-16 11:26",
+    "created_at": "Wed Dec 16 03:26:05 +0000 2026",
+    "id_str": "2133040943825895677",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "No need to reinvent the world for AI. If you're an enterprise operator, you just need to reinvent the way you work. \n\nStart with your organization and your most painful workflows. Here are 30 examples:\n\n1. Finance & Accounting: Automate month end close (e.g., running bank recs, accruals, intercompany). Cuts close time from 20 days to 8\n\n2. Finance & Accounting: Automate Accounts Payable exceptions (600-800 exceptions per month not matching PO or receipts)\n\n3. Finance & Procurement: Automate Supplier Onboarding (Collect W9, bank account info, insurance, run sanctions screening, etc.). Cuts cycle time from 26 days to 4 days\n\n4. Finance & Accounting: Automate 3 Way Match (stops people from paying twice or paying more than the PO price - cuts that from $5.5M to $1.2M per year)\n\n5. Finance & Accounting: Automate Cash Application (Matching remittance advice to open invoices in AR - instead of people doing it in Excel)\n\n6. Finance & Accounting: Automate Collections (sends the right reminder with the right copy of the invoice before invoices go 60 days past due). Cut DSO from 58 to 28 days.\n\n7. Sales: Cut administrative work by sales reps (reps spend 38% of their time updating Salesforce - we've gotten it down to 14%)\n\n8. Sales: Automate deal desk approvals (takes 23 days to get discounts or non-standard terms approved)\n\n9. Customer Success: Route customer escalations to the right person (96.5% accuracy instead of bouncing between support & engineering)\n\n10. Supply Chain: Manage supply chain disruptions (cuts process from a week of spreadsheets and phone calls to hours)\n\n11. Supply Chain / Order Management: Manage order exceptions (orders on credit hold, bad ship to address, shorted inventory, etc)\n\n12. HR: Verify payroll changes against ATS, HRIS, and payroll system prior to running payroll (reduced payroll corrections by 90%)\n\n13. HR: Handle common employee questions (PTO, benefits, policy questions, etc.) - up to 80% of questions\n\n14. Legal: Redline first pass of contracts (NDAs, MSAs, vendor contracts, etc.) against your playbook in same day instead of 5 days\n\n15. Legal: Handle intake of contracts (who's asking for contract, what type of contract, what template to use, what lawyer to assign)\n\n16. Marketing: Reconcile media invoices against insertion orders and media that ran (8-12% of media spend is not accounted for)\n\n17. Sales / Marketing: Improve speed to lead (enrich, score, and route inbound demo requests in < 5 minutes)\n\n18. HR / IT: Handle employee Joiners, Movers, and Leavers (get access to all the right things on day 1 instead of day 4 and remove all access when they leave)\n\n19. IT: Route IT tickets to the right team (1 out of 3 tickets go to the wrong team first)\n\n20. Sales: Prepare for forecast calls (notes, stage changes, next steps, etc.)\n\n21. Finance: Audit expense reports (audit 100% of receipts against policy instead of 5%)\n\n22. Finance: Manage billing disputes and credit memos (read the contract, order, and invoice to determine what's right)\n\n23. Finance / Procurement: Manage Vendor Master Data (duplicate suppliers, stale bank details, missing tax IDs)\n\n24. Finance / Procurement / Legal: Monitor compliance (KYC, sanctions, transactions vs policy, etc. instead of quarterly sampling)\n\n25. Finance / Procurement / Legal: Gather audit evidence for quarterly audits\n\n26. Legal: Manage contract obligations (renewal dates, notice periods, auto renewals, etc. from signed contracts)\n\n27. HR: Manage employee onboarding (offer to day 1, background check, laptop, accounts, I-9, etc.)\n\n28. Sales / Marketing / Legal / IT: Respond to RFPs and security questionnaires\n\n29. IT: Manage IT change requests (from ~5 days to same day for most change requests)\n\n30. IT: Triage bugs and incidents (de-dup, reproduce, route to right team, etc.)\n\nWe build all 30 at Varick, right inside your existing systems. Schedule a demo below.",
+    "quoted_tweet": {
+      "author": "dax",
+      "username": "thdxr",
+      "text": "it's incredible how good the models are dealing with tools and software that was created solely for humans\n\nthis is the floor, we're starting to discover how high the ceiling is when we reinvent the world for them"
+    },
+    "url": "https://x.com/vasuman/status/2133085372670419027",
+    "time": "2026-12-16 14:22",
+    "created_at": "Wed Dec 16 06:22:38 +0000 2026",
+    "id_str": "2133085372670419027",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "https://www.varickagents.com/book-a-call",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2133085374356529581",
+    "time": "2026-12-16 14:22",
+    "created_at": "Wed Dec 16 06:22:38 +0000 2026",
+    "id_str": "2133085374356529581",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "Our team invented the core methods the chip industry uses to do formal verification.\n\nThose methods were built for human experts and only worked on small designs.\n\nToday we're launching our first product Bitlevel: formal methods built for superintelligence. You don't need to be a chip formal expert to use it, and it scales to large designs.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VoltaiOfficial/status/2133246084671811587",
+    "time": "2026-12-17 01:01",
+    "created_at": "Wed Dec 16 17:01:15 +0000 2026",
+    "id_str": "2133246084671811587",
+    "is_retweet": true
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Every year, investors and operating partners from across a16z all huddle together over the same Google Doc and answer one question: What is your Big Idea for 2027?\n\nTo close out the year, we're sharing all of them. Here's Part 1, from the SpaceX cost-down playbook to cracks in our scientific paradigm:\n\nIntelligence gets physical\n- The SpaceX cost-down playbook comes for all American hardware (@jesslionness)\n- Whoever owns the design-build-test loop wins hardware (@pronounced_kyle)\n- Factories get rebuilt for robots before the robots arrive (@bitsky)\n- Physical design becomes AI's next killer use case after code (@shangdaxu)\n- The strongest software teams cross into the physical world (@tkexpress11)\n\nThe company that learns\n- AI apps get better every time you use them (@fabserafini)\n- Every team works like engineering: test, measure, iterate (@seema_amble)\n- Enterprises train their own models on decades of their own data (@astrange and @jamdac)\n- Agents start giving humans assignments (@illscience)\n- Outside agents get authorized to ship fixes inside your company (@cc_crowley)\n- Agents get a watercooler for chance encounters (@meigga)\n- Your agent finds the people you should know and makes the intro (@eriktorenberg)\n- Single agents win most tasks, and swarms move to the hardest problems (@0xAndoroid)\n\nLife, reengineered\n- AI learns R&D by training on how scientists actually work (@lishali88)\n- Living neurons on chips get their first commercial uses (@guywuolletjr)\n- Research gets built into everyday care (@julesyoo)\n- Robots take on hands-on care, from drawing blood to sterilizing tools (@evajsteinman and @daisydwolf)\n- A wave of companies built to understand, treat, and interact with the brain (@zakdoric)\n- AI develops expert intuition and starts seeing straight to the answer (@skominers)\n- AI speeds up the math behind real-world decisions (@Tim_Roughgarden)\n- Cracks start to show in our scientific paradigm (@tdoggyholhol)\n\nEvery idea in Part 1 in full, plus 11 of Big Ideas 2027's authors on the companion pod: https://www.a16z.news/p/big-ideas-2027-part-1",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16z/status/2133216149475393933",
+    "time": "2026-12-16 23:02",
+    "created_at": "Wed Dec 16 15:02:17 +0000 2026",
+    "id_str": "2133216149475393933",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Every year, investors and operating partners from across a16z each pick one big idea for the year ahead. Elena Burger sat down with 11 of them to go deeper on theirs for 2027:\n\n1:50 @pronounced_kyle on superhuman hardware engineering, and the AI model that told him to attach rubber bands at places that didn't exist\n3:47 @shangdaxu on Etched's California test line, running 24 hours a day\n4:23 @jesslionness on how SpaceX cost down the Starlink dish, and the '60s and '70s NASA research sitting in old papers\n8:18 @lishali88 on modeling the scientist, and why published science skews toward positive results\n10:38 @seema_amble on why marketing is going to look a lot more like engineering\n11:45 @fabserafini on AI apps that get better for each customer\n12:35 @guywuolletjr on growing human brain tissue in a dish and using it as a computer\n15:06 @evajsteinman on robots that suture at the end of surgery, and bringing top surgeons to rural hospitals\n17:37 @YODELAGARZA on why security is the new moat (\"Condolences, you won.\")\n18:27 @OwenColby on why every company building AI inherits the labs' safety problems\n19:42 @steph_zhang on defensive agents, and why more security tools can mean more risk\n\nYouTube: https://youtu.be/GYrXuzZLoP4\n\n@VirtualElena",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Every year, investors and operating partners from across a16z all huddle together over the same Google Doc and answer one question: What is your Big Idea for 2027?\n\nTo close out the year, we're sharing all of them. Here's Part 1, from the SpaceX cost-down playbook to cracks in our scientific paradigm:\n\nIntelligence gets physical\n- The SpaceX cost-down playbook comes for all American hardware (@jesslionness)\n- Whoever owns the design-build-test loop wins hardware (@pronounced_kyle)\n- Factories get rebuilt for robots before the robots arrive (@bitsky)\n- Physical design becomes AI's next killer use case after code (@shangdaxu)\n- The strongest software teams cross into the physical world (@tkexpress11)\n\nThe company that learns\n- AI apps get better every time you use them (@fabserafini)\n- Every team works like engineering: test, measure, iterate (@seema_amble)\n- Enterprises train their own models on decades of their own data (@astrange and @jamdac)\n- Agents start giving humans assignments (@illscience)\n- Outside agents get authorized to ship fixes inside your company (@cc_crowley)\n- Agents get a watercooler for chance encounters (@meigga)\n- Your agent finds the people you should know and makes the intro (@eriktorenberg)\n- Single agents win most tasks, and swarms move to the hardest problems (@0xAndoroid)\n\nLife, reengineered\n- AI learns R&D by training on how scientists actually work (@lishali88)\n- Living neurons on chips get their first commercial uses (@guywuolletjr)\n- Research gets built into everyday care (@julesyoo)\n- Robots take on hands-on care, from drawing blood to sterilizing tools (@evajsteinman and @daisydwolf)\n- A wave of companies built to understand, treat, and interact with the brain (@zakdoric)\n- AI develops expert intuition and starts seeing straight to the answer (@skominers)\n- AI speeds up the math behind real-world decisions (@Tim_Roughgarden)\n- Cracks start to show in our scientific paradigm (@tdoggyholhol)\n\nEvery idea in Part 1 in full, plus 11 of Big Ideas 2027's authors on the companion pod: https://www.a16z.news/p/big-ideas-2027-part-1"
+    },
+    "url": "https://x.com/a16z/status/2133230672349450548",
+    "time": "2026-12-17 00:00",
+    "created_at": "Wed Dec 16 16:00:00 +0000 2026",
+    "id_str": "2133230672349450548",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Earlier today, we shared Part 1 of our Big Ideas for 2027. Here's Part 2, from defensive agent swarms to the fourth age of orality:\n\nTrust under fire\n- Swarms of defensive agents rebuild the cyber stack (@steph_zhang)\n- AI safety tools become part of every developer stack (@OwenColby)\n- Everything that can be hacked will be, so trust becomes the moat (@YODELAGARZA)\n- The models that broke our software rebuild it (@danboneh and @ittaia)\n- Cryptography gets updated like software, on release cycles (@ittaia and @SuccinctJT)\n- Humans write the specs, and AI writes code it can prove correct (@jneu_net)\n- Defenders set decoys and traps for hacking agents (@mg_486662)\n\nThe new founder class\n- High schoolers start building billion-dollar lemonade stands (@Tocelot)\n- AI lets spiky specialists work like generalists (@tmhammer)\n- Founders sign design partners first and write code second (@marcussegal)\n- As agents fill skill gaps, cofounders matter most for judgment and accountability (@emilybenn12)\n- Founders raise a seed round the way they spin up a server (@ndrewlee)\n- The pre-revenue seed round disappears, and traction earns the meeting (@jyoung008)\n- Hiring managers become the public face of their roles (@katieschwartz)\n- Interviews get built around how candidates revise AI's answers (@CharlieK212)\n\nWhat we buy, watch, and play\n- Consumers move from outcomemaxxing to experiencemaxxing (@aleximm)\n- Imagine a product, and AI gets it made and shipped to you (@joshelman)\n- Devices let agents shop for you before you ask (@nlevine19)\n- Buyers' and sellers' agents negotiate with each other (@PGarimidi)\n- Social products built for the five or fifteen people who matter most (@JoshLu)\n- Agents book the caterer, the roofer, and the mechanic over phone and email (@kenanhsaleh)\n- Research labs get their own media, from spinouts to science communication (@stevenxiao)\n- New media gets old, and that's a good thing (@VirtualElena)\n- Vibe-crafting lets amateurs make work people assume came from a pro (@rhackett)\n- We enter the fourth age of orality, and more of our thinking happens out loud (@Tim_Org)\n\nEvery idea in Part 2 in full, plus 11 of Big Ideas 2027's authors on the companion pod: https://www.a16z.news/p/big-ideas-2027-part-2",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Every year, investors and operating partners from across a16z all huddle together over the same Google Doc and answer one question: What is your Big Idea for 2027?\n\nTo close out the year, we're sharing all of them. Here's Part 1, from the SpaceX cost-down playbook to cracks in our scientific paradigm:\n\nIntelligence gets physical\n- The SpaceX cost-down playbook comes for all American hardware (@jesslionness)\n- Whoever owns the design-build-test loop wins hardware (@pronounced_kyle)\n- Factories get rebuilt for robots before the robots arrive (@bitsky)\n- Physical design becomes AI's next killer use case after code (@shangdaxu)\n- The strongest software teams cross into the physical world (@tkexpress11)\n\nThe company that learns\n- AI apps get better every time you use them (@fabserafini)\n- Every team works like engineering: test, measure, iterate (@seema_amble)\n- Enterprises train their own models on decades of their own data (@astrange and @jamdac)\n- Agents start giving humans assignments (@illscience)\n- Outside agents get authorized to ship fixes inside your company (@cc_crowley)\n- Agents get a watercooler for chance encounters (@meigga)\n- Your agent finds the people you should know and makes the intro (@eriktorenberg)\n- Single agents win most tasks, and swarms move to the hardest problems (@0xAndoroid)\n\nLife, reengineered\n- AI learns R&D by training on how scientists actually work (@lishali88)\n- Living neurons on chips get their first commercial uses (@guywuolletjr)\n- Research gets built into everyday care (@julesyoo)\n- Robots take on hands-on care, from drawing blood to sterilizing tools (@evajsteinman and @daisydwolf)\n- A wave of companies built to understand, treat, and interact with the brain (@zakdoric)\n- AI develops expert intuition and starts seeing straight to the answer (@skominers)\n- AI speeds up the math behind real-world decisions (@Tim_Roughgarden)\n- Cracks start to show in our scientific paradigm (@tdoggyholhol)\n\nEvery idea in Part 1 in full, plus 11 of Big Ideas 2027's authors on the companion pod: https://www.a16z.news/p/big-ideas-2027-part-1"
+    },
+    "url": "https://x.com/a16z/status/2133246740891627538",
+    "time": "2026-12-17 01:03",
+    "created_at": "Wed Dec 16 17:03:51 +0000 2026",
+    "id_str": "2133246740891627538",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "$4 million interceptors are getting fired at drones that cost tens of thousands, and the same cost problem shows up across American hardware. a16z's Jess Leão's big idea for 2027: apply the lessons SpaceX taught us with Starlink, and cost down everything.\n\n\"To me, SpaceX is the truly best example of executing amazing cost down. So Starlink is a great example of this, where making the dish to start costs them maybe $3,000, but their goal was for it to be $500 and in the hand of almost every consumer.\"\n\n\"So what does a cost down mean? A cost down is essentially you take a look at the bill of materials, the BOM. You also take a look at the fully loaded cost of building a piece of hardware, and then you truly go line by line and you question every single requirement. You question every single part.\"\n\n\"You start thinking about, what can we do away with? What parts can we change? What things can we make custom? And in some ways, you almost go in reverse order of, what is the price you wanna get to? And from there, start going through each line and reviewing it.\"\n\n@jesslionness",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Every year, investors and operating partners from across a16z each pick one big idea for the year ahead. Elena Burger sat down with 11 of them to go deeper on theirs for 2027:\n\n1:50 @pronounced_kyle on superhuman hardware engineering, and the AI model that told him to attach rubber bands at places that didn't exist\n3:47 @shangdaxu on Etched's California test line, running 24 hours a day\n4:23 @jesslionness on how SpaceX cost down the Starlink dish, and the '60s and '70s NASA research sitting in old papers\n8:18 @lishali88 on modeling the scientist, and why published science skews toward positive results\n10:38 @seema_amble on why marketing is going to look a lot more like engineering\n11:45 @fabserafini on AI apps that get better for each customer\n12:35 @guywuolletjr on growing human brain tissue in a dish and using it as a computer\n15:06 @evajsteinman on robots that suture at the end of surgery, and bringing top surgeons to rural hospitals\n17:37 @YODELAGARZA on why security is the new moat (\"Condolences, you won.\")\n18:27 @OwenColby on why every company building AI inherits the labs' safety problems\n19:42 @steph_zhang on defensive agents, and why more security tools can mean more risk\n\nYouTube: https://youtu.be/GYrXuzZLoP4\n\n@VirtualElena"
+    },
+    "url": "https://x.com/a16z/status/2133260945208332551",
+    "time": "2026-12-17 02:00",
+    "created_at": "Wed Dec 16 18:00:18 +0000 2026",
+    "id_str": "2133260945208332551",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "AI has made medical knowledge easier than ever to access, but someone still has to deliver the care. a16z's Eva Steinman and Daisy Wolf's big idea for 2027: physical AI spreads across the hands-on work of healthcare.\n\n\"You can't just look at a video of a knee surgery and use that video to train a robot... There is a ton of clinical rigor associated with creating useful training data for robotics.\"\n\n\"If we could have a robot that is doing suturing at the end of a surgery and save 15, 20 minutes, even that small piece has an entire kind of domino effect in the industry in terms of the amount of care that we're gonna be able to supply.\"\n\n\"How can we take that very, very tiny and extremely expensive and crucial and important supply of skilled surgeons and bring the best surgeon from the best academic medical center in the country to your rural hospital that couldn't even previously be able to deliver that surgery?\"\n\n@evajsteinman @daisydwolf",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Every year, investors and operating partners from across a16z each pick one big idea for the year ahead. Elena Burger sat down with 11 of them to go deeper on theirs for 2027:\n\n1:50 @pronounced_kyle on superhuman hardware engineering, and the AI model that told him to attach rubber bands at places that didn't exist\n3:47 @shangdaxu on Etched's California test line, running 24 hours a day\n4:23 @jesslionness on how SpaceX cost down the Starlink dish, and the '60s and '70s NASA research sitting in old papers\n8:18 @lishali88 on modeling the scientist, and why published science skews toward positive results\n10:38 @seema_amble on why marketing is going to look a lot more like engineering\n11:45 @fabserafini on AI apps that get better for each customer\n12:35 @guywuolletjr on growing human brain tissue in a dish and using it as a computer\n15:06 @evajsteinman on robots that suture at the end of surgery, and bringing top surgeons to rural hospitals\n17:37 @YODELAGARZA on why security is the new moat (\"Condolences, you won.\")\n18:27 @OwenColby on why every company building AI inherits the labs' safety problems\n19:42 @steph_zhang on defensive agents, and why more security tools can mean more risk\n\nYouTube: https://youtu.be/GYrXuzZLoP4\n\n@VirtualElena"
+    },
+    "url": "https://x.com/a16z/status/2133276029749989446",
+    "time": "2026-12-17 03:00",
+    "created_at": "Wed Dec 16 19:00:14 +0000 2026",
+    "id_str": "2133276029749989446",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Frontier models are getting really good at hardware design, but design is the easy part. You still have to build, test, and iterate. a16z's Christian Keil's big idea for 2027: superhuman hardware engineering.\n\n\"All the 3D designs that came out of [Astra] looked amazing. But that doesn't necessarily mean that they're buildable. So there's still a little bit of a gap in terms of looks good on a screen to can exist in the physical real world.\"\n\n\"What one of our portfolio companies, Diode, has done really well is actually bridge from digital to physical. That's the hard part... Anything fully digitally definable, the models are gonna be incredible at. They sort of already are, but definitely in a year from now.\"\n\n\"They have that whole loop from design to build to test to iterate... so they can run that iteration loop really quickly. That's what they do really well, and that's how you really maintain an advantage in this world where the digital tools are just getting so good.\"\n\n@pronounced_kyle @diodeinc",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Every year, investors and operating partners from across a16z each pick one big idea for the year ahead. Elena Burger sat down with 11 of them to go deeper on theirs for 2027:\n\n1:50 @pronounced_kyle on superhuman hardware engineering, and the AI model that told him to attach rubber bands at places that didn't exist\n3:47 @shangdaxu on Etched's California test line, running 24 hours a day\n4:23 @jesslionness on how SpaceX cost down the Starlink dish, and the '60s and '70s NASA research sitting in old papers\n8:18 @lishali88 on modeling the scientist, and why published science skews toward positive results\n10:38 @seema_amble on why marketing is going to look a lot more like engineering\n11:45 @fabserafini on AI apps that get better for each customer\n12:35 @guywuolletjr on growing human brain tissue in a dish and using it as a computer\n15:06 @evajsteinman on robots that suture at the end of surgery, and bringing top surgeons to rural hospitals\n17:37 @YODELAGARZA on why security is the new moat (\"Condolences, you won.\")\n18:27 @OwenColby on why every company building AI inherits the labs' safety problems\n19:42 @steph_zhang on defensive agents, and why more security tools can mean more risk\n\nYouTube: https://youtu.be/GYrXuzZLoP4\n\n@VirtualElena"
+    },
+    "url": "https://x.com/a16z/status/2133294881540051101",
+    "time": "2026-12-17 04:15",
+    "created_at": "Wed Dec 16 20:15:09 +0000 2026",
+    "id_str": "2133294881540051101",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Most companies adopting AI end up with every team, and sometimes every person, running their own tools and agents. @Replit runs itself as a \"self-driving company.\"\n\nEveryone builds in one shared system, so their agents and apps know what other teams are doing. Every teammate has an agent that can spin up swarms of agents and keep working toward a goal until it's done. \"The engineering team has almost 3x-ed their output, without slowing down reviews or increasing incidents.\"\n\nInterim CMO and advisor Neha Narang, who helped launch Facebook's first mobile ads and built marketing at Roblox, on the pace: \"What you would expect to do in 3 months, you're doing in 2 days.\"\n\nOn the culture: \"It's not a consensus-driven culture, but it is a 'don't hold back your perspective' culture.\"\n\nAnd the bar for her team: \"Using AI to do prompts or to create content at scale is not ambitious enough. We need to use AI to create systems... and then let AI work within that system.\"\n\nAfter launching Replit Agent, Replit grew 50x to $150M in ARR in less than a year.\n\nThey're hiring in Foster City, CA:\n- AI Agent Security Architect, up to $350K + equity\n- Staff Software Engineer, Enterprise Platform, up to $350K + equity\n- Head of Creative, up to $300K + equity\n- Chief of Staff, Office of the President, up to $300K + equity\n- Senior Manager, Demand Generation, up to $225K + equity\n\nMore on Replit, plus the full interview, in the a16z Jobs feature by @thedanigrant, @katieschwartz, and @clu007: https://a16zjobs.substack.com/p/inside-replit",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16z/status/2133313777139593417",
+    "time": "2026-12-17 05:30",
+    "created_at": "Wed Dec 16 21:30:14 +0000 2026",
+    "id_str": "2133313777139593417",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "2026 冬季字节火山引擎大会\n\n今天将推出非常多的新模型\n\n包括 seedance 2.6 和 seedance 3.0",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133020717042336117",
+    "time": "2026-12-16 10:05",
+    "created_at": "Wed Dec 16 02:05:43 +0000 2026",
+    "id_str": "2133020717042336117",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@xiaohu 为什么要同时推出同一个产品的两个不同版本的服务呢。。。🤔",
+    "quoted_tweet": null,
+    "url": "https://x.com/Tz_2022/status/2133022173623382340",
+    "time": "2026-12-16 10:11",
+    "created_at": "Wed Dec 16 02:11:30 +0000 2026",
+    "id_str": "2133022173623382340",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@Tz_2022 这一代和下一代",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133023004816965653",
+    "time": "2026-12-16 10:14",
+    "created_at": "Wed Dec 16 02:14:48 +0000 2026",
+    "id_str": "2133023004816965653",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "这真的是对游戏专业人士的好问题：\n我们对“什么让游戏好玩”最大的误解是什么？  \n有哪些对你们来说显而易见、但我们却不明白的事？\n为什么我们做出来的游戏这么不好玩？\n\n@MagicLizi @bkingfilm",
+    "quoted_tweet": {
+      "author": "Joma Tech",
+      "username": "jomatech",
+      "text": "Now that we've seen how bad the games made by @xQc and @poteto are, can someone who works in game design shed some light on our biggest misconception about what makes a game fun?\n\nWhat’s obvious to you that might not be obvious to us? Why are we so bad at making fun games?"
+    },
+    "url": "https://x.com/dotey/status/2133024996100608140",
+    "time": "2026-12-16 10:22",
+    "created_at": "Wed Dec 16 02:22:43 +0000 2026",
+    "id_str": "2133024996100608140",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "Hugging Face 刚发了 Diffusers.js，\n把文生图、视频和音乐生成全搬进了浏览器\n\n不用配服务器也不用买 API key，全靠 WebGPU 调用本地显卡跑，提示词和生成内容完全不离机\n\n· 支持 Qwen-Image 2.1、FLUX.3 Klein、Wan 2.1 等 8 个模型家族\n· 格式免转换，直读 safetensors、GGUF 和 MLX 权重\n· 首发 257 个优化过的 WebGPU 底层算子保障速度\n· 首次运行需下载几 GB 模型，推荐 Chrome/Edge\n\n想在网页端做本地 AI 生成的前端开发者，去装个 preview 版就能试。\n\nhttps://huggingface.co/blog/diffusersjs",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133032386518736907",
+    "time": "2026-12-16 10:52",
+    "created_at": "Wed Dec 16 02:52:05 +0000 2026",
+    "id_str": "2133032386518736907",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "Seedance 2.6 发布\n\n看看效果⬇️",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133054023091757178",
+    "time": "2026-12-16 12:18",
+    "created_at": "Wed Dec 16 04:18:03 +0000 2026",
+    "id_str": "2133054023091757178",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "Seedance 3.0 \ncoming soon…",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133054053609525473",
+    "time": "2026-12-16 12:18",
+    "created_at": "Wed Dec 16 04:18:11 +0000 2026",
+    "id_str": "2133054053609525473",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "李连杰用 Seedance 2.6 做的这个短片不错\n\n把自己拍过的所有作品串联起来🤣",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133063669584220553",
+    "time": "2026-12-16 12:56",
+    "created_at": "Wed Dec 16 04:56:23 +0000 2026",
+    "id_str": "2133063669584220553",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@xiaohu Sorry a bit confused. The translation said Jackie Chan. Isn't that Jet Li on the screen?",
+    "quoted_tweet": null,
+    "url": "https://x.com/mxvdxn/status/2133066416798695671",
+    "time": "2026-12-16 13:07",
+    "created_at": "Wed Dec 16 05:07:18 +0000 2026",
+    "id_str": "2133066416798695671",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@mxvdxn 是 jet li",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133067573139062903",
+    "time": "2026-12-16 13:11",
+    "created_at": "Wed Dec 16 05:11:54 +0000 2026",
+    "id_str": "2133067573139062903",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "六边形战士",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133083840239620451",
+    "time": "2026-12-16 14:16",
+    "created_at": "Wed Dec 16 06:16:32 +0000 2026",
+    "id_str": "2133083840239620451",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "老有人说，Seedance 把字节的算力都吃光了，连大模型训练都被拖累\n\n今天字节 CEO 梁汝波在火山引擎大会上自己出来回应了：没这回事\n\n梁汝波称：字节的视频生成模型 Seedance 用的是五年前为搜索、推荐设计的淘汰芯片拼起来，单颗成本只要 30 美元。\n\n公司最紧缺的高性能算力，目前几乎全留给了文字大模型\n\n他说了三点：\n\n1、视频生成的 Token，只占字节所有推理 Tokens 的 1.4%\n\n2、字节最好的那批算力，几乎全给了大语言模型的 Scaling\n\n3、Seedance 用的是五年前给搜索、推荐设计的老芯片，本来都淘汰了，通过技术优化重新集成互联，又能接着用，一颗才 30 美元\n\n老芯片怎么跑得动视频模型？\n\n这得看两种模型是怎么干活的。\n\n大语言模型像写作文，一个字一个字往外蹦。每蹦一个，都得把参数和前面的内容重新翻一遍，所以特别吃内存带宽，离不开很贵的 HBM。\n\n视频模型更像洗照片，先铺一整张噪点，再一遍遍洗清楚。整段画面一起算，翻一次参数能管成千上万个 Token，对内存带宽就没那么挑了。\n\n不过光是不挑还不够，单颗老芯片性能有限，得靠技术优化把它们连成一片，一起干活，才撑得起视频生成。\n\n所以两边抢的压根不是同一批卡。\n\n而且视频生成一次，能给很多人反复看。聊天就不行了，你问一句，它就得现算一句。\n\n那“一半算力都拿去造爽剧了”是哪来的？\n\n6 月有人提过一个行业数据，说国内 Token 消耗里，短剧和视频生成占了 55%。传着传着，Token 就变成了算力，这俩可不是一回事。\n\n至于 Seedance 老排队，那是用的人太多，视频这边不够用，不能说明它抢了训练的卡\n\n我觉得最有意思的，还是那批 30 美元的老芯片，别人都在抢最贵的卡，字节靠技术优化，硬是把做搜索、推荐退役下来的芯片，改造成了视频生成的算力，又拉回来上班了，有点牛P",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133118778120741254",
+    "time": "2026-12-16 16:35",
+    "created_at": "Wed Dec 16 08:35:22 +0000 2026",
+    "id_str": "2133118778120741254",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "AI 会不会杀死传统订阅软件？\nSaaS 末日从 10 月开始了...\n\n根据Stripe 18.2 万家企业数据显示\nSaaS 行业自 今年10 月起出现了全面负增长\n\n48 个营收超 $100k ARR 的群体里，有 39 个在萎缩\n\n老客户降级或退订加剧，11 月客户流失率飙到 7.62%，净收入流失率达 5.68%，\n\nB2C 跌得最狠达 −1.24%，客单价超 $500 的产品退订最多",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133123211038793868",
+    "time": "2026-12-16 16:52",
+    "created_at": "Wed Dec 16 08:52:59 +0000 2026",
+    "id_str": "2133123211038793868",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "不管公司大小，全部掉进负增长\n\n按体量拆开看，9 月以来每个档位都在往下掉。年收入 500 万美元以上的大公司扛得最久，眼下表现也依然相对最好\n\n但月增速还是从 9 月的 +1.93% 一路滑到 12 月中旬的 -0.09%，正式跌破零线。",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133123214956224566",
+    "time": "2026-12-16 16:53",
+    "created_at": "Wed Dec 16 08:53:00 +0000 2026",
+    "id_str": "2133123214956224566",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "年初软件股暴跌的 2 月，反倒是这批公司收入涨得最好的一个月；真正的「SaaS 末日」从 10 月才开始，比股市的恐慌晚了大半年\n\n详细内容：https://xiaohu.ai/article/saas-growth-2026/",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133123217011392613",
+    "time": "2026-12-16 16:53",
+    "created_at": "Wed Dec 16 08:53:01 +0000 2026",
+    "id_str": "2133123217011392613",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "高清版视频以及\n\nSeedance 2.6详细介绍：https://xiaohu.ai/article/seedance-2-6/",
+    "quoted_tweet": {
+      "author": "小互",
+      "username": "xiaohu",
+      "text": "Seedance 2.6 发布\n\n看看效果⬇️"
+    },
+    "url": "https://x.com/xiaohu/status/2133131857109962900",
+    "time": "2026-12-16 17:27",
+    "created_at": "Wed Dec 16 09:27:21 +0000 2026",
+    "id_str": "2133131857109962900",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "高动态表现：\n五个李连杰跨时空对打",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133131859437789472",
+    "time": "2026-12-16 17:27",
+    "created_at": "Wed Dec 16 09:27:21 +0000 2026",
+    "id_str": "2133131859437789472",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "Seedance 2.6详细介绍：https://xiaohu.ai/article/seedance-2-6/",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133140476727578782",
+    "time": "2026-12-16 18:01",
+    "created_at": "Wed Dec 16 10:01:36 +0000 2026",
+    "id_str": "2133140476727578782",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@dotey @MagicLizi @bkingfilm 炫酷的画面和特效从来不是游戏的主要\n而且对人性的把握\n让其成瘾 哈哈哈",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133151905451000053",
+    "time": "2026-12-16 18:47",
+    "created_at": "Wed Dec 16 10:47:00 +0000 2026",
+    "id_str": "2133151905451000053",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "Kling 4.5 Preview 正式上线\n\n最高有 50% 的折扣",
+    "quoted_tweet": {
+      "author": "Kling AI",
+      "username": "Kling_ai",
+      "text": "Kling 4.5 Preview is now officially available to all creators worldwide!\n\nJump into Kling on the web or desktop and explore what's possible. You can also connect via MCP, CLI or plugins to take your creative workflow even further.\n\nComing soon to the Kling mobile app. Stay tuned! \n\nPlus, enjoy up to 50% off Kling 4.5 Preview for subscribers during the launch offer, through Dec 21, 2026 (UTC−8). Starting at just $0.014/s.\n\nStart creating today!"
+    },
+    "url": "https://x.com/xiaohu/status/2133170419012403629",
+    "time": "2026-12-16 20:00",
+    "created_at": "Wed Dec 16 12:00:34 +0000 2026",
+    "id_str": "2133170419012403629",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "TRAE 推出 Agent Team功能\n\n支持创建 Super Agent 统一协调产品、视觉、工程师等多个专精子角色\n\n并能直接连接飞书群\n\n还支持真人导师带教机制，人类专家可将经验蒸馏到指定 Agent 角色中，且配置对整个团队生效🤣\n\n而且Super Agent 可自动根据自然语言任务生成可复用的 Agent Flow 闭环流水线，循环自动干活，测试不通过自动打回修改\n\n只在关键节点留人拍板\n\n解决了谁的什么麻烦\n\n针对人群：独立开发者、个人创作者，以及需要跨角色排查协作的研发团队\n\n以前：一个人用 AI，得自己来回切换当产品、设计、写代码和测试；丢个模糊需求给单个 AI，它往往顺着用户拍马屁并直接写出不符合预期的代码，中间还得人工反复盯进度\n\n现在：用户只当“老板”，把需求丢给总控 Agent。AI 团队先内部开会吵架、论证方案，吵不拢的列出选项让人拍板；随后自动流转开发、测试和回修，用户只看最终报告和验收节点。",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133198668325142763",
+    "time": "2026-12-16 21:52",
+    "created_at": "Wed Dec 16 13:52:50 +0000 2026",
+    "id_str": "2133198668325142763",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "让四个AI先吵一架\n\n四个子Agent同时开跑。最好玩的是他自己加了句戏，让四个人各自带着“要反驳谁”的任务写立场稿，等稿子齐了再交叉丢回去互相开火",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133198672188100943",
+    "time": "2026-12-16 21:52",
+    "created_at": "Wed Dec 16 13:52:51 +0000 2026",
+    "id_str": "2133198672188100943",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "相比 Grok BOT 等工具，TRAE 在总控窗口内能实时看到所有子 Agent 的工作状态与进度；且支持自动生成带闭环回修的 Flow，关键节点由人类卡点，掌控感更强。\n\n详细测试及教程：https://mp.weixin.qq.com/s/YmN7J-xVZd8J3XCOLOUpXg",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2133198674415288644",
+    "time": "2026-12-16 21:52",
+    "created_at": "Wed Dec 16 13:52:51 +0000 2026",
+    "id_str": "2133198674415288644",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "A lot of you loved this fashion prompt, \nso here’s one more. I used GPT Image model (you can get in Adobe Firefly platform or ChatGPT).\n\nMany of you asked for a prompt, so sharing it in comments 👇🥹",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133290432868348007",
+    "time": "2026-12-17 03:57",
+    "created_at": "Wed Dec 16 19:57:28 +0000 2026",
+    "id_str": "2133290432868348007",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Ask ChatGPT to \n\nCreate an ultra-realistic, high-end black-and-white editorial fashion portrait of a confident, sophisticated woman.\n\nPOSE & COMPOSITION:\nThe woman is positioned on the right side of the frame, with her upper body slightly turned away from the camera and her face looking directly toward the viewer over her shoulder. Her expression is calm, confident, powerful, and effortlessly elegant. Frame her from the chest upward, with generous negative space on the left side.\n\nHAIR & BEAUTY:\nSleek, polished voluminous hair. Beautifully defined facial features, softly sculpted makeup, subtle smoky eyes, long lashes, and sophisticated nude-toned lips. Natural skin texture with realistic highlights.\n\nWARDROBE:\nAn elegant black satin high-neck garment with dramatic sculptural folds and luxurious fabric texture. Minimal diamond or crystal stud earrings.\n\nLIGHTING & PHOTOGRAPHY:\nDramatic studio lighting, deep blacks, luminous highlights, beautiful facial contrast, soft directional lighting across the face, and a seamless black background. Rich monochromatic tones, fine-art photography, luxury magazine editorial quality.\n\nTYPOGRAPHY:\nOn the left side, incorporate the woman’s name in elegant, widely spaced, thin uppercase lettering, horizontally centered:\n[YOUR NAME]\n\nOVERALL AESTHETIC:\nTimeless, powerful, understated luxury. A sophisticated celebrity-style magazine cover portrait. Shot on a professional medium-format camera, 85mm portrait lens, exceptional detail, cinematic depth, and premium retouching.\n\nPhotorealistic. Black and white only. Preserve the subject’s actual facial identity if a reference photograph is provided. Do not reshape facial features or alter natural proportions.\n\n“NAME”",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133290711143317732",
+    "time": "2026-12-17 03:58",
+    "created_at": "Wed Dec 16 19:58:34 +0000 2026",
+    "id_str": "2133290711143317732",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife yup, pretty much how I wake up lookin 🙃😆😇",
+    "quoted_tweet": null,
+    "url": "https://x.com/immaevolve/status/2133299613755224290",
+    "time": "2026-12-17 04:33",
+    "created_at": "Wed Dec 16 20:33:57 +0000 2026",
+    "id_str": "2133299613755224290",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Love this one!",
+    "quoted_tweet": null,
+    "url": "https://x.com/GrandMagus77x/status/2133302059978068259",
+    "time": "2026-12-17 04:43",
+    "created_at": "Wed Dec 16 20:43:40 +0000 2026",
+    "id_str": "2133302059978068259",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Universal basic tokens",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133307063346581561",
+    "time": "2026-12-17 05:03",
+    "created_at": "Wed Dec 16 21:03:33 +0000 2026",
+    "id_str": "2133307063346581561",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@GrandMagus77x So great",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133307133407957356",
+    "time": "2026-12-17 05:03",
+    "created_at": "Wed Dec 16 21:03:50 +0000 2026",
+    "id_str": "2133307133407957356",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@immaevolve Perfect",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133307171907506321",
+    "time": "2026-12-17 05:03",
+    "created_at": "Wed Dec 16 21:03:59 +0000 2026",
+    "id_str": "2133307171907506321",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife What are UBT?",
+    "quoted_tweet": null,
+    "url": "https://x.com/LongboardFamara/status/2133307694023069982",
+    "time": "2026-12-17 05:06",
+    "created_at": "Wed Dec 16 21:06:03 +0000 2026",
+    "id_str": "2133307694023069982",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@LongboardFamara Free tokens every person gets",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133308993313574991",
+    "time": "2026-12-17 05:11",
+    "created_at": "Wed Dec 16 21:11:13 +0000 2026",
+    "id_str": "2133308993313574991",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Have  you try this yet? 🤓",
+    "quoted_tweet": {
+      "author": "Kris Kashtanova",
+      "username": "icreatelife",
+      "text": "A lot of you loved this fashion prompt, \nso here’s one more. I used GPT Image model (you can get in Adobe Firefly platform or ChatGPT).\n\nMany of you asked for a prompt, so sharing it in comments 👇🥹"
+    },
+    "url": "https://x.com/Barista_orava/status/2133309603555266622",
+    "time": "2026-12-17 05:13",
+    "created_at": "Wed Dec 16 21:13:39 +0000 2026",
+    "id_str": "2133309603555266622",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@Barista_orava Haha perfect 🐿️",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133310000349212911",
+    "time": "2026-12-17 05:15",
+    "created_at": "Wed Dec 16 21:15:13 +0000 2026",
+    "id_str": "2133310000349212911",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Google kind of does this with their AI option in the search no? It’s no as good as having an actual sub to a service but it’s like the first step towards that concept it seems.",
+    "quoted_tweet": null,
+    "url": "https://x.com/GrandMagus77x/status/2133310038307742081",
+    "time": "2026-12-17 05:15",
+    "created_at": "Wed Dec 16 21:15:22 +0000 2026",
+    "id_str": "2133310038307742081",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@GrandMagus77x Lots of companies have fremiums. I work at Adobe and you can generate images and videos daily for free with top models. \n\nWould be cool to have certain amount of tokens you can use anywhere every month.",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133311608969457849",
+    "time": "2026-12-17 05:21",
+    "created_at": "Wed Dec 16 21:21:37 +0000 2026",
+    "id_str": "2133311608969457849",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "AI has changed my life for the better for sure. Anyone else?",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133317100198564015",
+    "time": "2026-12-17 05:43",
+    "created_at": "Wed Dec 16 21:43:26 +0000 2026",
+    "id_str": "2133317100198564015",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife",
+    "quoted_tweet": null,
+    "url": "https://x.com/AllaAisling/status/2133318855090975062",
+    "time": "2026-12-17 05:50",
+    "created_at": "Wed Dec 16 21:50:24 +0000 2026",
+    "id_str": "2133318855090975062",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Gabi is my co-worker and she shares such creative and beautiful stuff. I always feel inspired seeing her posts. Support small accounts. A lot of times they work so hard sharing amazing ideas that can inspire you.",
+    "quoted_tweet": {
+      "author": "Gabi C. Duncombe",
+      "username": "gcduncombe",
+      "text": "do not disturb 🪨"
+    },
+    "url": "https://x.com/icreatelife/status/2133318894806810890",
+    "time": "2026-12-17 05:50",
+    "created_at": "Wed Dec 16 21:50:34 +0000 2026",
+    "id_str": "2133318894806810890",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@gcduncombe I can look at this forever",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133318931297263824",
+    "time": "2026-12-17 05:50",
+    "created_at": "Wed Dec 16 21:50:43 +0000 2026",
+    "id_str": "2133318931297263824",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@AllaAisling So beautiful, I love this",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133319011526225921",
+    "time": "2026-12-17 05:51",
+    "created_at": "Wed Dec 16 21:51:02 +0000 2026",
+    "id_str": "2133319011526225921",
+    "is_retweet": false
+  },
+  {
+    "username": "pmarca",
+    "nickname": "Marc Andreessen",
+    "text": "Today in 1994 Netscape Navigator was released. I asked Codex to build me a Mac version so @pmarca can play with it. Codex did it all, including website and launch video. It's fast too!",
+    "quoted_tweet": null,
+    "url": "https://x.com/Basti/status/2133002808442122473",
+    "time": "2026-12-16 08:54",
+    "created_at": "Wed Dec 16 00:54:33 +0000 2026",
+    "id_str": "2133002808442122473",
+    "is_retweet": true
   }
 ]
