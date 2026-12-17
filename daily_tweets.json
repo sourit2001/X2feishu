@@ -1,1 +1,98 @@
-[]
+[
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "Dubbing has always had a visual gap. Today we're closing it with Eleven Lipsync.\n\nDub your video into any language, and the lip sync model matches each speaker's mouth to the new audio track.",
+    "quoted_tweet": null,
+    "url": "https://x.com/ElevenLabs/status/2133598182601072837",
+    "time": "2026-12-18 00:20",
+    "created_at": "Thu Dec 17 16:20:21 +0000 2026",
+    "id_str": "2133598182601072837",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "Today we're launching Hedra mINT, the world's first mechanistic interpretability framework for world models.\n\nUnderstanding world models' internal representations is critical for efficient pre- and post-training, and for ensuring they are safe to deploy in autonomous systems.\n\nIn a robotic manipulation task, we used mINT to identify the core components of the world model responsible for cross-environment generalization and physical coherence during rollouts. We then used online weight activation, with no retraining, to enable test-time adaptation.\n\nAn autonomous swarm used mINT to probe the inner workings of our models. Watch to learn what we found ↓",
+    "quoted_tweet": null,
+    "url": "https://x.com/hedra_labs/status/2133609128471699879",
+    "time": "2026-12-18 01:03",
+    "created_at": "Thu Dec 17 17:03:51 +0000 2026",
+    "id_str": "2133609128471699879",
+    "is_retweet": true
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "Meta really cooked with Muse Video 2.\n\nThe realism for this kind of UGC is unlike anything I've seen - I suspect the majority of people would have no idea it's AI-generated.\n\nThis was a one-shot generation, pure text-to-video from a single prompt 🤯",
+    "quoted_tweet": null,
+    "url": "https://x.com/venturetwins/status/2133637348395266115",
+    "time": "2026-12-18 02:55",
+    "created_at": "Thu Dec 17 18:55:59 +0000 2026",
+    "id_str": "2133637348395266115",
+    "is_retweet": false
+  },
+  {
+    "username": "venturetwins",
+    "nickname": "Venture Twins",
+    "text": "I used @gokayfem's guide to write the prompt (gave to GPT-6.3 and described the scene I wanted).\n\nRan it on @fal - the above 30 second video cost only $1.20 and took about a minute to generate.\n\nAn unguarded thirty seconds of real life. Candid iPhone footage with the specificity and immediacy of a genuinely funny family video that was never intended to go viral. A woman in her mid-twenties is filming her dad arriving home from the dog groomer because she wants to capture their family dog's ridiculously expensive new haircut. Her dad, Steve, 61, slightly overweight, faded navy polo shirt tucked into khaki shorts, reading glasses hanging from his collar, is coming up the driveway with a freshly groomed, medium-sized caramel Australian labradoodle wearing a little blue patterned bandana. He has unknowingly brought home someone else's dog. The daughter is behind the camera. Suburban Northern California. American English.\n\nLate afternoon sunshine, slightly overgrown hydrangeas, a concrete driveway with hairline cracks, an aging silver Subaru with the driver's side window still down. Honest unretouched faces, sun damage, ordinary clothes, beautifully detailed freshly clipped curly dog fur. The dog is friendly, curious and completely unconcerned, sniffing the unfamiliar surroundings and occasionally wagging his tail. Vertical handheld phone footage, slightly imperfect autofocus, framing that responds to events a fraction late. One continuous take.\n\nLive sound: dog tags jingling, nails clicking against concrete, a distant lawn mower, birds, the faint rustle of the phone being repositioned. Intelligible English dialogue, two distinct natural voices, accurate lip sync, no soundtrack or narration. The quoted lines happen once each, in order, casually, as if just thought of. Keep the hesitation, overlapping speech and breaths. The daughter's laughter occasionally interferes with her ability to speak clearly.\n\n0-5s: The daughter starts filming as her dad approaches with the dog. She speaks in an excited, affectionate high-pitched voice. \"Hi, Tilly! Oh my God, look at your little—\" Her voice abruptly returns to its normal register. \"Dad, whose dog is that?\"\n\n5-10s: Steve looks at his daughter, mildly confused, still walking toward her. \"What do you mean, whose dog is that? It's Tilly.\"\n\n10-15s: The daughter says \"Dad. That is not Tilly.\" Steve looks down at the dog and says, slightly defensively, \"Well, they've taken her a bit shorter than usual.\"\n\n15-20s: The dog turns sideways to investigate a flowerpot. The daughter says \"Dad. That's a boy.\" Steve stops walking. He looks down properly for the first time. A moment of genuine, silent realization. Very quietly, \"Oh, shit.\"\n\n20-25s: The daughter dissolves into laughter. Steve is still looking at the dog, beginning to piece together the events of the last twenty minutes. \"He didn't wanna get in the car.\"\n\n25-30s: Steve bends down to give the unfamiliar dog an apologetic scratch behind the ears. Almost to himself, with genuine regret, he says \"I kept saying, 'You love the car.'\" The camera shakes as his daughter completely loses it.\n\nSteve is a fundamentally sweet, competent man having an extremely embarrassing afternoon. His concern gradually shifts from defending himself to feeling terrible for the dog. Underplay everything. No exaggerated double takes, no deliberate comedic timing, no knowing smiles at the camera. The dog behaves like a real dog throughout, with no anthropomorphic reactions. Natural motion, ordinary exposure, no slow motion, titles, subtitles, logos or camera interface.\n\nhttps://x.com/gokayfem/status/2133503846487846987",
+    "quoted_tweet": {
+      "author": "gokaygokay",
+      "username": "gokayfem",
+      "text": "https://x.com/i/article/2133493898018230272"
+    },
+    "url": "https://x.com/venturetwins/status/2133638554358313070",
+    "time": "2026-12-18 03:00",
+    "created_at": "Thu Dec 17 19:00:47 +0000 2026",
+    "id_str": "2133638554358313070",
+    "is_retweet": false
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "OpenTV 重大升级：6G 显存也能本地跑 MiniMax H3 了🔥\n评论区问得最多的就是 MiniMax 本地部署，今天新增低显存引擎：4G 内存 + 6G 显存跑原版不量化的 H3，N 卡、A 卡、Intel、Mac 全支持，免装 Python 和 CUDA。\n低配也能一键本地部署，0元跑批量短剧、带货视频，妥妥印钞机 🆓👇",
+    "quoted_tweet": {
+      "author": "Tom Huang",
+      "username": "tuturetom",
+      "text": "正式开源 OpenDesign TV🎬！我们把 Higgsfield 和 LibTV 开源了！无需 Seedance 2.5 也能拍爆款短剧🔥\n\nCodex/CC/DSH 直接操作画布，秒变你的短剧、漫剧、影视工作台！一键直出百万播放爆款短剧，全球翻译分发，成本降低十倍，上架就能赚钱💰\n\n不到 48 小时 25 万行代码！全球首个开源全栈 AI 影视工作台，22 种 Agent、Seedance/HappyWan/MAGI-2 等 631+ 模型、内建 Rust 版 Blender，Apache-2.0 协议🔥"
+    },
+    "url": "https://x.com/tuturetom/status/2133584758127124632",
+    "time": "2026-12-17 23:27",
+    "created_at": "Thu Dec 17 15:27:01 +0000 2026",
+    "id_str": "2133584758127124632",
+    "is_retweet": false
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "怎么开👇\n1. 设置 → 本地视频 H3 → 推理引擎选「低配兼容」\n2. 点「一键下载并启用」，断点续传，国内走镜像\n3. 点「一键接入本地服务」，视频节点选「MiniMax H3 · Local Free」开拍\n\n直接让 Codex/CC 帮你装🙌\n部署指南👉 https://github.com/nexu-io/opentv/blob/main/scripts/local-h3/README.md",
+    "quoted_tweet": null,
+    "url": "https://x.com/tuturetom/status/2133584762405364199",
+    "time": "2026-12-17 23:27",
+    "created_at": "Thu Dec 17 15:27:02 +0000 2026",
+    "id_str": "2133584762405364199",
+    "is_retweet": false
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "@tuturetom 6G 显存就能跑原版？低配党狂喜哈哈",
+    "quoted_tweet": null,
+    "url": "https://x.com/lizhang525474/status/2133586748827734479",
+    "time": "2026-12-17 23:34",
+    "created_at": "Thu Dec 17 15:34:55 +0000 2026",
+    "id_str": "2133586748827734479",
+    "is_retweet": true
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "@lizhang525474 速速上车！",
+    "quoted_tweet": null,
+    "url": "https://x.com/tuturetom/status/2133587787228102831",
+    "time": "2026-12-17 23:39",
+    "created_at": "Thu Dec 17 15:39:03 +0000 2026",
+    "id_str": "2133587787228102831",
+    "is_retweet": false
+  }
+]
