@@ -1282,5 +1282,695 @@
     "created_at": "Thu Dec 17 10:56:00 +0000 2026",
     "id_str": "2133516555149275603",
     "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "I'd call this BS.\n\nLet's me try this myself. Will report back in like an hour.",
+    "quoted_tweet": {
+      "author": "Aaron Ng",
+      "username": "localghost",
+      "text": "Astra 6.3 knows what I want to type even without a keyboard. Even if I hit the wrong keys and my fingers are in the wrong place.\n\nWill we see some new computer input methods soon?"
+    },
+    "url": "https://x.com/tdinh_me/status/2133394138439819530",
+    "time": "2026-12-17 10:49",
+    "created_at": "Thu Dec 17 02:49:33 +0000 2026",
+    "id_str": "2133394138439819530",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@openvetta 好",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2133510286183444916",
+    "time": "2026-12-17 18:31",
+    "created_at": "Thu Dec 17 10:31:05 +0000 2026",
+    "id_str": "2133510286183444916",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "Raycast 也出了一个 Agent 应用，漂亮倒是挺漂亮的，该有的东西也都有\n\n但没有什么特别独特的地方，能连接 Raycast 本身算一个\n\n可以使用 ChatGPT 和 Claude 的额度（如果你买了订阅的话），可以进行一些 Agent 的编排，然后支持手机远程控制。\n\n其他的就没什么了，就是一些该有的常规支持，看起来没有什么非用不可的理由",
+    "quoted_tweet": {
+      "author": "Raycast",
+      "username": "raycast",
+      "text": "Introducing Raycast Agents\nA new app, for a new era.\n\nDownload today for free 👉 https://raycast.com/agents"
+    },
+    "url": "https://x.com/op7418/status/2133605827869397421",
+    "time": "2026-12-18 00:50",
+    "created_at": "Thu Dec 17 16:50:44 +0000 2026",
+    "id_str": "2133605827869397421",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "将oa加到multica里了，效果极佳，各种数据看板，交互式原型，玩儿的不亦乐乎。",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "虽然为 Open Artifacts 加的评论批注这个功能全程 Vibe Coding，但也是反复打磨了一天\n\n1. 第一步是跟 Fable 一起写一个技术方案（图 1），想清楚做成什么样，这过程可能会有反复\n\n2. 第二步就让 Fable 指挥 Opus 去实施，Fable 负责验收\n\n中间的时候都是让它提供截图，从截图就可以看出效果，根据截图就可以知道有什么问题，随时调整。\n\n比如其中有个功能是给评论加上编号，改了好多版本\n\n3. 最后还是要手工测试验证一下，从用户的角度去看看有哪些问题，把发现的问题反馈过去让它修改\n\n差不多就是我一直说的：\n\n1. 人定义问题，和 AI 一起反复做技术方案\n\n2. 人要负责验证，不止是最后，中间的时候就可以介入\n\n3. 最好的模型负责设计和验收，普通模型负责执行\n\n4. 所有需要人确认的尽可能简单方便，比如 HTML 或者 Markdown 格式的文档、报告，比如运行截图，比如直接在内置浏览器打开的网页，等等。"
+    },
+    "url": "https://x.com/R00DKCAB/status/2133357001086521624",
+    "time": "2026-12-17 08:21",
+    "created_at": "Thu Dec 17 00:21:59 +0000 2026",
+    "id_str": "2133357001086521624",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@R00DKCAB 赞，multica 支持插件吗？如果支持插件的话功能能强一点",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2133360094704238649",
+    "time": "2026-12-17 08:34",
+    "created_at": "Thu Dec 17 00:34:17 +0000 2026",
+    "id_str": "2133360094704238649",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "问：我在打磨一个用代码做视频的 Skill。在一个长会话里反复对话迭代后，产出已经很满意；可一换新会话，只靠 Skill 提供的工具和文档，效果又回到一般水平。长会话里积累的经验，比如试错后摸清的边界、具体案例里的判断、走过的弯路、项目里不成文的约定，怎么带到新会话里？\n\n答：这类问题我一般是这么处理的：\n\n1. 从长会话中沉淀出 Skill\n\n长会话本身是不方便重复使用的，一方面只能在一个会话里面，另外这个会话万一退化了回不去，所以比较好的方式是从会话中沉淀出 Skill 来。\n\n就好比工厂的老师傅把自己一身本事写成操作手册。\n\n具体做法是在长会话里做出一个满意的视频后，让模型根据前面做视频的经验，写一个视频制作 Skill。提示词参考如下：\n\n> 回顾这个会话里做视频的全过程，尤其是刚才这个满意的视频，把经验整理成一个视频制作 Skill。重点写清楚这几部分：\n>\n> - 完整的制作流程和关键步骤\n> - 反复试错后定下来的参数、边界和偏好\n> - 遇到不同情况时怎么判断、怎么处理，最好附上本次的具体例子\n> - 失败过的做法和我纠正过的方向，以及为什么不行\n> - 这个项目特有的约定和规则\n>\n> 要求：一个没看过这个会话的新会话，只读这个 Skill，用同样的输入也能做出同样质量的视频。\n\n最后那句要求最关键。有了它，模型写的时候会自己去补那些“在这个会话里不用说也懂”的隐含信息。\n\n2. 积累基准\n\n那么怎么知道 Skill 的效果好不好呢？这就需要建立基准，把之前做过的视频的输入和输出整理成下来，方便校验。\n\n比如说你这次用 SKillDive 的素材写了一个教学视频很满意，素材和提示词就是输入，输出的视频就是结果，下次你用同样的素材和提示词给你的 Skill，看看输出结果如何。\n\n3. 在新会话里验证\n\nSkill 写好了要去测试完善，这不是一次性的过程，是个持续的过程，不止是开始的时候，以后每一次的使用，每一次模型的升级，都需要去调优 Skill，就好比你有把刀，隔一段时间要磨一下，这样才能保持锋利。\n\n测试的话要开一个新会话，用这个 Skill 拿相同的输入去生成，再和基准对比输出结果。\n\n测试其实很考验使用者的水平，如果你专业水平够好，能看出来结果哪里不好，那么就可以给模型清晰的引导。当然不专业没关系，你只要告诉把前面做得好好的视频发给它，说学学这几个视频的效果，那么它就大概知道优化的方向了。\n\n4. 会话也可以作为上下文\n\n如果新会话的结果差别比较大，就把长会话的链接或名称发给新会话。让它参考长会话里的生成记录，对照基准视频自己去调整完善 Skill，中间你再适当引导。\n\n---\n\n如果说要怎么积累处理这类问题的经验，最好是理论结合实践：\n\n理论上，懂了上下文工程就会明白，长会话好用，是因为它有会话的记忆、摘要和可供检索的历史，这些新会话天然没有。\n\n实践上，你只有大量用才知道，原来重复的工作流，可以成电成 Skill，可以一轮轮迭代来固定下来；只有大量用你才知道会话之间可以相互引用。",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2133377437467554103",
+    "time": "2026-12-17 09:43",
+    "created_at": "Thu Dec 17 01:43:11 +0000 2026",
+    "id_str": "2133377437467554103",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "错误的，你什么时候给我生成2d手绘动画试一试？或者给我生成一次真人？还有海浪，烟雾等流体，又或者衣服？",
+    "quoted_tweet": {
+      "author": "梢辉",
+      "username": "sao_hui_",
+      "text": "为什么阿里刚出 HappyWan，\n字节不直接上 3.0，\n而是先推 Seedance 2.6 接招？\n\n表面看是卡节奏。\n\nHappyWan 把单次时长干到 45 秒，\n塞进 70 组参考素材，\nAPI 价格顺手直接砍半。\n\n字节手里 Seedance 2.5 上限卡在 30 秒，\n大版本 3.0 又被曝排到明年二月，\n先扔个 2.6 把时长拉齐、稳住客户，\n听起来合情合理。\n\n但拉远看，\n大厂在旧架构里卷时长、卷参数、打价格战，\n其实已经没太大意义了。\n\n纯扩散视频这条路线，\n明年大概率就会挨一记降维打击，\n慢慢退出工业化创作的主流程。\n\n真把大版本押在纯扩散硬卷上，\n边际收益已经撞墙，\n风险高得离谱。\n\nAstra 6.3 已经把另一条路摊在明面上了：\n\n用全模态 LLM 直接驱动 Blender 或 UE5，\n配合 Tripo 这类工具生成的 3D 资产，\n照样能做出电影级动画，\n一块中高端消费级显卡就能实时渲染。\n\n对比之下，\n扩散视频的路子实在太粗暴。\n\n它把图像和声音在时空维度上压进潜空间，\n光影形态、材质属性、物理特征、空间位置、声音波形，\n全都揉成一团，\n丢进 Attention 里做概率因果推演。\n\n可这里面大半东西，\n压根不需要靠概率去“猜”。\n\n光影和材质早就是确定性方程；\n物理运动靠公式就能精确算死；\n物体的形态和位置，\n拿经典图形学的矩阵变换就能钉得严严实实。\n\n明明都能拆开、烘焙、反复复用，\n扩散算法偏要强行搅在一起硬算，\n而且还是隔着透视投影后的 2D 画面，\n反过来去蒙里面的 3D 结构。\n\n跑出来的东西，\n活脱脱像做梦时“看到”的画面。\n\n空间关系极其不准，\n细节随机性大到离谱，\n单次时长拉到 45 秒，\n也不过是把同一场梦做得更长一点。\n\n你以为在调镜头，\n实际上每次抽卡生成，\n都像闭上眼重新做一场差不多的梦。\n\n导演让你把桌上的杯子往左挪五厘米，\nUE5 里拉两下参数一秒完事；\n丢给扩散模型重抽，\n杯子确实动了，\n顺带把主角的脸也给你换了。\n\n更致命的是算力账根本算不平。\n\n3D 资产里的材质、光照、骨骼、动力学，\n都能预先烘焙并无限复用，\n花一份算力推出来，\n换十个机位都能接着拍。\n\n扩散视频完全反着来，\n每次生成都在概率空间里从零重建一切，\n哪怕背景纹丝不动，\n每一帧还是得从头“猜”出整个画面。\n\n于是出现了一个极其荒诞的算力对比：\n\n书桌底下几千块的游戏显卡，\n跑 AAA 大作的超写实场景，\n能稳在 4K 实时帧率；\n另一边，\n一段 1080p、只有十几秒的 AI 视频，\n却要服务器算力卡满载跑好几分钟。\n\n差距就在这儿摆着：\n\n游戏画面是确定性资产叠加确定性算法，\n大量计算早已预先烘焙、直接复用；\nAI 视频的每一帧，\n都在机房里烧着算力重构整个世界。\n\n扩散技术在动画图形管线里的正确位置，\n看一眼 DLSS 5 就全明白了。\n\n它最该待的地方，\n是渲染管线的最后一步，\n专门补全传统渲染算起来太贵的光照细节和材质质感。\n\n让神经网络踩在 3D 渲染底座上去增强画面，\n比逼着它从无到有硬猜整个世界，\n合理太多了。\n\n等全模态 LLM 世界模型彻底跑通，\n能顺手驱动 3D 引擎、调度工具链，\n扩散视频在工业级制作里的主角戏份也就到头了。\n\n退居渲染末端，\n老老实实当个后渲染补全滤镜，\n省算力，\n也少折腾人。"
+    },
+    "url": "https://x.com/suwakopro/status/2133384055374987653",
+    "time": "2026-12-17 10:09",
+    "created_at": "Thu Dec 17 02:09:29 +0000 2026",
+    "id_str": "2133384055374987653",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "传说中的“大睡理论”，大睡一觉，模型进步了很多活就不用自己干了",
+    "quoted_tweet": {
+      "author": "Boris Cherny",
+      "username": "bcherny",
+      "text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later)."
+    },
+    "url": "https://x.com/dotey/status/2133389276293345319",
+    "time": "2026-12-17 10:30",
+    "created_at": "Thu Dec 17 02:30:14 +0000 2026",
+    "id_str": "2133389276293345319",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "很难，渲染层面还有大量的问题没有解决，比如次表面散射就是对皮肤的一个很粗糙的模拟，还有皮肤毛孔，皮脂，传统方法也是一个很粗糙的模拟。毛发的模拟，多重散射，都是很大的问题，就算是这些都做了，传统方法做离线渲染一帧也要几个小时，比抽卡慢多了。这些还只是真实方向的渲染，要是想要模拟动画这种大量夸张的风格，没有一种传统cg的技术可以做到。\n现在是传统方法也要向神经渲染方向走，diffusion的问题在于不可控，未来的方向应该是想办法给他加上约束而不是直接扔掉这个已经很好用的方案了。",
+    "quoted_tweet": null,
+    "url": "https://x.com/suwakopro/status/2133390240417194112",
+    "time": "2026-12-17 10:34",
+    "created_at": "Thu Dec 17 02:34:04 +0000 2026",
+    "id_str": "2133390240417194112",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@suwakopro 说的在理👍",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2133390821370073352",
+    "time": "2026-12-17 10:36",
+    "created_at": "Thu Dec 17 02:36:22 +0000 2026",
+    "id_str": "2133390821370073352",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "平时学习的时候，尤其是看视频教学，经常会“一看就会、一做就废”，华尔街量化机构简街资本（Jane Street）最近开源了一个叫 socratic-tutor 的 AI 技能插件，专门为了解决这个问题。\n\n这个 Skill 背后是“苏格拉底教学法”，就是不停的追问，让你在思考问题的过程中学会概念。\n\n那么这个 Skill 和苏格拉底教学提示词有什么区别呢？\n\n主要差别在于这个 Skill 方便重用，你不用每次输入一堆提示词，另一方面它可以避免模型在聊天的时候被你带偏，忘记了教学任务。\n\n其实 Skill 不长，把教学节奏分成了三步：\n\n1. 先摸底画进度条\n\n开课前先把主题拆成 4 到 10 个子技能，出 3 到 5 道题摸底，测完前先不教。摸底后会在屏幕上画出 0 到 5 级的进度条，哪块刚听说、哪块能独立上手一目了然。\n\n2. 每次只问一句，答对还会反问\n\n它问完一个问题立刻停止，也不给提示。如果你答错了，它就换个更具体的小问题让你自己发现其中的逻辑矛盾，如果连续两三次答错才告诉你答案，并换角度重测。\n\n就算答对了，它也不哄着你，说“你真棒”之类，偶尔还会故意唱反调追问“你确定吗？那某某情况怎么算？”。\n\n3. 突击抽查防死记硬背\n\n还设计了一个升级机制，要你两次以上独立测试里答出来才加分，中间还穿插无预告的突击回访，答错会掉级重学。等所有子技能达标，再通过一轮跨知识点的综合大考才算毕业。\n\nSkill 地址：https://github.com/janestreet/agent_skills",
+    "quoted_tweet": {
+      "author": "Deedy",
+      "username": "deedydas",
+      "text": "The best way to use AI to learn is Jane Street’s Socratic Tutor skill.\n\nInstead of learning by reading large blobs of text, you learn by answering and slowly upping your knowledge from what you know.\n\nBeen using it for 4hrs every week now. Aeons better than 99% of teachers."
+    },
+    "url": "https://x.com/dotey/status/2133399528870986168",
+    "time": "2026-12-17 11:10",
+    "created_at": "Thu Dec 17 03:10:58 +0000 2026",
+    "id_str": "2133399528870986168",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "我一直以为 Copilot 只有在 VSCode 里面，第一次用 GitHub Copilot App，用起来还不错👍",
+    "quoted_tweet": {
+      "author": "Pierce Boggan",
+      "username": "pierceboggan",
+      "text": "The GitHub Copilot app now supports MCP apps, allowing for much more interactive experiences in chat for integrations like @Datadog, @Sentry, and @excalidraw!"
+    },
+    "url": "https://x.com/dotey/status/2133432713248174478",
+    "time": "2026-12-17 13:22",
+    "created_at": "Thu Dec 17 05:22:50 +0000 2026",
+    "id_str": "2133432713248174478",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Made a quick video for Manus landing at #10 on The Brex 25, and ended up falling in love with our own video annotation feature.\nClick. Note. Done.\nSpecial thanks to宝玉老师 @dotey for suggesting this, and Manus PM Chenran @Nin19536  build it the next day. \nAnything else you wish Manus could do? Drop it below～",
+    "quoted_tweet": null,
+    "url": "https://x.com/ameliax111/status/2133522968538144971",
+    "time": "2026-12-17 19:21",
+    "created_at": "Thu Dec 17 11:21:29 +0000 2026",
+    "id_str": "2133522968538144971",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "《差一掌》🫸🚪🫷\n两位门神，做了很多很多年的搭档\n他们挡得住妖魔鬼怪，却跨不过一道小小的门缝\n每次赶走小鬼，都想和对方击个掌\n每一次，都差那么一点点\n直到这个除夕，一个小女孩发现了他们的秘密\n他们守了人间那么多年的团圆🏮 🧨\n今年，也该轮到他们了🫸🫷\n\n#AIAnimation #ChineseFolklore #门神 #FrameZero",
+    "quoted_tweet": null,
+    "url": "https://x.com/Dilingzhen99/status/2133524080674689456",
+    "time": "2026-12-17 19:25",
+    "created_at": "Thu Dec 17 11:25:54 +0000 2026",
+    "id_str": "2133524080674689456",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 最主要是泛化的结果。让AI直接写Skill，它会把你中间做的很多操作直接变成参数确定下来。你换了一个题材或换一个画风，直接抓瞎。\n\n好的Skill应该保留总体的核心思想的前提下，让AI能根据你当前的任务自适应的去工作。",
+    "quoted_tweet": null,
+    "url": "https://x.com/ErwinWu000/status/2133592476938367366",
+    "time": "2026-12-17 23:57",
+    "created_at": "Thu Dec 17 15:57:41 +0000 2026",
+    "id_str": "2133592476938367366",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "原作者\nhttps://x.com/Dilingzhen99/status/2133101917329080615?a=i8rHPgrKu9n-gBIyeNU&s=20",
+    "quoted_tweet": {
+      "author": "FRAME ZERO（第零帧）",
+      "username": "Dilingzhen99",
+      "text": "中国美術史を駆け抜けた一匹のエビ\n水墨画、染付、刺繍、影絵、切り絵、青緑山水\n六つの世界を旅する、小さな命\nその壮大な冒険の理由は\nたったひとつ\n食べられたくない🦐\n\n🎬Kling 4.5 Preview生成\n\n#動画生成AI #AIアート  #中国美術 #水墨画 #ショートフィルム #生成AI"
+    },
+    "url": "https://x.com/dotey/status/2133593954952098232",
+    "time": "2026-12-18 00:03",
+    "created_at": "Thu Dec 17 16:03:33 +0000 2026",
+    "id_str": "2133593954952098232",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "不一定要 Skill，沉淀成文档也是一样的\nhttps://x.com/verysmallwoods/status/2133516921219711296",
+    "quoted_tweet": {
+      "author": "VerySmallWoods",
+      "username": "verysmallwoods",
+      "text": "补充一个我自己在用的做法。\n\n我会定期回看一段时间内的多个会话，把反复纠正过的写法、提过的要求整理成一份写作偏好文件。\n\n整理好之后先由我审核，确认过的才写进文件。新会话开始前，Agent 先读这份文件。\n\n很重要的一点是，在 AGENTS.md 中引用这个偏好文件。根据我的使用经验，在 AGENTS.md 直接引用。相对于整理成 Skill 再靠模型智能加载，直接引用效果更好。\n\n我把这套做法写成了一个 Skill：learn-writing-taste\nhttp://github.com/sugarforever/boring-video-studio/tree/main/skills/boring-video/learn-writing-taste"
+    },
+    "url": "https://x.com/dotey/status/2133595549634859275",
+    "time": "2026-12-18 00:09",
+    "created_at": "Thu Dec 17 16:09:53 +0000 2026",
+    "id_str": "2133595549634859275",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@ErwinWu000 我也很讨厌固定模板，所以写的时候会要求抽象底层能力，不固定模板，也不固定工作流，重点是给模型工具、知识，让模型自己有更大发挥空间",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2133598365237883180",
+    "time": "2026-12-18 00:21",
+    "created_at": "Thu Dec 17 16:21:05 +0000 2026",
+    "id_str": "2133598365237883180",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "You all built some incredible things with OpenRouter this year.\n\nTogether, you sent 3.2 quadrillion tokens across 956 models and 128 providers. That’s 27x last year’s volume. 🤯\n\nTo celebrate, we built you your own universe.\n\nExplore yours at http://openrouter.ai/universe to see where you rank.",
+    "quoted_tweet": null,
+    "url": "https://x.com/OpenRouter/status/2133594268275216750",
+    "time": "2026-12-18 00:04",
+    "created_at": "Thu Dec 17 16:04:48 +0000 2026",
+    "id_str": "2133594268275216750",
+    "is_retweet": true
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Stripe processes payments equal to more than 1.7% of global GDP, and it still builds for startups first.\n\nFor 15 years, Stripe built the APIs companies need to move money. Now it's building the APIs of the future:\n\n1. APIs for intelligence: OpenRouter routes between hundreds of models, Metronome meters token usage, and Radar now blocks free-trial abuse, so a startup can manage intelligence like it manages money.\n\n2. APIs for agents: Link lets AI agents pay with details more than 300 million people have already saved, and daily agent spend via its wallet hit 115x its September 1st level by Cyber Monday.\n\n3. APIs for programmable money: stablecoins and machine payments let an agent pay four cents for a single task, something effectively impossible with a credit card.\n\nThe bet is the same one Stripe has made since day one. Serve startups well, and you end up solving the problems holding back the whole economy.\n\nScott Woody, co-founder of Metronome: \"Stripe is built as if startups will inherit the Earth.\"\n\nRead the latest Profiles of the Future by a16z's @aleximm and @mikemcg0 on Stripe & the APIs of the Future: https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
+    "quoted_tweet": {
+      "author": "Alex Immerman",
+      "username": "aleximm",
+      "text": "https://x.com/i/article/2133383059387060224"
+    },
+    "url": "https://x.com/a16z/status/2133579447613960586",
+    "time": "2026-12-17 23:05",
+    "created_at": "Thu Dec 17 15:05:54 +0000 2026",
+    "id_str": "2133579447613960586",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Irish tech outlet Silicon Republic ran this photo in 2011, when two brothers raised a $2M seed round\n\nPatrick Collison recalls feeling like \"proverbial squirrels in a trenchcoat\" pitching banks back then\n\nToday, Stripe processes payments equal to more than 1.7% of global GDP\n\nRead the latest Profiles of the Future by a16z's @aleximm and @mikemcg0 on Stripe & the APIs of the Future: https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
+    "quoted_tweet": {
+      "author": "Alex Immerman",
+      "username": "aleximm",
+      "text": "https://x.com/i/article/2133383059387060224"
+    },
+    "url": "https://x.com/a16z/status/2133588788630978691",
+    "time": "2026-12-17 23:43",
+    "created_at": "Thu Dec 17 15:43:02 +0000 2026",
+    "id_str": "2133588788630978691",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "The number of new businesses launching on Stripe each week roughly doubled in a year\n\nPatrick Collison: \"We have more than one decade long time series here... so a 2x year over year increase is not something with historical precedent even, for example, during the pandemic.\"\n\nBusinesses on Stripe are also making more money, faster: the median in the 2026 cohort is making 50% more revenue than the 2025 cohort, which was already making 70% more than 2024's\n\nInside Stripe, Patrick and John call January 1st, 2026 \"day one of the singularity\"\n\nRead the latest Profiles of the Future by a16z's @aleximm and @mikemcg0 on Stripe & the APIs of the Future: https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
+    "quoted_tweet": {
+      "author": "Alex Immerman",
+      "username": "aleximm",
+      "text": "https://x.com/i/article/2133383059387060224"
+    },
+    "url": "https://x.com/a16z/status/2133601370205003801",
+    "time": "2026-12-18 00:33",
+    "created_at": "Thu Dec 17 16:33:01 +0000 2026",
+    "id_str": "2133601370205003801",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife thanks for sharing, love this :)",
+    "quoted_tweet": null,
+    "url": "https://x.com/designbyArif/status/2133392309052158424",
+    "time": "2026-12-17 10:42",
+    "created_at": "Thu Dec 17 02:42:17 +0000 2026",
+    "id_str": "2133392309052158424",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife I''m contacting support, but do you know what this is? For the past 25-ish years I've had Photoshop, I've never been stopped from upgrading ..  I just tried to edit an image from my camera and can't open open PS now.  I guess my personal sub ran out or something.",
+    "quoted_tweet": null,
+    "url": "https://x.com/Iamtomblake/status/2133396234228601301",
+    "time": "2026-12-17 10:57",
+    "created_at": "Thu Dec 17 02:57:53 +0000 2026",
+    "id_str": "2133396234228601301",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@designbyArif Thank you, Arif! Hope all is going well with you and your family",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133410955010973723",
+    "time": "2026-12-17 11:56",
+    "created_at": "Thu Dec 17 03:56:23 +0000 2026",
+    "id_str": "2133410955010973723",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@Iamtomblake Let me contact the team asap and handle this, can you DM me your email that you use with this account. I am on it",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133411149421109664",
+    "time": "2026-12-17 11:57",
+    "created_at": "Thu Dec 17 03:57:09 +0000 2026",
+    "id_str": "2133411149421109664",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Thank you so much, Kris! ❤️ We're all doing well. My brother and I are planning to go out on Christmas Eve, so we're looking forward to that! 😊\nHope you and your family are doing great.",
+    "quoted_tweet": null,
+    "url": "https://x.com/designbyArif/status/2133413671401607481",
+    "time": "2026-12-17 12:07",
+    "created_at": "Thu Dec 17 04:07:10 +0000 2026",
+    "id_str": "2133413671401607481",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@designbyArif That sounds awesome! Hope you two enjoy your Christmas Eve a lot",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133413838066176294",
+    "time": "2026-12-17 12:07",
+    "created_at": "Thu Dec 17 04:07:50 +0000 2026",
+    "id_str": "2133413838066176294",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Kris, we only know each other from here, and this really touched me. \n\nI smiled picturing him dancing as soon as the music came on. \n\nThanks for telling us about him. You’ve made me want to show up for people a little more. \n\nSending that virtual hug right back and hope you're feeling better soon. ♥️",
+    "quoted_tweet": null,
+    "url": "https://x.com/LongboardFamara/status/2133416131964596542",
+    "time": "2026-12-17 12:16",
+    "created_at": "Thu Dec 17 04:16:57 +0000 2026",
+    "id_str": "2133416131964596542",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "You always showed up for me! I remember how you made that cool samurai video and I loved it and you were so willing to show me how I did it. It was few months ago and then this happened, so it took me away from that but I remember how you made me feel. \n\nThank you for being there for the community and me ❤️ and there kind words you wrote.",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133419660531863798",
+    "time": "2026-12-17 12:30",
+    "created_at": "Thu Dec 17 04:30:58 +0000 2026",
+    "id_str": "2133419660531863798",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife I hope you make a speedy recovery till Christmas! 🍀\nThank you for posting even in the midst all of this.",
+    "quoted_tweet": null,
+    "url": "https://x.com/SakuyoKikuoki/status/2133420071779533057",
+    "time": "2026-12-17 12:32",
+    "created_at": "Thu Dec 17 04:32:36 +0000 2026",
+    "id_str": "2133420071779533057",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Выздоравливай Крис, все будет хорошо❤️",
+    "quoted_tweet": null,
+    "url": "https://x.com/cyberswoosh/status/2133421587986886677",
+    "time": "2026-12-17 12:38",
+    "created_at": "Thu Dec 17 04:38:38 +0000 2026",
+    "id_str": "2133421587986886677",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@cyberswoosh Спасибо большое",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133423890604892290",
+    "time": "2026-12-17 12:47",
+    "created_at": "Thu Dec 17 04:47:47 +0000 2026",
+    "id_str": "2133423890604892290",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@SakuyoKikuoki Thank you 🙏",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133423945416094166",
+    "time": "2026-12-17 12:48",
+    "created_at": "Thu Dec 17 04:48:00 +0000 2026",
+    "id_str": "2133423945416094166",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@SakuyoKikuoki So beautiful",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133424001808556265",
+    "time": "2026-12-17 12:48",
+    "created_at": "Thu Dec 17 04:48:13 +0000 2026",
+    "id_str": "2133424001808556265",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@SakuyoKikuoki You are so talented! This is so beautiful",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133424138387685390",
+    "time": "2026-12-17 12:48",
+    "created_at": "Thu Dec 17 04:48:46 +0000 2026",
+    "id_str": "2133424138387685390",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "I was drawn to you from the beginning not just because of your talent , primarily it was your kindness . You are one of the very few bright , embodied illuminating lights that have an extraordinary ability to deeply reach inside a stranger’s heart in the most meaningful way . I’m not often on X and I rarely comment but I want you to know that I love you and appreciate how you move in this world . I see you and notice your beautiful soul and I hope that you give yourself even a fraction of the love and kindness you so generously give to others in this orbit . I share your experience of loss - of a young loved one in the family passing suddenly without warning.  An experience like this changes us forever . I am sending you love and healing wishes from Australia for your body , your heart. May you feel held , supported and loved fiercely as you navigate this very tender terrain . I love you 🫶🏻 Xxx",
+    "quoted_tweet": null,
+    "url": "https://x.com/SoulVibeAlign/status/2133433073723490778",
+    "time": "2026-12-17 13:24",
+    "created_at": "Thu Dec 17 05:24:16 +0000 2026",
+    "id_str": "2133433073723490778",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife You’re a genuinely beautiful soul. Sorry for your loss. I hope you recover from surgery quickly \n💐 💕",
+    "quoted_tweet": null,
+    "url": "https://x.com/Iamjustrambling/status/2133434251840495869",
+    "time": "2026-12-17 13:28",
+    "created_at": "Thu Dec 17 05:28:57 +0000 2026",
+    "id_str": "2133434251840495869",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Get well soon dear Kris you are such a lovely soul ;) I'm sorry for your loss it must be hard especially around family holidays like Christmas.",
+    "quoted_tweet": {
+      "author": "Kris Kashtanova",
+      "username": "icreatelife",
+      "text": "Disclamer: I'm on a lot of pain meds after surgery this morning, so this may be long but writing it from my ♥️\n\nI want to tell that when I say \"support creators who support you\" what I really mean is that support those as a priority because life is short and they take precious minutes to like, comment, repost your posts or tell a good word or recommend you for a job. But what I really mean, all the rest of the time support all the rest of people who do good or you simply like. No one is perfect and we are all different but connect to that good part of them and love it and support it and it will grow. That's what I tell myself every day and share with you my visual what I really believe. \n\nIf you read this far it means you're a true friend. I hope I know about your existence. If not, DM me. I will give you a virtual hug. I want to know about people who support me and love me, especially if we never met. I just want to say thank you and promise it'll be a short interaction so you won't feel burnt out after that. My DMs shall be open for everyone. X changes this sometimes, but let me know if you can't DM me and I'll make sure it's open. \n\nAnyway, so in October I lost my nephew. It was an accident. He was on the roof that collapsed under him. He lives in London, a lot of constructions are well over 100-300 years and he was not thinking about it being a really athletic person and a young one. \n\nHe was larger than life. Just turned 17 years old and lived in London and studied to be an electrician in college. That was his passion. Also his passion was his friends and helping others and bringing a smile to everyone. He could just dance when he heard music and we have a lot of those videos where he's vibing like that making everyone smile. \n\nSo when he was gone as a family we didn't expect such young person could touch so many people. His friends showed us an engraving he did on a wooden table in a park with a girl he liked. They told us how he was caring and kind and everyone loved him. It's been two months and letters and kind words keep poring to us from people we didn't know he interacted with in that short time he was alive. A teacher who taught French at his school sent me a letter saying that she was tough on him because he wasn't very good at French but he always took her criticism with a smile and he was a good kind kid. That absolutely everyone loved him. \n\nSo.. Being an aunt of such beautiful soul, I think, what matters is how much kindness we could spread in that short time we are here. No matter if it's a long life or a short one. Thinking of him and this loss I keep thinking how much greatness he brought in such short time just by being a good person. \n\nHe was perfectly healthy apart from his head injury that was too severe from the fall. Doctors in London fought for his life for 10 days. He was an organ donor and he saved several lives as his final act of kindness. My family still in disbelief he's gone. \n\nI will always remember him as a baby learning how to walk and his father and me catching him as he was about to fall and stand up again and again and keep trying. \n\nI'll keep reminding myself to be kind and support everyone I can. \n\nLove you all ♥️ hope you have a good week and an amazing holidays time."
+    },
+    "url": "https://x.com/PatHoliday15/status/2133434766959706318",
+    "time": "2026-12-17 13:31",
+    "created_at": "Thu Dec 17 05:31:00 +0000 2026",
+    "id_str": "2133434766959706318",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@PatHoliday15 Thank you, Pat",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133435274944475392",
+    "time": "2026-12-17 13:33",
+    "created_at": "Thu Dec 17 05:33:01 +0000 2026",
+    "id_str": "2133435274944475392",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@Iamjustrambling Thank you ❤️🥹",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133435345098187250",
+    "time": "2026-12-17 13:33",
+    "created_at": "Thu Dec 17 05:33:18 +0000 2026",
+    "id_str": "2133435345098187250",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Sara, thank you for taking so much time and writing this beautiful words to me that I felt with all my heart. I am so sorry you lost a young person in your life now. It is the hardest. As it goes so against nature to lose someone so young. \n\nI think, I am very kind to myself. It took me a lot of time to learn to surround myself with people who wish me well and believe in good intentions in me. Thank you for reminding me of that ❤️ \n\nI hope you have a good holiday season and all my love to yoy and yours",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133436047908307364",
+    "time": "2026-12-17 13:36",
+    "created_at": "Thu Dec 17 05:36:05 +0000 2026",
+    "id_str": "2133436047908307364",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@MeetYouAtMoes Thank you for supportive her! You will not regret it",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133436193568157927",
+    "time": "2026-12-17 13:36",
+    "created_at": "Thu Dec 17 05:36:40 +0000 2026",
+    "id_str": "2133436193568157927",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife 🍄1-UP",
+    "quoted_tweet": null,
+    "url": "https://x.com/DeHavenAI/status/2133437372171989254",
+    "time": "2026-12-17 13:41",
+    "created_at": "Thu Dec 17 05:41:21 +0000 2026",
+    "id_str": "2133437372171989254",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife I’m so sorry for the loss of your nephew. ❤️",
+    "quoted_tweet": null,
+    "url": "https://x.com/kamilahoe/status/2133443663225344460",
+    "time": "2026-12-17 14:06",
+    "created_at": "Thu Dec 17 06:06:21 +0000 2026",
+    "id_str": "2133443663225344460",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@kamilahoe Thank you, Kamila",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133451092679593995",
+    "time": "2026-12-17 14:35",
+    "created_at": "Thu Dec 17 06:35:52 +0000 2026",
+    "id_str": "2133451092679593995",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@DeHavenAI This is so lovely! Thank you very much for constant support",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133455821786739048",
+    "time": "2026-12-17 14:54",
+    "created_at": "Thu Dec 17 06:54:40 +0000 2026",
+    "id_str": "2133455821786739048",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "I’m so sorry for your loss, Kris. My younger brother died when he was 17, and it was a life-changing moment for me and all my family. It made me realise how precious life is and I realised that money, status and power weren’t important to me at all. \n\nThe shock of these events is hard to explain to anyone who hasn’t directly experienced it. It reverberates through the rest of life. Often in small ways. But, for me, kindness and compassion have been the values I’ve tried to uphold since then.\n\nSending you a hug and, while I know this first Christmas will be tough, I hope you can find some moments of peace. \n\nSorry to hear you’ve had surgery too. Hope you heal quickly. ❤️",
+    "quoted_tweet": null,
+    "url": "https://x.com/pzf_ai/status/2133463941208490353",
+    "time": "2026-12-17 15:26",
+    "created_at": "Thu Dec 17 07:26:56 +0000 2026",
+    "id_str": "2133463941208490353",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife My deepest condolences. No amount of words can bring back your nephew, but I want you to know that I care about you, as well as several others. Continue to spread positivity and love, and don't fail to reach out to me if you need help.",
+    "quoted_tweet": null,
+    "url": "https://x.com/Rufuszone/status/2133464021021966536",
+    "time": "2026-12-17 15:27",
+    "created_at": "Thu Dec 17 07:27:15 +0000 2026",
+    "id_str": "2133464021021966536",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife wishing you a speedy recovery and a warm virtual hug  sending you and your family immense love, strength  ❤️🙏",
+    "quoted_tweet": null,
+    "url": "https://x.com/rajivra85424467/status/2133465860245450810",
+    "time": "2026-12-17 15:34",
+    "created_at": "Thu Dec 17 07:34:33 +0000 2026",
+    "id_str": "2133465860245450810",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@rajivra85424467 Thank you! Big hug",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133467556409381261",
+    "time": "2026-12-17 15:41",
+    "created_at": "Thu Dec 17 07:41:18 +0000 2026",
+    "id_str": "2133467556409381261",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@Rufuszone Thank you, Rufus! Big hug to you",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133467632968048790",
+    "time": "2026-12-17 15:41",
+    "created_at": "Thu Dec 17 07:41:36 +0000 2026",
+    "id_str": "2133467632968048790",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@pzf_ai I am so deeply sorry for your loss. I had no idea. My nephew who passed away had an older brother (who is alive and grieving so deeply). You two share similar story and I can’t even imagine. \n\nI will message you and maybe we can talk about it.",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133468007976558902",
+    "time": "2026-12-17 15:43",
+    "created_at": "Thu Dec 17 07:43:05 +0000 2026",
+    "id_str": "2133468007976558902",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Thank you all for such heartfelt comments and messages ❤️  I will respond to each of you in the morning. Big hug and love ❤️",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133477639998300198",
+    "time": "2026-12-17 16:21",
+    "created_at": "Thu Dec 17 08:21:22 +0000 2026",
+    "id_str": "2133477639998300198",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Wow, Kris 🥺… life has dealt you so many blows lately, yet you are such an incredible person, continuing to share wisdom and love with everyone. I will never forget your support and help during the most difficult time of my life. You are one of the most remarkable people I have ever known. I hope to meet you in person one day and give you the big hug you deserve ✨✨🤗",
+    "quoted_tweet": null,
+    "url": "https://x.com/artetuyo/status/2133480536609792169",
+    "time": "2026-12-17 16:32",
+    "created_at": "Thu Dec 17 08:32:52 +0000 2026",
+    "id_str": "2133480536609792169",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@artetuyo Yoel, thank you so much. It was a difficult year and at the same time it brought so many good people to my life. \n\nThank you for such kind words and all the love. ❤️ I hope things are going good for you. Let’s catch up soon",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133483359846510683",
+    "time": "2026-12-17 16:44",
+    "created_at": "Thu Dec 17 08:44:05 +0000 2026",
+    "id_str": "2133483359846510683",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife",
+    "quoted_tweet": null,
+    "url": "https://x.com/HanyuPosis/status/2133578600461017145",
+    "time": "2026-12-17 23:02",
+    "created_at": "Thu Dec 17 15:02:32 +0000 2026",
+    "id_str": "2133578600461017145",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@HanyuPosis Beautiful",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133584744625360929",
+    "time": "2026-12-17 23:26",
+    "created_at": "Thu Dec 17 15:26:57 +0000 2026",
+    "id_str": "2133584744625360929",
+    "is_retweet": false
   }
 ]
