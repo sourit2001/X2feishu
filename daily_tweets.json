@@ -1,1 +1,476 @@
-[]
+[
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "i’m still so surprised these ai browsers didn’t take off, it’s literally everyone’s work surface",
+    "quoted_tweet": null,
+    "url": "https://x.com/threepointone/status/2133327268533441002",
+    "time": "2026-12-17 06:23",
+    "created_at": "Wed Dec 16 22:23:50 +0000 2026",
+    "id_str": "2133327268533441002",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "That's exactly why. It's everyone's work surface hence people are a lot less forgiving.\n\nChatbots were new. People expected issues and had nothing to compare them to.\n\nWith a browser, I'm comparing it to me. If it spends 2 minutes missing a button I could've clicked in 1 second, I get mad and uninstall it.\n\nSkydive and better harnesses will change that. Then another change when browsers stop being the main way agents use the web anyway.",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2133345487545851986",
+    "time": "2026-12-17 07:36",
+    "created_at": "Wed Dec 16 23:36:14 +0000 2026",
+    "id_str": "2133345487545851986",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Amjad Masad on how agents transformed Replit's office into something that feels \"like a New York creative agency\":\n\n\"A year ago, if I'm walking around our office, you hear just keyboard clicking from engineers... But now I walk around the office, and it is actually very dynamic.\"\n\n\"I don't think our place in the world is to sit down and act like machines. Our place is to interact with other humans, really spend a lot more time being creative, thinking about what's worth building, what's meaningful.\"\n\n\"Because we're using agents to automate the task-level work, we're spending a lot more time on strategic thinking, and I think that is the most positive, bullish kind of vision for the future.\"\n\n\"We started calling it the 'self-driving company'... The second order effect of making software more accessible is that we change the future of work. Work becomes a little bit more human. It becomes a little bit more creative, and we leave the mundane tasks to the machines.\"\n\n@amasad at Masters of Scale Summit 2026",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Most companies adopting AI end up with every team, and sometimes every person, running their own tools and agents. @Replit runs itself as a \"self-driving company.\"\n\nEveryone builds in one shared system, so their agents and apps know what other teams are doing. Every teammate has an agent that can spin up swarms of agents and keep working toward a goal until it's done. \"The engineering team has almost 3x-ed their output, without slowing down reviews or increasing incidents.\"\n\nInterim CMO and advisor Neha Narang, who helped launch Facebook's first mobile ads and built marketing at Roblox, on the pace: \"What you would expect to do in 3 months, you're doing in 2 days.\"\n\nOn the culture: \"It's not a consensus-driven culture, but it is a 'don't hold back your perspective' culture.\"\n\nAnd the bar for her team: \"Using AI to do prompts or to create content at scale is not ambitious enough. We need to use AI to create systems... and then let AI work within that system.\"\n\nAfter launching Replit Agent, Replit grew 50x to $150M in ARR in less than a year.\n\nThey're hiring in Foster City, CA:\n- AI Agent Security Architect, up to $350K + equity\n- Staff Software Engineer, Enterprise Platform, up to $350K + equity\n- Head of Creative, up to $300K + equity\n- Chief of Staff, Office of the President, up to $300K + equity\n- Senior Manager, Demand Generation, up to $225K + equity\n\nMore on Replit, plus the full interview, in the a16z Jobs feature by @thedanigrant, @katieschwartz, and @clu007: https://a16zjobs.substack.com/p/inside-replit"
+    },
+    "url": "https://x.com/a16z/status/2133344031317094526",
+    "time": "2026-12-17 07:30",
+    "created_at": "Wed Dec 16 23:30:27 +0000 2026",
+    "id_str": "2133344031317094526",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "Congrats to the Radiant team!\n\nAmerica is building nuclear again.",
+    "quoted_tweet": {
+      "author": "Radiant",
+      "username": "RadiantNuclear",
+      "text": "Kaleidos is critical. \n\nToday, we started a self-sustaining chain reaction using Kaleidos’s full commercial fuel load and core at INL’s DOME facility. It’s an industry leading campaign using the same design we’ll manufacture for customers. \n\nCriticality proves the physics. Full power proves the product. Another milestone and another step closer to the goal: a commercial-scale microreactor at full power. \n\nSee the moment it all happened!"
+    },
+    "url": "https://x.com/a16z/status/2133366730626072742",
+    "time": "2026-12-17 09:00",
+    "created_at": "Thu Dec 17 01:00:39 +0000 2026",
+    "id_str": "2133366730626072742",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "GPT Astra 6.3 即使在没有键盘的情况下\n也能知道你想输入什么\n\n这他妈的为虚拟UI提供了一个全新的思路\n🫡",
+    "quoted_tweet": {
+      "author": "Aaron Ng",
+      "username": "localghost",
+      "text": "Astra 6.3 knows what I want to type even without a keyboard. Even if I hit the wrong keys and my fingers are in the wrong place.\n\nWill we see some new computer input methods soon?"
+    },
+    "url": "https://x.com/xiaohu/status/2133356162359971851",
+    "time": "2026-12-17 08:18",
+    "created_at": "Thu Dec 17 00:18:39 +0000 2026",
+    "id_str": "2133356162359971851",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "One way AI helped me is getting approved for certain necessary medical procedures with my current insurance. As you probably know health care is expensive in the U.S. and insurance makes it hard to get things approved before you can do it and often time is critical as it was in my case. I have insurance thanks to my work. \n\nBoth my work and I pay every month for my insurance.. it’s not free in the U.S. \n\nMy doctor had to call five times to convince the insurance of something I needed 100%. Including a peer to peer review with insurance that was also rejected initially. \n\nThanks to AI it helped me analyze what my insurance offer and document every step of two rejections from insurance. As a result of my detailed AI correspondence and my doctor calls the insurance overturned their decision and approved everything at the end. They also apologised in a written form saying it was an error in their system and I am covered. ￼\nIt took one month and an effort from my doctor and me, and documenting things and helping me write emails that were understandable and in a language the insurance can understand, it was not easy but I am 100% sure I wouldn’t be able to do it without AI. After my doctor’s last call, the insurance said no, so I sent them the detailed document that I wrote with AI documenting every step of the way. And in two hours it was all approved with an apology. \n\nSo, yes, AI helped me. Recovering now from early morning surgery, glad it's over and hope to recover fully till Christmas. Love you all ♥️",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133352534647382053",
+    "time": "2026-12-17 08:04",
+    "created_at": "Thu Dec 17 00:04:14 +0000 2026",
+    "id_str": "2133352534647382053",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife this is so true, it has helped me as well. Sending best wishes for a full and speedy recovery 🤗 🌼",
+    "quoted_tweet": null,
+    "url": "https://x.com/unplayed_keys/status/2133363934392455170",
+    "time": "2026-12-17 08:49",
+    "created_at": "Thu Dec 17 00:49:32 +0000 2026",
+    "id_str": "2133363934392455170",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Disclamer: I'm on a lot of pain meds after surgery this morning, so this may be long but writing it from my ♥️\n\nI want to tell that when I say \"support creators who support you\" what I really mean is that support those as a priority because life is short and they take precious minutes to like, comment, repost your posts or tell a good word or recommend you for a job. But what I really mean, all the rest of the time support all the rest of people who do good or you simply like. No one is perfect and we are all different but connect to that good part of them and love it and support it and it will grow. That's what I tell myself every day and share with you my visual what I really believe. \n\nIf you read this far it means you're a true friend. I hope I know about your existence. If not, DM me. I will give you a virtual hug. I want to know about people who support me and love me, especially if we never met. I just want to say thank you and promise it'll be a short interaction so you won't feel burnt out after that. My DMs shall be open for everyone. X changes this sometimes, but let me know if you can't DM me and I'll make sure it's open. \n\nAnyway, so in October I lost my nephew. It was an accident. He was on the roof that collapsed under him. He lives in London, a lot of constructions are well over 100-300 years and he was not thinking about it being a really athletic person and a young one. \n\nHe was larger than life. Just turned 17 years old and lived in London and studied to be an electrician in college. That was his passion. Also his passion was his friends and helping others and bringing a smile to everyone. He could just dance when he heard music and we have a lot of those videos where he's vibing like that making everyone smile. \n\nSo when he was gone as a family we didn't expect such young person could touch so many people. His friends showed us an engraving he did on a wooden table in a park with a girl he liked. They told us how he was caring and kind and everyone loved him. It's been two months and letters and kind words keep poring to us from people we didn't know he interacted with in that short time he was alive. A teacher who taught French at his school sent me a letter saying that she was tough on him because he wasn't very good at French but he always took her criticism with a smile and he was a good kind kid. That absolutely everyone loved him. \n\nSo.. Being an aunt of such beautiful soul, I think, what matters is how much kindness we could spread in that short time we are here. No matter if it's a long life or a short one. Thinking of him and this loss I keep thinking how much greatness he brought in such short time just by being a good person. \n\nHe was perfectly healthy apart from his head injury that was too severe from the fall. Doctors in London fought for his life for 10 days. He was an organ donor and he saved several lives as his final act of kindness. My family still in disbelief he's gone. \n\nI will always remember him as a baby learning how to walk and his father and me catching him as he was about to fall and stand up again and again and keep trying. \n\nI'll keep reminding myself to be kind and support everyone I can. \n\nLove you all ♥️ hope you have a good week and an amazing holidays time.",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133366612845555996",
+    "time": "2026-12-17 09:00",
+    "created_at": "Thu Dec 17 01:00:11 +0000 2026",
+    "id_str": "2133366612845555996",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife 🫂\nthat is heart shattering\nmay you find peace in the season",
+    "quoted_tweet": null,
+    "url": "https://x.com/FearofFEMA/status/2133370179241595027",
+    "time": "2026-12-17 09:14",
+    "created_at": "Thu Dec 17 01:14:21 +0000 2026",
+    "id_str": "2133370179241595027",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@FearofFEMA Thank you ♥️",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133370408686530843",
+    "time": "2026-12-17 09:15",
+    "created_at": "Thu Dec 17 01:15:16 +0000 2026",
+    "id_str": "2133370408686530843",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife He sounds so kind. Rest well, Kris ❤️",
+    "quoted_tweet": null,
+    "url": "https://x.com/heyclairelin/status/2133370559266513024",
+    "time": "2026-12-17 09:15",
+    "created_at": "Thu Dec 17 01:15:52 +0000 2026",
+    "id_str": "2133370559266513024",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@heyclairelin Thank you, Claire!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133370688790802711",
+    "time": "2026-12-17 09:16",
+    "created_at": "Thu Dec 17 01:16:22 +0000 2026",
+    "id_str": "2133370688790802711",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Take care of yourself ❤️",
+    "quoted_tweet": null,
+    "url": "https://x.com/Vera_Laughlin/status/2133370828016193733",
+    "time": "2026-12-17 09:16",
+    "created_at": "Thu Dec 17 01:16:56 +0000 2026",
+    "id_str": "2133370828016193733",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Some people effect others so much, they do things in their absence that they normally wouldn’t. That in turn may branch out to touch more lives, change perspectives, bring more joy and less hate to our world. \n🫂 wishing you a speedy recovery Kris✨",
+    "quoted_tweet": null,
+    "url": "https://x.com/r0bp/status/2133371191154848081",
+    "time": "2026-12-17 09:18",
+    "created_at": "Thu Dec 17 01:18:22 +0000 2026",
+    "id_str": "2133371191154848081",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife *virtual hug Kris* If you need anything, you know.",
+    "quoted_tweet": null,
+    "url": "https://x.com/ToshiArte/status/2133371234708849139",
+    "time": "2026-12-17 09:18",
+    "created_at": "Thu Dec 17 01:18:33 +0000 2026",
+    "id_str": "2133371234708849139",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@Vera_Laughlin Thank you, Vera",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133371932045152741",
+    "time": "2026-12-17 09:21",
+    "created_at": "Thu Dec 17 01:21:19 +0000 2026",
+    "id_str": "2133371932045152741",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@r0bp Thanks a lot! Just had my first coffee in a month (couldn't have it due to surgery) and already made me feel better!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133372058281083170",
+    "time": "2026-12-17 09:21",
+    "created_at": "Thu Dec 17 01:21:49 +0000 2026",
+    "id_str": "2133372058281083170",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@ToshiArte You're so wonderful, thank you, Toshi!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133372108118114791",
+    "time": "2026-12-17 09:22",
+    "created_at": "Thu Dec 17 01:22:01 +0000 2026",
+    "id_str": "2133372108118114791",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "You can now turn generative AI off in Photoshop and Lightroom with one setting.\n\nI love AI, but I often shoot documentary photography for magazines and newspapers, where nothing in the frame can be generated. For that kind of work, this is great news.\n\nHere's where to find it 👇",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133373987925397541",
+    "time": "2026-12-17 09:29",
+    "created_at": "Thu Dec 17 01:29:29 +0000 2026",
+    "id_str": "2133373987925397541",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "1. Update to Photoshop 28.1 in the Creative Cloud desktop app (rolling out now)\n\n2.  Mac: Photoshop > Settings > Generative AI\n      Windows: Edit > Preferences > Generative AI\n\n3. Uncheck \"Enable generative AI features\"",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133373990454387052",
+    "time": "2026-12-17 09:29",
+    "created_at": "Thu Dec 17 01:29:30 +0000 2026",
+    "id_str": "2133373990454387052",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Glad AI helped when time was tight.",
+    "quoted_tweet": null,
+    "url": "https://x.com/GumVue/status/2133374978469110232",
+    "time": "2026-12-17 09:33",
+    "created_at": "Thu Dec 17 01:33:25 +0000 2026",
+    "id_str": "2133374978469110232",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife I hope you're okay, Kris!!",
+    "quoted_tweet": null,
+    "url": "https://x.com/jerrod_lew/status/2133375303561199793",
+    "time": "2026-12-17 09:34",
+    "created_at": "Thu Dec 17 01:34:43 +0000 2026",
+    "id_str": "2133375303561199793",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "That means so much to me, Kris 🥹\n\nI came to Tokyo for a startup program, and almost 10 weeks later, we’ve launched Cutto, I’ve made some wonderful friends, and somehow I’ve filled an entire sketchbook just wandering around the city!\n\nMy portfolio’s almost ready too. Can’t wait to show you! 🤍",
+    "quoted_tweet": null,
+    "url": "https://x.com/josie_zhangruo/status/2133375941573521883",
+    "time": "2026-12-17 09:37",
+    "created_at": "Thu Dec 17 01:37:15 +0000 2026",
+    "id_str": "2133375941573521883",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@jerrod_lew Just had my first real COFFEE in a month. I am OKAY! :) \nBut super miss you and your wife!!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133376003820958081",
+    "time": "2026-12-17 09:37",
+    "created_at": "Thu Dec 17 01:37:30 +0000 2026",
+    "id_str": "2133376003820958081",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@josie_zhangruo That is SO beautiful and so amazing that you're in Tokyo! I hope to come next year. I keep studying Japanese. Let's meet when I am there next time and also if you are ever in New York, please, let me know! I'll take you to a coffee and show our Adobe office",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133376326610333707",
+    "time": "2026-12-17 09:38",
+    "created_at": "Thu Dec 17 01:38:47 +0000 2026",
+    "id_str": "2133376326610333707",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife We will be visiting NYC in March!!!",
+    "quoted_tweet": null,
+    "url": "https://x.com/jerrod_lew/status/2133376737891475479",
+    "time": "2026-12-17 09:40",
+    "created_at": "Thu Dec 17 01:40:25 +0000 2026",
+    "id_str": "2133376737891475479",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@jerrod_lew I can't wait!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133377298824864141",
+    "time": "2026-12-17 09:42",
+    "created_at": "Thu Dec 17 01:42:38 +0000 2026",
+    "id_str": "2133377298824864141",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife My love to you Kris ❤️",
+    "quoted_tweet": null,
+    "url": "https://x.com/artisin_ai/status/2133377495449702843",
+    "time": "2026-12-17 09:43",
+    "created_at": "Thu Dec 17 01:43:25 +0000 2026",
+    "id_str": "2133377495449702843",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@artisin_ai Thank you, dear Kim!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133378068416991714",
+    "time": "2026-12-17 09:45",
+    "created_at": "Thu Dec 17 01:45:42 +0000 2026",
+    "id_str": "2133378068416991714",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@terryleewhite I am so glad this happened! \nThank you for great video, Terry!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133380231461470343",
+    "time": "2026-12-17 09:54",
+    "created_at": "Thu Dec 17 01:54:18 +0000 2026",
+    "id_str": "2133380231461470343",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife I’d love to grab coffee and see the Adobe office, Kris! 🥹\n\nI’m leaving Tokyo soon to visit family and friends in China, then heading home to Montreal. NYC isn’t far, so I’ll definitely let you know when I’m there!\n\nAnd if you’re ever in Montreal, coffee’s on me ☕️",
+    "quoted_tweet": null,
+    "url": "https://x.com/josie_zhangruo/status/2133380424965787823",
+    "time": "2026-12-17 09:55",
+    "created_at": "Thu Dec 17 01:55:04 +0000 2026",
+    "id_str": "2133380424965787823",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@josie_zhangruo Please, let me know and I love Montreal and been few times. Let's keep in touch and hope meet in person in 2027!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133380679685603598",
+    "time": "2026-12-17 09:56",
+    "created_at": "Thu Dec 17 01:56:04 +0000 2026",
+    "id_str": "2133380679685603598",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@GumVue Thank you! I was in the middle of my treatment during approval process, but glad it was on time.",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133380821528555863",
+    "time": "2026-12-17 09:56",
+    "created_at": "Thu Dec 17 01:56:38 +0000 2026",
+    "id_str": "2133380821528555863",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@unplayed_keys Thank you so much, darling, hope you're doing well",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133380868559491492",
+    "time": "2026-12-17 09:56",
+    "created_at": "Thu Dec 17 01:56:50 +0000 2026",
+    "id_str": "2133380868559491492",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Get Well Soon ❤️‍🩹🤗🌹",
+    "quoted_tweet": null,
+    "url": "https://x.com/calor1038/status/2133380992908107830",
+    "time": "2026-12-17 09:57",
+    "created_at": "Thu Dec 17 01:57:19 +0000 2026",
+    "id_str": "2133380992908107830",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@calor1038 Thank you! Already feeling better",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133381452696097271",
+    "time": "2026-12-17 09:59",
+    "created_at": "Thu Dec 17 01:59:09 +0000 2026",
+    "id_str": "2133381452696097271",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Wishing you a speedy recovery Kris! Hope you get well soon 🙏🏻 \nYou are genuinely the nicest person I have met in this space and you deserve all the good things in this world ❤️",
+    "quoted_tweet": null,
+    "url": "https://x.com/MarkBenjaminAI/status/2133384480907772358",
+    "time": "2026-12-17 10:11",
+    "created_at": "Thu Dec 17 02:11:11 +0000 2026",
+    "id_str": "2133384480907772358",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@MarkBenjaminAI Thank you for such beautiful and kind words, Mike!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133385585750687957",
+    "time": "2026-12-17 10:15",
+    "created_at": "Thu Dec 17 02:15:34 +0000 2026",
+    "id_str": "2133385585750687957",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Always welcome Kris 🥰 And my dms are open at anytime if you need anything!",
+    "quoted_tweet": null,
+    "url": "https://x.com/MarkBenjaminAI/status/2133385931163893935",
+    "time": "2026-12-17 10:16",
+    "created_at": "Thu Dec 17 02:16:57 +0000 2026",
+    "id_str": "2133385931163893935",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@MarkBenjaminAI Very kind of you and likewise!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133385989619855641",
+    "time": "2026-12-17 10:17",
+    "created_at": "Thu Dec 17 02:17:10 +0000 2026",
+    "id_str": "2133385989619855641",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife so sorry for your nephew. he sounds like an amazing soul. I hope you heal from your surgery quickly. you're an amazing follow and always so genuine and kind. sending all the good vibes. ❤️‍🩹💝🫶",
+    "quoted_tweet": null,
+    "url": "https://x.com/immaevolve/status/2133388827666579792",
+    "time": "2026-12-17 10:28",
+    "created_at": "Thu Dec 17 02:28:27 +0000 2026",
+    "id_str": "2133388827666579792",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@immaevolve Thank you so much, Jenna! \nI hope by Christmas I'll be completely recovered. Appreciate your well wishes and kind words",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2133389700022849751",
+    "time": "2026-12-17 10:31",
+    "created_at": "Thu Dec 17 02:31:55 +0000 2026",
+    "id_str": "2133389700022849751",
+    "is_retweet": false
+  }
+]
