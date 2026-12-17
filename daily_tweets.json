@@ -94,5 +94,98 @@
     "created_at": "Thu Dec 17 15:39:03 +0000 2026",
     "id_str": "2133587787228102831",
     "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "A while back, we announced that we had brought together a group of elliptic curve cryptanalysts to experiment with unreleased frontier models, with the goal of sharing both positive and negative results.\n\nSo, what happened in the meantime?\n\nOn December 16, Kaiyi Zhang published a preprint claiming an L[1/2, √12] attack, developed largely by OpenAI Codex. That bound was quickly improved to L[1/2, √6] for a special class of curves (those with low discriminant).\n\nWhere were we in all of this?\n\nBy the time Zhang’s preprint appeared, we had been working on our own ECDLP algorithm for quite some time, building it from first principles. As it turned out, an idea in Zhang’s paper allowed us to resolve a step we had been struggling with, bringing the complexity of our algorithm down to L[1/2, 2]. The algorithm is still galactic. For a 256-bit curve, we estimate (for now) a computational cost of 2^(304 + 87) = 2^391 and a memory requirement of 2^53.\nThe decomposition is worth emphasizing. The factor of 2^304 is the cost hidden in the L-notation, and there may still be considerable room for improvement.\nOur current estimates put the crossover point with Pollard’s rho at around 2,104 bits, already substantially lower than that of previous algorithms.\nThe same asymptotic bound was obtained independently with extensive use of Astra (Eike Kiltz), albeit with a substantially larger hidden factor.\n\nA formal statement of our result in Lean 4 will follow.",
+    "quoted_tweet": null,
+    "url": "https://x.com/asanso/status/2133564920021020885",
+    "time": "2026-12-17 22:08",
+    "created_at": "Thu Dec 17 14:08:11 +0000 2026",
+    "id_str": "2133564920021020885",
+    "is_retweet": true
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "New paper by Dr. Meincke, a PI at my Lab: the kinds of ideas that AIs generate cluster around similar ideas. The GPT family & Gemini family are distinct areas, but open weights AIs have similar ideas to Claude. Combining models of different clusters helps https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2133641926641668201",
+    "time": "2026-12-18 03:14",
+    "created_at": "Thu Dec 17 19:14:11 +0000 2026",
+    "id_str": "2133641926641668201",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "What this implies for how the models are trained is left as an exercise to the reader.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2133658034970980814",
+    "time": "2026-12-18 04:18",
+    "created_at": "Thu Dec 17 20:18:11 +0000 2026",
+    "id_str": "2133658034970980814",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "恕我直言，现在用 Astra 只需要花 10 分钟就能做个画面 60 分的游戏，花 2 小时就能做一个画面 90 分的游戏（按旧时代的标准）\n今天的互联网每分钟都有几百款 90 分的游戏出现，画面 60 分的游戏现在到哪里都没竞争力，玩法是几分根本没机会被玩家感知到…",
+    "quoted_tweet": {
+      "author": "五分之1蓝",
+      "username": "onefifthblue",
+      "text": "我特别想问一下 TapTap 官方，那么鼓励 AI 创作，但是提交的游戏，一点量没有，是为什么？这个游戏，我感觉不管从玩法还是画面，60 分应该及格吧。\n\n如果玩家进游戏，流失了，那必然是我游戏做的有问题。但是现在是根本没有玩家进游戏，个位数热度，是怎么回事？\n\n所以 TapTap 的流量分发到底是看什么？或者能不能告诉开发者，为什么只有个位数热度，让我死的明白些！\n\n我相信应该不止我一个人有这种疑问。\n\n https://www.taptap.cn/app/1166447?utm_medium=&utm_source=more&share_id="
+    },
+    "url": "https://x.com/DashHuang/status/2133535934289473839",
+    "time": "2026-12-17 20:13",
+    "created_at": "Thu Dec 17 12:13:00 +0000 2026",
+    "id_str": "2133535934289473839",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "能力越来越强，价值越来越低",
+    "quoted_tweet": {
+      "author": "Dash",
+      "username": "DashHuang",
+      "text": "恕我直言，现在用 Astra 只需要花 10 分钟就能做个画面 60 分的游戏，花 2 小时就能做一个画面 90 分的游戏（按旧时代的标准）\n今天的互联网每分钟都有几百款 90 分的游戏出现，画面 60 分的游戏现在到哪里都没竞争力，玩法是几分根本没机会被玩家感知到…"
+    },
+    "url": "https://x.com/oran_ge/status/2133573837589725604",
+    "time": "2026-12-17 22:43",
+    "created_at": "Thu Dec 17 14:43:37 +0000 2026",
+    "id_str": "2133573837589725604",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "在许愿式编程时代\n这些词都已经过时了",
+    "quoted_tweet": {
+      "author": "orph",
+      "username": "orph_",
+      "text": "my colleagues still speaking of \"RAG\", \"context window management\", \"prompt engineering\", etc, to me are not much unlike the Japanese holdouts who kept fighting in the Pacific 30 years after the war ended"
+    },
+    "url": "https://x.com/oran_ge/status/2133575238210482500",
+    "time": "2026-12-17 22:49",
+    "created_at": "Thu Dec 17 14:49:11 +0000 2026",
+    "id_str": "2133575238210482500",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Send this to your admin",
+    "quoted_tweet": {
+      "author": "Daniyal Mohammed",
+      "username": "DaniyalMohaa",
+      "text": "We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex.\n\nAdmins can now auto-connect their teams to 20+ plugins, including @SlackHQ, @NotionHQ, and @figma, with @OpenAI-issued identity, @okta Cross App Access, and soon for @Microsoft Entra Agent ID.\n\nNo extra setup, no additional sign-ins, same permissions."
+    },
+    "url": "https://x.com/thsottiaux/status/2133642033437065443",
+    "time": "2026-12-18 03:14",
+    "created_at": "Thu Dec 17 19:14:36 +0000 2026",
+    "id_str": "2133642033437065443",
+    "is_retweet": false
   }
 ]
