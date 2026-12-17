@@ -1,1 +1,466 @@
-[]
+[
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "It's been a rough ride... but you're going to need a lot of lasers, FAUs, substrates, microlens, and passive components to go from:\n\n133M CW DFB units in 2025 -> 4.071 Billion by 2031\n\nand\n\n3.49M optical engines in 2027 -> 62.9M by 2028 from Trendforce projections. \n\nWe'll probably see exponential growth in upstream optics, even while aggregate AI capex moderates; both can happen at the same time.",
+    "quoted_tweet": {
+      "author": "Serenity",
+      "username": "aleabitoreddit",
+      "text": "Trendforce: “EML and CW-DFB LD Chips Become Strategic Assets in the AI Era\n\n“Demand Set to Reach 4.95 Billion Units by 2031”, with CW DFBs making up 4.071B of that. \n\n$SIVE capacity expansion plan to 300m CW DFB lasers ($1.5-$2B annual laser capacity off 100mW blend), starts to make a lot more sense when you look at overwhelming demand projections?\n\nAlso, what a beautiful exponential looking chart to show the nuances of upstream laser supplier growth… despite moderating AI capex."
+    },
+    "url": "https://x.com/aleabitoreddit/status/2133512043135131871",
+    "time": "2026-12-17 18:38",
+    "created_at": "Thu Dec 17 10:38:04 +0000 2026",
+    "id_str": "2133512043135131871",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@vinibarbosabr I don't know how you can watch 2026 and come away with the conclusion that AI can be reasonably described as \"simply enterprise development\"",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2133445260055634405",
+    "time": "2026-12-17 14:12",
+    "created_at": "Thu Dec 17 06:12:42 +0000 2026",
+    "id_str": "2133445260055634405",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "I really appreciate everyone working hard to make the PQAI transition on Ethereum happen as fast and safe as possible. There are at least three separate efforts (CL, EL, cryptography...), across different entities (@ethereumfndn, @ethlabs_org, client teams...), with active discussions both in-person and online happening every single day.\n\nI am extremely confident that Ethereum will not just become quantum and AI-safe very soon, but also that we are greatly accelerating features that will give increases in functionality that we can look back on and actually call \"ethereum 3.0\" in the same way the Merge was 2.0\n\neg. I'm feeling super optimistic about Ethereum's privacy on a 6-month timescale now",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2133499513226539240",
+    "time": "2026-12-17 17:48",
+    "created_at": "Thu Dec 17 09:48:17 +0000 2026",
+    "id_str": "2133499513226539240",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Primetime Ethereum",
+    "quoted_tweet": {
+      "author": "vitalik.eth",
+      "username": "VitalikButerin",
+      "text": "I really appreciate everyone working hard to make the PQAI transition on Ethereum happen as fast and safe as possible. There are at least three separate efforts (CL, EL, cryptography...), across different entities (@ethereumfndn, @ethlabs_org, client teams...), with active discussions both in-person and online happening every single day.\n\nI am extremely confident that Ethereum will not just become quantum and AI-safe very soon, but also that we are greatly accelerating features that will give increases in functionality that we can look back on and actually call \"ethereum 3.0\" in the same way the Merge was 2.0\n\neg. I'm feeling super optimistic about Ethereum's privacy on a 6-month timescale now"
+    },
+    "url": "https://x.com/ethlabs_org/status/2133499787601445322",
+    "time": "2026-12-17 17:49",
+    "created_at": "Thu Dec 17 09:49:22 +0000 2026",
+    "id_str": "2133499787601445322",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin @ethereumfndn @ethlabs_org “ PRIMETIME ETHEREUM ”",
+    "quoted_tweet": null,
+    "url": "https://x.com/binji_x/status/2133499990626476449",
+    "time": "2026-12-17 17:50",
+    "created_at": "Thu Dec 17 09:50:10 +0000 2026",
+    "id_str": "2133499990626476449",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@binji_x @ethereumfndn @ethlabs_org The Frontier network was launched when the Olympic testnet block height hit 1028201, which is a palindrome and a prime.\n\nSo Ethereum was literally created at primetime.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2133502993391833168",
+    "time": "2026-12-17 18:02",
+    "created_at": "Thu Dec 17 10:02:06 +0000 2026",
+    "id_str": "2133502993391833168",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@ethlabs_org Shall we repeat the good old days and make the fork slot height a palindromic prime again?\n\nhttps://x.com/VitalikButerin/status/2133502993391833168",
+    "quoted_tweet": {
+      "author": "vitalik.eth",
+      "username": "VitalikButerin",
+      "text": "@binji_x @ethereumfndn @ethlabs_org The Frontier network was launched when the Olympic testnet block height hit 1028201, which is a palindrome and a prime.\n\nSo Ethereum was literally created at primetime."
+    },
+    "url": "https://x.com/VitalikButerin/status/2133503307952050573",
+    "time": "2026-12-17 18:03",
+    "created_at": "Thu Dec 17 10:03:21 +0000 2026",
+    "id_str": "2133503307952050573",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "\"Programming languages are dead! Long live Lean & Assembly!\" — Kim Morrison\n\nhttps://kim-em.github.io/blog/2026-12-15-programming-languages-are-dead-long-live-lean--assembly/\n\nThis is precisely the approach taken by Lantern: an Ethereum consensus client written in assembly, with formal verification using EthLib.\n\nhttps://github.com/bitminetech/lantern",
+    "quoted_tweet": null,
+    "url": "https://x.com/tcoratger/status/2133503467515748362",
+    "time": "2026-12-17 18:03",
+    "created_at": "Thu Dec 17 10:03:59 +0000 2026",
+    "id_str": "2133503467515748362",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin @tcoratger @raulvk What will be the point of human verification tho? If machines can do it better. A simple \"it's verified\" from the bots will be enough, rather than a diagram?",
+    "quoted_tweet": null,
+    "url": "https://x.com/lmatteis/status/2133506489105203485",
+    "time": "2026-12-17 18:16",
+    "created_at": "Thu Dec 17 10:16:00 +0000 2026",
+    "id_str": "2133506489105203485",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@lmatteis @tcoratger @raulvk because we need to see what properties it's verified to have\n\ndon't wanna trust the bot to say \"it's secure in the way that you think matters\", we don't have anywhere close to the level of AI alignment to make that same",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2133507787275817215",
+    "time": "2026-12-17 18:21",
+    "created_at": "Thu Dec 17 10:21:09 +0000 2026",
+    "id_str": "2133507787275817215",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Glad to say we are contributing to this historical migration too @brevis_zk !",
+    "quoted_tweet": {
+      "author": "vitalik.eth",
+      "username": "VitalikButerin",
+      "text": "I really appreciate everyone working hard to make the PQAI transition on Ethereum happen as fast and safe as possible. There are at least three separate efforts (CL, EL, cryptography...), across different entities (@ethereumfndn, @ethlabs_org, client teams...), with active discussions both in-person and online happening every single day.\n\nI am extremely confident that Ethereum will not just become quantum and AI-safe very soon, but also that we are greatly accelerating features that will give increases in functionality that we can look back on and actually call \"ethereum 3.0\" in the same way the Merge was 2.0\n\neg. I'm feeling super optimistic about Ethereum's privacy on a 6-month timescale now"
+    },
+    "url": "https://x.com/no89thkey/status/2133515212276007031",
+    "time": "2026-12-17 18:50",
+    "created_at": "Thu Dec 17 10:50:40 +0000 2026",
+    "id_str": "2133515212276007031",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "People have created more than 250 million Audio Overviews in @Gemini_Notebook since it first launched. Now, we're rolling out a new format: Immersive Audio Overviews, in beta.\n\nYou can make your audio experience even more tailored to your learning style by:\n\n🎵 Adding music and sound effects\n\n🗣️ Steering the accent, tone, language, as well as the hosts’ roles\n\n🎬 Customizing it into a show format that resonates with you, like Documentary, Investigative Report, News Brief, and more",
+    "quoted_tweet": null,
+    "url": "https://x.com/Google/status/2133262450254393371",
+    "time": "2026-12-17 02:06",
+    "created_at": "Wed Dec 16 18:06:16 +0000 2026",
+    "id_str": "2133262450254393371",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@Google @Gemini_Notebook background music is how i finally finish the 40 page pdf",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133269219575742859",
+    "time": "2026-12-17 02:33",
+    "created_at": "Wed Dec 16 18:33:10 +0000 2026",
+    "id_str": "2133269219575742859",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Wonder how many people noticed that Claude now supports multiple Gmail accounts. To me, this is bigger than any recent announcement.\n\nIt looks like a silent, gradual rollout started in mid-November. I can see this feature only on https://claude.ai/plugins. It's not visible in the traditional plugins popup or on mobile devices.",
+    "quoted_tweet": null,
+    "url": "https://x.com/PawelHuryn/status/2133282388033569073",
+    "time": "2026-12-17 03:25",
+    "created_at": "Wed Dec 16 19:25:30 +0000 2026",
+    "id_str": "2133282388033569073",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Your dot, on your terms.\n\nPrivacy and the protections are built into dots. You choose what your dot can access, set your own boundaries, and manage how your information is used.\n\nLearn more: https://openai.com/security-and-privacy/dots-privacy/",
+    "quoted_tweet": null,
+    "url": "https://x.com/ChatGPT/status/2133283579195195751",
+    "time": "2026-12-17 03:30",
+    "created_at": "Wed Dec 16 19:30:14 +0000 2026",
+    "id_str": "2133283579195195751",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@ChatGPT write its rules before you hand it the inbox, saves the cleanup later",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133284811703833034",
+    "time": "2026-12-17 03:35",
+    "created_at": "Wed Dec 16 19:35:08 +0000 2026",
+    "id_str": "2133284811703833034",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@PawelHuryn work me and side project me can finally share one chat",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133284915873783911",
+    "time": "2026-12-17 03:35",
+    "created_at": "Wed Dec 16 19:35:33 +0000 2026",
+    "id_str": "2133284915873783911",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Your day, tasks, and chats, all in one place.\n\nThe new Gemini agent is now available for all eligible users, free of charge. It gives you a heads-up before things slip, gets things done for you, and keeps up whether you're typing or talking.\n\nHere's everything it can do 🧵",
+    "quoted_tweet": null,
+    "url": "https://x.com/GeminiApp/status/2133298338791645281",
+    "time": "2026-12-17 04:28",
+    "created_at": "Wed Dec 16 20:28:53 +0000 2026",
+    "id_str": "2133298338791645281",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@GeminiApp a heads-up before things slip is the feature my calendar owes me",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133300510530883610",
+    "time": "2026-12-17 04:37",
+    "created_at": "Wed Dec 16 20:37:31 +0000 2026",
+    "id_str": "2133300510530883610",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Your biggest regret will be paying for software you could have built in an hour.\n\nJake Gosselin needed his church's cameras to follow the speaker automatically. Canon sells that as a tracking license, $800 per camera. He built his own with Claude Code in about an hour, for a few bucks of tokens.\n\nThat's the new math on small software. Anything that's basically one feature behind a license is now an evening project.\n\nFind yours first:\n\n\"Here's every app, plugin and license I pay for, with prices: [list].\n\nFor each one:\n- What I actually use it for, in one sentence\n- Whether that part could be built as a small tool with Claude Code, and roughly how long it would take\n- What I'd lose by replacing it (support, updates, integrations, data)\n- Yearly savings if I replace it\n\nRank them by savings divided by build effort. For the top one, write a spec I can paste into Claude Code: what it does, inputs, outputs, edge cases, and what version 1 skips.\"\n\nKeep the tools that do 50 things well. Replace the ones charging you monthly for one.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133306231653896385",
+    "time": "2026-12-17 05:00",
+    "created_at": "Wed Dec 16 21:00:15 +0000 2026",
+    "id_str": "2133306231653896385",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "More Google model updates.\n\nIntroducing Gemini Live Duplex 1, our first full-duplex model. It can see, listen, and talk at the same time.\n\nTalk over it, say \"yeah\" mid-sentence, and it keeps going.\n\nPerf for building natural, multimodal, and real-time voice ai agents.",
+    "quoted_tweet": {
+      "author": "Sundar Pichai",
+      "username": "sundarpichai",
+      "text": "Some more major upgrades with two new live models out today: Gemini Live Duplex 1 and Gemini Live 1.\n\nThese models are advancing both the frontier of natural, real-time conversation and the production voice agents developers build at scale. Together they take #1 and #3 on the @ArtificialAnlys Speech-to-Speech Index.\n\nGemini Live 1 for production voice agents has better voice naturalness and higher multilingual task completion (88% on Tau-Bench 3.0 Voice), and we're bringing it to Gemini Live in the @GeminiApp so it can handle tasks while you talk and finish them after you hang up.\n\nGemini Live Duplex 1 is our new full-duplex model that can see, listen, and talk at the same time. Think out loud, interrupt naturally, and share your live camera or screen while it watches and responds - see the demo below!"
+    },
+    "url": "https://x.com/Saboo_Shubham_/status/2133311810283684099",
+    "time": "2026-12-17 05:22",
+    "created_at": "Wed Dec 16 21:22:25 +0000 2026",
+    "id_str": "2133311810283684099",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@Saboo_Shubham_ an ai that handles being interrupted already beats most meetings",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133316037873713271",
+    "time": "2026-12-17 05:39",
+    "created_at": "Wed Dec 16 21:39:13 +0000 2026",
+    "id_str": "2133316037873713271",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "AI can now see, listen, and talk at the same time 🤯\n\nGemini Live Duplex 1 watched a pirate ship sketch take shape and kept updating its guesses while it talked.",
+    "quoted_tweet": null,
+    "url": "https://x.com/minchoi/status/2133342827539308708",
+    "time": "2026-12-17 07:25",
+    "created_at": "Wed Dec 16 23:25:40 +0000 2026",
+    "id_str": "2133342827539308708",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@minchoi finally someone who plays pictionary as badly as my family",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133347294451773690",
+    "time": "2026-12-17 07:43",
+    "created_at": "Wed Dec 16 23:43:25 +0000 2026",
+    "id_str": "2133347294451773690",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "The Android era is coming.\n\nA developer has recreated OpenAI's Skydive on a Galaxy Z Fold8, running entirely on-device, with response times measured in fractions of a second.\n\nSamsung, isn't it time to do something?",
+    "quoted_tweet": null,
+    "url": "https://x.com/UniverseIce/status/2133360212845408420",
+    "time": "2026-12-17 08:34",
+    "created_at": "Thu Dec 17 00:34:45 +0000 2026",
+    "id_str": "2133360212845408420",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@UniverseIce one dev on a fold shipped it before a $200 plan reached android",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133362843743289508",
+    "time": "2026-12-17 08:45",
+    "created_at": "Thu Dec 17 00:45:12 +0000 2026",
+    "id_str": "2133362843743289508",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "iPad Mini 8 真的是个艺术品啊，全身非常完美，又薄又轻，连扬声器开孔都看不到，应该是用的微缝出音吧，屏幕发声真是牛逼",
+    "quoted_tweet": null,
+    "url": "https://x.com/kevinzhow/status/2133183751756931480",
+    "time": "2026-12-16 20:53",
+    "created_at": "Wed Dec 16 12:53:33 +0000 2026",
+    "id_str": "2133183751756931480",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@kevinzhow 是的 看到扬声器设计就下单了",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2133330735931289745",
+    "time": "2026-12-17 06:37",
+    "created_at": "Wed Dec 16 22:37:37 +0000 2026",
+    "id_str": "2133330735931289745",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "硅谷已经不怎么训视频模型了\n但 Meta video 2 有点厉害",
+    "quoted_tweet": {
+      "author": "Alexandr Wang",
+      "username": "alexandr_wang",
+      "text": "🚨 MODEL LAUNCH 🚨 \n\n1/ muse video 2 & muse image 2 are here!\n\nthe model now generates, extends & edits, with audio made alongside the picture. taking video generation from single clips to whole stories.\n\ncheck out this video that @henrydaubrez made:"
+    },
+    "url": "https://x.com/oran_ge/status/2133347599000469936",
+    "time": "2026-12-17 07:44",
+    "created_at": "Wed Dec 16 23:44:37 +0000 2026",
+    "id_str": "2133347599000469936",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 一看你就不剪视频 都靠neon用editroom剪半天了",
+    "quoted_tweet": null,
+    "url": "https://x.com/balabala289/status/2133379917886730264",
+    "time": "2026-12-17 09:53",
+    "created_at": "Thu Dec 17 01:53:03 +0000 2026",
+    "id_str": "2133379917886730264",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@balabala289 这都能看出来？看走眼了吧",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2133382303984574559",
+    "time": "2026-12-17 10:02",
+    "created_at": "Thu Dec 17 02:02:32 +0000 2026",
+    "id_str": "2133382303984574559",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "有没有发现，自从网上开始流传 王宁 的 喷泉 与 自来水 理论之后，\n\n泡泡玛特的股价就一泻千里了。",
+    "quoted_tweet": null,
+    "url": "https://x.com/SaitoWu/status/2133513303779676427",
+    "time": "2026-12-17 18:43",
+    "created_at": "Thu Dec 17 10:43:05 +0000 2026",
+    "id_str": "2133513303779676427",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@SaitoWu 高认知 低股价",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2133523240723402824",
+    "time": "2026-12-17 19:22",
+    "created_at": "Thu Dec 17 11:22:34 +0000 2026",
+    "id_str": "2133523240723402824",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later).",
+    "quoted_tweet": null,
+    "url": "https://x.com/bcherny/status/2133385146942529738",
+    "time": "2026-12-17 10:13",
+    "created_at": "Thu Dec 17 02:13:50 +0000 2026",
+    "id_str": "2133385146942529738",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@thsottiaux @brianchew @simonbs so I have a PR up for this",
+    "quoted_tweet": null,
+    "url": "https://x.com/ajambrosino/status/2133441554295709907",
+    "time": "2026-12-17 13:57",
+    "created_at": "Thu Dec 17 05:57:58 +0000 2026",
+    "id_str": "2133441554295709907",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@jsnnsa Our compute is also shocked",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2133466801183076782",
+    "time": "2026-12-17 15:38",
+    "created_at": "Thu Dec 17 07:38:17 +0000 2026",
+    "id_str": "2133466801183076782",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@Jason It's already super fast, but there is a significantly faster version on the Pro 500 if you want.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2133467480266011127",
+    "time": "2026-12-17 15:40",
+    "created_at": "Thu Dec 17 07:40:59 +0000 2026",
+    "id_str": "2133467480266011127",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@simonw Game is on",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2133468075425227139",
+    "time": "2026-12-17 15:43",
+    "created_at": "Thu Dec 17 07:43:21 +0000 2026",
+    "id_str": "2133468075425227139",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@ajambrosino @brianchew @simonbs Ship it",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2133468245072163001",
+    "time": "2026-12-17 15:44",
+    "created_at": "Thu Dec 17 07:44:02 +0000 2026",
+    "id_str": "2133468245072163001",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@bcherny Maybe we should all take 2 months off",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2133473420990136781",
+    "time": "2026-12-17 16:04",
+    "created_at": "Thu Dec 17 08:04:36 +0000 2026",
+    "id_str": "2133473420990136781",
+    "is_retweet": false
+  }
+]
