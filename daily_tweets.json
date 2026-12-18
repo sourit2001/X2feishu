@@ -1750,5 +1750,676 @@
     "created_at": "Fri Dec 18 15:00:03 +0000 2026",
     "id_str": "2133940360371966314",
     "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "So much is happening in AI. Some random musings, many probably wrong https://x.com/i/article/2133660391771426816",
+    "quoted_tweet": null,
+    "url": "https://x.com/eladgil/status/2133665154470683001",
+    "time": "2026-12-18 04:46",
+    "created_at": "Thu Dec 17 20:46:29 +0000 2026",
+    "id_str": "2133665154470683001",
+    "is_retweet": true
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "@eladgil Every educator should read this.",
+    "quoted_tweet": null,
+    "url": "https://x.com/drfeifei/status/2133958135274766414",
+    "time": "2026-12-19 00:10",
+    "created_at": "Fri Dec 18 16:10:41 +0000 2026",
+    "id_str": "2133958135274766414",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "This is called a Wait Calculation, and I wrote about how it applies to AI it in my book, Co-Existence, while considering whether AI could write the book in the future.",
+    "quoted_tweet": {
+      "author": "Boris Cherny",
+      "username": "bcherny",
+      "text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later)."
+    },
+    "url": "https://x.com/emollick/status/2133950257721647553",
+    "time": "2026-12-18 23:39",
+    "created_at": "Fri Dec 18 15:39:22 +0000 2026",
+    "id_str": "2133950257721647553",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "In my early tests Gemini Helium was very impressive, amazing how far smaller models have come. I pointed it at a video I made months ago of a fake \"Piranesi City Builder\"  and it one-shotted it into reality. You can see both video & results below\n\nPlay: https://capriccio-vestigia.netlify.app",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2133973655617150994",
+    "time": "2026-12-19 01:12",
+    "created_at": "Fri Dec 18 17:12:21 +0000 2026",
+    "id_str": "2133973655617150994",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Gemini 4 Hydrogen was released 36 days ago\n\n36 days.\n\nAnd now Helium is already here... \n\n> better in ALL areas\n> just as cheap\n\nGoogle seems to have cracked the recipe. Neon to plan, Helium to execute.",
+    "quoted_tweet": {
+      "author": "Logan Kilpatrick",
+      "username": "OfficialLoganK",
+      "text": "Introducing Gemini Helium, our new model for everyday tasks, punching way above its weight class, with the same cost as Gemini Hydrogen ($1.5 in, $7 out) , but much more intelligence and cheaper in real world use.\n\nAvailable in the API, AI Studio, Antigravity, Gemini App, etc!"
+    },
+    "url": "https://x.com/itsPaulAi/status/2133972106501136685",
+    "time": "2026-12-19 01:06",
+    "created_at": "Fri Dec 18 17:06:12 +0000 2026",
+    "id_str": "2133972106501136685",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "In the four years since launching ChatGPT, our models have become much more capable of answering questions and getting things done, mostly in text.\n\nEventually, the answer format itself became a limitation on users’ access to model intelligence.\n\nTo give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that lets ChatGPT generate a user interface for each answer.\n\nThat led to some of the biggest changes to ChatGPT’s response system since launch. Here’s how we built it:",
+    "quoted_tweet": null,
+    "url": "https://x.com/OpenAIDevs/status/2133972228052074998",
+    "time": "2026-12-19 01:06",
+    "created_at": "Fri Dec 18 17:06:41 +0000 2026",
+    "id_str": "2133972228052074998",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "I've been using Helium for a few days and it's already become my favorite model for crafting my podcast takeaways (over Fable, Neon, and Opus)",
+    "quoted_tweet": {
+      "author": "Logan Kilpatrick",
+      "username": "OfficialLoganK",
+      "text": "Introducing Gemini Helium, our new model for everyday tasks, punching way above its weight class, with the same cost as Gemini Hydrogen ($1.5 in, $7 out) , but much more intelligence and cheaper in real world use.\n\nAvailable in the API, AI Studio, Antigravity, Gemini App, etc!"
+    },
+    "url": "https://x.com/lennysan/status/2133973575489257730",
+    "time": "2026-12-19 01:12",
+    "created_at": "Fri Dec 18 17:12:02 +0000 2026",
+    "id_str": "2133973575489257730",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@OpenAIDevs turns out nobody wanted a 900 word answer to what time is it",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133975730405151080",
+    "time": "2026-12-19 01:20",
+    "created_at": "Fri Dec 18 17:20:36 +0000 2026",
+    "id_str": "2133975730405151080",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@lennysan podcast takeaways is the only benchmark i actually trust at this point",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133975831156502597",
+    "time": "2026-12-19 01:21",
+    "created_at": "Fri Dec 18 17:21:00 +0000 2026",
+    "id_str": "2133975831156502597",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@godofprompt What kind of internet connection do you have haha",
+    "quoted_tweet": null,
+    "url": "https://x.com/itsPaulAi/status/2133976183473676610",
+    "time": "2026-12-19 01:22",
+    "created_at": "Fri Dec 18 17:22:24 +0000 2026",
+    "id_str": "2133976183473676610",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Gemini Helium is rolling out today to all users in Google Antigravity.\n\nLeading its class on the Artificial Analysis Intelligence Index, Helium at High thinking matches Gemini Hydrogen's top intelligence score while using over 40% fewer output tokens, and completes coding turns up to 2x faster at Extra High in internal coding tests.\n\nWatch how you can use Helium with /swarm to split tasks for faster execution.",
+    "quoted_tweet": null,
+    "url": "https://x.com/antigravity/status/2133990061561553301",
+    "time": "2026-12-19 02:17",
+    "created_at": "Fri Dec 18 18:17:32 +0000 2026",
+    "id_str": "2133990061561553301",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "We gave Grok Build a Mac.\n\nCloud Agents can now run in parallel across every OS. They can build iOS apps in Xcode, test them in the Simulator, and record demos for your PRs.",
+    "quoted_tweet": null,
+    "url": "https://x.com/build/status/2133990381687918854",
+    "time": "2026-12-19 02:18",
+    "created_at": "Fri Dec 18 18:18:49 +0000 2026",
+    "id_str": "2133990381687918854",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@antigravity 40% fewer output tokens is the number that actually shows up on the bill",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133991568512000243",
+    "time": "2026-12-19 02:23",
+    "created_at": "Fri Dec 18 18:23:32 +0000 2026",
+    "id_str": "2133991568512000243",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@build finally an agent that has to wait for xcode like the rest of us",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133991680126959922",
+    "time": "2026-12-19 02:23",
+    "created_at": "Fri Dec 18 18:23:58 +0000 2026",
+    "id_str": "2133991680126959922",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@itsPaulAi the kind that loses every race to a google release cycle",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2133991788155158549",
+    "time": "2026-12-19 02:24",
+    "created_at": "Fri Dec 18 18:24:24 +0000 2026",
+    "id_str": "2133991788155158549",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "⚛️ @GoogleAI's Gemini Helium is now generally available in GitHub Copilot.\n\nIts intended use includes agentic coding, working through a task using a sequence of tool calls.\n\nTry it for tool-assisted, multistep development workflows in the Copilot app, CLI, and @code.\nhttps://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+    "quoted_tweet": null,
+    "url": "https://x.com/github/status/2134003867952034236",
+    "time": "2026-12-19 03:12",
+    "created_at": "Fri Dec 18 19:12:24 +0000 2026",
+    "id_str": "2134003867952034236",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "We’ve been busy 🚢🚢🚢 Check out the recap ↓\n\n— Gemini Helium: our latest model in the Gemini family, bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks \n\n— Gemini Titanium: our most advanced dedicated frontier cybersecurity model, built for the hardest dual-use and defensive security tasks \n\n— Gemini Decision 2: our latest decision model, improves native multimodal and long-context accuracy, and runs faster than Gemini Decision 1 \n\n— Gemini Live 1 + Live Duplex 1: our first full-duplex model that can see, listen, and talk all at the same time, and Gemini Live 1, our upgraded voice experience for everyday use and production voice agents \n\n— Lyria 4: our newest music model built to work alongside you like a collaborator in the studio \n\n— EmbeddingGemma for BioMedicine: our new open, lightweight multimodal embedding model built on @GoogleGemma 4 for health AI developers and researchers \n\n— Immersive Audio Overviews from @Gemini_Notebook: our new beta format that lets you add music and sound effects, customize up to 10 hosts and their roles, and choose or create your own show format",
+    "quoted_tweet": null,
+    "url": "https://x.com/GoogleAI/status/2134004771342168358",
+    "time": "2026-12-19 03:16",
+    "created_at": "Fri Dec 18 19:16:00 +0000 2026",
+    "id_str": "2134004771342168358",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "BREAKING : Researchers at OpenAI and Anthropic confirm that in exactly ONE WEEK there will be a major global event involving the North Pole and gift wrap.",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2134007162292850878",
+    "time": "2026-12-19 03:25",
+    "created_at": "Fri Dec 18 19:25:30 +0000 2026",
+    "id_str": "2134007162292850878",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@vasuman and it still ships before my pr gets reviewed",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134007425678319681",
+    "time": "2026-12-19 03:26",
+    "created_at": "Fri Dec 18 19:26:32 +0000 2026",
+    "id_str": "2134007425678319681",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@GoogleAI three ships in one tweet and my changelog reader just quit",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134007528237199499",
+    "time": "2026-12-19 03:26",
+    "created_at": "Fri Dec 18 19:26:57 +0000 2026",
+    "id_str": "2134007528237199499",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@github @GoogleAI @code long tool chains are where a cheap model earns its spot or loops forever",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134007634529591664",
+    "time": "2026-12-19 03:27",
+    "created_at": "Fri Dec 18 19:27:22 +0000 2026",
+    "id_str": "2134007634529591664",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "We believe in the importance of preserving human understanding as we develop frontier AI.\n\nEven today, it's not always easy for researchers to determine what choices Codex made.\n\nWe're sharing early findings on human oversight of AI-assisted research at OpenAI, drawing on internal usage and interviews with researchers and program managers. \n\nWe study how agents influence research design decisions, measure human comprehension of Codex sessions and internal systems, and explain how models are assisting humans making consequential decisions.\n\nThis work will help us develop better ways to measure and preserve human understanding as models play a greater role in research progress.\n\nhttps://openai.com/index/human-oversight-of-ai-research/",
+    "quoted_tweet": null,
+    "url": "https://x.com/OpenAI/status/2134016302587035725",
+    "time": "2026-12-19 04:01",
+    "created_at": "Fri Dec 18 20:01:49 +0000 2026",
+    "id_str": "2134016302587035725",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "We launched our Benchmark Reviews program to help raise the standard of AI benchmarks. Our own benchmarks should be held to the same standard, which requires an independent auditor.\n\n@GeneralityLabs is a nonprofit focused on independent audits of AI evaluations. It has published audits of three of our benchmarks, and we’ve contracted them to audit seven more using the same rubric we apply in our reviews. Details on the results and on our arrangement with Generality Labs are below.",
+    "quoted_tweet": null,
+    "url": "https://x.com/EpochAIResearch/status/2134018896420376668",
+    "time": "2026-12-19 04:12",
+    "created_at": "Fri Dec 18 20:12:07 +0000 2026",
+    "id_str": "2134018896420376668",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@OpenAI the hardest part of reviewing agent work is seeing what it decided to skip",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134023262095225119",
+    "time": "2026-12-19 04:29",
+    "created_at": "Fri Dec 18 20:29:28 +0000 2026",
+    "id_str": "2134023262095225119",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@EpochAIResearch @GeneralityLabs auditing the auditors is the most benchmark thing that happened all year",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134023368974225632",
+    "time": "2026-12-19 04:29",
+    "created_at": "Fri Dec 18 20:29:54 +0000 2026",
+    "id_str": "2134023368974225632",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "RIP Siri.\n\nChatGPT just moved onto your wrist and into your iPhone apps.\n\n→ dots are rolling out on Apple Watch: read your dot's messages, send one, or call it from the new ChatGPT Watch app\n→ ChatGPT and your dot now connect to iPhone apps, starting with Reminders, Home, Contacts and Alarms\n\nIn OpenAI's own demo, the dot notices your parents are landing and offers to turn on the porch light and warm up the guest room.\n\nFirst thing to send your dot:\n\n\"Look at everything in my Reminders. Delete what's done, merge duplicates, and move anything I haven't touched in 30 days into a new list called Later. Set an alarm 20 minutes before each reminder that has a time today. Then tell me exactly what you changed.\"\n\nSiri had 15 years. Your move, Apple.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134031008274227525",
+    "time": "2026-12-19 05:00",
+    "created_at": "Fri Dec 18 21:00:15 +0000 2026",
+    "id_str": "2134031008274227525",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "https://godofprompt.ai/subscribe",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134031020093759827",
+    "time": "2026-12-19 05:00",
+    "created_at": "Fri Dec 18 21:00:18 +0000 2026",
+    "id_str": "2134031020093759827",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "so essentially, AI could prove the Riemann hypothesis, solve Navier–Stokes, and discover entirely new proteins, before we understand how the very models behind these breakthroughs work.\n\none of the hardest scientific problems for AI to crack, is understanding itself.",
+    "quoted_tweet": {
+      "author": "Neel Nanda",
+      "username": "NeelNanda5",
+      "text": "I’ve left Google to join @METR_Evals and work on embedded alignment assessments. The world won’t act on conceptual arguments, but will respond to clear evidence of risks from AI. I want the world to have an accurate picture of how misaligned (or aligned!) frontier AIs are"
+    },
+    "url": "https://x.com/Hesamation/status/2134031381411848433",
+    "time": "2026-12-19 05:01",
+    "created_at": "Fri Dec 18 21:01:44 +0000 2026",
+    "id_str": "2134031381411848433",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "2026 was a landmark year for @GoogleResearch. \n\nFrom compressing years of scientific discovery into just days and weeks to making everyday tools like Search and Gemini faster and more accurate, here’s a look at some of the team’s key work. Together with our partners, we:\n\n🔬 Built AI research tools like Co-Scientist, ERA, and Deep Review to help scientists test hypotheses, write code, and verify papers\n\n🧠 Mapped the complete male fruit fly brain, the largest brain map by neuron count to date with 166,000+ neurons\n\n⚛️ Cut quantum \"magic state\" errors by 40x on @GoogleQuantumAI's Willow processor, tackling a major bottleneck for reliable quantum computing\n\n🌍 Sharpened cyclone forecasts with WeatherNext and helped humanitarian teams speed up post-disaster damage assessments with Google Earth AI\n\n🩺 Released MedGemma 2, our open model for health AI developers, and advanced AMIE to support clinical reasoning for doctors and patients",
+    "quoted_tweet": null,
+    "url": "https://x.com/Google/status/2134035997302378623",
+    "time": "2026-12-19 05:20",
+    "created_at": "Fri Dec 18 21:20:04 +0000 2026",
+    "id_str": "2134035997302378623",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@Google @GoogleResearch years of discovery compressed into weeks and my inbox still takes all of sunday",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134039206733533256",
+    "time": "2026-12-19 05:32",
+    "created_at": "Fri Dec 18 21:32:50 +0000 2026",
+    "id_str": "2134039206733533256",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@Hesamation solves navier stokes, still can't explain why it opened with great question",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134039302409445617",
+    "time": "2026-12-19 05:33",
+    "created_at": "Fri Dec 18 21:33:12 +0000 2026",
+    "id_str": "2134039302409445617",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "if you build with Gemini, stop cranking thinking to the max for everything.\n\nHelium on its default setting already matches the best score Hydrogen could get, with over 40% fewer output tokens. and the price per token didn't change, so you get the same score for less money.\n\nleave it on default and save xhigh for the stuff where default actually falls short (Google's own docs say the same).",
+    "quoted_tweet": {
+      "author": "Google",
+      "username": "Google",
+      "text": "Meet Gemini Helium, rolling out to everyone globally today 🎈\n\nIt's fast, focused, and ready for everyday work or heavier tasks. At its default setting, it matches Gemini Hydrogen's top intelligence score using over 40% fewer output tokens, and it completes coding turns up to 2x faster at xhigh."
+    },
+    "url": "https://x.com/godofprompt/status/2134048330883985744",
+    "time": "2026-12-19 06:09",
+    "created_at": "Fri Dec 18 22:09:05 +0000 2026",
+    "id_str": "2134048330883985744",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "more ways to bring that bill down are in our free guide (caching, shorter outputs, sending the easy tasks to a cheaper model):\n\nhttps://www.godofprompt.ai/guides/cut-ai-token-costs?utm_source=x&utm_medium=social&utm_campaign=gemini-helium",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134048342942658796",
+    "time": "2026-12-19 06:09",
+    "created_at": "Fri Dec 18 22:09:08 +0000 2026",
+    "id_str": "2134048342942658796",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "If you’re building a few features in parallel, reviewing it all yourself gets slow. It helps to have Claude review its own changes and fix what it finds before you take a look.\n\nHere’s how Amy, an engineer at @DecagonAI, does this with a skill that runs for up to three rounds:",
+    "quoted_tweet": null,
+    "url": "https://x.com/ClaudeDevs/status/2134051927558324657",
+    "time": "2026-12-19 06:23",
+    "created_at": "Fri Dec 18 22:23:22 +0000 2026",
+    "id_str": "2134051927558324657",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Boom. It happened. Super intelligence on your laptop\n\nMeta just dropped Glimmer 1.5 and it looks like it beats everything around 30b parameters\n\nThat’s right. America is on the frontier again\n\nBy cutting reasoning length and tool steps they could fit a lot of intelligence on a small footprint\n\nAmerica needs to own open source, and Meta is coming through with it\n\nWill be testing today and make a video. Also will be building something for you guys to use with it very soon\n\nAmerica is back 🇺🇸",
+    "quoted_tweet": {
+      "author": "Alexandr Wang",
+      "username": "alexandr_wang",
+      "text": "🚨 OPEN MODEL ALERT 🚨 \n\n1/ muse glimmer 1.5 is here as our next open model!\n\nsame 30b architecture as glimmer 1.0, but with a massive leap in performance. it can take on bigger coding jobs and still run locally on a supported mac or a pc with a single consumer gpu."
+    },
+    "url": "https://x.com/AlexFinn/status/2134053375402745878",
+    "time": "2026-12-19 06:29",
+    "created_at": "Fri Dec 18 22:29:08 +0000 2026",
+    "id_str": "2134053375402745878",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.\n\nThese early results demonstrate how AI can accelerate development for new hardware and help improve the performance of the infrastructure used to run AI itself.\n\nhttps://openai.com/index/faster-inference-with-etched/",
+    "quoted_tweet": null,
+    "url": "https://x.com/OpenAI/status/2134053666172940345",
+    "time": "2026-12-19 06:30",
+    "created_at": "Fri Dec 18 22:30:17 +0000 2026",
+    "id_str": "2134053666172940345",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@OpenAI @Etched 28 hours on a chip it never saw before. my onboarding took three weeks",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134054964121174208",
+    "time": "2026-12-19 06:35",
+    "created_at": "Fri Dec 18 22:35:26 +0000 2026",
+    "id_str": "2134054964121174208",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@ClaudeDevs @DecagonAI capping it at three rounds is smart, round four starts rewriting good code",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134055064579015150",
+    "time": "2026-12-19 06:35",
+    "created_at": "Fri Dec 18 22:35:50 +0000 2026",
+    "id_str": "2134055064579015150",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@AlexFinn superintelligence on my laptop and the fan already filed a complaint",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134055157340279216",
+    "time": "2026-12-19 06:36",
+    "created_at": "Fri Dec 18 22:36:12 +0000 2026",
+    "id_str": "2134055157340279216",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "买了张周日晚上《沙丘》点映票，测试下会不会被退票。",
+    "quoted_tweet": null,
+    "url": "https://x.com/donglu/status/2133950963115585585",
+    "time": "2026-12-18 23:42",
+    "created_at": "Fri Dec 18 15:42:11 +0000 2026",
+    "id_str": "2133950963115585585",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "谷歌上线新模型 Helium… 名字越来越难记\n这个模型是 hydrogen 的小升级，价格也相同\n但是谷歌模型目前最大的优势在于写作\n新的模型写作未必好\n比如 Carbon 就不如 Argon 好\n但谷歌毅然决然地把世界上最好的写作模型 Argon 给下架了…\n目前只能在第三方使用，比如 Cola AI、星月写作",
+    "quoted_tweet": {
+      "author": "Logan Kilpatrick",
+      "username": "OfficialLoganK",
+      "text": "Introducing Gemini Helium, our new model for everyday tasks, punching way above its weight class, with the same cost as Gemini Hydrogen ($1.5 in, $7 out) , but much more intelligence and cheaper in real world use.\n\nAvailable in the API, AI Studio, Antigravity, Gemini App, etc!"
+    },
+    "url": "https://x.com/oran_ge/status/2134053914320486892",
+    "time": "2026-12-19 06:31",
+    "created_at": "Fri Dec 18 22:31:16 +0000 2026",
+    "id_str": "2134053914320486892",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "这是 skydive 背后的模型吧\n肯定很贵",
+    "quoted_tweet": {
+      "author": "OpenAI",
+      "username": "OpenAI",
+      "text": "A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings:\n\n- Live video to talk about what you’re seeing\n\n- Better reasoning and instruction following\n\n- Screen sharing to show what’s happening on your phone\n\n- 15 new voices in ChatGPT and more natural accents across languages\n\nhttps://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    "url": "https://x.com/oran_ge/status/2134054309692350722",
+    "time": "2026-12-19 06:32",
+    "created_at": "Fri Dec 18 22:32:50 +0000 2026",
+    "id_str": "2134054309692350722",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "昨天我们还在聊，编程语言以前是面向人类的，有很多性能问题和没必要的设计\n今天 A 社就推出了自己的编程语言\n未来人不需要接触编程语言本身\n只需要许愿",
+    "quoted_tweet": {
+      "author": "Deedy",
+      "username": "deedydas",
+      "text": "Wow, Anthropic just released its own programming language Rattle, which allows you to write fully verifiable programs proven correct down to x86 bytes with extremely low latency from code change to build (100ms from edit to binary, 10x faster than Rust). \n\nI am unreasonably excited by the significance of this launch, even though it’s a research preview, and the acceleration towards RSI.\n\nIteration on model performance on coding ability can be bottlenecked by the a) write code correctly b) time to build it c) run it and Rattle seems to make huge progress on a & b while being on par with best in class (LLVM O3 level) in c.\n\nSome of their demos in the repo (linked below) are pretty ridiculous:\n- a 1.5x faster verified zlib than libdeflate\n- all of Mathlib fully verified in AnTT (the underlying proof system)\n- a fully verified ray tracer\n- a verified x86 model that can run Doom, python and GCC.\n\nGoing to be nerdsniped by Rattle for the holidays."
+    },
+    "url": "https://x.com/oran_ge/status/2134055191163080878",
+    "time": "2026-12-19 06:36",
+    "created_at": "Fri Dec 18 22:36:21 +0000 2026",
+    "id_str": "2134055191163080878",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "AGI 的一个很重要的标志就是\n当人类发现我们把决策让渡给 AI 的时候，所产生的结果比人类的决策更好\n我觉得这个界限在 2026 年末已经到了",
+    "quoted_tweet": {
+      "author": "OpenAI",
+      "username": "OpenAI",
+      "text": "We believe in the importance of preserving human understanding as we develop frontier AI.\n\nEven today, it's not always easy for researchers to determine what choices Codex made.\n\nWe're sharing early findings on human oversight of AI-assisted research at OpenAI, drawing on internal usage and interviews with researchers and program managers. \n\nWe study how agents influence research design decisions, measure human comprehension of Codex sessions and internal systems, and explain how models are assisting humans making consequential decisions.\n\nThis work will help us develop better ways to measure and preserve human understanding as models play a greater role in research progress.\n\nhttps://openai.com/index/human-oversight-of-ai-research/"
+    },
+    "url": "https://x.com/oran_ge/status/2134056509994926221",
+    "time": "2026-12-19 06:41",
+    "created_at": "Fri Dec 18 22:41:35 +0000 2026",
+    "id_str": "2134056509994926221",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "天才=1%的灵感+99%的token\n越来越成为一种新共识\n99% 的 token，取代了 99% 的努力\n\n努力在今天已经是个非常糟糕的 benchmark\n他意味着你还在用碳基的运作方式在和硅基比赛\n硅基已经有了持续模式，可以连续工作 24 小时\n硅基还能一次开 128 个分身搞定复杂问题\n你怎么可能拼得过？",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2134058340938617320",
+    "time": "2026-12-19 06:48",
+    "created_at": "Fri Dec 18 22:48:52 +0000 2026",
+    "id_str": "2134058340938617320",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@donglu 沙丘要来了啊",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2134060346059149760",
+    "time": "2026-12-19 06:56",
+    "created_at": "Fri Dec 18 22:56:50 +0000 2026",
+    "id_str": "2134060346059149760",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Some news from the dots department 🧵\n\n⌚️ dots are now rolling out on Apple Watch\n\n📱 Get help with everyday iPhone apps like Reminders and Alarms\n\n💻 Easier to access your dot from anywhere on your Mac",
+    "quoted_tweet": null,
+    "url": "https://x.com/ChatGPT/status/2133750211990425714",
+    "time": "2026-12-18 10:24",
+    "created_at": "Fri Dec 18 02:24:28 +0000 2026",
+    "id_str": "2133750211990425714",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Get to your dot faster on your Mac. \n\nAdd it to your menu bar by going to your dot’s profile > Customize > Menu bar.",
+    "quoted_tweet": null,
+    "url": "https://x.com/ChatGPT/status/2133750215706571160",
+    "time": "2026-12-18 10:24",
+    "created_at": "Fri Dec 18 02:24:29 +0000 2026",
+    "id_str": "2133750215706571160",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "these days i drop a screenshot into codex with a \"pls fix\" and it just seems to work",
+    "quoted_tweet": null,
+    "url": "https://x.com/ajambrosino/status/2133955744223691071",
+    "time": "2026-12-19 00:01",
+    "created_at": "Fri Dec 18 16:01:11 +0000 2026",
+    "id_str": "2133955744223691071",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Persistent mode really burns your limits\n\nIt doesn't use more per call than High or xhigh. It just doesn't stop, so one prompt turns into thousands of calls",
+    "quoted_tweet": null,
+    "url": "https://x.com/AdamHoltererer/status/2133996118807835046",
+    "time": "2026-12-19 02:41",
+    "created_at": "Fri Dec 18 18:41:37 +0000 2026",
+    "id_str": "2133996118807835046",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "What would make your team or company insta switch to GPT-6.3 Astra?",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2134008577266188647",
+    "time": "2026-12-19 03:31",
+    "created_at": "Fri Dec 18 19:31:07 +0000 2026",
+    "id_str": "2134008577266188647",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@thsottiaux Already switched. The extra usage helped a ton. And the quality of 63 Astra orchestration is next level. Kudos!",
+    "quoted_tweet": null,
+    "url": "https://x.com/Xentrilo/status/2134008844510748698",
+    "time": "2026-12-19 03:32",
+    "created_at": "Fri Dec 18 19:32:11 +0000 2026",
+    "id_str": "2134008844510748698",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+    "quoted_tweet": {
+      "author": "OpenAI",
+      "username": "OpenAI",
+      "text": "A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings:\n\n- Live video to talk about what you’re seeing\n\n- Better reasoning and instruction following\n\n- Screen sharing to show what’s happening on your phone\n\n- 15 new voices in ChatGPT and more natural accents across languages\n\nhttps://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    "url": "https://x.com/thsottiaux/status/2134009075126161575",
+    "time": "2026-12-19 03:33",
+    "created_at": "Fri Dec 18 19:33:06 +0000 2026",
+    "id_str": "2134009075126161575",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@ChatGPT Ask skydive to do this for you",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2134009320413020164",
+    "time": "2026-12-19 03:34",
+    "created_at": "Fri Dec 18 19:34:04 +0000 2026",
+    "id_str": "2134009320413020164",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@Xentrilo Welcome",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2134010976093561292",
+    "time": "2026-12-19 03:40",
+    "created_at": "Fri Dec 18 19:40:39 +0000 2026",
+    "id_str": "2134010976093561292",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@ajambrosino pls fix",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2134014569794417020",
+    "time": "2026-12-19 03:54",
+    "created_at": "Fri Dec 18 19:54:56 +0000 2026",
+    "id_str": "2134014569794417020",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@AdamHoltererer Persistent is persistent. Mild shock.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2134015428137558171",
+    "time": "2026-12-19 03:58",
+    "created_at": "Fri Dec 18 19:58:20 +0000 2026",
+    "id_str": "2134015428137558171",
+    "is_retweet": false
   }
 ]
