@@ -344,5 +344,31 @@
     "created_at": "Fri Dec 18 15:55:02 +0000 2026",
     "id_str": "2133954198303896013",
     "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "One coding agent can't audit hundreds of open-source repos and prove 1000 real vulnerabilities with working exploits.\n\nTo pull that off, we rebuilt the coding harness for true multiplayer agent swarms, and we're releasing it today:\n\nCapy Swarms\n• 400x faster shared state than git\n• 400+ agent runs per human turn\n• Any model, thousands of cloud VMs, adaptive spend limits\n\nSet a /goal, run /swarm, and only step in when a decision actually needs a person.",
+    "quoted_tweet": null,
+    "url": "https://x.com/capydotai/status/2133972355907309693",
+    "time": "2026-12-19 01:07",
+    "created_at": "Fri Dec 18 17:07:11 +0000 2026",
+    "id_str": "2133972355907309693",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "PixelUp has some of the highest taste in the AI game \n\nThank you Daksh and team",
+    "quoted_tweet": {
+      "author": "Daksh Aswall",
+      "username": "dakshpixelup",
+      "text": "we have the coolest clients at @pixeluplabs"
+    },
+    "url": "https://x.com/vasuman/status/2133997832495567099",
+    "time": "2026-12-19 02:48",
+    "created_at": "Fri Dec 18 18:48:25 +0000 2026",
+    "id_str": "2133997832495567099",
+    "is_retweet": false
   }
 ]
