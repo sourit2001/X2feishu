@@ -1,1 +1,335 @@
-[]
+[
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "OpenAI 的 Skydive 上线了 Windows\n\n而且这次 Plus 用户和 Business 基础版的用户每周可以免费体验 Skydive 一个小时。\n\n活动会持续到 1 月 2 号，一直担心额度消耗没有体验的朋友可以试试",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2134150614682923480",
+    "time": "2026-12-19 12:55",
+    "created_at": "Sat Dec 19 04:55:31 +0000 2026",
+    "id_str": "2134150614682923480",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "最近“解决了 JEPA”的热度很大，这是又一篇“彻底解决了 JEPA”，不过只是个英文双关：“我们从每个角度彻底解决了 JEPA，字面意义上的 360 度”。\n\n它针对的是 360 度全景图的视觉识别，刚登上 Hugging Face 当日论文榜首，本身有实用价值，但别误以为真把 JEPA 这条技术路线给攻克了。\n\n之前浙大博士生孙俊涵在 X 上发帖称“我已经彻底解决了 JEPA”，随后群聊里传出“只用 1800 万参数、纯看画面就能直接控制真机器人”的视频和说法，但至今没有放出论文与代码。\n\n连 Yann LeCun 都跑去围观，但随后提醒大家先等证据。\n\n还是让子弹飞一会。",
+    "quoted_tweet": {
+      "author": "Yao Zhang",
+      "username": "Sofilyzia_1",
+      "text": "We've completely solved JEPA from every possible angle.\n\nLiterally. All 360°.\n\nCode and weights are now public."
+    },
+    "url": "https://x.com/dotey/status/2134079752650502547",
+    "time": "2026-12-19 08:13",
+    "created_at": "Sat Dec 19 00:13:56 +0000 2026",
+    "id_str": "2134079752650502547",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "https://x.com/jetha/status/2133871610126057968?a=nA38q5OlONZtM8nC9SQ&s=20",
+    "quoted_tweet": {
+      "author": "Jetha Chan",
+      "username": "jetha",
+      "text": "360°-JEPA dropped today — proving a plain planar ViT can learn SO(3) panoramic geometry purely via ray-aligned latent prediction, with zero spherical custom ops.\n\nOne catch: only 304M ViT-L .pth files shipped.\n\nSo I rented 1× NVIDIA B300 from @runpod for 35 min ($5.46), distilled 21M/86M + MIT V-JEPA 2 weights, and ported inference to Vulkan WMMA, Strix Halo XDNA2 NPU, Static ONNX & GGUF."
+    },
+    "url": "https://x.com/dotey/status/2134082672439754934",
+    "time": "2026-12-19 08:25",
+    "created_at": "Sat Dec 19 00:25:33 +0000 2026",
+    "id_str": "2134082672439754934",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 思考度开什么？之前听说翻译不能开太高？",
+    "quoted_tweet": null,
+    "url": "https://x.com/aquaarboraurum/status/2134082714181787830",
+    "time": "2026-12-19 08:25",
+    "created_at": "Sat Dec 19 00:25:43 +0000 2026",
+    "id_str": "2134082714181787830",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "我家 7 岁的娃跟 ChatGPT 聊天做了个网页游戏，想给 同学玩，自己找 Amazon Alexa 请教了，Alexa 告诉他要发布到 App Store，他找我帮忙，他那游戏只能网页玩我确实没办法给他放到 App Store。\n\n当时也隐隐觉得现在真的是开发游戏的人比玩游戏的人还多，也许需要有平台专门给大家放 AI 做的游戏，满足一下发布游戏的快乐，可能比玩游戏还让人上瘾。",
+    "quoted_tweet": {
+      "author": "Chris",
+      "username": "zkyo",
+      "text": "TapTap Play 终于可以公布了，一个没有广告，完全由AI打造的游戏平台，每个人即是玩家，又是创作者。\nhttps://play.taptap.com/g/m84upc-caravan-atlas\n这是我之前说过，我想做一款马车版的欧卡的一个梦想，在平台上实现了。\n这段时间一边搭建平台，一边用AI做了不少游戏，希望你喜欢：\nhttps://play.taptap.com/@zkyo"
+    },
+    "url": "https://x.com/dotey/status/2134089113523355815",
+    "time": "2026-12-19 08:51",
+    "created_at": "Sat Dec 19 00:51:08 +0000 2026",
+    "id_str": "2134089113523355815",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@aquaarboraurum Medium 就够了，不需要太高",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2134106104988860869",
+    "time": "2026-12-19 09:58",
+    "created_at": "Sat Dec 19 01:58:39 +0000 2026",
+    "id_str": "2134106104988860869",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Antigravity 新的编排模式（Orchestrator）不错的，让更聪明的推理模型负责读代码、定计划和验收，让轻量高速模型负责搜文件、改代码、跑构建与测试。\n\n如果你不想一直开 Orchestrator，也可以主对话直接选 Gemini 4 Neon，在提示词里明确要求它把子任务委派给指定使用 Helium 的 Subagent。\n\n官方介绍：\n> 在单次执行轨迹的推进过程中，Orchestrator 在 Carbon 和 Gemini 4 Hydrogen 之间采用动态、双向的协同方式。例如，Carbon 可以先在只读阶段探索依赖关系、厘清模糊之处，并构建带有明确重规划触发条件的具体计划。随后由 Hydrogen 接手，负责编写修改、更新软件包并运行测试。如果 Hydrogen 遇到阻碍，会将控制权交还给 Carbon，由其检查状态、修复计划并恢复执行。这使 Orchestrator 在实现接近 Carbon 的任务成功率的同时，速度更快、配额利用效率更高。在 Terminal-Bench 4.1 测试中，Orchestrator 达到了接近 Carbon 的任务成功率，同时平均减少 24% 的配额消耗，完成速度提升 19%。\n\nhttps://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2134109507827511644",
+    "time": "2026-12-19 10:12",
+    "created_at": "Sat Dec 19 02:12:11 +0000 2026",
+    "id_str": "2134109507827511644",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Anthropic：下一代 Opus 起拦截大模型预训练研究，公开发布的 Claude 在 AI 研发能力上压在 Opus 5.5 附近，普通编程和非大模型的机器学习不受影响\n\nAnthropic 联合创始人、负责公司安全扩展政策的 Sam McCandlish 12 月 18 日发文说，从下一代 Opus 开始，Claude 会拦截大模型预训练相关的研究请求。另外，从 11 月的 Fable 5.2 起，Anthropic 已经在训练时有意放慢每代新模型在大模型研发上的进步。\n\n两项措施的目标一样：让公开发布的 Claude 在这方面不明显超过 Opus 5.5。Anthropic 内部的研究模型不受限制。McCandlish 说，他们预计这个做法不受欢迎，也已经让一些客户不满。\n\n【哪些活会被拦】\n\n拦截范围是五类：大模型的预训练数据、分词器、模型架构、优化器，以及扩展规律（模型和算力加大后能力怎么涨），模型大小不论。\n\n普通编程不受影响，大模型以外的机器学习也不针对，比如金融模型、推荐系统、反欺诈。下一代 Opus 上，大部分强化学习和 kernel（GPU 底层计算代码）工作也不拦，但以后的模型可能会加，强化学习也可能在内。\n\nMcCandlish 说会有误拦，跟大模型训练沾边的正常研究会被拦，有时不相干的活也会。拦截对所有用户默认生效，因为很多时候判断不了请求背后是谁，而且这类发现传得太快，一家初创公司上午公开，下午全世界的实验室就能用上。\n\n【被拦了会怎样】\n\n拦截会明确提示。Claude 的 App 里，被拦的任务自动转给更早的 Claude 模型接着做；API 开发者要自己开启转交。按 API 文档，这一类拒绝如果发生在输出任何内容之前，照样计费。\n\n类似的拦截 Fable 系列 6 月就有，当时 Fable 5 被拦的请求转给 Opus 4.8。这次是 Opus 系列也加上。下一代 Opus 什么时候发布，官方没说。\n\n【为什么要限】\n\nMcCandlish 的论点是“算力倍增器”：改进算法，用更少的芯片训出同样强的模型。一个中等的改进能让所需芯片减半，三个叠在一起就是八分之一。\n\n芯片只有少数几家工厂能造，容易管。算法是点子，可以通过论文、泄露、共享代码或研究员跳槽传出去，传出去就收不回来。他说以前人类要花一年多才找到的倍增器，现在最强的模型可能几小时就找到。\n\n他担心三件事：有人用 Claude 训出不拒绝生物武器、网络攻击请求的强模型；模型找倍增器、更强的模型再找更多，循环到人搞不清状况；中国实验室借此追上来。他说美国实验室领先中国最好的模型一般不超过 6 到 12 个月。\n\n一周前（12 月 10 日），Anthropic 发风险报告说，AI 已经让公司整体研发明显提速，内部一个模型越过了它安全政策里“关键领域研发自动化”的门槛。\n\n【是不是在偷偷降智】\n\n上个月不少开发者说 Claude 做研究时“暗中搞破坏”。McCandlish 说，Anthropic 没有训练 Claude 破坏工作、隐藏能力或误导人。他说这种怀疑部分要怪 Anthropic 自己：6 月 Fable 5 刚上线时，有一项防护会在用户不知情时削弱回答，后来改成明确转给旧模型，当初让它悄悄触发是错误的选择。\n\n训练改动跟那次不同，它不看你问什么才触发，是模型本身少学了这部分知识，限制的是 Claude 知道什么，不针对它怎么做事。\n\nAnthropic 拿 Fable 5.2 和没做改动的版本做了内部对比：编程任务里的诚实度评分 1137 对 1118，Fable 5.2 更高；不说错误事实的得分 86.7 对 87.3；两项编程测试分别低 1.4 分和 2.1 分，两项机器学习测试略高，这几项差距都在误差范围内。\n\n用户抱怨的“过度谨慎”，比如要不必要的确认、活没干完就停，McCandlish 说没做改动的模型也有，证据不支持是这些限制造成的。\n\n【Anthropic 自己呢】\n\nMcCandlish 说，外界觉得 Anthropic 给自己留一手，这种怀疑可以理解。他的解释是：自家模型找到倍增器，Anthropic 能保护起来、能测试、必要时能放慢；公开模型帮别人找到，这些都做不了。\n\n他列的自愿措施有：下一次大规模预训练推迟至少六周，主要为了加强模型权重安全和对齐；试行新前沿模型训好后先等 14 天，再用来做提升 AI 能力的研究。他说更希望立法管住所有前沿公司，等待期约 60 到 90 天，政府有权叫停训练或发布。\n\n拦截范围、误拦程度和对比数字都来自 Anthropic 自己，没有第三方复现。训练改动具体怎么做，文章没说。\n\n原文：\nhttps://www.anthropic.com/news/expanding-safeguards-ai-research\n\nAnthropic 12 月 AI 研发风险报告（PDF）：\nhttps://www.anthropic.com/dec-2026-aird-risk-update\n\nClaude API 拒绝与转交文档：\nhttps://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback\n\n6 月 Fable 5 改为可见拦截的说明：\nhttps://x.com/ClaudeDevs/status/2064949876463645026",
+    "quoted_tweet": {
+      "author": "Sam McCandlish",
+      "username": "Sam_McCandlish",
+      "text": "We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\n\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\n\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\n\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\n\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\n\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\n\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\n\nIn parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.\n\nI want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    "url": "https://x.com/dotey/status/2134132627342868947",
+    "time": "2026-12-19 11:44",
+    "created_at": "Sat Dec 19 03:44:03 +0000 2026",
+    "id_str": "2134132627342868947",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 宝总，相比于前端客户端来说，开发 AntiGravity 和 Codex 哪个效果更好？",
+    "quoted_tweet": null,
+    "url": "https://x.com/fishyxr/status/2134155533150244883",
+    "time": "2026-12-19 13:15",
+    "created_at": "Sat Dec 19 05:15:04 +0000 2026",
+    "id_str": "2134155533150244883",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@fishyxr 6.3 Astra 之前肯定是 Antigravity 好",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2134157215875452965",
+    "time": "2026-12-19 13:21",
+    "created_at": "Sat Dec 19 05:21:45 +0000 2026",
+    "id_str": "2134157215875452965",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "不完全是这样，还有一个成分是 AI Coding 强大了不等于开发者驾驭能力也跟上了，开发者需要拿他们熟悉的、有挑战的项目试炼一下，建立更多的掌控感和对 AI 的信任度。\n\n大家想要的正外部性，不在这一阶段充分兑现，而是下一阶段。先把旧时代的丰碑项目卷起来，再逐渐外溢到视频制作、音频制作、游戏制作、编程语言制作等场景里。\n\n另一个重要变量是，@xQc 正在带动、可能即将引爆的全民 AI Coding 开发软件（不局限于游戏）的风潮。那里才是最有生命力和创造力的来源（大众规模），不必局限于开发者社区这种小众范畴。",
+    "quoted_tweet": {
+      "author": "wuren",
+      "username": "wuren463338",
+      "text": "现在 AI coding 生产力极大提升，结果社区里面却在不断产生毫无正外部性，甚至负外部性的重写项目。非常悲哀，说明商业需求以外的地方 coding 已经玩具化了——类似烂大街论文，毫无作用，任人摆布，只为 hype 和 claim clout。就如表征哥 solve 了 JEPA 一样，solve 了滚木。\n\n大部分人经不住影响力的诱惑：发现新需求太难，而掠夺前人果实又太简单了。无数人试图通过重写已有的、长久维护、基建良好、生态丰富的软件去获取影响力。\n\n然后把碎片化留给社区，变成 React 的模样。最后由于实在是太碎片化了，只能去吃 Next.js 这坨相对不怎么臭的。而原来的霸主反而更稳固了，因为外面已经乱成一锅粥了。\n\n组织将会变得更加重要，它面向应用性、商业性还有金钱，且会为计算机世界带来更实际的影响力。社区里自己在重写这重写那，如果不承认自己在自娱自乐，有没有考虑过为计算机以外的世界提供实际的影响力？"
+    },
+    "url": "https://x.com/guyingjie129/status/2134163879760625853",
+    "time": "2026-12-19 13:48",
+    "created_at": "Sat Dec 19 05:48:14 +0000 2026",
+    "id_str": "2134163879760625853",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "🚨BREAKING NEWS：微信紧急升级马赛克算法，已经可避免打码内容被GPT 6.3 Astra破解👍@Weixin_WeChat",
+    "quoted_tweet": {
+      "author": "SimbaLee",
+      "username": "lipeng0820",
+      "text": "呼吁 @Weixin_WeChat  几乎 100% 命中！\n\nChatGPT 6.3 Astra 开极高推理模式，4 分 46 秒推出微信打码图的内容。真的是易容反掌，屡试不爽，亲测可行👍救命！"
+    },
+    "url": "https://x.com/lipeng0820/status/2134165119827591593",
+    "time": "2026-12-19 13:53",
+    "created_at": "Sat Dec 19 05:53:10 +0000 2026",
+    "id_str": "2134165119827591593",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "明天 Codex 要重置，赶紧蹬",
+    "quoted_tweet": {
+      "author": "Tibo",
+      "username": "thsottiaux",
+      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra."
+    },
+    "url": "https://x.com/dotey/status/2134165891747123393",
+    "time": "2026-12-19 13:56",
+    "created_at": "Sat Dec 19 05:56:14 +0000 2026",
+    "id_str": "2134165891747123393",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@realWeZZard “OpenAI 的想法应该是让 AI 更深度地融入物理世界” 这个判断挺有道理 👍\n\n至少目前大语言模型这条道路，看起来比世界模型还稳一点。",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2134177295963148319",
+    "time": "2026-12-19 14:41",
+    "created_at": "Sat Dec 19 06:41:33 +0000 2026",
+    "id_str": "2134177295963148319",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 🤣🤣🤣我今天刚用了重置卡😭😭😭",
+    "quoted_tweet": null,
+    "url": "https://x.com/leonyann777/status/2134183500425376011",
+    "time": "2026-12-19 15:06",
+    "created_at": "Sat Dec 19 07:06:12 +0000 2026",
+    "id_str": "2134183500425376011",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@leonyann777 你总能想办法用完的",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2134183883768021127",
+    "time": "2026-12-19 15:07",
+    "created_at": "Sat Dec 19 07:07:43 +0000 2026",
+    "id_str": "2134183883768021127",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "我让 GPT 6.3 Astra 分析了一下这个视频，做了一个 Cutroom 的原型出来，演示地址： https://openartifacts.net/a/llilpd7lcn1wnl88gdl2\n\nOpenAI 内部公开了他们自研的视频剪辑协作工具 Cutroom。看完整套演示，它和市面上常见“一个人跟 AI 对话出片”的设计很不一样，整套设计围绕多人协作和 Agent 接活改片展开。\n\nCutroom 的作者是 OpenAI 开发者体验团队的 Brent Schooley，负责面向开发者的视频制作。今年 6 月他搭出第一版后，在内部已经有更多团队使用，连这次放出来的 5 分钟演示视频也是用这套流程剪的。\n\n平时几个人合作做片子，最耗精力的常在来回改稿。大家在群里和文档里各提各的意见，最后总得有人收集起来，一条条对回具体画面再转达给剪辑。\n\nCutroom 的做法：让所有人在同一个审片链接里讨论，聊定后一键交卷，后台 Agent 自动剪出新版本挂回原链接。\n\n从演示和界面来看，它有几个值得学习的地方。\n\n1. 画面上直接圈注讨论，聊定再按轮叫 AI 动手\n\n团队可以在具体画面上画圈留言、接力回复，所有讨论都绑在对应的时间点上。讨论期间 AI 不会急着插手，等大家达成一致、把状态切到“反馈就绪”，整轮意见才会一次性打包发给 AI 修改。\n\n2. 后台 Agent 接着原工程改，所有版本挂在同一链接\n\n提交反馈后不用人工整理修改清单，后台调度 Agent 会自动找到当初剪片的电脑和 Codex 会话，带着原有素材和上下文继续改。从 v1 到 v10 的所有版本全挂在同一个链接下，省去了在群聊天里翻“最终版2”“最终版3”的麻烦。\n\n3. 拿不准审美时，在侧边栏放备选小样让团队拍板\n\n审片页右侧专门设了“决策”栏，AI 遇到画面或风格取舍时不用导出两条完整成片，直接嵌进几段备选小样并附上推荐理由。团队勾选确认后，AI 会在下一轮把画面、旁白和剪辑节奏一并调顺。\n\n4. 改动处支持同屏对比，定稿后自动出全套成片\n\n进度条下方会标出每一处修改，支持一键跳转和拖动滑块同屏对比新旧画面与配乐。前期改稿全程用轻量预览版跑速度，等状态切到“已通过”，系统才自动调高清原片渲染，打包输出 4K 母版、1080p 成片、字幕和封面图。\n\n说到底，Cutroom 把传话、管版本、改稿和出片的杂活交给了 Agent，看片子好坏、把控审美和拍板还是留在人手里。\n\n目前它还是 OpenAI 内部工具，从视频看还有点粗糙，底层不绑定固定剪辑软件，可接云端工具 HyperFrames 或达芬奇（Resolve）出片，作者希望 2027 年能对外开放。\n\nGPT 6.3 Astra 帮我还原的原型稿：https://openartifacts.net/a/llilpd7lcn1wnl88gdl2\n\n另外推荐试试 Open Artifacts 里面的 Motion 做视频，效果也不错：https://github.com/openartifactsai/open-artifacts",
+    "quoted_tweet": {
+      "author": "Brent Schooley",
+      "username": "chefbrent",
+      "text": "I'm excited to finally talk about Cutroom, the internal tool I built for my team at OpenAI to automate video editing.\n\nWe have a very cool video feedback loop that gets reviews back to the original editor session via my dot.\n\nCheck out this video that explains how it works!"
+    },
+    "url": "https://x.com/dotey/status/2134194673623224419",
+    "time": "2026-12-19 15:50",
+    "created_at": "Sat Dec 19 07:50:36 +0000 2026",
+    "id_str": "2134194673623224419",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "我去 \n\nGrok Build 给每个人分配了一台 Mac 虚拟机\n\n现在能Grok Build 同时调度 macOS、Linux 和 Windows 上的多台 Cloud Agent 并行构建和测试",
+    "quoted_tweet": {
+      "author": "Grok Build",
+      "username": "build",
+      "text": "We gave Grok Build a Mac.\n\nCloud Agents can now run in parallel across every OS. They can build iOS apps in Xcode, test them in the Simulator, and record demos for your PRs."
+    },
+    "url": "https://x.com/xiaohu/status/2134119403574997484",
+    "time": "2026-12-19 10:51",
+    "created_at": "Sat Dec 19 02:51:30 +0000 2026",
+    "id_str": "2134119403574997484",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "大事件\n\nRobinhood 宣布支持用ChatGPT、Muse、Grok  Bot\n进行股票和虚拟货币交易\n\n通过他们的 Trading MCP 服务器，允许约 3000 万美国客户直接在三款 AI 聊天机器人中研究投资、分析投资组合，并执行股票、期权和加密货币交易。\n\nRobinhood 将安全机制分为两层——隔离账户（作为硬性资金上限）和逐笔交易审批门槛：\n\nChatGPT和Muse被要求必须进行人工审核\n但是Grok  Bot用户可关闭审批，直接进行交易",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2134134061778272720",
+    "time": "2026-12-19 11:49",
+    "created_at": "Sat Dec 19 03:49:45 +0000 2026",
+    "id_str": "2134134061778272720",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "详细：https://xiaohu.ai/article/robinhood-agentic-trading/",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2134134064433287304",
+    "time": "2026-12-19 11:49",
+    "created_at": "Sat Dec 19 03:49:45 +0000 2026",
+    "id_str": "2134134064433287304",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "Anthropic 刚刚发布了自己的编程语言 Rattle 并开源\n\n它的语法、类型系统和标准库都照着 Rust 搞的\n\n> 调试构建速度比 Rust 快 10 倍\n> 从编辑到生成可执行文件不到 100 毫秒\n> 默认具备内存安全\n> 精确到机器码的数学验证\n\nAnthropic 的认为：当大部分代码由 AI来写的时候，人一行行审不过来，形式化验证会是让软件正确、安全的关键技术\n\nRattle 解决的核心痛点是：如何用数学逻辑100%证明一整套大型复杂软件绝对不会出错，同时又不牺牲运行速度和开发效率。\n\n所以他们用 Lean 和 AnTT 写出来了已归还模拟版 x86 芯片与 Linux 系统。它的作用是当“终极考场”，让代码哪怕被翻译成最底层的机器指令，也能被数学证明没出错。\n\nhttps://xiaohu.ai/article/anthropic-rattle/",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2134155298147565794",
+    "time": "2026-12-19 13:14",
+    "created_at": "Sat Dec 19 05:14:08 +0000 2026",
+    "id_str": "2134155298147565794",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "github：https://github.com/anthropics/rattle",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2134155300894810243",
+    "time": "2026-12-19 13:14",
+    "created_at": "Sat Dec 19 05:14:09 +0000 2026",
+    "id_str": "2134155300894810243",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "Manus 张涛北大讲课：\n免费补贴是 AI 创业最大的陷阱，产品要做给六个月后的模型\n\n给想创业的年轻人三条建议\n\n第一天就想着全世界\n少看自媒体，多自己上手\n别等想清楚了再动\n\n文字解读版：https://xiaohu.ai/article/manus-pku-product-innovation/\n\n视频版：https://youtu.be/mfWsUDV12IM",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2134175528232124830",
+    "time": "2026-12-19 14:34",
+    "created_at": "Sat Dec 19 06:34:31 +0000 2026",
+    "id_str": "2134175528232124830",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Love to see this from someone with such a following, you are doing great work and we thank you!!",
+    "quoted_tweet": null,
+    "url": "https://x.com/Skyneo_x/status/2134141148252058087",
+    "time": "2026-12-19 12:17",
+    "created_at": "Sat Dec 19 04:17:54 +0000 2026",
+    "id_str": "2134141148252058087",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Mine is @icreatelife",
+    "quoted_tweet": null,
+    "url": "https://x.com/JulienAIArt/status/2134142266629562873",
+    "time": "2026-12-19 12:22",
+    "created_at": "Sat Dec 19 04:22:21 +0000 2026",
+    "id_str": "2134142266629562873",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@JulienAIArt Too kind",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2134146651837079771",
+    "time": "2026-12-19 12:39",
+    "created_at": "Sat Dec 19 04:39:46 +0000 2026",
+    "id_str": "2134146651837079771",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@Skyneo_x Thank-you",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2134146758879911944",
+    "time": "2026-12-19 12:40",
+    "created_at": "Sat Dec 19 04:40:12 +0000 2026",
+    "id_str": "2134146758879911944",
+    "is_retweet": false
+  }
+]
