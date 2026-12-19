@@ -1,1 +1,224 @@
-[]
+[
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Thrilled to be partnering with @elonmusk and @neuralink here at @BarrowNeuro ….",
+    "quoted_tweet": {
+      "author": "Elon Musk",
+      "username": "elonmusk",
+      "text": "Neuralink is helping people who have lost the connection from their mind to their body"
+    },
+    "url": "https://x.com/mtlawton/status/2134082371028992045",
+    "time": "2026-12-19 08:24",
+    "created_at": "Sat Dec 19 00:24:21 +0000 2026",
+    "id_str": "2134082371028992045",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\n\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\n\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\n\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\n\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\n\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\n\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\n\nIn parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.\n\nI want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "quoted_tweet": null,
+    "url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+    "time": "2026-12-19 10:49",
+    "created_at": "Sat Dec 19 02:49:29 +0000 2026",
+    "id_str": "2134118897267728668",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@SirWiseSam So true 😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2134145654066930059",
+    "time": "2026-12-19 12:35",
+    "created_at": "Sat Dec 19 04:35:49 +0000 2026",
+    "id_str": "2134145654066930059",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@elonmusk @Sam_McCandlish @TimSweeneyEpic first of all.",
+    "quoted_tweet": null,
+    "url": "https://x.com/Dogetothemoon/status/2134155258259771800",
+    "time": "2026-12-19 13:13",
+    "created_at": "Sat Dec 19 05:13:58 +0000 2026",
+    "id_str": "2134155258259771800",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@Dogetothemoon @Sam_McCandlish @TimSweeneyEpic Seriously. \n\nJust “training”, it’s cleaner. \n\nHow can you have pre-training and post-training, but never actually train 🤡",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2134178619870396676",
+    "time": "2026-12-19 14:46",
+    "created_at": "Sat Dec 19 06:46:48 +0000 2026",
+    "id_str": "2134178619870396676",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@SirWiseSam Also 😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2134178951312609679",
+    "time": "2026-12-19 14:48",
+    "created_at": "Sat Dec 19 06:48:07 +0000 2026",
+    "id_str": "2134178951312609679",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Yes, this is the way",
+    "quoted_tweet": {
+      "author": "Aura",
+      "username": "Aura_Explora",
+      "text": "Started treating Grok Bot like an actual person instead of a search bar and the answers got ten times better"
+    },
+    "url": "https://x.com/elonmusk/status/2134184809169829960",
+    "time": "2026-12-19 15:11",
+    "created_at": "Sat Dec 19 07:11:24 +0000 2026",
+    "id_str": "2134184809169829960",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Yeah",
+    "quoted_tweet": {
+      "author": "dnap",
+      "username": "dnapway",
+      "text": "David Sacks on why Warren Buffett leaked his will: “he was obituary maxing. He cared way too much about what the New York Times thought.”\n\n\"Buffett made all these left-wing contributions and he cared enormously about his portrayal in the mainstream media. It seems like he was giving a lot of these donations so that either they would leave him alone during his life, or he would get all this favorable coverage. This is the final version of this, where he leaks his will.\"\n\n\"$500k for each grandchild when you're worth $160 billion. $20 million to a kid, I guess they can buy a nice beach house, but they don't have the money to upkeep it. And then you give all this money to NGOs, and all these foundations are run by people with super left-wing views.\"\n\n\"Andrew Carnegie created the template in America for someone who would accumulate a great deal of wealth, have a very productive life and then give it away. What did Carnegie invest in? Libraries and parks and public works, things that benefit the public.\"\n\n\"120 years later, that model is so debased, where now you just give it to these left-wing NGOs.”\n\nJason: “Why not give all the shares away through Invest America? Every American kid for the next 50 years gets a share.\"\n\nSacks: \"The reason he didn't do it is because that doesn't get you a better obituary in the New York Times.\"\n\n\"Dude, he was obituary-maxing. He cared way too much about what the New York Times thought.\""
+    },
+    "url": "https://x.com/elonmusk/status/2134185595442270462",
+    "time": "2026-12-19 15:14",
+    "created_at": "Sat Dec 19 07:14:31 +0000 2026",
+    "id_str": "2134185595442270462",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Falcon 9’s first stage has landed on the A Shortfall of Gravitas droneship",
+    "quoted_tweet": null,
+    "url": "https://x.com/SpaceX/status/2134249162304557263",
+    "time": "2026-12-19 19:27",
+    "created_at": "Sat Dec 19 11:27:07 +0000 2026",
+    "id_str": "2134249162304557263",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Two smart young men uncovering fraud. Proud to do what is best for America. Stay safe❤️🇺🇸",
+    "quoted_tweet": {
+      "author": "Resist the Mainstream",
+      "username": "ResisttheMS",
+      "text": "Big Balls said one of the biggest lessons he learned from Elon Musk was to do what he believed was right.\n\nHe described Musk's mindset as seeking the truth rather than simply following what everyone else thinks."
+    },
+    "url": "https://x.com/mayemusk/status/2134275037268246795",
+    "time": "2026-12-19 21:09",
+    "created_at": "Sat Dec 19 13:09:56 +0000 2026",
+    "id_str": "2134275037268246795",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@founder_jules Strange, must be a bug",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2134281883064401940",
+    "time": "2026-12-19 21:37",
+    "created_at": "Sat Dec 19 13:37:08 +0000 2026",
+    "id_str": "2134281883064401940",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@beyrouti Will get fixed",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2134282685841592689",
+    "time": "2026-12-19 21:40",
+    "created_at": "Sat Dec 19 13:40:20 +0000 2026",
+    "id_str": "2134282685841592689",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@ResisttheMS ❤️",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2134285164851384344",
+    "time": "2026-12-19 21:50",
+    "created_at": "Sat Dec 19 13:50:11 +0000 2026",
+    "id_str": "2134285164851384344",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Full and rapid reusability of rockets is one of the most daunting engineering challenges humanity has ever undertaken, where getting it right will open our pathway to the stars. \n\nWatch \"Don't Panic\" and go alongside the team who is making it possible.",
+    "quoted_tweet": null,
+    "url": "https://x.com/SpaceX/status/2134303024361390398",
+    "time": "2026-12-19 23:01",
+    "created_at": "Sat Dec 19 15:01:09 +0000 2026",
+    "id_str": "2134303024361390398",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "9 months ago, Alexander Kazanowski was beaten to death in Chicago\n\n0 arrests made",
+    "quoted_tweet": null,
+    "url": "https://x.com/EndWokeness/status/2134306511111541247",
+    "time": "2026-12-19 23:15",
+    "created_at": "Sat Dec 19 15:15:00 +0000 2026",
+    "id_str": "2134306511111541247",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Next episode of the @SpaceX documentary: Catching the Ship!",
+    "quoted_tweet": {
+      "author": "SpaceX",
+      "username": "SpaceX",
+      "text": "Full and rapid reusability of rockets is one of the most daunting engineering challenges humanity has ever undertaken, where getting it right will open our pathway to the stars. \n\nWatch \"Don't Panic\" and go alongside the team who is making it possible."
+    },
+    "url": "https://x.com/elonmusk/status/2134322845324808310",
+    "time": "2026-12-20 00:19",
+    "created_at": "Sat Dec 19 16:19:54 +0000 2026",
+    "id_str": "2134322845324808310",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Bandwidth upgrades coming to Starlink",
+    "quoted_tweet": {
+      "author": "Michael Nicolls",
+      "username": "michaelnicollsx",
+      "text": "Starlink will begin providing near-gigabit speeds to consumers and enterprises starting in 2027. This is enabled by the wider bandwidth capabilities of the V3 satellite, which are now launching on Starship!"
+    },
+    "url": "https://x.com/elonmusk/status/2134323945314886002",
+    "time": "2026-12-20 00:24",
+    "created_at": "Sat Dec 19 16:24:17 +0000 2026",
+    "id_str": "2134323945314886002",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "𝕏 is the only platform where you can reach presidents, CEOs, and the world’s most powerful people.",
+    "quoted_tweet": null,
+    "url": "https://x.com/cb_doge/status/2134348686859882512",
+    "time": "2026-12-20 02:02",
+    "created_at": "Sat Dec 19 18:02:35 +0000 2026",
+    "id_str": "2134348686859882512",
+    "is_retweet": true
+  }
+]
