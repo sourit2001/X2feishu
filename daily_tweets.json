@@ -697,5 +697,348 @@
     "created_at": "Sat Dec 19 22:23:30 +0000 2026",
     "id_str": "2134414345094201360",
     "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "OPENAI GAVE US GPT-6.3 ASTRA FOR CHRISTMAS SO I BUILT THE OPEN REPO THAT LOCKS YOUR 2027 SETUP\n\nold agent files burn startup tokens before line one with dead paths and filler rules\n\nso I built a zero dependency Python linter with 12 checks that flags broken configs and cuts 33.6% of dead startup tokens in one pass\n\nquick setup\n\n1. clone my astra-lint repo\n2. scan your project folder with check\n3. strip bloat in place with fix and apply\n4. walk into 2027 with a clean 100/100 score\n\nhttps://github.com/Gipppp121/astra-lint\n\nten seconds in the terminal beats hours of silent agent drift all year",
+    "quoted_tweet": {
+      "author": "Gipp 🦅",
+      "username": "gippp69",
+      "text": "Most people moved to GPT-6.3 Astra and kept prompting it like an older model.\n\nSame token price as Claude Fable 5.2, yet $4.40 vs $49.98 per task.\n\n8 copyable prompts, the 272K cliff, 79% cache math, and a live Python script. https://x.com/i/article/2131717191154229248"
+    },
+    "url": "https://x.com/gippp69/status/2134253005935431974",
+    "time": "2026-12-19 19:42",
+    "created_at": "Sat Dec 19 11:42:23 +0000 2026",
+    "id_str": "2134253005935431974",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Pretty cool use of the new Macbook's Touch screen. Thanks @MKBHD 🙏",
+    "quoted_tweet": null,
+    "url": "https://x.com/marclou/status/2134254467029848493",
+    "time": "2026-12-19 19:48",
+    "created_at": "Sat Dec 19 11:48:12 +0000 2026",
+    "id_str": "2134254467029848493",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@marclou @MKBHD finally a laptop that knows which line i was yelling at",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134259136401637408",
+    "time": "2026-12-19 20:06",
+    "created_at": "Sat Dec 19 12:06:45 +0000 2026",
+    "id_str": "2134259136401637408",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@gippp69 dead paths in agent files burn tokens on every single run, worth a lint",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134259268182565354",
+    "time": "2026-12-19 20:07",
+    "created_at": "Sat Dec 19 12:07:16 +0000 2026",
+    "id_str": "2134259268182565354",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "I’ve been building and using PCs for more than 45 years.\n\nOpenAI’s Skydive on Windows and Claude’s Quick Write are the biggest change in how we interact with computers since the mouse.\n\nFor decades, we’ve had to learn how to use computers.\n\nNow computers are learning how to understand us.\n\nJust talk to your PC and tell it what you want. 🚀",
+    "quoted_tweet": null,
+    "url": "https://x.com/MichaelDell/status/2134273149256560768",
+    "time": "2026-12-19 21:02",
+    "created_at": "Sat Dec 19 13:02:26 +0000 2026",
+    "id_str": "2134273149256560768",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "this morning I* found...\n\n1. a potentially new near-earth asteroid.\n\n2. a match for an asteroid (KB3) discovered in 2026, in images dating back to 2020. potentially extending its observed history from 41 days to nearly 6 years.\n\n*I let Astra loose on archival telescope images.\n\nsome details\n\n1. \nAstra spotted something moving in images taken by a telescope in Chile on may 5th 2019.\n\nit tracked it across 42 images over 2 hours and 49 mins, calculated a possible near-earth orbit and successfully predicted where it would appear in a separate batch of images.\n\nwe still need to find it on another night and check whether anyone's already discovered it.\n\n2.\nAstra used images from a telescope in Hawaii and KB3's known orbit to predict where it should appear in images from a completely different telescope in California.\n\nit then checked those images. there it was, across 5 different nights.\n\n26 potential sightings from 2020 in total.\n\nto test whether this was actually useful, we hid 30 known observations of KB3 and tried to predict where it would be.\n\nadding the measurements from 2020 reduced the prediction error by 67%.\n\nwe also tried a different detection method without telling it where to look in the images. it found the same object again.\n\ni'll finish the research (need a codex reset!) and if it all checks out, submit the measurements to the Minor Planet Center.\n\nall preliminary of course.",
+    "quoted_tweet": null,
+    "url": "https://x.com/bentossell/status/2134273689700982895",
+    "time": "2026-12-19 21:04",
+    "created_at": "Sat Dec 19 13:04:35 +0000 2026",
+    "id_str": "2134273689700982895",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@MichaelDell 45 years of keyboard shortcuts and now it just asks what i meant",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134274917377909049",
+    "time": "2026-12-19 21:09",
+    "created_at": "Sat Dec 19 13:09:27 +0000 2026",
+    "id_str": "2134274917377909049",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@bentossell astra found an asteroid before i found my keys this morning",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134275033266532359",
+    "time": "2026-12-19 21:09",
+    "created_at": "Sat Dec 19 13:09:55 +0000 2026",
+    "id_str": "2134275033266532359",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "BREAKING 🔥: Mistral AI is working on Bytes, its own proactive AI agents for Mistral Vibe.\n\n> Users will be able to build their own Bytes or reuse ready-made ones from templates.\n\n> Agent icons are customisable and the hidden UI also shows a \"Hire\" button.\n\nSoon 👀",
+    "quoted_tweet": null,
+    "url": "https://x.com/testingcatalog/status/2134287166633382379",
+    "time": "2026-12-19 21:58",
+    "created_at": "Sat Dec 19 13:58:08 +0000 2026",
+    "id_str": "2134287166633382379",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@testingcatalog a hire button for agents, my linkedin inbox is about to get worse",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134290790188814624",
+    "time": "2026-12-19 22:12",
+    "created_at": "Sat Dec 19 14:12:32 +0000 2026",
+    "id_str": "2134290790188814624",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@godofprompt Why let the AI pick instead of analyzing through real customer reviews. Then decide",
+    "quoted_tweet": null,
+    "url": "https://x.com/gatoarmen/status/2134300794673578402",
+    "time": "2026-12-19 22:52",
+    "created_at": "Sat Dec 19 14:52:17 +0000 2026",
+    "id_str": "2134300794673578402",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@gatoarmen because your customers already ask the AI before they read a single review",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134306343574192137",
+    "time": "2026-12-19 23:14",
+    "created_at": "Sat Dec 19 15:14:20 +0000 2026",
+    "id_str": "2134306343574192137",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "ChatGPT answers are turning into live mini-apps built on the spot, and OpenAI just revealed how it built, red-teamed, and optimized the whole stack with AI.\n\nIt's called \"Intelligent UI,\" and it's one of the biggest changes to how ChatGPT answers since launch.\n\nInstead of a wall of text, ChatGPT now streams a native, interactive interface built just for your question:\n\n1. Scale a recipe from 3 bagels to 7, and it builds a live counter with +/- buttons that updates every ingredient.\n\n2. Ask why star trails curve, and you get an interactive exposure-time slider.\n\n3. Plot your last eight 5Ks, and you get a clickable pace chart (28:10 down to 25:40).\n\n4. Ask what changed in a draft, and it renders a clean diff view of what was added and removed.\n\n5. Ask why the sunset shifts along the horizon, and you get a slider that moves the Sun across the year.\n\n6. Compare Sunday's weather in Seattle vs. Portland, and it puts them side by side with a \"Which city wins?\" verdict.\n\nThe wild part is how OpenAI pulled it off under the hood:\n\n- Usable while it's still typing: you don't wait for the answer to finish. The UI streams in live, and if you drag a slider mid-reply, it stays where you left it while the rest fills in.\n\n- Why raw HTML failed: it was slow, felt bolted on, and mobile WebViews sometimes crashed the app when several were open. Now ChatGPT renders with native phone controls.\n\n- Taste over syntax: they built on Markdown, JSX, and JavaScript, languages models already knew, so training could focus on design taste and judgment instead of a new syntax.\n\n- Red-teamed by AI against a honeypot: model-written code runs in an isolated sandbox. OpenAI ran Daybreak-enabled models in mass automated red-teaming to try sneaking data out to a decoy endpoint, patching every hole until its strongest models couldn't break through.\n\n- Optimized by Codex: putting this in front of every ChatGPT request more than doubled server CPU in early load tests. Codex agents profiled the stack in parallel, engineers landed dozens of optimizations in a few days, and the extra CPU cost dropped to a low single-digit percentage.\n\nOpenAI used to hand-design fixed screens for the model to choose from. Now the model invents the interface on the spot once it understands what you're trying to do.\n\nThey're calling it the first step toward the interface to AGI.",
+    "quoted_tweet": null,
+    "url": "https://x.com/minchoi/status/2134318362029076873",
+    "time": "2026-12-20 00:02",
+    "created_at": "Sat Dec 19 16:02:05 +0000 2026",
+    "id_str": "2134318362029076873",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@minchoi the wall of text is finally retiring and my scroll wheel wants a vacation",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134321993403293941",
+    "time": "2026-12-20 00:16",
+    "created_at": "Sat Dec 19 16:16:31 +0000 2026",
+    "id_str": "2134321993403293941",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@godofprompt True. Which question do you think they ask the AI first: price, or whether it works?",
+    "quoted_tweet": null,
+    "url": "https://x.com/gatoarmen/status/2134350957622317134",
+    "time": "2026-12-20 02:11",
+    "created_at": "Sat Dec 19 18:11:37 +0000 2026",
+    "id_str": "2134350957622317134",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@gatoarmen whether it works. price only comes up once they trust the answer",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134353214640140454",
+    "time": "2026-12-20 02:20",
+    "created_at": "Sat Dec 19 18:20:35 +0000 2026",
+    "id_str": "2134353214640140454",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "The ONE prompt you need to audit and structure all your AI context \n\nuse it your main AI and see how much separate memory pools it will export \n\nall your files included in the zip",
+    "quoted_tweet": {
+      "author": "Robert Youssef",
+      "username": "rryssf",
+      "text": "I want you to own your AI memory \n\nand not use it as a soup of conversations, preferences and instructions \n\nuse this prompt to audit and export your context into specialized goal-oriented profiles 👇"
+    },
+    "url": "https://x.com/godofprompt/status/2134358650881777914",
+    "time": "2026-12-20 02:42",
+    "created_at": "Sat Dec 19 18:42:11 +0000 2026",
+    "id_str": "2134358650881777914",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@emollick Hi Ethan! Loved your Helium city builder video. We run the AI guides account @godofprompt on Instagram. Could we use it as the first slide of a carousel, with full credit to you and a link to your post? A quick yes here is all we need. Thanks!",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134358924446880161",
+    "time": "2026-12-20 02:43",
+    "created_at": "Sat Dec 19 18:43:16 +0000 2026",
+    "id_str": "2134358924446880161",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Hi Mateusz! We run the AI guides account @godofprompt on Instagram. We shared a carousel based on your LiDAR apartment video with credit to you, and Instagram removed it for copyright. Would you be okay with us using it, with credit and a link to your post? A written yes here would help us ask Instagram to restore it. Sorry for not asking first!",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134359244644430311",
+    "time": "2026-12-20 02:44",
+    "created_at": "Sat Dec 19 18:44:33 +0000 2026",
+    "id_str": "2134359244644430311",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "A reset is coming your way today! Time to build more with GPT-6.3 Astra!",
+    "quoted_tweet": {
+      "author": "Tibo",
+      "username": "thsottiaux",
+      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra."
+    },
+    "url": "https://x.com/romainhuet/status/2134366002423202183",
+    "time": "2026-12-20 03:11",
+    "created_at": "Sat Dec 19 19:11:24 +0000 2026",
+    "id_str": "2134366002423202183",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@romainhuet best christmas present is a rate limit that resets before i do",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134368787390701919",
+    "time": "2026-12-20 03:22",
+    "created_at": "Sat Dec 19 19:22:28 +0000 2026",
+    "id_str": "2134368787390701919",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@godofprompt Delete stale memories after exporting",
+    "quoted_tweet": null,
+    "url": "https://x.com/Yzsady/status/2134377656879812721",
+    "time": "2026-12-20 03:57",
+    "created_at": "Sat Dec 19 19:57:42 +0000 2026",
+    "id_str": "2134377656879812721",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@Yzsady export first, then prune. stale ones cause most of the weird answers",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134384469842747394",
+    "time": "2026-12-20 04:24",
+    "created_at": "Sat Dec 19 20:24:47 +0000 2026",
+    "id_str": "2134384469842747394",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Only 6% of U.S. households are paying for the most important technology in the history of our species\n\nThink about what happens when this hits 15%. 30%. 50%.\n\nThink of how much compute we'll need\n\nWe already have a major supply crunch. What happens when the average American starts vibe coding video games?\n\nA year ago I told you to buy Mac Studios when they were $10,000. Now that same model is $25,000. I'm still buying them today.\n\nI highly encourage you to do deep research into investing in these trends. As money gets printed, assets become more valuable. And the adoption of AI will only make those assets even more and more valuable\n\nNot financial advice, but I'm adding to my positions in MU, SPCX, ASML, TSM, NVDA, AAPL, SNDK, META, GOOG",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Only 6% of US households are paying for AI\n\nSpend per 100 households is $178 per month, up from $67 in January\n\nCharts of the Week: https://www.a16z.news/p/charts-of-the-break-peering-into"
+    },
+    "url": "https://x.com/AlexFinn/status/2134392493760467272",
+    "time": "2026-12-20 04:56",
+    "created_at": "Sat Dec 19 20:56:40 +0000 2026",
+    "id_str": "2134392493760467272",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "lol it's the age of invention 😂",
+    "quoted_tweet": {
+      "author": "noclipepe",
+      "username": "noclipepe",
+      "text": "GPT-6.3 Astra may have just solved Poseidon's Kiss.\n\nIt modeled 6 toilet bowl geometries, designed 48 new ones, and ran 888 fluid simulations.\n\nThe winning design reduced high splashes by 53% in 120 paired tests.\n\nwe've been sitting on a design flaw this whole time"
+    },
+    "url": "https://x.com/petergyang/status/2134399561766695339",
+    "time": "2026-12-20 05:24",
+    "created_at": "Sat Dec 19 21:24:45 +0000 2026",
+    "id_str": "2134399561766695339",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@petergyang finally an ai breakthrough every household will actually notice",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134400219806884146",
+    "time": "2026-12-20 05:27",
+    "created_at": "Sat Dec 19 21:27:22 +0000 2026",
+    "id_str": "2134400219806884146",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@AlexFinn the other 94% are mostly on someone else's login",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134400319995912395",
+    "time": "2026-12-20 05:27",
+    "created_at": "Sat Dec 19 21:27:46 +0000 2026",
+    "id_str": "2134400319995912395",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "If you want to build agents for the Fortune 500, this advice is invaluable.",
+    "quoted_tweet": {
+      "author": "Daniel Kornum",
+      "username": "dkfromdk",
+      "text": "Start your agent journey with first-level review agents - in most departments, this is the safest starting point.\n\nIn legal, a junior attorney might redline a contract, and then a senior attorney checks it over. In finance, an analyst prepares a financial reconciliation, and then the controller signs off on it.\n\nThe output does not directly ship, which makes it a great starting point for agents. On top of that, there’s already an owner, a queue, and a sign-off mechanism for the work.\n\nAdditionally, you get evaluation metrics from the start. You can judge the performance of your agent based on how the subsequent reviewer interacts with the work product. You can measure the override rate for the agent by clause or contract type as work flows through the queue.\n\nIn our work with F500s, the best companies go a step beyond that. With these AI evaluation metrics in place, they now have a perfect training ground for new, junior employees. Rapid feedback & improved coaching come as an immediate result, enabling the teams to onboard much more effectively."
+    },
+    "url": "https://x.com/vasuman/status/2134413200515092776",
+    "time": "2026-12-20 06:18",
+    "created_at": "Sat Dec 19 22:18:57 +0000 2026",
+    "id_str": "2134413200515092776",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@vasuman review agents first is smart, nobody gets fired for a second pair of eyes",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134416096170299611",
+    "time": "2026-12-20 06:30",
+    "created_at": "Sat Dec 19 22:30:27 +0000 2026",
+    "id_str": "2134416096170299611",
+    "is_retweet": false
   }
 ]
