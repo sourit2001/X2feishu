@@ -464,5 +464,238 @@
     "created_at": "Sat Dec 19 20:32:36 +0000 2026",
     "id_str": "2134386438603170153",
     "is_retweet": false
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "streamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive information at all so you may not see much of an effect\n\nI think there's more we could do with the sidebar in streamer mode, but it's quite unclear what to hide",
+    "quoted_tweet": {
+      "author": "Thariq",
+      "username": "trq212",
+      "text": "gonna need to build streamer mode into Codex"
+    },
+    "url": "https://x.com/trq212/status/2134383291226787907",
+    "time": "2026-12-20 04:20",
+    "created_at": "Sat Dec 19 20:20:06 +0000 2026",
+    "id_str": "2134383291226787907",
+    "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "Skydive for Windows.\n\nAnd some access for Plus users over the holidays!",
+    "quoted_tweet": {
+      "author": "ChatGPT",
+      "username": "ChatGPT",
+      "text": "Skydive into the ChatGPT desktop app for Windows.\n\nAnd a little holiday treat rolling out today: Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2."
+    },
+    "url": "https://x.com/sama/status/2134404866571399541",
+    "time": "2026-12-20 05:45",
+    "created_at": "Sat Dec 19 21:45:50 +0000 2026",
+    "id_str": "2134404866571399541",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "If you want to build agents for the Fortune 500, this advice is invaluable.",
+    "quoted_tweet": {
+      "author": "Daniel Kornum",
+      "username": "dkfromdk",
+      "text": "Start your agent journey with first-level review agents - in most departments, this is the safest starting point.\n\nIn legal, a junior attorney might redline a contract, and then a senior attorney checks it over. In finance, an analyst prepares a financial reconciliation, and then the controller signs off on it.\n\nThe output does not directly ship, which makes it a great starting point for agents. On top of that, there’s already an owner, a queue, and a sign-off mechanism for the work.\n\nAdditionally, you get evaluation metrics from the start. You can judge the performance of your agent based on how the subsequent reviewer interacts with the work product. You can measure the override rate for the agent by clause or contract type as work flows through the queue.\n\nIn our work with F500s, the best companies go a step beyond that. With these AI evaluation metrics in place, they now have a perfect training ground for new, junior employees. Rapid feedback & improved coaching come as an immediate result, enabling the teams to onboard much more effectively."
+    },
+    "url": "https://x.com/vasuman/status/2134413200515092776",
+    "time": "2026-12-20 06:18",
+    "created_at": "Sat Dec 19 22:18:57 +0000 2026",
+    "id_str": "2134413200515092776",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "ChatGPT has more paying households than Gemini, Claude, and Grok combined\n\nCharts of the Week: https://www.a16z.news/p/charts-of-the-break-peering-into",
+    "quoted_tweet": {
+      "author": "a16z",
+      "username": "a16z",
+      "text": "Only 6% of US households are paying for AI\n\nSpend per 100 households is $178 per month, up from $67 in January\n\nCharts of the Week: https://www.a16z.news/p/charts-of-the-break-peering-into"
+    },
+    "url": "https://x.com/a16z/status/2134370941111333119",
+    "time": "2026-12-20 03:31",
+    "created_at": "Sat Dec 19 19:31:01 +0000 2026",
+    "id_str": "2134370941111333119",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "a16z's Martin Casado on the data bottleneck and the new age of discovery behind AI's next leap\n\n\"These models are basically data frozen in time. The models are limited entirely, not partially, entirely to the data within them.\"\n\n\"How much data of like the real universe do you think we've actually even measured? Like .0000000004?\"\n\n\"One of the reasons this stuff feels like it's taking off so quickly is because we've actually been collecting data for a very long time.\"\n\n\"Now we're limited to what we can computationally generate... and whatever data we can actually collect.\n\n\"Until we actually collect that data, which probably means we're gonna have warehouses of experimentation, like a whole new age of discovery. That's gonna be what pushes things forward.\"\n\n@martin_casado on @DialecticPod with @jacksondahl",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16z/status/2134386596321599544",
+    "time": "2026-12-20 04:33",
+    "created_at": "Sat Dec 19 20:33:14 +0000 2026",
+    "id_str": "2134386596321599544",
+    "is_retweet": false
+  },
+  {
+    "username": "a16z",
+    "nickname": "a16z",
+    "text": "a16z's Martin Casado tests for superintelligence by asking Grok Bot to build itself a robot body:\n\n\"I would encourage anybody listening to this, and you, to come up with your own superintelligence test.\"\n\n\"And so if you're ever worried like, 'Oh my goodness, it's all over.' Then you just run your test.\"\n\n\"My test, my prompt is, 'Here's $20,000.' I tell this to Grok Bot. 'Order all the parts you need to embody yourself. And then just use me as a meat puppet to turn you into a robot.'\"\n\n\"That's it. That's my test. A [superintelligence] should be able to do that.\"\n\n\"I'm telling you, I am constantly having random s**t show up to my house like robot arms and displays and this and that.\"\n\n@martin_casado on @DialecticPod with @jacksondahl",
+    "quoted_tweet": null,
+    "url": "https://x.com/a16z/status/2134401667751923924",
+    "time": "2026-12-20 05:33",
+    "created_at": "Sat Dec 19 21:33:07 +0000 2026",
+    "id_str": "2134401667751923924",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Sleeping. lol",
+    "quoted_tweet": null,
+    "url": "https://x.com/JADM823/status/2134306996073722168",
+    "time": "2026-12-19 23:16",
+    "created_at": "Sat Dec 19 15:16:56 +0000 2026",
+    "id_str": "2134306996073722168",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Meet the Velvet-Horned Mossback—or Muscocivetta pinea💜",
+    "quoted_tweet": null,
+    "url": "https://x.com/Starsinstatic/status/2134367235657654642",
+    "time": "2026-12-20 03:16",
+    "created_at": "Sat Dec 19 19:16:18 +0000 2026",
+    "id_str": "2134367235657654642",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@Starsinstatic Awww so cute",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2134369576372859377",
+    "time": "2026-12-20 03:25",
+    "created_at": "Sat Dec 19 19:25:36 +0000 2026",
+    "id_str": "2134369576372859377",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife A Fox of Paradise",
+    "quoted_tweet": null,
+    "url": "https://x.com/Q195R/status/2134385096912404544",
+    "time": "2026-12-20 04:27",
+    "created_at": "Sat Dec 19 20:27:16 +0000 2026",
+    "id_str": "2134385096912404544",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@Q195R Wow 😮",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2134387169968197980",
+    "time": "2026-12-20 04:35",
+    "created_at": "Sat Dec 19 20:35:30 +0000 2026",
+    "id_str": "2134387169968197980",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@JADM823 Haha",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2134387290436997529",
+    "time": "2026-12-20 04:35",
+    "created_at": "Sat Dec 19 20:35:59 +0000 2026",
+    "id_str": "2134387290436997529",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": {
+      "text": "https://t.co/O1sdEZPK9K",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "2134403143790166016",
+          "display": "pic.x.com/O1sdEZPK9K",
+          "original": "https://t.co/O1sdEZPK9K",
+          "replacement": "https://x.com/highervibes222/status/2134403149695713433/photo/1"
+        }
+      ]
+    },
+    "quoted_tweet": null,
+    "url": "https://x.com/highervibes222/status/2134403149695713433",
+    "time": "2026-12-20 05:39",
+    "created_at": "Sat Dec 19 21:39:00 +0000 2026",
+    "id_str": "2134403149695713433",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Sunset in New York right now",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2134406975345582136",
+    "time": "2026-12-20 05:54",
+    "created_at": "Sat Dec 19 21:54:12 +0000 2026",
+    "id_str": "2134406975345582136",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Beautiful view, Kris.  Thanks for sharing. 🙏",
+    "quoted_tweet": null,
+    "url": "https://x.com/neveils_david_c/status/2134407802957267240",
+    "time": "2026-12-20 05:57",
+    "created_at": "Sat Dec 19 21:57:30 +0000 2026",
+    "id_str": "2134407802957267240",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@neveils_david_c Welcome! Enjoy your weekend",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2134408625607393751",
+    "time": "2026-12-20 06:00",
+    "created_at": "Sat Dec 19 22:00:46 +0000 2026",
+    "id_str": "2134408625607393751",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Friends, share your last sunsets on 2026 \n\nHere’s mine in New York today:",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2134413417741963613",
+    "time": "2026-12-20 06:19",
+    "created_at": "Sat Dec 19 22:19:48 +0000 2026",
+    "id_str": "2134413417741963613",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@highervibes222 Beautiful",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2134414345094201360",
+    "time": "2026-12-20 06:23",
+    "created_at": "Sat Dec 19 22:23:30 +0000 2026",
+    "id_str": "2134414345094201360",
+    "is_retweet": false
   }
 ]
