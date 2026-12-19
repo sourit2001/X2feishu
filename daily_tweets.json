@@ -1,1 +1,138 @@
-[]
+[
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "Judge a support agent by the escalations it keeps off engineering. A deflected how-to question saves a support rep a few minutes, while a needless escalation interrupts an engineer, so the agent has to run the engineer's first 10 checks before it decides:\n\n1. Identify the issue (what’s the error message? When did it occur? What user/workspace? \"It’s not working\" isn’t something that can be evaluated)\n\n2. Look up the relevant logs in Datadog or Splunk (What error was raised? Did the request hit the service? What time?)\n\n3. Look up the configuration of the account (What plan are they on? What features are enabled? What are the SSO/SCIM settings? What permissions does the role have? What integrations are enabled? A lot of bugs are a configuration problem)\n\n4. Look up what changed between when the account was last working and now (look up the last time the account did whatever they’re trying to do in the logs, and check all deploys/config changes/feature flag changes between then and the first time the account got the error)\n\n5. Look up whether anyone else has reported this error (checking the status page and open support tickets to see if this is a bigger issue than one account)\n\n6. Look up whether this is a known issue (look in Jira for an open bug ticket that matches this error and link it)\n\n7. Attempt to reproduce the issue (in a testing account with the same configuration as the user’s account, does attempting the same action also fail?)\n\n8. Determine whether this is a bug or the user misunderstanding something (with a configuration problem or a how-to question, go back to the customer with the answer, but with a bug, escalate; this is where we’ve seen the agent save ~12,600 escalations to engineering a year)\n\n9. If it’s a bug, send it to the engineering team that owns the relevant component or relevant change in step 4 (we’ve seen the agent correctly route 96.5% the first time)\n\n10. Write up the ticket like an engineer would (with the relevant log lines, account configuration, potentially problematic deploy, reproduction steps, and customer impact; we’ve seen the agent’s escalations returned to it for more information go from 38.4% of the time to under 2.5% of the time)\n\nVarick builds support agents that can do the above in your existing system.",
+    "quoted_tweet": null,
+    "url": "https://x.com/eyad_khrais/status/2134088419924185161",
+    "time": "2026-12-19 08:48",
+    "created_at": "Sat Dec 19 00:48:23 +0000 2026",
+    "id_str": "2134088419924185161",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "How to make customer support agents maximally effective, by Eyad. \n\nBookmark this to feed to your agent later.",
+    "quoted_tweet": {
+      "author": "Eyad",
+      "username": "eyad_khrais",
+      "text": "Judge a support agent by the escalations it keeps off engineering. A deflected how-to question saves a support rep a few minutes, while a needless escalation interrupts an engineer, so the agent has to run the engineer's first 10 checks before it decides:\n\n1. Identify the issue (what’s the error message? When did it occur? What user/workspace? \"It’s not working\" isn’t something that can be evaluated)\n\n2. Look up the relevant logs in Datadog or Splunk (What error was raised? Did the request hit the service? What time?)\n\n3. Look up the configuration of the account (What plan are they on? What features are enabled? What are the SSO/SCIM settings? What permissions does the role have? What integrations are enabled? A lot of bugs are a configuration problem)\n\n4. Look up what changed between when the account was last working and now (look up the last time the account did whatever they’re trying to do in the logs, and check all deploys/config changes/feature flag changes between then and the first time the account got the error)\n\n5. Look up whether anyone else has reported this error (checking the status page and open support tickets to see if this is a bigger issue than one account)\n\n6. Look up whether this is a known issue (look in Jira for an open bug ticket that matches this error and link it)\n\n7. Attempt to reproduce the issue (in a testing account with the same configuration as the user’s account, does attempting the same action also fail?)\n\n8. Determine whether this is a bug or the user misunderstanding something (with a configuration problem or a how-to question, go back to the customer with the answer, but with a bug, escalate; this is where we’ve seen the agent save ~12,600 escalations to engineering a year)\n\n9. If it’s a bug, send it to the engineering team that owns the relevant component or relevant change in step 4 (we’ve seen the agent correctly route 96.5% the first time)\n\n10. Write up the ticket like an engineer would (with the relevant log lines, account configuration, potentially problematic deploy, reproduction steps, and customer impact; we’ve seen the agent’s escalations returned to it for more information go from 38.4% of the time to under 2.5% of the time)\n\nVarick builds support agents that can do the above in your existing system."
+    },
+    "url": "https://x.com/vasuman/status/2134089869005856816",
+    "time": "2026-12-19 08:54",
+    "created_at": "Sat Dec 19 00:54:08 +0000 2026",
+    "id_str": "2134089869005856816",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@eyad_khrais Value",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2134089880292745350",
+    "time": "2026-12-19 08:54",
+    "created_at": "Sat Dec 19 00:54:11 +0000 2026",
+    "id_str": "2134089880292745350",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife 🤣 I watched The Room by Tommy Wiseu and now I hate cameras",
+    "quoted_tweet": null,
+    "url": "https://x.com/danolithic/status/2134063448862691388",
+    "time": "2026-12-19 07:09",
+    "created_at": "Fri Dec 18 23:09:09 +0000 2026",
+    "id_str": "2134063448862691388",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@danolithic 😅😅😅😅😅",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2134064305763221997",
+    "time": "2026-12-19 07:12",
+    "created_at": "Fri Dec 18 23:12:34 +0000 2026",
+    "id_str": "2134064305763221997",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "What were you doing before AI?",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2134084262072656383",
+    "time": "2026-12-19 08:31",
+    "created_at": "Sat Dec 19 00:31:52 +0000 2026",
+    "id_str": "2134084262072656383",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Not getting enough done 🤣",
+    "quoted_tweet": null,
+    "url": "https://x.com/Pinsky/status/2134087020980863423",
+    "time": "2026-12-19 08:42",
+    "created_at": "Sat Dec 19 00:42:49 +0000 2026",
+    "id_str": "2134087020980863423",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@Pinsky 😅😅😅😅",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2134087715952242953",
+    "time": "2026-12-19 08:45",
+    "created_at": "Sat Dec 19 00:45:35 +0000 2026",
+    "id_str": "2134087715952242953",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Rainbow Brite Fuggler. Fun Prompt🌈",
+    "quoted_tweet": null,
+    "url": "https://x.com/JennatheArtist/status/2134094550251807124",
+    "time": "2026-12-19 09:12",
+    "created_at": "Sat Dec 19 01:12:44 +0000 2026",
+    "id_str": "2134094550251807124",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@JennatheArtist Cute",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2134096047899083255",
+    "time": "2026-12-19 09:18",
+    "created_at": "Sat Dec 19 01:18:42 +0000 2026",
+    "id_str": "2134096047899083255",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife The same, but way slower and with more pita.",
+    "quoted_tweet": null,
+    "url": "https://x.com/MarkusEicher70/status/2134097481587724365",
+    "time": "2026-12-19 09:24",
+    "created_at": "Sat Dec 19 01:24:23 +0000 2026",
+    "id_str": "2134097481587724365",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@MarkusEicher70 What kind of pita?",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2134098151791575141",
+    "time": "2026-12-19 09:27",
+    "created_at": "Sat Dec 19 01:27:03 +0000 2026",
+    "id_str": "2134098151791575141",
+    "is_retweet": false
+  }
+]
