@@ -183,5 +183,267 @@
     "created_at": "Sun Dec 20 05:51:12 +0000 2026",
     "id_str": "2134527014333821401",
     "is_retweet": false
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "We made a millennial update to our math repo.\n\nhttps://github.com/openai/math/blob/main/history.md#december-19-2026",
+    "quoted_tweet": null,
+    "url": "https://x.com/danintheory/status/2134458685774876774",
+    "time": "2026-12-20 09:19",
+    "created_at": "Sun Dec 20 01:19:41 +0000 2026",
+    "id_str": "2134458685774876774",
+    "is_retweet": true
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "quoted_tweet": null,
+    "url": "https://x.com/sama/status/2134459705598894566",
+    "time": "2026-12-20 09:23",
+    "created_at": "Sun Dec 20 01:23:44 +0000 2026",
+    "id_str": "2134459705598894566",
+    "is_retweet": false
+  },
+  {
+    "username": "sama",
+    "nickname": "奥特曼",
+    "text": "@danintheory Millennials FTW\n\nMassive generation, classy and complex",
+    "quoted_tweet": null,
+    "url": "https://x.com/sama/status/2134461318984094151",
+    "time": "2026-12-20 09:30",
+    "created_at": "Sun Dec 20 01:30:09 +0000 2026",
+    "id_str": "2134461318984094151",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "十九个小时了",
+    "quoted_tweet": {
+      "author": "歸藏(guizang.ai)",
+      "username": "op7418",
+      "text": "GPT-6.3 Astra 做游戏这块还是太强了！\n\n刚才让它用持续模式，把我用 Fable 5.2 做的《雾锁山门》做成完整的游戏\n\n基本上一个现代的 Roguelike 俯视角游戏该有的东西，它都给做了，而且对这些工具的调用非常合理，整个表现力也强了超级多"
+    },
+    "url": "https://x.com/op7418/status/2134484227244851574",
+    "time": "2026-12-20 11:01",
+    "created_at": "Sun Dec 20 03:01:11 +0000 2026",
+    "id_str": "2134484227244851574",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 最近也在做 然后发现有时候gemini的美术效果更好 哈哈",
+    "quoted_tweet": null,
+    "url": "https://x.com/Smallpeachcrisp/status/2134485349690953832",
+    "time": "2026-12-20 11:05",
+    "created_at": "Sun Dec 20 03:05:38 +0000 2026",
+    "id_str": "2134485349690953832",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@Smallpeachcrisp 是的 审美的参考得自己搞",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2134485897890672809",
+    "time": "2026-12-20 11:07",
+    "created_at": "Sun Dec 20 03:07:49 +0000 2026",
+    "id_str": "2134485897890672809",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "MIT license for everybody but @anthropics \n\nhttps://github.com/the-shop/mitnc",
+    "quoted_tweet": null,
+    "url": "https://x.com/bcardarella/status/2134326255168237734",
+    "time": "2026-12-20 00:33",
+    "created_at": "Sat Dec 19 16:33:27 +0000 2026",
+    "id_str": "2134326255168237734",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 必须还是有用的。像 Gemini 4 还是有点懒，我就喜欢用「必须」去强迫 Gemini 4 穷尽所有的手段帮我搜寻信息。",
+    "quoted_tweet": null,
+    "url": "https://x.com/realWeZZard/status/2134355485201703270",
+    "time": "2026-12-20 02:29",
+    "created_at": "Sat Dec 19 18:29:36 +0000 2026",
+    "id_str": "2134355485201703270",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@realWeZZard 她这篇文章是针对 Claude Code 写的，应该和 Claude 新模型特点有些关系",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2134364956665508219",
+    "time": "2026-12-20 03:07",
+    "created_at": "Sat Dec 19 19:07:14 +0000 2026",
+    "id_str": "2134364956665508219",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "具身智能行业的兄弟们，你们辛苦了！现在，在游戏中实现人物的动作骨骼绑定和姿态开发，只需一句提示词，Astra 就能大干 3 小时：\n\n“用具身智能行业常用的那些最优秀的开源仓库，来实现本机动作训练，达到最佳效果。”\n\n我之前从来没听说过那些仓库！",
+    "quoted_tweet": null,
+    "url": "https://x.com/chunxiangai/status/2134432327845704079",
+    "time": "2026-12-20 07:34",
+    "created_at": "Sat Dec 19 23:34:57 +0000 2026",
+    "id_str": "2134432327845704079",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "OpenCode 的母公司 Anomaly 刚开源了一个叫 Darkline 的免费 PDF 阅读和编辑器，用 Rust 写的原生应用，支持 macOS、Windows、Linux，甚至能直接在网页里打开用。\n\nhttps://anoma.ly/darkline/",
+    "quoted_tweet": null,
+    "url": "https://x.com/dingyi/status/2134467824014004471",
+    "time": "2026-12-20 09:56",
+    "created_at": "Sun Dec 20 01:56:00 +0000 2026",
+    "id_str": "2134467824014004471",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "昨晚给这个视频升级成 GPT-6.3-Astra + Three.js 渲染。\n\n质量完全可以作为商业视频发布。",
+    "quoted_tweet": {
+      "author": "九原客",
+      "username": "9hills",
+      "text": "学习怎么做短视频，用一条提示词 Antigravity + Google Flow 出短视频。感觉效果还挺好的，无干预无纠正。"
+    },
+    "url": "https://x.com/9hills/status/2134478588632244600",
+    "time": "2026-12-20 10:38",
+    "created_at": "Sun Dec 20 02:38:46 +0000 2026",
+    "id_str": "2134478588632244600",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@9hills 相当不错👍",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2134502459724743053",
+    "time": "2026-12-20 12:13",
+    "created_at": "Sun Dec 20 04:13:38 +0000 2026",
+    "id_str": "2134502459724743053",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "看这条 C++ 3D 做的视频和当年 Sora 的官方宣传视频的对比，已经很接近了。如果最终通过代码也能做出高质量的视频而不需要抽卡，那么可以解锁很多视频制作场景。\n\nC++ 3D 视频，就是让 AI 写一段 C++ 代码，用数学公式直接算出 3D 场景的每一帧画面和配乐，再拼成一段 MP4 视频。\n\n整个过程不用打开 Blender 这类专业 3D 建模软件，也不靠视频大模型去逐像素生成画面。\n\n这种纯代码做 3D 视频现阶段也有明显局限。它不擅长表现高度写实的人脸、细微情绪和复杂的毛发衣物。\n\n人物效果不行也是当前 AI 做 3D 视频的通病，感觉随着模型进化可以很快解决这个问题。",
+    "quoted_tweet": {
+      "author": "Peter Gostev",
+      "username": "petergostev",
+      "text": "They tried to kill it but we brought it back - with Astra 6.3 & C++ we now have Sora at home"
+    },
+    "url": "https://x.com/dotey/status/2134531631582941345",
+    "time": "2026-12-20 14:09",
+    "created_at": "Sun Dec 20 06:09:33 +0000 2026",
+    "id_str": "2134531631582941345",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "Trying to restrict research confuses us.",
+    "quoted_tweet": null,
+    "url": "https://x.com/NVIDIAAI/status/2134458337437864235",
+    "time": "2026-12-20 09:18",
+    "created_at": "Sun Dec 20 01:18:18 +0000 2026",
+    "id_str": "2134458337437864235",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "波塞冬之吻😅",
+    "quoted_tweet": {
+      "author": "noclipepe",
+      "username": "noclipepe",
+      "text": "GPT-6.3 Astra may have just solved Poseidon's Kiss.\n\nIt modeled 6 toilet bowl geometries, designed 48 new ones, and ran 888 fluid simulations.\n\nThe winning design reduced high splashes by 53% in 120 paired tests.\n\nwe've been sitting on a design flaw this whole time"
+    },
+    "url": "https://x.com/xiaohu/status/2134478709164032453",
+    "time": "2026-12-20 10:39",
+    "created_at": "Sun Dec 20 02:39:15 +0000 2026",
+    "id_str": "2134478709164032453",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "知名投资人Elad Gil 的 2027 预测：\n\nAI 进入 10 倍加速\n世界会分成 99%、1% 和 0.0001% 三种人\n\nhttps://xiaohu.ai/article/elad-gil-ai-2027/",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2134527821607489554",
+    "time": "2026-12-20 13:54",
+    "created_at": "Sun Dec 20 05:54:24 +0000 2026",
+    "id_str": "2134527821607489554",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "这个说的很好\n当下的三种创业思路：\n\n1、埃隆•马斯克的思路：改变世界的宏大构想，野心要足够大，大到很多人认为你是疯子\n\n2、彼得•蒂尔的思路：绝大多数人不认可的，孤独的只有你坚信的\n\n3、保罗・格雷厄姆的思路：打造一个你想要的产品，然后找到和你一样的一群人，服务他们",
+    "quoted_tweet": {
+      "author": "Brian Armstrong",
+      "username": "brian_armstrong",
+      "text": "Someone recently asked me how to come up with startup ideas.\n\nI'd say there are generally three approaches:\n\nElon Musk’s approach: \nStart with a big change you want to see in the world (e.g., becoming multiplanetary, or shifting to a post-fossil-fuel economy). Work backward from that vision to find the key problems and technologies that need to be solved, and what would generate your first material revenue, as a stepping stone toward the ultimate vision. Focus on first-principles reasoning and usefulness rather than copying existing solutions. Be more ambitious in your thinking - it will help attract smart people, and you'll have less competition.\n\nPeter Thiel’s approach: \nLook for something that is contrarian but right - an important truth that most people disagree with or overlook. Ask “What valuable company is nobody building?” or “What important truth do few people agree with me on?” Build on that secret to create something with a path to a strong, defensible position.\n\nPaul Graham’s approach: \nFind a real problem that you (or people close to you) actually have, then build the product you would want for yourself. The best ideas are usually noticed rather than invented - they come from living at the edge of a domain and spotting what’s missing. Prefer something a small group of people wants urgently over something a large group wants only mildly. It's ok if the first idea seems small (it can grow to something massive), but notice how this contradicts the Elon approach of starting with the ambitious end state in mind.\n\nI keep a notepad of startup ideas and write them down whenever inspiration strikes. Like anything, keep doing it and fail a bunch of times to get better at it."
+    },
+    "url": "https://x.com/xiaohu/status/2134539729379209338",
+    "time": "2026-12-20 14:41",
+    "created_at": "Sun Dec 20 06:41:43 +0000 2026",
+    "id_str": "2134539729379209338",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife What did you get Kris ?",
+    "quoted_tweet": null,
+    "url": "https://x.com/flowermystic190/status/2134496654090776878",
+    "time": "2026-12-20 11:50",
+    "created_at": "Sun Dec 20 03:50:34 +0000 2026",
+    "id_str": "2134496654090776878",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@flowermystic190 Here’s mine",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2134498206226735387",
+    "time": "2026-12-20 11:56",
+    "created_at": "Sun Dec 20 03:56:44 +0000 2026",
+    "id_str": "2134498206226735387",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife GORGEOUUUUUS",
+    "quoted_tweet": null,
+    "url": "https://x.com/matdegouville/status/2134524959150190801",
+    "time": "2026-12-20 13:43",
+    "created_at": "Sun Dec 20 05:43:02 +0000 2026",
+    "id_str": "2134524959150190801",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@matdegouville It really was",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2134534449559724319",
+    "time": "2026-12-20 14:20",
+    "created_at": "Sun Dec 20 06:20:45 +0000 2026",
+    "id_str": "2134534449559724319",
+    "is_retweet": false
   }
 ]
