@@ -186,5 +186,126 @@
     "created_at": "Sun Dec 20 07:49:45 +0000 2026",
     "id_str": "2134556847860564242",
     "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "This year, AI became much more powerful which also had the effect of making AI much more accessible & easy-to-use for most people.\n\nPrompting formulas are now a conversation. Context management is automated. Knowing what to ask for is being replaced by proactive friendly agents",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2134668655048741087",
+    "time": "2026-12-20 23:14",
+    "created_at": "Sun Dec 20 15:14:02 +0000 2026",
+    "id_str": "2134668655048741087",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Undervalued lesson of 2026 is that the government has considerable power over what the AI Labs can do and what they can release.\n\nYou should expect professions with government influence (doctors, lawyers, teachers) to slow AI use & require humans for doing certain types of work.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2134702631868321927",
+    "time": "2026-12-21 01:29",
+    "created_at": "Sun Dec 20 17:29:02 +0000 2026",
+    "id_str": "2134702631868321927",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "People may dislike AI as a concept (and who can blame them given the constant drumbeat in the news about an apocalypse or job loss) but they’re going to feel very protective of THEIR AI.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2134709383934419149",
+    "time": "2026-12-21 01:55",
+    "created_at": "Sun Dec 20 17:55:52 +0000 2026",
+    "id_str": "2134709383934419149",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Prominent white-collar fields without a professional association for its workers: finance, coding, middle management.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2134709830732386543",
+    "time": "2026-12-21 01:57",
+    "created_at": "Sun Dec 20 17:57:39 +0000 2026",
+    "id_str": "2134709830732386543",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "TUI Tip: /btw\n\nAsk a side question with /btw while Grok Build keeps working\n\nA fork of the session answers in a panel - you can close it with ESC, the main agent never sees the side question",
+    "quoted_tweet": null,
+    "url": "https://x.com/mattyp/status/2134649568390496565",
+    "time": "2026-12-20 21:58",
+    "created_at": "Sun Dec 20 13:58:11 +0000 2026",
+    "id_str": "2134649568390496565",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@mattyp side questions that never touch the main context is the real feature here",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134652457418387530",
+    "time": "2026-12-20 22:09",
+    "created_at": "Sun Dec 20 14:09:40 +0000 2026",
+    "id_str": "2134652457418387530",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "i asked gpt 6.3 astra to animate a potato transforming into a cyborg from scratch\n\ni told it to use 20 gemini helium subagents, 17 of them worked on modelling individual 3d components\n\nastra wrote its own gpu renderer in apple metal and rendered the entire thing locally on my mac\n\n16 seconds, 960 frames, no ai video generation",
+    "quoted_tweet": null,
+    "url": "https://x.com/argofowl/status/2134662060160278899",
+    "time": "2026-12-20 22:47",
+    "created_at": "Sun Dec 20 14:47:49 +0000 2026",
+    "id_str": "2134662060160278899",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@argofowl twenty subagents and a custom gpu renderer, all for one potato",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134668516682813917",
+    "time": "2026-12-20 23:13",
+    "created_at": "Sun Dec 20 15:13:29 +0000 2026",
+    "id_str": "2134668516682813917",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Grok Bot team shipped in the last few days:\n\n• Apple CarPlay support\n• Build + deploy apps from chat\n• Routines run 2x faster + use 30% fewer tokens\n• Buy movie + concert tickets in chat\n• Read aloud for any Bot reply\n• Referral program (up to $500/mo in credits)",
+    "quoted_tweet": null,
+    "url": "https://x.com/benln/status/2134695561903141352",
+    "time": "2026-12-21 01:00",
+    "created_at": "Sun Dec 20 17:00:57 +0000 2026",
+    "id_str": "2134695561903141352",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@benln 30% fewer tokens on routines is the quiet one teams will actually feel",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134699723592552546",
+    "time": "2026-12-21 01:17",
+    "created_at": "Sun Dec 20 17:17:29 +0000 2026",
+    "id_str": "2134699723592552546",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "quoted_tweet": null,
+    "url": "https://x.com/sama/status/2134459705598894566",
+    "time": "2026-12-20 09:23",
+    "created_at": "Sun Dec 20 01:23:44 +0000 2026",
+    "id_str": "2134459705598894566",
+    "is_retweet": true
   }
 ]
