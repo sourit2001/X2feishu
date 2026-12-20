@@ -286,5 +286,219 @@
     "created_at": "Sun Dec 20 01:09:36 +0000 2026",
     "id_str": "2134456146027073553",
     "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "I am also a bit surprised that Hugging Face is still the big example of rogue agents causing damage. Was it that the testing techniques that led to it were uniquely bad? Or that open weights models have not reached Mythos level? Does it tell us anything useful about future risks?",
+    "quoted_tweet": {
+      "author": "Noah Giansiracusa",
+      "username": "ProfNoahGian",
+      "text": "Help me understand something. The rogue agent hack of Hugging Face was 5 months ago. Many viewed that as a dire warning shot that much worse is on the way. So why hasn’t there been any major rogue AI incidents (on that scale or worse) since then? All I’ve heard about were smaller ones last summer.\n\nAI capabilities are growing exponentially, so shouldn’t 5 months be long enough for much worse rogue incidents to be happening now? And open weight models, whose safety features can easily be removed, are only a few months behind frontier models, so again, shouldn’t 5 months be enough for much more chaos?\n\nAm I missing something here or is this a sign to be at least a bit optimistic (at the moment…)?"
+    },
+    "url": "https://x.com/emollick/status/2134421946418733278",
+    "time": "2026-12-20 06:53",
+    "created_at": "Sat Dec 19 22:53:42 +0000 2026",
+    "id_str": "2134421946418733278",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Muse voice calls and phone calling are rolling out to more users in EU. \n\nSo far, the feature was available in other regions but didn’t appear during the initial EU rollout in some countries.\n\nA final touch 💪👀",
+    "quoted_tweet": null,
+    "url": "https://x.com/testingcatalog/status/2134429208369836106",
+    "time": "2026-12-20 07:22",
+    "created_at": "Sat Dec 19 23:22:33 +0000 2026",
+    "id_str": "2134429208369836106",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@testingcatalog the eu gets every feature like my packages, late and with extra paperwork",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134431702563037539",
+    "time": "2026-12-20 07:32",
+    "created_at": "Sat Dec 19 23:32:28 +0000 2026",
+    "id_str": "2134431702563037539",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@JinjingLiang cool",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2134445475734737306",
+    "time": "2026-12-20 08:27",
+    "created_at": "Sun Dec 20 00:27:12 +0000 2026",
+    "id_str": "2134445475734737306",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+    "quoted_tweet": {
+      "author": "Chubby♨️",
+      "username": "kimmonismus",
+      "text": "Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever."
+    },
+    "url": "https://x.com/thsottiaux/status/2134162240869916889",
+    "time": "2026-12-19 13:41",
+    "created_at": "Sat Dec 19 05:41:43 +0000 2026",
+    "id_str": "2134162240869916889",
+    "is_retweet": true
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "What Dario means when he says we need to slow down",
+    "quoted_tweet": {
+      "author": "Sam McCandlish",
+      "username": "Sam_McCandlish",
+      "text": "We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\n\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\n\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\n\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\n\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\n\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\n\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\n\nIn parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.\n\nI want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    "url": "https://x.com/alexmichael/status/2134172706740314450",
+    "time": "2026-12-19 14:23",
+    "created_at": "Sat Dec 19 06:23:18 +0000 2026",
+    "id_str": "2134172706740314450",
+    "is_retweet": true
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@thsottiaux I need this! Can we get another one on Christmas too?",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2134351096340681116",
+    "time": "2026-12-20 02:12",
+    "created_at": "Sat Dec 19 18:12:10 +0000 2026",
+    "id_str": "2134351096340681116",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "Planning out my CES trip for next month and my annual “coolest tech at CES video.” Any companies going to be there that I absolutely must see? I want to schedule some demos!",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2134364774058307972",
+    "time": "2026-12-20 03:06",
+    "created_at": "Sat Dec 19 19:06:31 +0000 2026",
+    "id_str": "2134364774058307972",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@alexmichael @beffjezos lol. This is the best!",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2134430868898979913",
+    "time": "2026-12-20 07:29",
+    "created_at": "Sat Dec 19 23:29:09 +0000 2026",
+    "id_str": "2134430868898979913",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Don’t tell OpenAI this but I’d genuinely pay more for more skydive. It is just so wildly useful as a timesaver",
+    "quoted_tweet": null,
+    "url": "https://x.com/chrisalbon/status/2134375583027241396",
+    "time": "2026-12-20 03:49",
+    "created_at": "Sat Dec 19 19:49:28 +0000 2026",
+    "id_str": "2134375583027241396",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@danyay Try harder",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2134402533372358992",
+    "time": "2026-12-20 05:36",
+    "created_at": "Sat Dec 19 21:36:33 +0000 2026",
+    "id_str": "2134402533372358992",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@iambenslater @OpenAI ❤️",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2134403812685468082",
+    "time": "2026-12-20 05:41",
+    "created_at": "Sat Dec 19 21:41:38 +0000 2026",
+    "id_str": "2134403812685468082",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Back to 100%. What will you do this weekend?",
+    "quoted_tweet": {
+      "author": "Tibo",
+      "username": "thsottiaux",
+      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra."
+    },
+    "url": "https://x.com/thsottiaux/status/2134413765903069224",
+    "time": "2026-12-20 06:21",
+    "created_at": "Sat Dec 19 22:21:11 +0000 2026",
+    "id_str": "2134413765903069224",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "It's nice that codex resets matter again lol",
+    "quoted_tweet": null,
+    "url": "https://x.com/The_Alex/status/2134418287081693432",
+    "time": "2026-12-20 06:39",
+    "created_at": "Sat Dec 19 22:39:09 +0000 2026",
+    "id_str": "2134418287081693432",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@Dimillian What do you mean 6.3 Astra is cooked.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2134450547923259663",
+    "time": "2026-12-20 08:47",
+    "created_at": "Sun Dec 20 00:47:21 +0000 2026",
+    "id_str": "2134450547923259663",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@The_Alex Alex, we have other users",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2134450744753549321",
+    "time": "2026-12-20 08:48",
+    "created_at": "Sun Dec 20 00:48:08 +0000 2026",
+    "id_str": "2134450744753549321",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@_philschmid Interesting",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2134451829195063562",
+    "time": "2026-12-20 08:52",
+    "created_at": "Sun Dec 20 00:52:26 +0000 2026",
+    "id_str": "2134451829195063562",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@chrisalbon 🤐",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2134458442261926340",
+    "time": "2026-12-20 09:18",
+    "created_at": "Sun Dec 20 01:18:43 +0000 2026",
+    "id_str": "2134458442261926340",
+    "is_retweet": false
   }
 ]
