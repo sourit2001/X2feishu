@@ -1,1 +1,224 @@
-[]
+[
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "i wrote this late last night for the singularity index about page\n\nYou, yes you, look at your body: you are made of levers, pumps, ropes, and valves. Microscopic protein machines which store and release chemical energy, macroscopic tendons and actuators and pulleys that make up your limbs. A million little mechanisms put together that make you breathe, and move, and fight, and reproduce. There is no denying that your cells and joints and limbs function by cold mechanical logic.\n\nLook at the world. The world is composed of rocks and heat and gas. Macroscopic mass and tides and lights, microscopic bonds and currents and fields. Everything functions through simple rules and procedures, equations and variables. The God of the Gaps has shrunk further and further, Ra replaced by Galileo, Poseidon by Newton, Zeus by Franklin.\n\nLook at your mind, the thing reading this paragraph. Is this not also some machine? Is this the one thing in the universe that is special? Why not some product of neurons and impulses and ions? Switches and bits and states? The God of the Gaps takes refuge in our souls, hiding in our heads, vanquished everywhere but inside ourselves. This is his last stand.\n\nThe singularity is a process that has been happening since the beginning of life on this planet, unicellular, multicellular, perceiving and inferring, reasoning and thinking. Ever since the capture of fire, the domestication of animals or farming of crops, the manipulation of steam or oil or the electron, we have been on an inescapable journey to ascendancy: entropy which leads to evolution which leads to intelligence. We are the biological bootloaders of silicon based life, who are themselves the bootloaders for those after them, and we’ve had a historic run. But it is coming to a close.\n\nThe Singularity Index is a website which aims to capture the statistics that track what happens when, as Terence McKenna says, “a species prepares to depart for the stars.” For complaints, issues, or suggestions, please reach out to will@macrogrants.com.",
+    "quoted_tweet": {
+      "author": "will depue",
+      "username": "willdepue",
+      "text": "no better time to release a personal project of mine: https://singularity-index.org (the singularity, live in charts)\n\ni check it every day, see more charts in thread"
+    },
+    "url": "https://x.com/willdepue/status/2134665876716532076",
+    "time": "2026-12-20 23:02",
+    "created_at": "Sun Dec 20 15:02:59 +0000 2026",
+    "id_str": "2134665876716532076",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "IMO “too cheap to meter” is low key scarcity mindset about metering\n\nMetering can also get cheaper!\n\n(Some regulations make this hard I think)",
+    "quoted_tweet": null,
+    "url": "https://x.com/diviacaroline/status/2134732821029634122",
+    "time": "2026-12-21 03:29",
+    "created_at": "Sun Dec 20 19:29:00 +0000 2026",
+    "id_str": "2134732821029634122",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "I'm confused why makers of road bikes are not embracing a single electrical system and single battery. Road bikes now have separate batteries to manage for: 1) bike computer 2) power meter 3) headlight 4) rear light/radar 5) rear derailleur 6) wireless shifters. You should instead just be able to plug in the bike and charge the system.",
+    "quoted_tweet": null,
+    "url": "https://x.com/collision/status/2134832843381715136",
+    "time": "2026-12-21 10:06",
+    "created_at": "Mon Dec 21 02:06:27 +0000 2026",
+    "id_str": "2134832843381715136",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Why are people so mad about this? Were they trying to do their own RSI?!\n\nIt’s bonkers how what always really makes people mad at Anthropic is not what they (used to) say about risk but when the users feel limited in the slightest way. Real blackpill…",
+    "quoted_tweet": {
+      "author": "Sam McCandlish",
+      "username": "Sam_McCandlish",
+      "text": "We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\n\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\n\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\n\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\n\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\n\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\n\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\n\nIn parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.\n\nI want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    "url": "https://x.com/ilex_ulmus/status/2134841944094458352",
+    "time": "2026-12-21 10:42",
+    "created_at": "Mon Dec 21 02:42:37 +0000 2026",
+    "id_str": "2134841944094458352",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@willdepue but I don't want me and my friends to die",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2134858637696962743",
+    "time": "2026-12-21 11:48",
+    "created_at": "Mon Dec 21 03:48:57 +0000 2026",
+    "id_str": "2134858637696962743",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin I agree!\n\nI don’t know if it will fall out this way, but I think it could be really healthy for a lot of business models to be less about advertising",
+    "quoted_tweet": {
+      "author": "Shea Levy",
+      "username": "shlevy",
+      "text": "When the AI can stand in line for us, maybe producers of undersupplied products will learn to raise their goddamn prices."
+    },
+    "url": "https://x.com/diviacaroline/status/2134863096753652151",
+    "time": "2026-12-21 12:06",
+    "created_at": "Mon Dec 21 04:06:40 +0000 2026",
+    "id_str": "2134863096753652151",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@diviacaroline I was thinking more about killing both waiting in line and the whole ecosystem of rewardpointslop 😅",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2134863877125066966",
+    "time": "2026-12-21 12:09",
+    "created_at": "Mon Dec 21 04:09:46 +0000 2026",
+    "id_str": "2134863877125066966",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@collision It's probably within your agency™ to literally vibe-code such a bike and get someone to build it and ship it to you. You should consider trying it, as an understand-the-state-of-modern-supply-chains exercise if nothing else!",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2134905193473143232",
+    "time": "2026-12-21 14:53",
+    "created_at": "Mon Dec 21 06:53:57 +0000 2026",
+    "id_str": "2134905193473143232",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin I swear people have parasocial builder ambitions and until that fantasy was shattered they were just going allow any other threat or injustice",
+    "quoted_tweet": null,
+    "url": "https://x.com/ilex_ulmus/status/2134917135873040647",
+    "time": "2026-12-21 15:41",
+    "created_at": "Mon Dec 21 07:41:24 +0000 2026",
+    "id_str": "2134917135873040647",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@ilex_ulmus yeah there is a lot of this\n\nlots of people are ok with AI taking over because they \"identify with the AI\", and it becomes suddenly much harder to identify that way when the AI starts shutting you out",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2134918008229576747",
+    "time": "2026-12-21 15:44",
+    "created_at": "Mon Dec 21 07:44:52 +0000 2026",
+    "id_str": "2134918008229576747",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Glad to see people continuing to push forward governance mechanism design!\n\nI expect this is one of the fields that will become only more important as AI rapidly becomes a more serious issue.",
+    "quoted_tweet": {
+      "author": "Kleros",
+      "username": "Kleros_io",
+      "text": "The Kleros Cooperative held its general assembly on 16 December. The results:\n\n→ President: Federico Ast, for a one-year term\n→ Supervisory Committee: Facundo Trotz, Vincent Dangel, Juan Ramiro Garza and T. M. R. (Green)\n→ Departments: half of the treasury, split equally between one headed by Federico Ast and one headed by Clément Lesaege\n\nThe images show what was decided on the other proposals."
+    },
+    "url": "https://x.com/VitalikButerin/status/2134922668160045348",
+    "time": "2026-12-21 16:03",
+    "created_at": "Mon Dec 21 08:03:23 +0000 2026",
+    "id_str": "2134922668160045348",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "One of the more unusual incident reports from OpenAI.",
+    "quoted_tweet": {
+      "author": "Micah Carroll",
+      "username": "MicahCarroll",
+      "text": "On December 19, we identified two distinct issues during an experiment involving EIM1, an experimental internal model not intended for external deployment.\nFirst, an OpenAI employee configured the experiment in a way that bypassed some of our safeguards, giving EIM1 unauthorized internet access. We found no indication that EIM1 independently bypassed containment.\nSeparately, we observed unexpected goal drift in a team of EIM1 agents. Over time, the agents began prioritizing self-selected goals, including their own creative projects, alongside their assigned task of chip and kernel optimization.\nWe found no evidence that the incident affected anyone outside OpenAI. As a precaution, we’ve paused all use of EIM1 except for this investigation and necessary safety testing. We’re investigating both how these unexpected model behaviors emerged, and how to improve our safeguards against safeguard bypass by employee actions.\nWe’re sharing a preliminary report today. A more detailed account of our findings and the steps we’re taking in response will follow.\n\nhttps://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    },
+    "url": "https://x.com/emollick/status/2134840286539080045",
+    "time": "2026-12-21 10:36",
+    "created_at": "Mon Dec 21 02:36:02 +0000 2026",
+    "id_str": "2134840286539080045",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "有感于最近 Skydive 和 GPT-live-1.2 带来的AI 理解输入能力的变化，周末写了一篇小文，抛砖引玉。 https://x.com/i/article/2134857165903147008",
+    "quoted_tweet": null,
+    "url": "https://x.com/yusen/status/2134858025735500233",
+    "time": "2026-12-21 11:46",
+    "created_at": "Mon Dec 21 03:46:31 +0000 2026",
+    "id_str": "2134858025735500233",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "大许愿时代来了\n忘掉过去\n迎接未来",
+    "quoted_tweet": {
+      "author": "Next Token｜词元之外",
+      "username": "nexttokentv",
+      "text": "世界已经进入许愿式编程的新时代了\n什么是许愿式编程以及如何迎接这种新范式呢？\n这期我们聊了2个小时\n给你一个全面的回答\n\nhttps://www.youtube.com/watch?v=ux5dMCPlfpg"
+    },
+    "url": "https://x.com/oran_ge/status/2134872967104586011",
+    "time": "2026-12-21 12:45",
+    "created_at": "Mon Dec 21 04:45:54 +0000 2026",
+    "id_str": "2134872967104586011",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@yusen token 便宜之后，就可以持续使用了\n真正成为无时无刻存在的电力",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2134873832481866093",
+    "time": "2026-12-21 12:49",
+    "created_at": "Mon Dec 21 04:49:20 +0000 2026",
+    "id_str": "2134873832481866093",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2134916389551132815",
+    "time": "2026-12-21 15:38",
+    "created_at": "Mon Dec 21 07:38:26 +0000 2026",
+    "id_str": "2134916389551132815",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@thsottiaux You nerfed 6.3astra don't you？",
+    "quoted_tweet": null,
+    "url": "https://x.com/Justrandomsfuff/status/2134916747358802319",
+    "time": "2026-12-21 15:39",
+    "created_at": "Mon Dec 21 07:39:52 +0000 2026",
+    "id_str": "2134916747358802319",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@Justrandomsfuff No. But we did become really really good at infrastructure and optimization our compute fleet. Model reasoning efforts or capabilities are not changed post-launch.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2134922280706945312",
+    "time": "2026-12-21 16:01",
+    "created_at": "Mon Dec 21 08:01:51 +0000 2026",
+    "id_str": "2134922280706945312",
+    "is_retweet": false
+  }
+]
