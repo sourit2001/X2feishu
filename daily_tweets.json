@@ -1,1 +1,146 @@
-[]
+[
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "GOOGLE 🔥: Antigravity opened remote agents to Free, Plus and Pro trial users!\n\n> Previously limited to paid Pro and Ultra plans, remote agents let users run Gemini Helium swarms without needing a local computer.\n\n> Varun Mohan also teased more Antigravity updates for tomorrow and confirmed in a reply that a mobile app is on the way.\n\nSoon 👀",
+    "quoted_tweet": {
+      "author": "Varun Mohan",
+      "username": "_mohansolo",
+      "text": "@morganlinton Coming very soon (tm)"
+    },
+    "url": "https://x.com/testingcatalog/status/2134711215423390061",
+    "time": "2026-12-21 02:03",
+    "created_at": "Sun Dec 20 18:03:09 +0000 2026",
+    "id_str": "2134711215423390061",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "the competition for building a SaaS has never been this hard...\n\nhere's what i'd suggest instead: don't build the product\n\nbuild the infrastructure around the product tsunami:\n- distribution tools\n- launch platforms\n- audience-building services\n- analytics for creators\n\nsell shovels during the gold rush is a cliche because it keeps being right\n\nthe smartest founders right now aren't building apps... they're building the rails apps launch on",
+    "quoted_tweet": null,
+    "url": "https://x.com/EXM7777/status/2134711429412552766",
+    "time": "2026-12-21 02:04",
+    "created_at": "Sun Dec 20 18:04:00 +0000 2026",
+    "id_str": "2134711429412552766",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@testingcatalog a helium swarm with no laptop needed is how the trial becomes a subscription",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134715324293365908",
+    "time": "2026-12-21 02:19",
+    "created_at": "Sun Dec 20 18:19:29 +0000 2026",
+    "id_str": "2134715324293365908",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@EXM7777 selling shovels to the shovel sellers, the oldest trick in the gold rush",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134715406493335987",
+    "time": "2026-12-21 02:19",
+    "created_at": "Sun Dec 20 18:19:48 +0000 2026",
+    "id_str": "2134715406493335987",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "I reproduced the score with Mistral API and specific effort level, Claude Code:\n\nMistral 5 Flash (max): 43\n\nAfter replacing Claude Code with Mistral Vibe CLI, the score drops from 43 to 28.3 (mean of three runs).\n\nThe previous setting was most likely high, as @OpenRouter's Claude-compatible route ignores the effort setting. It scored 44 and was flagged as \"default\" effort. I removed that score from the board and will measure the high effort level again.",
+    "quoted_tweet": {
+      "author": "Paweł Huryn",
+      "username": "PawelHuryn",
+      "text": "Europe cooked. I tested Mistral 5 Flash on real work. 2 repos, 105 replanted bugs. Find and fix what you can.\n\nIt's the second-best open-weights model I've tested. And it beats Opus 5.5 (max) for $2 a run instead of $58. The results:\n\n- DeepSeek V4.1 Flash 1214 (max): 49 for $3.25\n- Mistral 5 Flash: 44 for $2.01\n- Opus 5.5 (max): 41.7 for $58.53\n- Ergo 1.0: 41 for $9.63\n- Kimi K3.1 Pro (max): 36 for $13.76\n- MiniMax M4 (max): 31.3 for $8.19\n- Grok 4.7 (xhigh): 29\n- GLM-5.4 (max): 28\n- Mistral Large 4: 15 for $11.95\n\nAn incredible jump in score and cost from Mistral Large 4 to Mistral 5 Flash.\n\nMistral 5 Nano drops in the thread later today 🧵"
+    },
+    "url": "https://x.com/PawelHuryn/status/2134727099386884383",
+    "time": "2026-12-21 03:06",
+    "created_at": "Sun Dec 20 19:06:16 +0000 2026",
+    "id_str": "2134727099386884383",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Macbook's touchscreen is the new iPad",
+    "quoted_tweet": {
+      "author": "@levelsio",
+      "username": "levelsio",
+      "text": "Same\n\nNever had any use for every single iPad I ever bought\n\nAnd I bought the first one ever and then so many after!\n\nIt's always something I \"want\" to buy but then never ever need it even once"
+    },
+    "url": "https://x.com/marclou/status/2134730232896881014",
+    "time": "2026-12-21 03:18",
+    "created_at": "Sun Dec 20 19:18:43 +0000 2026",
+    "id_str": "2134730232896881014",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@PawelHuryn @OpenRouter same model drops 15 points just from switching the harness, that part is wild",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134731229467693093",
+    "time": "2026-12-21 03:22",
+    "created_at": "Sun Dec 20 19:22:41 +0000 2026",
+    "id_str": "2134731229467693093",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@marclou finally an ipad i will still be touching after the first week",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134731330483036621",
+    "time": "2026-12-21 03:23",
+    "created_at": "Sun Dec 20 19:23:05 +0000 2026",
+    "id_str": "2134731330483036621",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "\"Someone gave me a great piece of advice when I joined Anthropic...\"\n\nFrom @ahuja_karan (Claude Duet lead):\n\n\"What are the big rocks you’re going to focus on? Technically you could do 10 things, but what are the three things you want to do?\n\nThe biggest problem right now is prioritization of my own time and my team’s time.\n\nYou can move a lot faster, but it still requires human judgment and taste to figure out what makes sense, if it meets a certain bar, and if you actually want to ship it or not.\"\n\n📌 Watch our full interview here: https://youtu.be/0mBU9pch-SI",
+    "quoted_tweet": null,
+    "url": "https://x.com/petergyang/status/2134744423624057010",
+    "time": "2026-12-21 04:15",
+    "created_at": "Sun Dec 20 20:15:06 +0000 2026",
+    "id_str": "2134744423624057010",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "how to get character consistency in AI UGC with multiple ad variations…\n\nthe problem with AI UGC is that it regenerates the face drifts different every time.\n\nthe fix is a video character sheet\n\n(the creator in this video is an AI character, not a real person)\n\nhere's the setup:\n\n> make one portrait in Higgsfield Soul 2.0\n> connect Higgsfield MCP to Claude and hand it the portrait\n> ask for a short clip with Muse Video 2 on Higgsfield: talking, turning her head, reacting\n> that clip is your character sheet. the model now sees how she moves and sounds, not just how she/he looks\n> feed it back as the video reference and generate 10 versions at 10s each, it has the same character, product demo and the end cta, only the first 2 seconds change\n\nwatch the key details in the video below,that's the reference doing the work, a still image can't hold that across 10 hooks.\n\nit costs 10 credits per 10s clip = $0.25. ten variations = $2.50, portrait, character sheet and retries are extra.\n\nwe can make money by selling the test, not the clip, a DTC brand or local business gets 10 hook variations of one ad, you deliver an approved set for a flat fee.",
+    "quoted_tweet": null,
+    "url": "https://x.com/sulfursz/status/2134744662351261741",
+    "time": "2026-12-21 04:16",
+    "created_at": "Sun Dec 20 20:16:03 +0000 2026",
+    "id_str": "2134744662351261741",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@petergyang @ahuja_karan picking three is easy, saying no to the other seven is the actual job",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134747048427823457",
+    "time": "2026-12-21 04:25",
+    "created_at": "Sun Dec 20 20:25:32 +0000 2026",
+    "id_str": "2134747048427823457",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@sulfursz a character sheet up front saves more regenerations than any prompt tweak",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2134747135644238321",
+    "time": "2026-12-21 04:25",
+    "created_at": "Sun Dec 20 20:25:53 +0000 2026",
+    "id_str": "2134747135644238321",
+    "is_retweet": false
+  }
+]
