@@ -1,1 +1,238 @@
-[]
+[
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "I had a chance to try Opus 5.6 before release & the takeoff in AI ability is now obvious.\n\nI have many things to share. In this post alone: novel video games, a movie, 30 years of human research done in a prompt and a language model made of brass & gears. https://open.substack.com/pub/oneusefulthing/p/machines-i-built-in-my-sleep?r=i5f7&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2135097816351699390",
+    "time": "2026-12-22 03:39",
+    "created_at": "Mon Dec 21 19:39:22 +0000 2026",
+    "id_str": "2135097816351699390",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "I asked Opus 5.6 for “a game that combines both history AND genre as playable elements that impact gameplay and graphics.” About three and a half hours later I could play Times Table which I improved with a few more prompts  (you can play, too, its fun). https://play-times-table.netlify.app/",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2135099327836024869",
+    "time": "2026-12-22 03:45",
+    "created_at": "Mon Dec 21 19:45:22 +0000 2026",
+    "id_str": "2135099327836024869",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Google, OpenAI, and Anthropic are all now shipping fantastic models at an ever increasing pace.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2135110974210195659",
+    "time": "2026-12-22 04:31",
+    "created_at": "Mon Dec 21 20:31:39 +0000 2026",
+    "id_str": "2135110974210195659",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "You can actually operate the brass LLM & even train it here: https://ask-and-train-the-answering-machine.netlify.app/",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2135119712128217129",
+    "time": "2026-12-22 05:06",
+    "created_at": "Mon Dec 21 21:06:22 +0000 2026",
+    "id_str": "2135119712128217129",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Despite the acceleration, AI writing remains very weak in many ways, and all the models still have the theory-of-mind problem where they don’t understand what the audience they are writing to knows. The Labs keep saying that this is solvable, but it hasn’t actually improved much.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2135138871445000215",
+    "time": "2026-12-22 06:22",
+    "created_at": "Mon Dec 21 22:22:30 +0000 2026",
+    "id_str": "2135138871445000215",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Google just made it painless to leave ChatGPT and take everything it knows about you along.\n\nGemini now imports chats and memories from other AI apps. Request a data export in your old app, wait for the .zip (it can take up to a day), then in Gemini open Settings, Import memory, and upload it. Files up to 5 GB.\n\nA raw export drags every stale chat along too. Before you move, have your old AI write the short version of you that's worth keeping:\n\n\"Based on everything you know about me from our chats, write my context file for a new AI assistant.\n- Who I am, my work and the projects I'm running now\n- How I like answers: length, tone, format\n- Rules I've repeated more than once\n- Things I've told you to stop doing\n- Anything out of date or that you're unsure of, marked [CHECK]\nMax 400 words. No flattery and no guesses written as facts.\"\n\nFix the [CHECK] lines, paste the file as your first message in Gemini, and your new assistant knows you on day one.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2135103086721163773",
+    "time": "2026-12-22 04:00",
+    "created_at": "Mon Dec 21 20:00:18 +0000 2026",
+    "id_str": "2135103086721163773",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Switching AI tools? Our newsletter sends the setup prompts for every new feature: https://godofprompt.ai/subscribe",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2135103098536550479",
+    "time": "2026-12-22 04:00",
+    "created_at": "Mon Dec 21 20:00:21 +0000 2026",
+    "id_str": "2135103098536550479",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Claude 3D Builds is now in beta on Pro, Max, and Ultra. It works great with Opus 5.6 and Sonnet 5.6, thanks to their improved spatial skills.",
+    "quoted_tweet": {
+      "author": "Mike Krieger",
+      "username": "mikeyk",
+      "text": "We're launching a new kind of artifact today called 3D Builds. I've had a blast using it: my daughter asked for an football-shaped ocarina, so I designed it with Claude, printed it at home, and it actually sounds good (well, as good as I'm ever going to sound playing the ocarina...)\n\nClaude can also output instructions for building by hand, if you don't have a 3D printer.\n\nI'll be tinkering with this more over the holidays. Show me what you make too: http://claude.ai/new/3d-builds"
+    },
+    "url": "https://x.com/ClaudeDevs/status/2135106428486791660",
+    "time": "2026-12-22 04:13",
+    "created_at": "Mon Dec 21 20:13:35 +0000 2026",
+    "id_str": "2135106428486791660",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@ClaudeDevs that football ocarina is the best benchmark anthropic has ever shipped",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2135106968515993786",
+    "time": "2026-12-22 04:15",
+    "created_at": "Mon Dec 21 20:15:44 +0000 2026",
+    "id_str": "2135106968515993786",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Opus 5.6 is an amazing coder - it beats Astra and Neon by a full 10+ points (!) on the FrontierCode benchmark. But I don't think it's the best model for every use case.\n\nHere's my new video comparing all 3 models head-to-head across 9 use cases, including 3D, personality, writing, design, coding, computer use, voice, and more.\n\nAs you'll see in the video, my favorite model is pretty split by use case and I've included all the outputs too so you can judge for yourself.\n\n📌 Watch now: https://youtu.be/OMM7JFrMXQM",
+    "quoted_tweet": null,
+    "url": "https://x.com/petergyang/status/2135129415147463030",
+    "time": "2026-12-22 05:44",
+    "created_at": "Mon Dec 21 21:44:56 +0000 2026",
+    "id_str": "2135129415147463030",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Send ChatGPT to sign up for your own product and it will show you every spot where customers quit.\n\nGreg Isenberg shared the setup this weekend. Skydive lets ChatGPT use a computer by watching the screen, so give it a fresh email address and your signup page. It signs up like a real customer and writes down every place it got stuck. You fix the top 3 and run it again.\n\nThat's the onboarding audit teams usually pay a UX agency for, running in a chat window. The prompt:\n\n\"You are a first-time customer who has never heard of {{product}}. Use this email: {{test-email}}.\n- Open {{signup-url}} and sign up\n- Then do the first thing a new customer would want to do: {{first-action}}\n- Every time you hesitate, misread something or need a second try, log the screen, what you expected, what happened and a frustration score from 1 to 5\n- Don't enter payment details and don't contact anyone\n- At the end, rank the 3 worst moments and write one fix for each\"\n\nRun it again after every fix. When the log gets short, your onboarding is ready.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2135133475271475272",
+    "time": "2026-12-22 06:01",
+    "created_at": "Mon Dec 21 22:01:04 +0000 2026",
+    "id_str": "2135133475271475272",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "New agent use cases like this hit our newsletter first: https://godofprompt.ai/subscribe",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2135133487481192698",
+    "time": "2026-12-22 06:01",
+    "created_at": "Mon Dec 21 22:01:06 +0000 2026",
+    "id_str": "2135133487481192698",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@petergyang which of the 9 did neon win? my money is on personality",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2135136653962313958",
+    "time": "2026-12-22 06:13",
+    "created_at": "Mon Dec 21 22:13:41 +0000 2026",
+    "id_str": "2135136653962313958",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Here are my favorite AI models for each use case and why I made my picks:\n\n→ Opus 5.6 is my favorite coder and it's also great at writing, long-running tasks, and more. But I think its personality can come off a little judgmental, and it'll sometimes flat out refuse to do certain tasks.\n\n→ Astra-6.3 is still the best at 3D, motion graphics, and computer use because it has built-in video and audio understanding, which makes a huge difference. It's also, in my opinion, the best at design because the harness knows to use ChatGPT Images to make something look great.\n\n→ Neon has the best personality and writing abilities and Gemini has always been great at multimodal capabilities. I also really enjoy using Gemini's live voice, although ChatGPT's voice is also great.\n\nIf you forced me to choose, I think Neon is the best model of the year since personality and writing are the most important to me. I still slightly prefer Claude Code and Codex as my harness, but Antigravity is also catching up fast with today's launch of the mobile app.\n\nEither way, we are blessed to enter the holidays with 3 great models!\n\n📌 Watch my full video comparing all 3 models across 9 use cases here: https://youtu.be/OMM7JFrMXQM",
+    "quoted_tweet": {
+      "author": "Peter Yang",
+      "username": "petergyang",
+      "text": "Opus 5.6 is an amazing coder - it beats Astra and Neon by a full 10+ points (!) on the FrontierCode benchmark. But I don't think it's the best model for every use case.\n\nHere's my new video comparing all 3 models head-to-head across 9 use cases, including 3D, personality, writing, design, coding, computer use, voice, and more.\n\nAs you'll see in the video, my favorite model is pretty split by use case and I've included all the outputs too so you can judge for yourself.\n\n📌 Watch now: https://youtu.be/OMM7JFrMXQM"
+    },
+    "url": "https://x.com/petergyang/status/2135156368684495254",
+    "time": "2026-12-22 07:32",
+    "created_at": "Mon Dec 21 23:32:02 +0000 2026",
+    "id_str": "2135156368684495254",
+    "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "@petergyang judgmental opus is just a senior engineer who already read your PR",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2135166850665185528",
+    "time": "2026-12-22 08:13",
+    "created_at": "Tue Dec 22 00:13:41 +0000 2026",
+    "id_str": "2135166850665185528",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@The_Alex Congratulations! Amazing news.",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2135085738916258145",
+    "time": "2026-12-22 02:51",
+    "created_at": "Mon Dec 21 18:51:22 +0000 2026",
+    "id_str": "2135085738916258145",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "Let's See What AI Can Do Today https://x.com/i/broadcasts/2qVaYpENlAbMpK",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2135115783025926593",
+    "time": "2026-12-22 04:50",
+    "created_at": "Mon Dec 21 20:50:45 +0000 2026",
+    "id_str": "2135115783025926593",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "?!",
+    "quoted_tweet": {
+      "author": "Tibo",
+      "username": "thsottiaux",
+      "text": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July.."
+    },
+    "url": "https://x.com/thsottiaux/status/2135089029066699053",
+    "time": "2026-12-22 03:04",
+    "created_at": "Mon Dec 21 19:04:27 +0000 2026",
+    "id_str": "2135089029066699053",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Codex app was Feb 2 this year?! @ajambrosino",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135089206490013913",
+    "time": "2026-12-22 03:05",
+    "created_at": "Mon Dec 21 19:05:09 +0000 2026",
+    "id_str": "2135089206490013913",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red.",
+    "quoted_tweet": {
+      "author": "OpenAI",
+      "username": "OpenAI",
+      "text": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported.\n\nThat’s why we’re also expanding the Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol, with plans to bring more cyber-critical models to defenders broadly in the new year.\n\nhttps://openai.com/index/introducing-gpt-6-2-cyber/"
+    },
+    "url": "https://x.com/thsottiaux/status/2135116346262430156",
+    "time": "2026-12-22 04:53",
+    "created_at": "Mon Dec 21 20:53:00 +0000 2026",
+    "id_str": "2135116346262430156",
+    "is_retweet": false
+  }
+]
