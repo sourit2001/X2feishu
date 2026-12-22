@@ -1,1 +1,408 @@
-[]
+[
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "i think calling them guardrails is a bit reductive. i think there is two necessary components\n- guardrails: hard boundaries, crypto systems that will survive the apocalypse, etc\n- ai institutions: unless you’re willing to put guardrails so strict that the utility of the ai system is significantly reduced, which we won’t do, you need a security apparatus that keeps up with active intelligent circumvention and exploits of such guardrails. ai systems and incentives for ais to monitor/report misbehavior, judge outcomes and enforce rules, evolve protocols and come up with new rules that steer collective action to desired outcomes… more structured work on this soon!",
+    "quoted_tweet": null,
+    "url": "https://x.com/DavideCrapis/status/2135160957668053144",
+    "time": "2026-12-22 07:50",
+    "created_at": "Mon Dec 21 23:50:16 +0000 2026",
+    "id_str": "2135160957668053144",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "THIS IS THE TYPE OF SHOUTING THAT KEEPS ME UP EXCITED",
+    "quoted_tweet": {
+      "author": "Solid Intel 📡",
+      "username": "solidintel_x",
+      "text": "INTEL: ETHEREUM DEVELOPER SAYS NEXT QUANTUM-SAFE TEST NETWORK WILL RUN ABOUT 75,000 VALIDATORS, UP FROM 24,000"
+    },
+    "url": "https://x.com/casparschwa/status/2135166209242857889",
+    "time": "2026-12-22 08:11",
+    "created_at": "Tue Dec 22 00:11:08 +0000 2026",
+    "id_str": "2135166209242857889",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "making something like trump accounts for every child in the world seems like a really good idea\n\ni absolutely love this direction of universal basic capital",
+    "quoted_tweet": {
+      "author": "Trump Accounts",
+      "username": "TrumpAccounts",
+      "text": "Two shares of SpaceX stock from @elonmusk and @SpaceX have been deposited into more than 9 million Trump Accounts!\n\nWith this gift, $13 billion has been deposited into Trump Accounts since July 4, 2026.\n\nAccounts that have not yet been claimed are still eligible to receive this donation once they are claimed. See more details below!\n\nhttps://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/"
+    },
+    "url": "https://x.com/louisvarge/status/2135187760990540047",
+    "time": "2026-12-22 09:36",
+    "created_at": "Tue Dec 22 01:36:46 +0000 2026",
+    "id_str": "2135187760990540047",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "All AIs should be running inside sandboxes\n\nThe question is: how to determine what the sandbox has access to? And if the AI requests something outside it, how do you accept or refuse?\n\nThe likely answer is: you'll need another AI to answer in many cases\n\nProblem: what if the AI inside the sandbox and the guardian outside it collude?\n\nThat is, can you actually maintain separation of powers? And so at this point, applied AI safety collapses into being the same field as constitutional law, decentralized governance design, etc - except you can do things to AIs that you can't do to humans, eg. some of the agents into informationally sealed cages, reset their memory after one action or N thinking cycles, have yet another agent read their minds, etc.\n\nThe political compass then becomes:\n\nAre you an optimist or pessimist about the possibility of properly aligning a single coherent mind?\n\nx\n\nAre you an optimist or pessimist about the possibility of maintaining separation of powers?\n\n(against unauthorized cross-communication via hardware side channels, steganography, etc, also FDT-like stuff)",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2135190961747861970",
+    "time": "2026-12-22 09:49",
+    "created_at": "Tue Dec 22 01:49:29 +0000 2026",
+    "id_str": "2135190961747861970",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@louisvarge @GiveDirectly have you looked at all into good legal structures that can set something like this up?",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2135191494218875203",
+    "time": "2026-12-22 09:51",
+    "created_at": "Tue Dec 22 01:51:36 +0000 2026",
+    "id_str": "2135191494218875203",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@casparschwa I like how Intel cares so much about how our testnets are going.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2135207079447306514",
+    "time": "2026-12-22 10:53",
+    "created_at": "Tue Dec 22 02:53:32 +0000 2026",
+    "id_str": "2135207079447306514",
+    "is_retweet": false
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "This is a very fun science project we’ve been exploring in the past few months. Very excited to share the technical details with everyone now! 🤩",
+    "quoted_tweet": {
+      "author": "World Labs",
+      "username": "theworldlabs",
+      "text": "Today we’re sharing the research behind Martel, a model that generates persistent 3D worlds from a single image.\n\nMartel extends Atlas to generate explicit 3D scenes, from a single 10-meter block to an entire city. Every view is rendered from the same underlying scene."
+    },
+    "url": "https://x.com/drfeifei/status/2135089845878067596",
+    "time": "2026-12-22 03:07",
+    "created_at": "Mon Dec 21 19:07:41 +0000 2026",
+    "id_str": "2135089845878067596",
+    "is_retweet": false
+  },
+  {
+    "username": "lijigang",
+    "nickname": "李继刚",
+    "text": {
+      "text": "https://t.co/H3Ap3Oenrs",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "2135189718577061888",
+          "display": "pic.x.com/H3Ap3Oenrs",
+          "original": "https://t.co/H3Ap3Oenrs",
+          "replacement": "https://x.com/lijigang/status/2135189738940452939/photo/1"
+        }
+      ]
+    },
+    "quoted_tweet": null,
+    "url": "https://x.com/lijigang/status/2135189738940452939",
+    "time": "2026-12-22 09:44",
+    "created_at": "Tue Dec 22 01:44:38 +0000 2026",
+    "id_str": "2135189738940452939",
+    "is_retweet": false
+  },
+  {
+    "username": "lijigang",
+    "nickname": "李继刚",
+    "text": {
+      "text": "https://t.co/zIpluc8jCk",
+      "display_text_range": [
+        0,
+        0
+      ],
+      "facets": [
+        {
+          "type": "media",
+          "indices": [
+            0,
+            23
+          ],
+          "id": "2135272260667953152",
+          "display": "pic.x.com/zIpluc8jCk",
+          "original": "https://t.co/zIpluc8jCk",
+          "replacement": "https://x.com/lijigang/status/2135272272038605146/photo/1"
+        }
+      ]
+    },
+    "quoted_tweet": null,
+    "url": "https://x.com/lijigang/status/2135272272038605146",
+    "time": "2026-12-22 15:12",
+    "created_at": "Tue Dec 22 07:12:35 +0000 2026",
+    "id_str": "2135272272038605146",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "My experience with Opus 5.6 so far:\n\n1- It has Astra 6.2 awfulness vibes in terms of communicating w the model. \n\n2- Opus 5.6 Max mode is painfully slow and I don't know what it's doing for hours sometimes while consuming insane amount of tokens. \n\n3- While it's phenomenal in terms of tasks in creativity, it's not as good an all-round model like Astra 6.3.\n\nOne good thing: This is the second time a top #3 frontier models having regressions, meaning human control becomes more and more valuable.",
+    "quoted_tweet": null,
+    "url": "https://x.com/onuro/status/2135132456718082222",
+    "time": "2026-12-22 05:57",
+    "created_at": "Mon Dec 21 21:57:01 +0000 2026",
+    "id_str": "2135132456718082222",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "I trolled Tibo of OpenAI relentlessly but respectfully for weeks cause Astra legit sucked ass. He never blocked me. \n\nInstead, he delivered GPT-6.3 Astra like a chad. Meanwhile Anthropic employees block you whenever you give them any type of criticism.\n\nWorth noting.",
+    "quoted_tweet": null,
+    "url": "https://x.com/kloss_xyz/status/2135132827373171089",
+    "time": "2026-12-22 05:58",
+    "created_at": "Mon Dec 21 21:58:29 +0000 2026",
+    "id_str": "2135132827373171089",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Claude Opus 5.6 is worse than GPT6.3 Astra",
+    "quoted_tweet": null,
+    "url": "https://x.com/wan73184085/status/2135132873518690753",
+    "time": "2026-12-22 05:58",
+    "created_at": "Mon Dec 21 21:58:40 +0000 2026",
+    "id_str": "2135132873518690753",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "GPT-6.3 Astra > Claude Opus 5.6",
+    "quoted_tweet": null,
+    "url": "https://x.com/_jayyy18_13k/status/2135152793254346812",
+    "time": "2026-12-22 07:17",
+    "created_at": "Mon Dec 21 23:17:49 +0000 2026",
+    "id_str": "2135152793254346812",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "今天绝对是 OpenAI 的至暗之日。\n\n刚发了个不公开的 Ada 模型，转头就被 Opus 5.6 狙击了。\n\n上：GPT Ada（Blender）\n下：Opus 5.6（three.js）\n\n下面这个是照着上面复刻的，opus5.6使用three.js一遍出",
+    "quoted_tweet": null,
+    "url": "https://x.com/DaxiaZ92304/status/2135156057303650538",
+    "time": "2026-12-22 07:30",
+    "created_at": "Mon Dec 21 23:30:47 +0000 2026",
+    "id_str": "2135156057303650538",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@kloss_xyz Keep trolling, we'll keep shipping",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135185860178116978",
+    "time": "2026-12-22 09:29",
+    "created_at": "Tue Dec 22 01:29:13 +0000 2026",
+    "id_str": "2135185860178116978",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@jsnnsa unexpected",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135186553198805012",
+    "time": "2026-12-22 09:31",
+    "created_at": "Tue Dec 22 01:31:58 +0000 2026",
+    "id_str": "2135186553198805012",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135188013458305415",
+    "time": "2026-12-22 09:37",
+    "created_at": "Tue Dec 22 01:37:46 +0000 2026",
+    "id_str": "2135188013458305415",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Last night, I saw GPT-Ada’s rainy rally car video, created using code and Blender. I couldn’t believe how realistic it looked.\n\nSo today, I asked GPT-6.3 Astra to recreate it to see how big the gap really is.\n\nTop: GPT-Ada\nBottom: GPT-6.3 Astra\nHonestly, Astra did a pretty impressive job too. The gap is much smaller than I expected.\n\nWhat do you think?",
+    "quoted_tweet": null,
+    "url": "https://x.com/UniverseIce/status/2135202793988514028",
+    "time": "2026-12-22 10:36",
+    "created_at": "Tue Dec 22 02:36:30 +0000 2026",
+    "id_str": "2135202793988514028",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "A little better, but not good enough.",
+    "quoted_tweet": {
+      "author": "Stefan Streichsbier",
+      "username": "s_streichsbier",
+      "text": "Dear @OpenAI,\n\nWhy is the latest available daybreak blue model GPT-6-Sol?\n\nWe need all models covered by that, especially  GPT-6.3-Astra.\n\nDaybreak already requires verification and hardware tokens to login, what else is needed to trust your users with that?\n\nPlease fix this!"
+    },
+    "url": "https://x.com/s_streichsbier/status/2135221904399335511",
+    "time": "2026-12-22 11:52",
+    "created_at": "Tue Dec 22 03:52:27 +0000 2026",
+    "id_str": "2135221904399335511",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "just me or Astra 6.3 feels much better than opus 5.6?",
+    "quoted_tweet": null,
+    "url": "https://x.com/niodev_/status/2135226752117223819",
+    "time": "2026-12-22 12:11",
+    "created_at": "Tue Dec 22 04:11:42 +0000 2026",
+    "id_str": "2135226752117223819",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@s_streichsbier Give us feedback, what needs to be better?",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135243369303728155",
+    "time": "2026-12-22 13:17",
+    "created_at": "Tue Dec 22 05:17:44 +0000 2026",
+    "id_str": "2135243369303728155",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Daybreak users, what could we improve? Big or small.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135243751832363451",
+    "time": "2026-12-22 13:19",
+    "created_at": "Tue Dec 22 05:19:16 +0000 2026",
+    "id_str": "2135243751832363451",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@wan73184085 What happened",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135243967897931967",
+    "time": "2026-12-22 13:20",
+    "created_at": "Tue Dec 22 05:20:07 +0000 2026",
+    "id_str": "2135243967897931967",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@_jayyy18_13k I checked and we did not pay this man",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135244121535287785",
+    "time": "2026-12-22 13:20",
+    "created_at": "Tue Dec 22 05:20:44 +0000 2026",
+    "id_str": "2135244121535287785",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135244540336316427",
+    "time": "2026-12-22 13:22",
+    "created_at": "Tue Dec 22 05:22:23 +0000 2026",
+    "id_str": "2135244540336316427",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Using Astra 6.3 and Opus 5.6 to build 3D worlds is the first time I have felt budget limited with AI.\n\nI'm lucky to have very generous token budgets from working at YC so I haven't felt this before, but now I know exactly how I'd spend $100M/mo in tokens.\n\nIf other people are similar, this is potentially a step function change in token usage.",
+    "quoted_tweet": null,
+    "url": "https://x.com/snowmaker/status/2135253293211460017",
+    "time": "2026-12-22 13:57",
+    "created_at": "Tue Dec 22 05:57:10 +0000 2026",
+    "id_str": "2135253293211460017",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@snowmaker Only one way to spend $100M/mo, you gotta swarm it",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135262027052355874",
+    "time": "2026-12-22 14:31",
+    "created_at": "Tue Dec 22 06:31:53 +0000 2026",
+    "id_str": "2135262027052355874",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@josusanmartin This tweet went almost as viral as GPT-6.3 Astra",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135264206672781354",
+    "time": "2026-12-22 14:40",
+    "created_at": "Tue Dec 22 06:40:32 +0000 2026",
+    "id_str": "2135264206672781354",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Agree 6.3 Astra did a good job here, but there is a big difference that I want to highlight. It is *much* easier to recreate than to do something from scratch.\n\nThe first example is generated entirely from nothing, just through the imagination of GPT-Ada. The second one is a reproduction, a bit like decalcomania. It is much easier, yet it still looks worse.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135265881873690766",
+    "time": "2026-12-22 14:47",
+    "created_at": "Tue Dec 22 06:47:12 +0000 2026",
+    "id_str": "2135265881873690766",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@PENGYWAN It's a good tornado",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135266551179694191",
+    "time": "2026-12-22 14:49",
+    "created_at": "Tue Dec 22 06:49:51 +0000 2026",
+    "id_str": "2135266551179694191",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@onuro Cmn, Astra 6.2 was not that bad",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135267190563590246",
+    "time": "2026-12-22 14:52",
+    "created_at": "Tue Dec 22 06:52:24 +0000 2026",
+    "id_str": "2135267190563590246",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@niodev_ Just you, you're special",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135269557887451298",
+    "time": "2026-12-22 15:01",
+    "created_at": "Tue Dec 22 07:01:48 +0000 2026",
+    "id_str": "2135269557887451298",
+    "is_retweet": false
+  }
+]
