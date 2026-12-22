@@ -105,5 +105,420 @@
     "created_at": "Tue Dec 22 14:10:00 +0000 2026",
     "id_str": "2135377316192891366",
     "is_retweet": false
+  },
+  {
+    "username": "karpathy",
+    "nickname": "卡帕斯",
+    "text": "Opus 5.6 can make all of this from a simple single prompt.\nThis is the new version of \"The world through the eyes of a Squirrel\"\n\n100% code: \nNo AI video generation.\nNo downloaded 3D assets.\nNo photographs.\nNo prerecorded audio.\n\nJust 2,479 lines of Python across 28 scripts.\n\nHere's what it built from scratch:\n\nA procedurally generated forest, including individual leaf veins, tree bark, moss and mushrooms.\n\nArticulated squirrel paws with individual fur strands, claws and anatomically driven movements.\n\nA first-person camera simulating eyesight, blinking, focus and head movements.\n\nPhysically simulated lighting using Blender Cycles Path Tracing.\n\nA custom post-processing pipeline with temporal denoising, light shafts and atmospheric particles.\n\nEven the birdsong, footsteps and rustling leaves were mathematically synthesized from scratch.\n\nThis is what it can do running for 10h and 40m on MAX effort level.",
+    "quoted_tweet": null,
+    "url": "https://x.com/DanielZambrini/status/2135352552531108343",
+    "time": "2026-12-22 20:31",
+    "created_at": "Tue Dec 22 12:31:36 +0000 2026",
+    "id_str": "2135352552531108343",
+    "is_retweet": true
+  },
+  {
+    "username": "karpathy",
+    "nickname": "卡帕斯",
+    "text": "@karpathy @DanielZambrini Hey, I noticed your post about joining Anthropic disappeared from your profile. Did you delete it or is it just a glitch?",
+    "quoted_tweet": null,
+    "url": "https://x.com/alexgetmancom/status/2135416123915128964",
+    "time": "2026-12-23 00:44",
+    "created_at": "Tue Dec 22 16:44:12 +0000 2026",
+    "id_str": "2135416123915128964",
+    "is_retweet": true
+  },
+  {
+    "username": "karpathy",
+    "nickname": "卡帕斯",
+    "text": "@alexgetmancom @DanielZambrini I deleted a number of posts, I was getting botnet like persistent spam on it",
+    "quoted_tweet": null,
+    "url": "https://x.com/karpathy/status/2135417218179740080",
+    "time": "2026-12-23 00:48",
+    "created_at": "Tue Dec 22 16:48:33 +0000 2026",
+    "id_str": "2135417218179740080",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "To everyone who cancelled their claude subs 20 hours ago... Welcome back :). Go ahead and quietly delete ur little posts, no one will notice. This is the singularity our memories only go back 2 hours. We're excited to see what u build!",
+    "quoted_tweet": {
+      "author": "Riley Brown",
+      "username": "rileybrown",
+      "text": "The Claude hate will last until they release a new model."
+    },
+    "url": "https://x.com/rileybrown/status/2135101186642448404",
+    "time": "2026-12-22 03:52",
+    "created_at": "Mon Dec 21 19:52:45 +0000 2026",
+    "id_str": "2135101186642448404",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@rileybrown You think it was post and hot air? I filed pititions with the FTC, DOJ, and my state AG yesterday as well as a chargeback for services not provided. Who the fuck with their own brain cares about another cuck model?",
+    "quoted_tweet": null,
+    "url": "https://x.com/RobotDrWatson/status/2135108154442817898",
+    "time": "2026-12-22 04:20",
+    "created_at": "Mon Dec 21 20:20:27 +0000 2026",
+    "id_str": "2135108154442817898",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@RobotDrWatson nice story",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2135108607129563528",
+    "time": "2026-12-22 04:22",
+    "created_at": "Mon Dec 21 20:22:14 +0000 2026",
+    "id_str": "2135108607129563528",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "btw i find it VERY annoying that they have these safeguards. but i'm still going to use the model.",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2135117379772567671",
+    "time": "2026-12-22 04:57",
+    "created_at": "Mon Dec 21 20:57:06 +0000 2026",
+    "id_str": "2135117379772567671",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "first impression: \n\nClaude Opus 5.6 is worse at editing than Astra.",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2135143318921326975",
+    "time": "2026-12-22 06:40",
+    "created_at": "Mon Dec 21 22:40:10 +0000 2026",
+    "id_str": "2135143318921326975",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@rileybrown Not reallyyy see what I did with opus 5.6 + blender for ghostfeed launch \n\nstill trying to improve this",
+    "quoted_tweet": null,
+    "url": "https://x.com/meetshukla_/status/2135150602002837560",
+    "time": "2026-12-22 07:09",
+    "created_at": "Mon Dec 21 23:09:07 +0000 2026",
+    "id_str": "2135150602002837560",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@rileybrown *admits to hating the ridiculous safeguards* *also still shilling for ant*\n\nJust because you are a spineless doesn’t mean that most are.",
+    "quoted_tweet": null,
+    "url": "https://x.com/nicodalporto/status/2135152876997763099",
+    "time": "2026-12-22 07:18",
+    "created_at": "Mon Dec 21 23:18:09 +0000 2026",
+    "id_str": "2135152876997763099",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@nicodalporto You and all of the other goons will be back on Claude using it within 3 months. Mark my words.",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2135153820237771159",
+    "time": "2026-12-22 07:21",
+    "created_at": "Mon Dec 21 23:21:54 +0000 2026",
+    "id_str": "2135153820237771159",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@mazhangui @rileybrown He won’t because he’s a dumbass and the things he say make no sense.",
+    "quoted_tweet": null,
+    "url": "https://x.com/farleythecoder/status/2135154713603743876",
+    "time": "2026-12-22 07:25",
+    "created_at": "Mon Dec 21 23:25:27 +0000 2026",
+    "id_str": "2135154713603743876",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "Nobody is going back brother",
+    "quoted_tweet": {
+      "author": "Riley Brown",
+      "username": "rileybrown",
+      "text": "To everyone who cancelled their claude subs 20 hours ago... Welcome back :). Go ahead and quietly delete ur little posts, no one will notice. This is the singularity our memories only go back 2 hours. We're excited to see what u build!"
+    },
+    "url": "https://x.com/meteezin/status/2135156240078528725",
+    "time": "2026-12-22 07:31",
+    "created_at": "Mon Dec 21 23:31:31 +0000 2026",
+    "id_str": "2135156240078528725",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@meteezin Really?",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2135156720083066957",
+    "time": "2026-12-22 07:33",
+    "created_at": "Mon Dec 21 23:33:26 +0000 2026",
+    "id_str": "2135156720083066957",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "5.6 is an absolute tank at 3D visuals and design. It feels very benchmaxxed at 3D design and optimized for video games and viral posts. \n\nThe model is held back by its lack of visual understanding. Astra's visual understanding is so useful for video editing. It gets the details right in a way that 5.6 does not. 5.6 has more imagination... but i think my go to model for editing is still Astra.",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2135160001744208159",
+    "time": "2026-12-22 07:46",
+    "created_at": "Mon Dec 21 23:46:28 +0000 2026",
+    "id_str": "2135160001744208159",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "I'd OpenAI is sitting on a releasable model they should release it tomorrow. It's the GTO move, the holiday narrative is everything.",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2135165406146859418",
+    "time": "2026-12-22 08:07",
+    "created_at": "Tue Dec 22 00:07:56 +0000 2026",
+    "id_str": "2135165406146859418",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "Okay maybe you just need to treat it differently... wow these models are so different in the way they behave. I can't even really explain it.",
+    "quoted_tweet": {
+      "author": "Riley Brown",
+      "username": "rileybrown",
+      "text": "first impression: \n\nClaude Opus 5.6 is worse at editing than Astra."
+    },
+    "url": "https://x.com/rileybrown/status/2135187001385300466",
+    "time": "2026-12-22 09:33",
+    "created_at": "Tue Dec 22 01:33:45 +0000 2026",
+    "id_str": "2135187001385300466",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "I'm so unbelievably grateful that OpenAI, Anthropic and Google have 3 models that are so good and so competitive. No clear winner, each model does certain things better than others.",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2135187185221431665",
+    "time": "2026-12-22 09:34",
+    "created_at": "Tue Dec 22 01:34:29 +0000 2026",
+    "id_str": "2135187185221431665",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "Why can't the answer be that it's f***ing awesome?\n\nCreating 3D environments for movies or video games that are basically photorealistic, where you can generate any character, move throughout the world, and even create games to play with your friends, is actually sick.\n\nAnd besides frontier research, science, and super deep technical stuff, I think this is all that will matter: games, videos and artifacts.\n\nThe AI models themselves will do all of the productivity stuff. There are almost no more productivity surfaces to build. Games, Worlds, Videos, Creative pursuits are what matter now.",
+    "quoted_tweet": {
+      "author": "Gonzalo Nuñez",
+      "username": "gonzalo__nunez",
+      "text": "Can someone with insider knowledge explain why both OAI and Ant focused on Blender / simulated worlds / etc. around the same time?\n\nWhat drives this? Is it a data / RL market thing? Mimetic rivalry and secrets leaked across the labs? Is it even planned or just fast follows?"
+    },
+    "url": "https://x.com/rileybrown/status/2135221456657158389",
+    "time": "2026-12-22 11:50",
+    "created_at": "Tue Dec 22 03:50:40 +0000 2026",
+    "id_str": "2135221456657158389",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "🤣😆😂",
+    "quoted_tweet": {
+      "author": "Michael R.",
+      "username": "RossMichaels328",
+      "text": "@rileybrown “Go ahead and quietly delete ur little posts”"
+    },
+    "url": "https://x.com/rileybrown/status/2135230429774880987",
+    "time": "2026-12-22 12:26",
+    "created_at": "Tue Dec 22 04:26:19 +0000 2026",
+    "id_str": "2135230429774880987",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "You can now raise \"PRs\" for your video edits!",
+    "quoted_tweet": {
+      "author": "Riley Brown",
+      "username": "rileybrown",
+      "text": "Editing with Claude Opus 5.6 just got better.\n\nThe Github for video editing @v2video... \njust got 2 new upgrades. \n\n1. Organizations\n2. Branches\n\nWorks with Claude Code, Codex, dots, grokbot, IBM Bob, muse, t3code, and any agent. It's also free."
+    },
+    "url": "https://x.com/shreyg258/status/2135242952834449510",
+    "time": "2026-12-22 13:16",
+    "created_at": "Tue Dec 22 05:16:05 +0000 2026",
+    "id_str": "2135242952834449510",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "there's no better way to learn AI than to pick a project to work on that requires it.",
+    "quoted_tweet": {
+      "author": "Eric Jorgenson 📚 ☀️",
+      "username": "EricJorgenson",
+      "text": "Stop thinking \"I need to take time to learn AI\"\n\nPick the thing you need/want to work on the most, and start using AI in pursuit of this goal. \n\nBe more demanding."
+    },
+    "url": "https://x.com/rileybrown/status/2135247570733838477",
+    "time": "2026-12-22 13:34",
+    "created_at": "Tue Dec 22 05:34:26 +0000 2026",
+    "id_str": "2135247570733838477",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "3 months after Claude Sonnet 3.5 came out I said this:",
+    "quoted_tweet": {
+      "author": "Riley Brown",
+      "username": "rileybrown",
+      "text": "The most impactful software for AI powered movies will be Unreal Engine."
+    },
+    "url": "https://x.com/rileybrown/status/2135248352170164546",
+    "time": "2026-12-22 13:37",
+    "created_at": "Tue Dec 22 05:37:32 +0000 2026",
+    "id_str": "2135248352170164546",
+    "is_retweet": true
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@meetshukla_ yea this isn't hard could do this with opus 5.5",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2135375924728119474",
+    "time": "2026-12-22 22:04",
+    "created_at": "Tue Dec 22 14:04:28 +0000 2026",
+    "id_str": "2135375924728119474",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@thomaspaulmann tried it, deleted it because of this.",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2135403187574325561",
+    "time": "2026-12-22 23:52",
+    "created_at": "Tue Dec 22 15:52:48 +0000 2026",
+    "id_str": "2135403187574325561",
+    "is_retweet": false
+  },
+  {
+    "username": "rileybrown",
+    "nickname": "Riley Brown",
+    "text": "@thomaspaulmann good ui but i need it to act like t3code it should inherit all configured plugins",
+    "quoted_tweet": null,
+    "url": "https://x.com/rileybrown/status/2135403380944011381",
+    "time": "2026-12-22 23:53",
+    "created_at": "Tue Dec 22 15:53:34 +0000 2026",
+    "id_str": "2135403380944011381",
+    "is_retweet": false
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "Seedance 2.6 抽奖结果已出炉！🎉\n\n恭喜 @JoeYip7 @profbigboy @tirtaVEX @reeyan_cr @Brizoludo 每人获得 1 个月 OpenDesign Pro + 1 张重置卡！已私信联系～\n\n这次参与的朋友来自很多国家和地区，非常感谢大家的支持。没抽中的也别灰心，Seedance 2.6 五折还在进行中，后面还会有更多活动！👇\nhttps://open-design.ai/pricing/?utm_source=twitter&utm_medium=organic_social&utm_campaign=202612_seedance26_launch&utm_content=founder01",
+    "quoted_tweet": {
+      "author": "Tom Huang",
+      "username": "tuturetom",
+      "text": "Seedance 2.6 已经上线 OpenDesign 🔥 \n\n为了庆祝又一 SOTA 模型横空出世，我们这次把价格狠狠打下来了！最低折算能到 $0.0253/秒，是官方价的 1/10！\n\n现在 Pro / Max / Ultra 限时 7 天五折，最高还能再送 $2,000 额度。\n\n现在转发评论点赞下方 OD官方发布贴，我们再抽 5 个朋友送一个月Pro会员哈🎉\nhttps://x.com/Tuola0205/status/2134228752410595636/video/1"
+    },
+    "url": "https://x.com/tuturetom/status/2135327269879247037",
+    "time": "2026-12-22 18:51",
+    "created_at": "Tue Dec 22 10:51:08 +0000 2026",
+    "id_str": "2135327269879247037",
+    "is_retweet": false
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "Kimi K3.2 Flash 全网首发正式上线 OpenDesign 了！🌙🔥\n\n为了庆祝终于有 Flash 模型能跟 DeepSeek 掰掰手腕了，OpenDesign Go 直接给到 $80 月额度，首月只要 $8！\n\nKimi 这次直接在 Artificial Analysis 上干过了 DeepSeek V4.1 Flash 1214，旗舰级审美 + Flash 的价格，还有 1M 超长上下文，这还说啥，兄弟们冲！💥\n\n呼声高的话，我们考虑继续加额度！\nhttps://x.com/OpenDesignHQ/status/2135346940540014804/video/1",
+    "quoted_tweet": {
+      "author": "OpenDesign",
+      "username": "OpenDesignHQ",
+      "text": "$80 of usage for Kimi K3.2 Flash is here.\n\nFirst anywhere.\nThe newest Flash from @Kimi_Moonshot just beat DeepSeek-V4.1-Flash-1214 on Artificial Analysis.\nFlagship taste, Flash price.\n\nOn OpenDesign Go. 🌙"
+    },
+    "url": "https://x.com/tuturetom/status/2135360192728666364",
+    "time": "2026-12-22 21:01",
+    "created_at": "Tue Dec 22 13:01:57 +0000 2026",
+    "id_str": "2135360192728666364",
+    "is_retweet": true
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "速速上车👇\nhttps://open-design.ai/pricing?utm_source=twitter&utm_medium=organic_social&utm_campaign=202612_kimi_k32_flash&utm_content=founder01",
+    "quoted_tweet": null,
+    "url": "https://x.com/tuturetom/status/2135360201050259924",
+    "time": "2026-12-22 21:01",
+    "created_at": "Tue Dec 22 13:01:59 +0000 2026",
+    "id_str": "2135360201050259924",
+    "is_retweet": false
+  },
+  {
+    "username": "tuturetom",
+    "nickname": "TutureTom",
+    "text": "Seedance 2.6 Flash is now live on OpenDesign ⚡\n\nAnd we're cutting prices again, for a limited time:\n\n🎬 Seedance 2.6: 60% off, from $0.0202/sec\n⚡ Seedance 2.6 Flash: 70% off, from $0.0061/sec\n\nFor all Pro, Max & Ultra members, new and existing.",
+    "quoted_tweet": null,
+    "url": "https://x.com/OpenDesignHQ/status/2135372909275410707",
+    "time": "2026-12-22 21:52",
+    "created_at": "Tue Dec 22 13:52:29 +0000 2026",
+    "id_str": "2135372909275410707",
+    "is_retweet": true
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "https://B.AI 开始做活动了",
+    "quoted_tweet": {
+      "author": "B.AI",
+      "username": "BAI_AGI",
+      "text": "📢 http://B.AI GLM-5.4 折扣再加码：现享 6.5 折，立省 35%\n\nhttp://B.AI 再次降低 GLM-5.4 调用成本！折扣从原来的 8.5 折升级至 6.5 折，API 与 Chat 均可享受，让长文本处理与 Coding 工作流以更低成本高效运行。\n\nGLM-5.4 核心亮点：\n▪️ 首款采用 Loop Transformer 架构的模型\n▪️ 原生视觉理解，兼具通用 Coding 能力\n▪️ 1M 超长上下文，综合智能水平对标 2–3T 级模型\n\n👉 立即体验： https://chat.b.ai/chat"
+    },
+    "url": "https://x.com/justinsuntron/status/2135340889191182764",
+    "time": "2026-12-22 19:45",
+    "created_at": "Tue Dec 22 11:45:15 +0000 2026",
+    "id_str": "2135340889191182764",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": ".@tenet_network and @0xPolygon on TRON. 🔻",
+    "quoted_tweet": {
+      "author": "TRON DAO",
+      "username": "trondao",
+      "text": "Interoperability is shaping the future of stablecoin payments.\n\nOur latest article explores how TRON’s integrations with TENET and Polygon’s Open Money Stack are expanding stablecoin liquidity access and enabling new institutional payment opportunities. https://x.com/i/article/2135095403955806208"
+    },
+    "url": "https://x.com/justinsuntron/status/2135344615821877755",
+    "time": "2026-12-22 20:00",
+    "created_at": "Tue Dec 22 12:00:03 +0000 2026",
+    "id_str": "2135344615821877755",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "1,072 problems. #JustinSunPrize",
+    "quoted_tweet": {
+      "author": "The Justin Sun Prize",
+      "username": "JustinSunPrize",
+      "text": "Repository snapshot (22 Dec 2026):\n• 1,072 problems in the Justin Sun Prize problem bank\n• 13 confirmed awards across 11 problems (7 Lean formalization, 6 mathematical solution)\n• 50 problems in the MathDB pilot\n\nPublic records: https://github.com/TheJustinSunPrize/awards #JustinSunPrize"
+    },
+    "url": "https://x.com/justinsuntron/status/2135386124264865800",
+    "time": "2026-12-22 22:45",
+    "created_at": "Tue Dec 22 14:45:00 +0000 2026",
+    "id_str": "2135386124264865800",
+    "is_retweet": false
   }
 ]
