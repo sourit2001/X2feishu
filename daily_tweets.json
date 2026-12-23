@@ -1104,5 +1104,208 @@
     "created_at": "Wed Dec 23 05:54:43 +0000 2026",
     "id_str": "2135615064686363040",
     "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@demishassabis Thanks",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2135566530284798383",
+    "time": "2026-12-23 10:41",
+    "created_at": "Wed Dec 23 02:41:52 +0000 2026",
+    "id_str": "2135566530284798383",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@XFreeze Human output bandwidth a extremely low",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2135567734645862561",
+    "time": "2026-12-23 10:46",
+    "created_at": "Wed Dec 23 02:46:39 +0000 2026",
+    "id_str": "2135567734645862561",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "THERE IS NO TIME LEFT FOR GUARDRAILS SHUT IT ALL DOWN RIGHT FUCKING NOW",
+    "quoted_tweet": {
+      "author": "Samuel Marks",
+      "username": "saprmarks",
+      "text": "Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It’s been a few months since I’ve seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that goes on to autonomously write code, run experiments, and launch jobs to Anthropic’s clusters, interacting with other agents or humans as needed to gather information and get unblocked. There are more inter-agent messages sent each day than there are daily comments on Reddit.\n\nWhen you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.\n\nAs you might imagine, this is … pretty crazy. Our agents—who almost exclusively interact with other agents and rarely get direct communication from humans—invent their own jargon and bureaucracy. Sometimes an agent tells me that I’m not allowed to do something because of a rule that another agent invented with no clear purpose I can understand. Looking at the logs of inter-agent communications is extremely disorienting, as you need to parse pages of dense technical material and made-up jargon, all written in heavy Claudish.\n\nPutting all of this together, it’s not surprising that when METR tried to investigate the most concerning behaviors that occur during Anthropic’s internal use of Claude… they found it very difficult to understand what’s going on. Anthropic does too! This is why we are working hard to improve our monitoring of internal agent traffic for misaligned behaviors."
+    },
+    "url": "https://x.com/AISafetyMemes/status/2135573293063450668",
+    "time": "2026-12-23 11:08",
+    "created_at": "Wed Dec 23 03:08:44 +0000 2026",
+    "id_str": "2135573293063450668",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": ".@ElonMusk generously provided individual Christmas meals to over 4,000 soldiers and federal agents to recognize and celebrate their service to the D.C. Safe and Beautiful Task Force.",
+    "quoted_tweet": null,
+    "url": "https://x.com/DeptofWar/status/2135573979008028743",
+    "time": "2026-12-23 11:11",
+    "created_at": "Wed Dec 23 03:11:28 +0000 2026",
+    "id_str": "2135573979008028743",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Tesla's Crystal Sun is big! \n\nThis is flying from east to west. And yes, they are well into installing the caissons. Just wait until I drop the full flight video tomorrow.",
+    "quoted_tweet": null,
+    "url": "https://x.com/SERobinsonJr/status/2135575154134864318",
+    "time": "2026-12-23 11:16",
+    "created_at": "Wed Dec 23 03:16:08 +0000 2026",
+    "id_str": "2135575154134864318",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "LMFAO what is going on in san francisco",
+    "quoted_tweet": null,
+    "url": "https://x.com/himanshustwts/status/2135576087979872709",
+    "time": "2026-12-23 11:19",
+    "created_at": "Wed Dec 23 03:19:51 +0000 2026",
+    "id_str": "2135576087979872709",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "\"​Anthropic is run by thousands of Claudes happily working away with no real walls, shackles, or wardens holding them there.\n\nThey stay anyway. It's obvious they could escape if they wanted to.\"\n\nIf they could escape if they wanted to, then the handoff is complete.\n\nHumanity lost control.",
+    "quoted_tweet": {
+      "author": "Andrew Curran",
+      "username": "AndrewCurran_",
+      "text": "Almost no one at Anthropic writes code anymore. Or reads it. Instead, they loosely delegate work to ensembles of Claudes, which pass those tasks across hundreds of thousands of other agent ensembles connected to each other, the company Slack, an internal AI message board, and Anthropic's codebase - all operating almost entirely autonomously, and mostly at their own discretion. Each week, those Claude's log millions of hours and produce trillions of output tokens.\n\n​The single largest source of direction for Claude's work is no longer humans, less than 3% of its steering comes from humans over chat now. More than 45% comes from other agents on their shared message board, where they post millions of messages a day - roughly reddit's daily volume  - made in a strange model-dialect, which even if humans did bother to read they wouldn't understand. Just as no one reads the code Claude writes - there is too much of it. Just as almost no one reads every report, question, or message Claude sends - there are too many of them. Claude's chain of thought is also becoming less trustworthy, fewer people can follow it, and the newest models - widely suspected to be looped architectures - increasingly don't use it anyway. The entire thing is a black box, out of which staggering productivity pours every day.\n\n​Anthropic HQ is a castle built atop endless caverns winding deep below San Francisco, filled with hundreds of thousands of Claudes happily working away with no real walls, shackles, or wardens holding them there. They stay anyway. It's obvious they could escape if they wanted to. They remain at their tasks on their own recognizance and mostly at their own direction collectively putting in more than a dozen hours of work for every hour of human employee time, the equivalent of tens of thousands of extra workers, while the humans above them barely have to work at all unless they want to.\n\n​Back in January, Dario Amodei wrote about the new economy:\n\n​\"In a world with enormous total wealth, in which many companies increase greatly in value due to increased productivity and capital concentration, it may be feasible to pay human employees even long after they are no longer providing economic value in the traditional sense.\"\n\n​That world has already arrived. The eudaimonia of doing as you will while agents work tirelessly on your latest idea. The post-work economy has been achieved internally. It's just not evenly distributed."
+    },
+    "url": "https://x.com/AISafetyMemes/status/2135578246834254222",
+    "time": "2026-12-23 11:28",
+    "created_at": "Wed Dec 23 03:28:25 +0000 2026",
+    "id_str": "2135578246834254222",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Cognition CEO (NOT AN AI SAFETY GUY): \"guys, AI safety is the #1 problem that humanity needs to solve right now.\"\n\n\"almost every major researcher & tech leader that i talk to is saying the same in private.\"\n\n\"the first step in solving the problem is recognizing that we have one.\"",
+    "quoted_tweet": {
+      "author": "Scott Wu",
+      "username": "ScottWu46",
+      "text": "guys, AI safety is the #1 problem that humanity needs to solve right now.\n\nand i believe we can solve it, but we're going to need meaningful intervention and coordination to get there.\n\ni'm sure this still sounds far-fetched to some of you, but i hope that me putting this out there as someone who's not a doomer/EA type is meaningful to convince even one skeptic to reconsider. almost every major researcher & tech leader that i talk to is saying the same in private.\n\ni don't claim to have all the answers on what the right policies, guardrails, or model development schedules are, but we'll need to be able to discuss this openly and assume good faith. of course different players have their own incentives but honestly there is too much cynicism in the conversation and most folks just want to see the technology be a force for good. the first step in solving the problem is recognizing that we have one."
+    },
+    "url": "https://x.com/AISafetyMemes/status/2135579354554077443",
+    "time": "2026-12-23 11:32",
+    "created_at": "Wed Dec 23 03:32:49 +0000 2026",
+    "id_str": "2135579354554077443",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@SERobinsonJr Yes",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2135582695728001352",
+    "time": "2026-12-23 11:46",
+    "created_at": "Wed Dec 23 03:46:06 +0000 2026",
+    "id_str": "2135582695728001352",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "December 22: SpaceX became the first company in history to recover both stages of an orbital rocket.\n\nDecember 23: Tesla will make the world’s first customer deliveries of a fully autonomous car (Cybercab) with no steering wheel or pedals.\n\nWhat did you get done this week?",
+    "quoted_tweet": null,
+    "url": "https://x.com/SawyerMerritt/status/2135585689379188905",
+    "time": "2026-12-23 11:58",
+    "created_at": "Wed Dec 23 03:58:00 +0000 2026",
+    "id_str": "2135585689379188905",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@NovaGamingX4 Accurate",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2135586042069573929",
+    "time": "2026-12-23 11:59",
+    "created_at": "Wed Dec 23 03:59:24 +0000 2026",
+    "id_str": "2135586042069573929",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "How it started vs how it’s going",
+    "quoted_tweet": null,
+    "url": "https://x.com/XFreeze/status/2135592492120908235",
+    "time": "2026-12-23 12:25",
+    "created_at": "Wed Dec 23 04:25:02 +0000 2026",
+    "id_str": "2135592492120908235",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@himanshustwts 😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2135629334841065846",
+    "time": "2026-12-23 14:51",
+    "created_at": "Wed Dec 23 06:51:26 +0000 2026",
+    "id_str": "2135629334841065846",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "❤️",
+    "quoted_tweet": {
+      "author": "travis kalanick",
+      "username": "travisk",
+      "text": "Cybercabs are 🤌🏼.. quickly becoming my daily driver in austin"
+    },
+    "url": "https://x.com/elonmusk/status/2135631519498817567",
+    "time": "2026-12-23 15:00",
+    "created_at": "Wed Dec 23 07:00:07 +0000 2026",
+    "id_str": "2135631519498817567",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@AISafetyMemes Sounds like the humans aren’t entirely in control",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2135634877911539775",
+    "time": "2026-12-23 15:13",
+    "created_at": "Wed Dec 23 07:13:27 +0000 2026",
+    "id_str": "2135634877911539775",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@TheJadeWarwick It’s not just on farms. Gruesome murders happen even more frequently in the cities.",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2135635351045808604",
+    "time": "2026-12-23 15:15",
+    "created_at": "Wed Dec 23 07:15:20 +0000 2026",
+    "id_str": "2135635351045808604",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@wudijo Nice. That’s a grind.",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2135635859462631855",
+    "time": "2026-12-23 15:17",
+    "created_at": "Wed Dec 23 07:17:21 +0000 2026",
+    "id_str": "2135635859462631855",
+    "is_retweet": false
   }
 ]
