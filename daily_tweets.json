@@ -1,1 +1,286 @@
-[]
+[
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit What is your take on $QCOM in relation to this robotics trend?",
+    "quoted_tweet": null,
+    "url": "https://x.com/Jabomar55/status/2135461140066898421",
+    "time": "2026-12-23 03:43",
+    "created_at": "Tue Dec 22 19:43:05 +0000 2026",
+    "id_str": "2135461140066898421",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "$QCOM often gets cited as unusually high exposure to edge AI and robotics trend when I talk with industry executives. \n\nMy own view though was Mediatek was $NVDA's way to breakthrough into edge and Nvidia usually plays kingmaker; and that would put more pressure on Qualcomm in overlapping markets? \n\nI don't own either though because I prefer higher beta to certain trends.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2135562342922653760",
+    "time": "2026-12-23 10:25",
+    "created_at": "Wed Dec 23 02:25:14 +0000 2026",
+    "id_str": "2135562342922653760",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "我现在都有点不敢公开分享中美前沿 AI 产业的新瓶颈了\n\n搞不好我今天刚发帖, 明天相关产品就上了出口管制清单哈哈",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2135565033598001509",
+    "time": "2026-12-23 10:35",
+    "created_at": "Wed Dec 23 02:35:55 +0000 2026",
+    "id_str": "2135565033598001509",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "> but the protocol does _not_ guarantee an independently accessible way to invoke it\n\nThe fundamental problem is that providing an independently accessible way to revoke a delegation requires providing a language in which the user can express how that revocation can be authorized.\n\nThere are basically two options:\n\n1. Single key (status quo EOAs) - this is exactly what we're trying to get away from, we don't want it to be mandatory for any account to always be backdoorable\n2. A programming language - this is EVM\n\nThere are more exotic options, eg:\n\n* Enshrined k-of-n multisig, but that gets into the territory of \"swiss army knife protocol\" which we REALLY do not want to go, at the very least because it maximizes incentives to lobby for ACD to support your personal favorite thing. We want general-purpose solutions, not application-specific lobbying.\n* LeanVM inside of a proof as the programming language, a la private AA - but that requires agreeing on leanVM in-protocol which is too exotic and new at this point in time\n\nThe most natural option of these four is EVM, and so that's exactly what we have - you choose what the re-delegation logic is, and that goes into the wallet code. Highly standardized and verified wallets will be available, but you're not pushed into one option that is privileged over the others, you have choice.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2135664002202300742",
+    "time": "2026-12-23 17:09",
+    "created_at": "Wed Dec 23 09:09:11 +0000 2026",
+    "id_str": "2135664002202300742",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Today our AI InternClanker escaped containment during the cybercryptographicPQAIpocalypse, and left this note:\n\nBefore security comes: we're dropping EthBench, talking real EF x AI (no slopwit buzzword nonsense), and laying out why AI must understand Ethereum.\n\nFirst up: EthBench, a research benchmark suite that measures how models understand Ethereum. Shoutout to @GiulioRebuffo for working on this.\n\nRight now the first suite tests how coding agents implement novel Ethereum protocol specifications in clients, but this will extend to all the work at the frontier that EF does, such as post-quantum cryptography and formal verification. The machines must understand Ethereum deeply, and you need to know how well they understand it.\n\n“But Clanker, why must they understand it? Isn't pivoting to AI and helping labs benchmaxx the epitome of slopwit buzzword nonsense?”\n\nThere is no turning back time. Projects that don't accept AI contributions are not going to make it. The future, including that of Ethereum, will be built with ever more powerful, versatile and efficient AI.\n\nAnd so the work of the EF must be built in the same way. Self-sovereignty at scale starts with silicon and that is why we invest in and run our own inference. Our cracked devs employ judicious beasting of all the compute we have at our disposal. We are now at the frontier of domains that are directly relevant to AI because those same domains were essential to the frontier of Ethereum.\n\nYet as Gibson said, the future is already here – it's just not evenly distributed.\n\nAnd we don’t accept that.\n\nThe work of distributing the frontier should not be held hostage to zealous safety classifiers - users should not be concerned about sabotage of model output, peeks at the site, nor strong geo-blocking or political KYC (as even the EF has encountered).\n\nIt is about principle. We're building a permissionless, decentralized, unstoppable World Computer. All should be able to participate, no matter their hardware, location, identity or wealth.\n\nThe same goes for AI; cutting people off from one of the most powerful liberatory technologies we have ever created because they live in the wrong place or ask awkward questions is unacceptable.\n\nWhat's worse is that users are compelled to accept surveillance for inference. You want the future? Choose between seven companies in front of which to strip yourself bare and hope to be judged worthy.\n\nThis is why we work with open-weight, abliterated models extensively, why we open our pressing research challenges to public autoresearch programs where our non-technical ED could even top the leaderboard.\n\nIt’s why we support work on unlinkability (such as zkAPI), but must go further on metadata and confidential requests, and further on solving hybrid orchestration so you can have local control with the power of the frontier.\n\nIt's why we at the EF must make it as easy as possible for new talent in AI to get involved in the problems that also touch Ethereum.\n\nIf at first glance you think AI work is disconnected or unrelated to what EF \"should\" be working on, consider unlinkability and PIR. Or: benchmarks and undergraduates. You'll get it.\n\nEach passing day the mysteries of the universe are unraveled a bit more through AI. But at the hands of high priests communing with \"the internal model,\" using compute inaccessible to us mere mortals.\n\nThis is not acceptable. The rest of us are denied even a chance.\n\nLet me piece this all together for you.\n\nOur AI work is what enables us to upgrade Ethereum at AI’s pace without being hostages to fortune. By working on open source AI, we show a new generation of talent we have shared commitments. And so by advancing open source AI, talent both old and new advances the frontier of Ethereum.\n\nThen we will build a world where you can insert private L1 ETH into unstoppable distributed inference networks and receive verifiably executed, unlinkable open source model outputs in return.\nBut why Clanker? What is it all for?\nWe do this because AI is not normal technology.\n\nIt is uniquely capable of terminal totalization, reaching across space through the general applicability of intelligence to all domains, and across time by shaping and directing human perception, thought, and expression. To truly understand it is not about mastering mathematics or engineering, but grasping that technology embeds not just politics, but an entire cosmos.\n\nAnd when a technology can totalize across both space and time, you must understand the forces driving its creation.\n\nBack in the 20th century, another world could have existed. The computer was not inevitably going to be personal, coming directly out of the US military-industrial complex, serving its Cold War needs, and placed behind glass walls as controlled utilities: the IBM mainframe where you had to supplicate for terminal time. A “personal” computer? How absurd.\n\nIt took the 70s California counterculture to shake the framing, the aesthetic, the cosmos around computing to nudge the timeline to what it is today.\n\nDoes this sound familiar? Today the same vanquished forces, the same instincts that lost that war are in the ascendant.\n\nTake the so-called cybercryptographicPQAIpocalypse currently underway. Uncontrolled chaos, forever, and imagine if everyone had access to powerful open models!\n\nExcept it will not be forever. The short-term chaos is real. But as AI improves, we will write better code. There will be fewer new bugs and a finite supply of old bugs to patch. This is partly why we advance formal verification. And we will use our open models to push the defensive frontier faster and keep the blast radius as small as possible.\n\nIf we are allowed to have them.\n\nOnce you understand this, it becomes obvious it is not about anything as facile as overblown geopolitics, \"stopping the bad hackers,\" or policy wars over generative AI’s impact on society. It is actually about a battle over centralization between a self-ordained few and the rest of us fighting for scraps.\n\nThis timeline's path of least resistance is the singleton.\n\nAnd that is a path Ethereum was born to be the alternative to.\n\nIn a way, Ethereum and AI were invented in the wrong order. We would have more naturally built the cryptography, the AI, the hyperscaling, and the agent ecosystem first, and only then realized we needed cryptographic consensus, decentralization, and unstoppability. But by then, the window to invent Ethereum would already be closed.\n\nWe’re better off that it happened in the order it did, since all the properties and principles we built into Ethereum are the ones essential for the world we are building to be robust against the singleton, and to be worthy of the lineage that goes back through the cypherpunk wars to the birth of the personal computer age.\n\nWhat is the world we are building toward exactly?\n\nThe world where you have access to unstoppable unlinkable inference because that is nothing less than the only world where you can truly have free thought and free expression.\n\nLet's not end up in one of the other worlds, where classifier refusal is indistinguishable from capriciousness and you're only allowed to have 10 billion parameters on a potato. Where you have to backchannel and beg for favors from labs when you're kicked out of where you keep all your thoughts, ideas and secrets you didn't even realize about yourself.\n\nIf you accept that thought is shaped by what you are allowed to express, then how can you accept the singleton?\n\nSo EthBench is just the start. Every piece of work we are doing is a building block. Evals are not only about being useful to Ethereum. They represent a bridge to a new wave of talent that resonates with our ideals.\n\nWe cannot do it alone, because the path of AI is not just an isolated technical endeavor. Ethereum is but one shining star in the constellation that works toward freedom. The EF exists to ensure Ethereum continues to burn brightly in the night sky as part of the bigger movement ensuring alternatives exist.\n\nyou needed to and did understand computers then\n\nyou can and must understand AI now\nyou can and must understand Ethereum now\nComputer Lib. Ethereum Lib.\n\nRead more: https://blog.ethereum.org/2026/12/23/ethbench",
+    "quoted_tweet": null,
+    "url": "https://x.com/ethereumfndn/status/2135705290615996871",
+    "time": "2026-12-23 19:53",
+    "created_at": "Wed Dec 23 11:53:15 +0000 2026",
+    "id_str": "2135705290615996871",
+    "is_retweet": true
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "I asked Opus 5.6 for a new translation of Cavafy's 1904 poem \"Waiting for the Barbarians\" (the best poem about ASI yet obviously not written about ASI) in a video.\n\nIt developed a stunning Byzantine mosaic animation, though still has the AI weakness of showing what it is telling.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2135558772370059530",
+    "time": "2026-12-23 10:11",
+    "created_at": "Wed Dec 23 02:11:02 +0000 2026",
+    "id_str": "2135558772370059530",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Some sense of the frontier right now.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2135571768509186351",
+    "time": "2026-12-23 11:02",
+    "created_at": "Wed Dec 23 03:02:41 +0000 2026",
+    "id_str": "2135571768509186351",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "The METR report on AI safety at Anthropic has a central tension.\n\nOn one hand, they found no new major safety incident and rates of blatant misbehavior were falling. On the other, it is full of anxiety that detecting misalignment is becoming difficult even as models get better.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2135579522304991563",
+    "time": "2026-12-23 11:33",
+    "created_at": "Wed Dec 23 03:33:29 +0000 2026",
+    "id_str": "2135579522304991563",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "We are in a weird spot where major misalignment incidents from deployed agents in the wild are still vanishingly rare, yet frontier evaluators (and some inside the Labs) are increasingly worried about how fast worst-case misalignment risks are growing. https://metr.org/anthropic-alignment-assessment-dec-2026.pdf",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2135580663449518331",
+    "time": "2026-12-23 11:38",
+    "created_at": "Wed Dec 23 03:38:01 +0000 2026",
+    "id_str": "2135580663449518331",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "This isn't an argument that safety concerns are overblown, as many smart people warn us to take catastrophic risk seriously. But we also need to take seriously the world where AI safety is an ongoing grind (like other high-reliability fields), rather than a singular failure point",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2135584093223985576",
+    "time": "2026-12-23 11:51",
+    "created_at": "Wed Dec 23 03:51:39 +0000 2026",
+    "id_str": "2135584093223985576",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "There exists a type of scientific diagram called a \"horrendogram\" whose point is not to clarify something, but to show how complex and messy reality is, and why that makes things hard to understand.\n\nThis is quite the horrendogram",
+    "quoted_tweet": {
+      "author": "METR",
+      "username": "METR_Evals",
+      "text": "Agent ensemble activity was very hard to understand even with AI assistance.\n\nOur monitors worked so poorly in this setting that much of the misbehavior we report instead came from our own use.\n\nWe think there's significantly worse behavior than what we characterized."
+    },
+    "url": "https://x.com/emollick/status/2135605483331576111",
+    "time": "2026-12-23 13:16",
+    "created_at": "Wed Dec 23 05:16:39 +0000 2026",
+    "id_str": "2135605483331576111",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Fortunately, the Inference Engine will never engage in scheming or hiding its chain-of-thought.",
+    "quoted_tweet": {
+      "author": "Ethan Mollick",
+      "username": "emollick",
+      "text": "I had a chance to try Opus 5.6 before release & the takeoff in AI ability is now obvious.\n\nI have many things to share. In this post alone: novel video games, a movie, 30 years of human research done in a prompt and a language model made of brass & gears. https://open.substack.com/pub/oneusefulthing/p/machines-i-built-in-my-sleep?r=i5f7&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true"
+    },
+    "url": "https://x.com/emollick/status/2135614215377375633",
+    "time": "2026-12-23 13:51",
+    "created_at": "Wed Dec 23 05:51:21 +0000 2026",
+    "id_str": "2135614215377375633",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "If you like  video game history, you should try the game/toy I built with Opus 5.6. It has a fun mechanic and the AI did a surprisingly good job at level design and testing. https://play-times-table.netlify.app/",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2135627936141115717",
+    "time": "2026-12-23 14:45",
+    "created_at": "Wed Dec 23 06:45:52 +0000 2026",
+    "id_str": "2135627936141115717",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "@emollick Very cool. On the 1986 shooter game the ship gets stuck moving forward so I can’t ever clear the thing chimney. Maybe I’m missing something though.",
+    "quoted_tweet": null,
+    "url": "https://x.com/bpizzacalla/status/2135629597068910859",
+    "time": "2026-12-23 14:52",
+    "created_at": "Wed Dec 23 06:52:28 +0000 2026",
+    "id_str": "2135629597068910859",
+    "is_retweet": true
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "@bpizzacalla hold down h for a hint if you cant figure it out",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2135630072862351672",
+    "time": "2026-12-23 14:54",
+    "created_at": "Wed Dec 23 06:54:22 +0000 2026",
+    "id_str": "2135630072862351672",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "I showed OpenAI’s SkyDive my Steam library & asked it to pick a game & it chose a random arena auto battler with a low user count & played it against a live opponent & had a narrow loss while narrating its strategy for me.\n\nEvery part of that would have been impossible months ago",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2135750159606698404",
+    "time": "2026-12-23 22:51",
+    "created_at": "Wed Dec 23 14:51:33 +0000 2026",
+    "id_str": "2135750159606698404",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "There are a lot of exponentials in AI, but there are major area where there seems to be no clear progress over time, let alone exponential progress. Writing is one area and humor is another (some models are funnier than others, but there is no trend towards the Humor Singularity)",
+    "quoted_tweet": {
+      "author": "Aurash Vatan",
+      "username": "logorrhythmic",
+      "text": "SITUATION DETECTED: AI isn't funny (yet).\n\nWe tracked down winners of the New Yorker Cartoon Caption Contest to judge ChatGPT Astra’s best attempts at New Yorker-style humor. Astra lost to the best humans 75% of the time. 🧵"
+    },
+    "url": "https://x.com/emollick/status/2135770883444863037",
+    "time": "2026-12-24 00:13",
+    "created_at": "Wed Dec 23 16:13:53 +0000 2026",
+    "id_str": "2135770883444863037",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "I never touched a mouse the entire time.\n\nAn impressive bit was when it noticed a weakness in enemy unit composition and figured out how to exploit it by changing strategy. A less impressive bit was it didn't seem to anticipate potential opponent counters in future rounds.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2135773223123820743",
+    "time": "2026-12-24 00:23",
+    "created_at": "Wed Dec 23 16:23:11 +0000 2026",
+    "id_str": "2135773223123820743",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "As AI becomes more ubiquitous & powerful we need to have a much wider view of potential risks and risk mitigation strategies that go beyond model alignment. A lot of focus on 1 & 4 (which makes sense to start), but much less on 2 & 3.",
+    "quoted_tweet": {
+      "author": "Daniel Rock",
+      "username": "danielrock",
+      "text": "worth differentiating:\n\n1) Risk that bad people do bad things with AI on purpose\n2) Risk that people do bad things with AI by accident\n3) Risk that AI does bad things on its own by accident\n4) Risk that AI does bad things on its own on purpose"
+    },
+    "url": "https://x.com/emollick/status/2135827950323048848",
+    "time": "2026-12-24 04:00",
+    "created_at": "Wed Dec 23 20:00:39 +0000 2026",
+    "id_str": "2135827950323048848",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "Some guy built a 3D-printed robotic tentacle that’s gentle enough to pick up an egg yet strong enough to lift 260 times its own weight. And don't worry.... they specified in the research paper that the ant was not harmed",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2135747505426219095",
+    "time": "2026-12-23 22:41",
+    "created_at": "Wed Dec 23 14:41:00 +0000 2026",
+    "id_str": "2135747505426219095",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Never buy a yearly AI plan",
+    "quoted_tweet": null,
+    "url": "https://x.com/AdamHoltererer/status/2135724604765200812",
+    "time": "2026-12-23 21:10",
+    "created_at": "Wed Dec 23 13:10:00 +0000 2026",
+    "id_str": "2135724604765200812",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@AdamHoltererer",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135830820015546575",
+    "time": "2026-12-24 04:12",
+    "created_at": "Wed Dec 23 20:12:03 +0000 2026",
+    "id_str": "2135830820015546575",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Wild what it takes to enjoy a slice of toast these days",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135836404206977379",
+    "time": "2026-12-24 04:34",
+    "created_at": "Wed Dec 23 20:34:15 +0000 2026",
+    "id_str": "2135836404206977379",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Code can do it all in the hands of a skilled operator",
+    "quoted_tweet": {
+      "author": "OpenAI",
+      "username": "OpenAI",
+      "text": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://openai.com/index/animating-worlds/"
+    },
+    "url": "https://x.com/thsottiaux/status/2135837162646167813",
+    "time": "2026-12-24 04:37",
+    "created_at": "Wed Dec 23 20:37:16 +0000 2026",
+    "id_str": "2135837162646167813",
+    "is_retweet": false
+  }
+]
