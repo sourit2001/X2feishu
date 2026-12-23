@@ -1002,5 +1002,179 @@
     "created_at": "Tue Dec 22 21:30:20 +0000 2026",
     "id_str": "2135488130396586192",
     "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Don't get too excited about the obfuscation protocol here:\n\n* It's galactic, see the \"2^2^2^2^42000\" number at the bottom\n* And even if you could super-optimize it, the specific primitive being built here is XiO, which can be turned into iO but only through complicated bootstrapping machinery that adds a lot of overhead (see https://vitalik.eth.limo/general/2026/06/29/obfuscation1.html )",
+    "quoted_tweet": {
+      "author": "Chris Peikert",
+      "username": "ChrisPeikert",
+      "text": "What?!? 🤯 This is WILD!!..."
+    },
+    "url": "https://x.com/VitalikButerin/status/2135524736793006571",
+    "time": "2026-12-23 07:55",
+    "created_at": "Tue Dec 22 23:55:48 +0000 2026",
+    "id_str": "2135524736793006571",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "肯尼亚KYC商人赚麻了",
+    "quoted_tweet": null,
+    "url": "https://x.com/retiredxu/status/2135233440266232184",
+    "time": "2026-12-22 12:38",
+    "created_at": "Tue Dec 22 04:38:17 +0000 2026",
+    "id_str": "2135233440266232184",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "Holy shit, Opus 5.6.\n\nI said \"make me feel the singularity\" and 3 hours later it handed me this. All code, even the sound.\n\nWatch it to the end.",
+    "quoted_tweet": null,
+    "url": "https://x.com/Avenoxai/status/2135303038168686971",
+    "time": "2026-12-22 17:14",
+    "created_at": "Tue Dec 22 09:14:50 +0000 2026",
+    "id_str": "2135303038168686971",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "这公司脑子有问题。你要是今天不能用了，完全可以不维护，用户一点点自己走掉。直接关了，无法打开，让所有用户瞬间下线，怎么想的？没有任何理由相信这个团队的任何产品。Dia 肯定也是垃圾结局。",
+    "quoted_tweet": null,
+    "url": "https://x.com/HanyangWang/status/2135390958422507619",
+    "time": "2026-12-22 23:04",
+    "created_at": "Tue Dec 22 15:04:12 +0000 2026",
+    "id_str": "2135390958422507619",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "挖个坟，k3.2 flash的雷霆大回复要负一大半责任",
+    "quoted_tweet": {
+      "author": "熊师傅还在 weight decay",
+      "username": "bigeagle_xd",
+      "text": "这班上得太累了，跟上学一样，每天都在雷霆大学习agent干了啥活……"
+    },
+    "url": "https://x.com/bigeagle_xd/status/2135396037468762484",
+    "time": "2026-12-22 23:24",
+    "created_at": "Tue Dec 22 15:24:23 +0000 2026",
+    "id_str": "2135396037468762484",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "明天下午，杨攀、橘子、歸藏和我，邀请了一些朋友来北京录 NextToken 年度盘点播客。\n\n有Mole 、Kaku 开发者  @HiTw93\n\n虚拟偶像 Yuri 的创造者汗青 @hq4ai \n\nWaytoAGI 社区发起人 AJ @AAAAAAAJtoy \n\n还有几个嘉宾可能不在 X 上，大家有什么想问的问题欢迎留言，也可以帮大家带个好，哈哈哈。\n\n计划录5 小时，剪辑好以后近期发。",
+    "quoted_tweet": {
+      "author": "向阳乔木",
+      "username": "vista8",
+      "text": "卡比和我现场看@HiTw93 演示一个AI coding新产品，太简洁丝滑了。\n\n期待上线。"
+    },
+    "url": "https://x.com/vista8/status/2135397362457870339",
+    "time": "2026-12-22 23:29",
+    "created_at": "Tue Dec 22 15:29:39 +0000 2026",
+    "id_str": "2135397362457870339",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@vista8 @HiTw93 @hq4ai @AAAAAAAJtoy 紧张了",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2135508342135308731",
+    "time": "2026-12-23 06:50",
+    "created_at": "Tue Dec 22 22:50:39 +0000 2026",
+    "id_str": "2135508342135308731",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@bigeagle_xd 模型应该越来越不思考才对\n明年加油",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2135508496443683322",
+    "time": "2026-12-23 06:51",
+    "created_at": "Tue Dec 22 22:51:16 +0000 2026",
+    "id_str": "2135508496443683322",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@retiredxu 谁能想到呢，肯尼亚不仅咖啡好，KYC也好",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2135508692502217180",
+    "time": "2026-12-23 06:52",
+    "created_at": "Tue Dec 22 22:52:02 +0000 2026",
+    "id_str": "2135508692502217180",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "当人生中很多原来重要的事情能被 AI 极大加速时，我们可能更要关注那些不能被 scale，不能被加速和压缩的东西，the Unscalable。未来的独特价值，可能就存在于这些不可加速之物当中。\nScale the things that save time. Spend time on the things that don't scale.\n加速那些可以被加速的事情，把时间留给那些无法被加速的事情。",
+    "quoted_tweet": {
+      "author": "Yusen DAI | 戴雨森",
+      "username": "yusen",
+      "text": "加速那些可以被加速的事情，把时间留给那些无法被加速的事情。 https://x.com/i/article/2135263831073120256"
+    },
+    "url": "https://x.com/oran_ge/status/2135546648331993259",
+    "time": "2026-12-23 09:22",
+    "created_at": "Wed Dec 23 01:22:52 +0000 2026",
+    "id_str": "2135546648331993259",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "也许大模型和厕纸一样\n只有 3% 实际有用\n但你得找到这 3%",
+    "quoted_tweet": {
+      "author": "shonu",
+      "username": "shonuudle",
+      "text": "What if big AI models are mostly a giant memorized encyclopedia wrapped around a tiny \"reasoning core\"?\n\nWe carved out ~97% of the MoE neurons from a 35B Qwen model (with zero retraining) just by finding which neurons actually help it think.\n\nSome weird stuff happened (1/6)"
+    },
+    "url": "https://x.com/oran_ge/status/2135547583988916578",
+    "time": "2026-12-23 09:26",
+    "created_at": "Wed Dec 23 01:26:35 +0000 2026",
+    "id_str": "2135547583988916578",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@yan5xu MCP 发展到了慢了一点 但时候到了",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2135548033580585198",
+    "time": "2026-12-23 09:28",
+    "created_at": "Wed Dec 23 01:28:22 +0000 2026",
+    "id_str": "2135548033580585198",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@Avenoxai crazy",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2135549120802967874",
+    "time": "2026-12-23 09:32",
+    "created_at": "Wed Dec 23 01:32:41 +0000 2026",
+    "id_str": "2135549120802967874",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@HanyangWang 信任崩塌",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2135553751813628289",
+    "time": "2026-12-23 09:51",
+    "created_at": "Wed Dec 23 01:51:05 +0000 2026",
+    "id_str": "2135553751813628289",
+    "is_retweet": false
   }
 ]
