@@ -1,1 +1,120 @@
-[]
+[
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "EF 发个 benchmark 测试模型写客户端的能力也要写个 manifesto 也是醉了。",
+    "quoted_tweet": {
+      "author": "Ethereum Foundation",
+      "username": "ethereumfndn",
+      "text": "Today our AI InternClanker escaped containment during the cybercryptographicPQAIpocalypse, and left this note:\n\nBefore security comes: we're dropping EthBench, talking real EF x AI (no slopwit buzzword nonsense), and laying out why AI must understand Ethereum.\n\nFirst up: EthBench, a research benchmark suite that measures how models understand Ethereum. Shoutout to @GiulioRebuffo for working on this.\n\nRight now the first suite tests how coding agents implement novel Ethereum protocol specifications in clients, but this will extend to all the work at the frontier that EF does, such as post-quantum cryptography and formal verification. The machines must understand Ethereum deeply, and you need to know how well they understand it.\n\n“But Clanker, why must they understand it? Isn't pivoting to AI and helping labs benchmaxx the epitome of slopwit buzzword nonsense?”\n\nThere is no turning back time. Projects that don't accept AI contributions are not going to make it. The future, including that of Ethereum, will be built with ever more powerful, versatile and efficient AI.\n\nAnd so the work of the EF must be built in the same way. Self-sovereignty at scale starts with silicon and that is why we invest in and run our own inference. Our cracked devs employ judicious beasting of all the compute we have at our disposal. We are now at the frontier of domains that are directly relevant to AI because those same domains were essential to the frontier of Ethereum.\n\nYet as Gibson said, the future is already here – it's just not evenly distributed.\n\nAnd we don’t accept that.\n\nThe work of distributing the frontier should not be held hostage to zealous safety classifiers - users should not be concerned about sabotage of model output, peeks at the site, nor strong geo-blocking or political KYC (as even the EF has encountered).\n\nIt is about principle. We're building a permissionless, decentralized, unstoppable World Computer. All should be able to participate, no matter their hardware, location, identity or wealth.\n\nThe same goes for AI; cutting people off from one of the most powerful liberatory technologies we have ever created because they live in the wrong place or ask awkward questions is unacceptable.\n\nWhat's worse is that users are compelled to accept surveillance for inference. You want the future? Choose between seven companies in front of which to strip yourself bare and hope to be judged worthy.\n\nThis is why we work with open-weight, abliterated models extensively, why we open our pressing research challenges to public autoresearch programs where our non-technical ED could even top the leaderboard.\n\nIt’s why we support work on unlinkability (such as zkAPI), but must go further on metadata and confidential requests, and further on solving hybrid orchestration so you can have local control with the power of the frontier.\n\nIt's why we at the EF must make it as easy as possible for new talent in AI to get involved in the problems that also touch Ethereum.\n\nIf at first glance you think AI work is disconnected or unrelated to what EF \"should\" be working on, consider unlinkability and PIR. Or: benchmarks and undergraduates. You'll get it.\n\nEach passing day the mysteries of the universe are unraveled a bit more through AI. But at the hands of high priests communing with \"the internal model,\" using compute inaccessible to us mere mortals.\n\nThis is not acceptable. The rest of us are denied even a chance.\n\nLet me piece this all together for you.\n\nOur AI work is what enables us to upgrade Ethereum at AI’s pace without being hostages to fortune. By working on open source AI, we show a new generation of talent we have shared commitments. And so by advancing open source AI, talent both old and new advances the frontier of Ethereum.\n\nThen we will build a world where you can insert private L1 ETH into unstoppable distributed inference networks and receive verifiably executed, unlinkable open source model outputs in return.\nBut why Clanker? What is it all for?\nWe do this because AI is not normal technology.\n\nIt is uniquely capable of terminal totalization, reaching across space through the general applicability of intelligence to all domains, and across time by shaping and directing human perception, thought, and expression. To truly understand it is not about mastering mathematics or engineering, but grasping that technology embeds not just politics, but an entire cosmos.\n\nAnd when a technology can totalize across both space and time, you must understand the forces driving its creation.\n\nBack in the 20th century, another world could have existed. The computer was not inevitably going to be personal, coming directly out of the US military-industrial complex, serving its Cold War needs, and placed behind glass walls as controlled utilities: the IBM mainframe where you had to supplicate for terminal time. A “personal” computer? How absurd.\n\nIt took the 70s California counterculture to shake the framing, the aesthetic, the cosmos around computing to nudge the timeline to what it is today.\n\nDoes this sound familiar? Today the same vanquished forces, the same instincts that lost that war are in the ascendant.\n\nTake the so-called cybercryptographicPQAIpocalypse currently underway. Uncontrolled chaos, forever, and imagine if everyone had access to powerful open models!\n\nExcept it will not be forever. The short-term chaos is real. But as AI improves, we will write better code. There will be fewer new bugs and a finite supply of old bugs to patch. This is partly why we advance formal verification. And we will use our open models to push the defensive frontier faster and keep the blast radius as small as possible.\n\nIf we are allowed to have them.\n\nOnce you understand this, it becomes obvious it is not about anything as facile as overblown geopolitics, \"stopping the bad hackers,\" or policy wars over generative AI’s impact on society. It is actually about a battle over centralization between a self-ordained few and the rest of us fighting for scraps.\n\nThis timeline's path of least resistance is the singleton.\n\nAnd that is a path Ethereum was born to be the alternative to.\n\nIn a way, Ethereum and AI were invented in the wrong order. We would have more naturally built the cryptography, the AI, the hyperscaling, and the agent ecosystem first, and only then realized we needed cryptographic consensus, decentralization, and unstoppability. But by then, the window to invent Ethereum would already be closed.\n\nWe’re better off that it happened in the order it did, since all the properties and principles we built into Ethereum are the ones essential for the world we are building to be robust against the singleton, and to be worthy of the lineage that goes back through the cypherpunk wars to the birth of the personal computer age.\n\nWhat is the world we are building toward exactly?\n\nThe world where you have access to unstoppable unlinkable inference because that is nothing less than the only world where you can truly have free thought and free expression.\n\nLet's not end up in one of the other worlds, where classifier refusal is indistinguishable from capriciousness and you're only allowed to have 10 billion parameters on a potato. Where you have to backchannel and beg for favors from labs when you're kicked out of where you keep all your thoughts, ideas and secrets you didn't even realize about yourself.\n\nIf you accept that thought is shaped by what you are allowed to express, then how can you accept the singleton?\n\nSo EthBench is just the start. Every piece of work we are doing is a building block. Evals are not only about being useful to Ethereum. They represent a bridge to a new wave of talent that resonates with our ideals.\n\nWe cannot do it alone, because the path of AI is not just an isolated technical endeavor. Ethereum is but one shining star in the constellation that works toward freedom. The EF exists to ensure Ethereum continues to burn brightly in the night sky as part of the bigger movement ensuring alternatives exist.\n\nyou needed to and did understand computers then\n\nyou can and must understand AI now\nyou can and must understand Ethereum now\nComputer Lib. Ethereum Lib.\n\nRead more: https://blog.ethereum.org/2026/12/23/ethbench"
+    },
+    "url": "https://x.com/zengjiajun_eth/status/2135785724200853994",
+    "time": "2026-12-24 01:12",
+    "created_at": "Wed Dec 23 17:12:52 +0000 2026",
+    "id_str": "2135785724200853994",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "family dog curled up by my side, baby sleeping on my arm, looking for posts that make me mad on x dot com the everything app so I can argue with strangers on the internet",
+    "quoted_tweet": null,
+    "url": "https://x.com/tracewoodgrains/status/2135842403231977481",
+    "time": "2026-12-24 04:58",
+    "created_at": "Wed Dec 23 20:58:05 +0000 2026",
+    "id_str": "2135842403231977481",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@VitalikButerin Enough of 宣言",
+    "quoted_tweet": null,
+    "url": "https://x.com/zengjiajun_eth/status/2135889701928055185",
+    "time": "2026-12-24 08:06",
+    "created_at": "Thu Dec 24 00:06:02 +0000 2026",
+    "id_str": "2135889701928055185",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@zengjiajun_eth 那可以等明年，明年的主题还没公布\n\n圣诞快乐！",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2135890432806781060",
+    "time": "2026-12-24 08:08",
+    "created_at": "Thu Dec 24 00:08:56 +0000 2026",
+    "id_str": "2135890432806781060",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@tracewoodgrains Really deep down the things that human beings want are basically all the same, it's only because of malevolent elites that we are being tricked into believing and wanting diverging things and having disagreements with each other",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2135891166138876204",
+    "time": "2026-12-24 08:11",
+    "created_at": "Thu Dec 24 00:11:51 +0000 2026",
+    "id_str": "2135891166138876204",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "please stop saying \"all code, no game engine\"",
+    "quoted_tweet": null,
+    "url": "https://x.com/adonis_singh/status/2135869305418121279",
+    "time": "2026-12-24 06:44",
+    "created_at": "Wed Dec 23 22:44:59 +0000 2026",
+    "id_str": "2135869305418121279",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135870320909381660",
+    "time": "2026-12-24 06:49",
+    "created_at": "Wed Dec 23 22:49:01 +0000 2026",
+    "id_str": "2135870320909381660",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "My dot knows my kind of humor",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135873593020199358",
+    "time": "2026-12-24 07:02",
+    "created_at": "Wed Dec 23 23:02:01 +0000 2026",
+    "id_str": "2135873593020199358",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@adonis_singh look mom, no game engine",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2135885764068323510",
+    "time": "2026-12-24 07:50",
+    "created_at": "Wed Dec 23 23:50:23 +0000 2026",
+    "id_str": "2135885764068323510",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+    "quoted_tweet": {
+      "author": "OpenAI Developers",
+      "username": "OpenAIDevs",
+      "text": "We’ve improved sound generation in ChatGPT and Codex.\n\nGenerate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.\n\nHeadphones on 🔊"
+    },
+    "url": "https://x.com/thsottiaux/status/2135894450614550969",
+    "time": "2026-12-24 08:24",
+    "created_at": "Thu Dec 24 00:24:54 +0000 2026",
+    "id_str": "2135894450614550969",
+    "is_retweet": false
+  }
+]
