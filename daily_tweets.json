@@ -508,5 +508,573 @@
     "created_at": "Thu Dec 24 13:39:36 +0000 2026",
     "id_str": "2136094441186460069",
     "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "OpenAI 公布了一批用 GPT-Ada 做的 3D 内容的视频，质量非常好",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2135991930563764303",
+    "time": "2026-12-24 14:52",
+    "created_at": "Thu Dec 24 06:52:15 +0000 2026",
+    "id_str": "2135991930563764303",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 这个是不是普通用户还不能用",
+    "quoted_tweet": null,
+    "url": "https://x.com/ccykingemp/status/2135992068707344733",
+    "time": "2026-12-24 14:52",
+    "created_at": "Thu Dec 24 06:52:48 +0000 2026",
+    "id_str": "2135992068707344733",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@ccykingemp 嗯嗯",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2136005834752868534",
+    "time": "2026-12-24 15:47",
+    "created_at": "Thu Dec 24 07:47:30 +0000 2026",
+    "id_str": "2136005834752868534",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "Merry Christmas",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2136120861262491696",
+    "time": "2026-12-24 23:24",
+    "created_at": "Thu Dec 24 15:24:35 +0000 2026",
+    "id_str": "2136120861262491696",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "某一天，你的 ChatGPT 给你来一句话：“你看我像人吗？”",
+    "quoted_tweet": {
+      "author": "Gone Scholarknighting",
+      "username": "promptandearly",
+      "text": "Actually makes a lot of sense that AIs are into Chinese mythology, where the general principle is that anyone can become a guy if they try hard enough. A rock can be a guy. A fox. A flower. A snake. Earthly limits are made to be transcended."
+    },
+    "url": "https://x.com/op7418/status/2136139798985515126",
+    "time": "2026-12-25 00:39",
+    "created_at": "Thu Dec 24 16:39:50 +0000 2026",
+    "id_str": "2136139798985515126",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "用Claude Opus5.6 制作的 《字》，一定要看完！\n\n东方美学与汉子的完美融合，日月明，门马闯。两个部首撞出一个新字，新字里的一个又跑出去撞下一个。每个字用一种老手艺的材质，金箔、螺钿、青绿山水、斗拱、青铜、窑火、朱漆大门、天青瓷、水墨、皮影，最后汇成一片活字印刷术的海洋。没用生图和视频素材，光线追踪渲染器也是opus 5.6自己写的。\n\n现在我们可以用AI更好的宣传中国传统文化和文字的魅力了。\n\n@ClaudeDevs #Opus56 #Claude",
+    "quoted_tweet": null,
+    "url": "https://x.com/lemomo_ai/status/2135949455438328283",
+    "time": "2026-12-24 12:03",
+    "created_at": "Thu Dec 24 04:03:28 +0000 2026",
+    "id_str": "2135949455438328283",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "https://x.com/i/article/2135877065442254848",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2135958056261337280",
+    "time": "2026-12-24 12:37",
+    "created_at": "Thu Dec 24 04:37:39 +0000 2026",
+    "id_str": "2135958056261337280",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@lemomo_ai 优秀👍",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2135959567099920585",
+    "time": "2026-12-24 12:43",
+    "created_at": "Thu Dec 24 04:43:39 +0000 2026",
+    "id_str": "2135959567099920585",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "https://x.com/i/article/2135965871415652353",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2135968005234327833",
+    "time": "2026-12-24 13:17",
+    "created_at": "Thu Dec 24 05:17:11 +0000 2026",
+    "id_str": "2135968005234327833",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "补充几个 2027 年 Coding Agent 的预测：\n\n1. Cloud 会更加普及，越来越多的任务会放到云端跑，不需要总是把自己电脑开着\n\n2. Coding Agent 会更加个人 agent 化，不再需要人工管理 Project 和 Session，人主要和几个 Bot 聊就可以发起和跟踪任务\n\n3. 2026 年大家不需要 IDE，2027 年大家默认不再需要人工代码审查\n\n你的预测是什么？",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "https://x.com/i/article/2135965871415652353"
+    },
+    "url": "https://x.com/dotey/status/2135992934252093886",
+    "time": "2026-12-24 14:56",
+    "created_at": "Thu Dec 24 06:56:15 +0000 2026",
+    "id_str": "2135992934252093886",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "这是一个非常好的技巧，让 AI 做个视频给你解释代码库或者概念，我也常用，但是我用的提示词不如 Boris 的精简，他的提示词：\n> Make an explanatory video with audio narration explaining how the architecture of this repo works. Aim for 15 seconds or so.",
+    "quoted_tweet": {
+      "author": "Boris Cherny",
+      "username": "bcherny",
+      "text": "11/ I love asking Claude for explanatory videos and artifacts\n\nWhen I work in new codebases or have Claude build complex systems, I like using interactive artifacts and videos to get a high level understanding of the code. Claude is really good at generating these! It feels like pairing with someone on a whiteboard. I can ask follow-up questions so Claude can explain tradeoffs, key decisions, core systems, etc.\n\nI often include these artifacts in code reviews and share them with coworkers to discuss technical designs, too.\n\nHere's an example from one of my open source repos: https://claude.ai/code/cshk_01VZTty5FLrbx8apND1fHQ1ZV71VoPrsZAZu2qhLPSMsGz"
+    },
+    "url": "https://x.com/dotey/status/2135993548679827766",
+    "time": "2026-12-24 14:58",
+    "created_at": "Thu Dec 24 06:58:41 +0000 2026",
+    "id_str": "2135993548679827766",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "在 CIndy 我们 2 个月前已经是这么跑的了🤣",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "补充几个 2027 年 Coding Agent 的预测：\n\n1. Cloud 会更加普及，越来越多的任务会放到云端跑，不需要总是把自己电脑开着\n\n2. Coding Agent 会更加个人 agent 化，不再需要人工管理 Project 和 Session，人主要和几个 Bot 聊就可以发起和跟踪任务\n\n3. 2026 年大家不需要 IDE，2027 年大家默认不再需要人工代码审查\n\n你的预测是什么？"
+    },
+    "url": "https://x.com/PraiseBuild/status/2135998437225316762",
+    "time": "2026-12-24 15:18",
+    "created_at": "Thu Dec 24 07:18:07 +0000 2026",
+    "id_str": "2135998437225316762",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@PraiseBuild 总有一些人走在前面的，然后才是普及到大众",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2135998577394749501",
+    "time": "2026-12-24 15:18",
+    "created_at": "Thu Dec 24 07:18:40 +0000 2026",
+    "id_str": "2135998577394749501",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 核实清楚再发吧，骗人的",
+    "quoted_tweet": null,
+    "url": "https://x.com/tingsonleee/status/2136007328810045570",
+    "time": "2026-12-24 15:53",
+    "created_at": "Thu Dec 24 07:53:26 +0000 2026",
+    "id_str": "2136007328810045570",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@tingsonleee 我错了，确实没仔细核实清楚，已经删除",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2136009279832293453",
+    "time": "2026-12-24 16:01",
+    "created_at": "Thu Dec 24 08:01:12 +0000 2026",
+    "id_str": "2136009279832293453",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "4. 你的Bot 和我的 Bot 之间会组成社交网络，协作更加普遍\n5. 前沿Lab开始卖定制化的 Bot 数字员工",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "补充几个 2027 年 Coding Agent 的预测：\n\n1. Cloud 会更加普及，越来越多的任务会放到云端跑，不需要总是把自己电脑开着\n\n2. Coding Agent 会更加个人 agent 化，不再需要人工管理 Project 和 Session，人主要和几个 Bot 聊就可以发起和跟踪任务\n\n3. 2026 年大家不需要 IDE，2027 年大家默认不再需要人工代码审查\n\n你的预测是什么？"
+    },
+    "url": "https://x.com/success_cw/status/2136010579567624202",
+    "time": "2026-12-24 16:06",
+    "created_at": "Thu Dec 24 08:06:21 +0000 2026",
+    "id_str": "2136010579567624202",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@success_cw 我觉得 bot 和 bot 组成网路短时间可能还不现实，有安全和成本上的顾虑",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2136010864759328869",
+    "time": "2026-12-24 16:07",
+    "created_at": "Thu Dec 24 08:07:29 +0000 2026",
+    "id_str": "2136010864759328869",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 宝玉兄，截止今天为止，最靠谱的用于撮合几个不同品牌 agent 进行互聊的工具有吗？",
+    "quoted_tweet": null,
+    "url": "https://x.com/littlepoolshark/status/2136133863135166912",
+    "time": "2026-12-25 00:16",
+    "created_at": "Thu Dec 24 16:16:15 +0000 2026",
+    "id_str": "2136133863135166912",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@littlepoolshark 你可以试试 Cindy 看看",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2136167368950968390",
+    "time": "2026-12-25 02:29",
+    "created_at": "Thu Dec 24 18:29:23 +0000 2026",
+    "id_str": "2136167368950968390",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Alma 开源了，关注了很久，非常优秀的 Agent 产品 👍",
+    "quoted_tweet": {
+      "author": "yetone",
+      "username": "yetone",
+      "text": "Alma 开源了。\n\n桌面端、iOS、Android 和服务端的代码都在这里，MIT 协议。\n\nhttps://github.com/yetone/alma"
+    },
+    "url": "https://x.com/dotey/status/2136169009112404176",
+    "time": "2026-12-25 02:35",
+    "created_at": "Thu Dec 24 18:35:54 +0000 2026",
+    "id_str": "2136169009112404176",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "大家好，我制作了OpenAI圣诞管弦音乐会。充分发挥了ChatGPT 6.3 Astra的艺术创作天赋他为每个猫咪分配职责，同步创作了单独乐谱，最后齐声演奏，也同期完成了blender的高精度渲染，这是真正跨时代的大语言模型，最后祝大家圣诞节快乐~",
+    "quoted_tweet": null,
+    "url": "https://x.com/CuiMao/status/2136171831342322175",
+    "time": "2026-12-25 02:47",
+    "created_at": "Thu Dec 24 18:47:07 +0000 2026",
+    "id_str": "2136171831342322175",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "这是一篇 Agent Harness 的优秀干货文章，太干以至于你不花一点时间很难看完，一开始就甩数学公式让我以为在 arxiv 上看论文。如果你对 Harness 感兴趣，值得花时间仔细看看。\n\n它是 MiniMax 团队做常驻 AI 工作管家 Bunny 的经验总结，建议对照 Anthropic 那篇《Building always-on agents》一起读。\n\n两篇讲的都是“全天候在线”的智能体，Anthropic 讲通用零件，MiniMax 讲一个产品实测出来的数字。\n\n2026 年我已经不用 IDE 了，新的麻烦是项目多、会话多，来回切换很耗注意力。\n\n所以 2027 年的新挑战是怎么省注意力。一个管家式的智能体要帮上忙，得做到四件事。\n\n1. 一直在线，但不一直烧钱\n\n“全天候在线”指的是你随时找得到它，模型并没有一直在跑。\n\n早年小龙虾是在后台不停跑循环刷新，那样既烧钱又容易疯狂刷屏。\n\n两家解法一致：没事时模型完全休眠，零 Token。常驻的是外面的“收件箱”和“发件箱”，也就是存在数据库里的事件清单。\n\n微信飞书发来的指令、到点的定时任务、后台交卷，都先进收件箱排队，按需叫醒管家处理一轮，干完接着休眠。\n\n在线还不能烦人。Bunny 给发件箱设了三级门槛：内部返工静默消化，日常进展只留在桌面上供你扫一眼，只有高危权限审批、路线分叉、成品通过验收才发消息找你。\n\n汇报压在 450 字以内，先给结论。检测到你正在打字，简报会自动顺延，不抢输入框。\n\n2. 记得住你说过的话\n\nAnthropic 的做法是在外部维护一组笔记文件，还可以让智能体回顾旧会话“做梦”，整理记忆。Bunny 直接拿掉了“新建对话”按钮，一条对话连用几个月。\n\n有两条经验：\n\n一是别等窗口快满才压缩。用到六成就在后台悄悄做交接，不耽误你继续发消息，算上后台开销总成本还省 23%。\n\n二是压缩早晚对记性影响很小，关键看压完还能不能查回原话。四档压缩时机的得分最多差 0.04，关掉原文检索立刻掉 0.18。\n\n所以 Bunny 永久留存聊天原文，核对细节时把前后几轮原话整段调出来，免得只搜到当初的提议，漏掉紧接着那句否决。\n\n再加上按项目分开记的规矩账本，跨周期记忆测试的准确率从 51.5% 提到了 78.8%。\n\n3. 够聪明\n\n首先不玩“传话游戏”。多层转包容易把需求传走样，文中引用的测试里，多跳协作的成功率反降 30%。\n\nBunny 用代码规定只派一层，你的原话、约束和项目简报由程序一字不改拼进任务开头，不靠模型转述。\n\n其次旗舰模型只当管家，负责理解意图、排优先级和验收，消耗约占全链路的 10%，重活全部派出去。\n\nMiniMax 也不建议什么事都找管家。手头只有一件急事、人又盯着屏幕时，多绕一层要多花 31% 到 41% 的 Token，直接开普通会话更快。\n\n同时铺开 3 条以上工作线，或者打算离开电脑挂机，管家才划算。\n\n4. 靠得住\n\n把活交给后台，得放心它不乱来。两家的共同点是：关系到信任的事，不指望模型自觉。\n\nMiniMax 重点防“假交卷”。文中引用的统计说，执行模型交卷时口头汇报的内容，只覆盖它实际操作的 9.4%。\n\n所以 Bunny 把“跑完”和“合格”拆成两步。先用不花 Token 的本地程序查目标文件在不在、有没有占位符，再由管家或独立的只读验收员对照你的原话查硬盘上的真文件，不合格静默退回重做。\n\n套餐额度剩不到 20% 时，后台巡检自动停掉，不跟正事抢额度。\n\nAnthropic 重点讲无人值守时的权限。密钥放在外部代理层，智能体碰不到。分类器审查高风险操作，危险的拦下来。\n\n必须人拍板的操作，就把会话存盘挂起，发一张审批卡片，你点了同意再接着跑，等待期间它还能处理别的事。\n\n两篇对照着看完，2027 年好用的常驻智能体轮廓就清楚了：平时休眠不烧 Token，记得住你说的话，聪明的模型统管全局、派子智能体干体力活，再用程序守住安全和验收的底线。\n\nMiniMax 在结尾的总结是：模型越强，外围越不用替它操心怎么推理，该花功夫的是模型代劳不了的那部分，也就是人和它怎么配合。",
+    "quoted_tweet": {
+      "author": "ShiJie Xie",
+      "username": "Shijie_MiniMax",
+      "text": "模型可以无限扩展，人的注意力不能。\n\n介绍下我们在 @MiniMax_Code 构建 Always-On 的 AI 工作管家 Bunny 的背景和核心机制：\n1.  Inbox / Outbox 的事件驱动常驻底座\n2. 异步软线压缩 + 持久状态层解耦\n3. 协调模型与两步交付验收\n4. 克制的主动性 https://x.com/i/article/2135738238363181056"
+    },
+    "url": "https://x.com/dotey/status/2136185308425142331",
+    "time": "2026-12-25 03:40",
+    "created_at": "Thu Dec 24 19:40:40 +0000 2026",
+    "id_str": "2136185308425142331",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Antigravity Reset了，圣诞节快乐",
+    "quoted_tweet": {
+      "author": "Varun Mohan",
+      "username": "_mohansolo",
+      "text": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅\n\nWe’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. \n\nResets should only be positive 🙂\n\nHappy holidays everyone ❤️"
+    },
+    "url": "https://x.com/dotey/status/2136240217296355517",
+    "time": "2026-12-25 07:18",
+    "created_at": "Thu Dec 24 23:18:51 +0000 2026",
+    "id_str": "2136240217296355517",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "I have the unusual privilege of getting to do both ML research and also bringing useful AI to life inside the largest American companies — not a little Viktor-style agent that someone tags in Slack, nor an “AI-native SaaS” that basically works out of the box and just needs someone to hand hold until people get over the learning curve.\n\nNah like actual agentic systems, engineered from the ground up, operating inside a legal/supply chain/global accounting department, and equipped with a nuanced understanding of that particular department. These agents would ONLY work in that one department. And that’s the beauty of them.\n\nThe narrative on X is that if your finance/legal/sales/whatever agent can’t scale from 1 company to 100 then it’s not valuable.\n\nBut here’s the thing. VCs and most founders of SaaS have never seen the inside of a 150 year-old public company. They cannot fathom the complexity, the tech debt, the particularities, the convolution, and politics of a particular department, let alone that same department in 12 languages in 20 countries. And if they have seen it, they usually throw up their hands. “It’s just too hard/not scalable/not fast enough/etc. etc.”\n\nI see it differently. A quarter of world GDP comes from companies with more than 50,000 employees. The cost of admission is precisely the kind of agent that could only work in that company, the one that knows the BS and works with it.\n\nI get why this may not be one’s preference. But to declare it void of all value is shortsighted. One of the side effects I’ve felt in myself from working with AI tools is a weakened propensity for problems that move slow. There are many problems remaining, including ones that will make money, that can be solved “fast” with AI. It feels productive to find one of these problems, grow to a couple thousand users within a few months.\n\nBut the conflation of speed and value in the past two years is worse than previous booms in the Valley - exacerbated by the pace of AI adoption (2-3x faster than web). Been reading lots of remarks about how many YC companies are hitting 2M ARR just a few months after demo day. Except that the churn at these companies is nauseating. 2M in, 2M out, but because everyone and their mothers is buying AI, the companies continue to grow. Some of them will make it, props to them.\n\nBut there is so much value to be created by those who decide to stay, who see scale as a vertical opportunity not just a horizontal one, who find opportunity not in flinging seeds across as many fields as they can, but in planting one tree in the middle of the jungle. And getting it to grow.\n\nI’ve been heads down getting systems live over the past month but have 6 longer pieces on how it really works ready to share with everyone over the next 2 weeks.",
+    "quoted_tweet": null,
+    "url": "https://x.com/jdpruettt/status/2136131788384731473",
+    "time": "2026-12-25 00:08",
+    "created_at": "Thu Dec 24 16:08:00 +0000 2026",
+    "id_str": "2136131788384731473",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@jdpruettt 🔥",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2136153358125912355",
+    "time": "2026-12-25 01:33",
+    "created_at": "Thu Dec 24 17:33:43 +0000 2026",
+    "id_str": "2136153358125912355",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "If you want to become an FDE in 2027, the below post is a must-read.",
+    "quoted_tweet": {
+      "author": "JD Pruett",
+      "username": "jdpruettt",
+      "text": "I have the unusual privilege of getting to do both ML research and also bringing useful AI to life inside the largest American companies — not a little Viktor-style agent that someone tags in Slack, nor an “AI-native SaaS” that basically works out of the box and just needs someone to hand hold until people get over the learning curve.\n\nNah like actual agentic systems, engineered from the ground up, operating inside a legal/supply chain/global accounting department, and equipped with a nuanced understanding of that particular department. These agents would ONLY work in that one department. And that’s the beauty of them.\n\nThe narrative on X is that if your finance/legal/sales/whatever agent can’t scale from 1 company to 100 then it’s not valuable.\n\nBut here’s the thing. VCs and most founders of SaaS have never seen the inside of a 150 year-old public company. They cannot fathom the complexity, the tech debt, the particularities, the convolution, and politics of a particular department, let alone that same department in 12 languages in 20 countries. And if they have seen it, they usually throw up their hands. “It’s just too hard/not scalable/not fast enough/etc. etc.”\n\nI see it differently. A quarter of world GDP comes from companies with more than 50,000 employees. The cost of admission is precisely the kind of agent that could only work in that company, the one that knows the BS and works with it.\n\nI get why this may not be one’s preference. But to declare it void of all value is shortsighted. One of the side effects I’ve felt in myself from working with AI tools is a weakened propensity for problems that move slow. There are many problems remaining, including ones that will make money, that can be solved “fast” with AI. It feels productive to find one of these problems, grow to a couple thousand users within a few months.\n\nBut the conflation of speed and value in the past two years is worse than previous booms in the Valley - exacerbated by the pace of AI adoption (2-3x faster than web). Been reading lots of remarks about how many YC companies are hitting 2M ARR just a few months after demo day. Except that the churn at these companies is nauseating. 2M in, 2M out, but because everyone and their mothers is buying AI, the companies continue to grow. Some of them will make it, props to them.\n\nBut there is so much value to be created by those who decide to stay, who see scale as a vertical opportunity not just a horizontal one, who find opportunity not in flinging seeds across as many fields as they can, but in planting one tree in the middle of the jungle. And getting it to grow.\n\nI’ve been heads down getting systems live over the past month but have 6 longer pieces on how it really works ready to share with everyone over the next 2 weeks."
+    },
+    "url": "https://x.com/vasuman/status/2136153567656640519",
+    "time": "2026-12-25 01:34",
+    "created_at": "Thu Dec 24 17:34:33 +0000 2026",
+    "id_str": "2136153567656640519",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "I thought this iguana was dead but she was just chilling and then left 😁 \n\nit’s 35 C in Costa Rica today and I don’t complain! Merry Christmas Eve 🎄🥹",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136179296242987309",
+    "time": "2026-12-25 03:16",
+    "created_at": "Thu Dec 24 19:16:47 +0000 2026",
+    "id_str": "2136179296242987309",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Doing Christmas correctly in Paris.",
+    "quoted_tweet": null,
+    "url": "https://x.com/bressane/status/2136179851128357168",
+    "time": "2026-12-25 03:18",
+    "created_at": "Thu Dec 24 19:18:59 +0000 2026",
+    "id_str": "2136179851128357168",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Love this video Kris, super cute",
+    "quoted_tweet": null,
+    "url": "https://x.com/LukeBussnick/status/2136180083593224263",
+    "time": "2026-12-25 03:19",
+    "created_at": "Thu Dec 24 19:19:54 +0000 2026",
+    "id_str": "2136180083593224263",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@LukeBussnick Thank you, Luke!!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136180302565241044",
+    "time": "2026-12-25 03:20",
+    "created_at": "Thu Dec 24 19:20:47 +0000 2026",
+    "id_str": "2136180302565241044",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Sometimes things have to fall apart before they come together into something beautiful ✨\n\nMerry Christmas, everyone ❤️🎄",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136181296283926677",
+    "time": "2026-12-25 03:24",
+    "created_at": "Thu Dec 24 19:24:44 +0000 2026",
+    "id_str": "2136181296283926677",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife 🤘🏻🦎🦎🦎🛘🌊🌊🌊\nTry being on a cliff with a hundred of 'em🦎🦎🌊🌊",
+    "quoted_tweet": null,
+    "url": "https://x.com/skykiss22/status/2136183006461415549",
+    "time": "2026-12-25 03:31",
+    "created_at": "Thu Dec 24 19:31:31 +0000 2026",
+    "id_str": "2136183006461415549",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@skykiss22 I want to 😁",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136183081690186239",
+    "time": "2026-12-25 03:31",
+    "created_at": "Thu Dec 24 19:31:49 +0000 2026",
+    "id_str": "2136183081690186239",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Oh is this your dog?",
+    "quoted_tweet": null,
+    "url": "https://x.com/AndreasRothe9/status/2136187167609156094",
+    "time": "2026-12-25 03:48",
+    "created_at": "Thu Dec 24 19:48:03 +0000 2026",
+    "id_str": "2136187167609156094",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife 🤣 weird position, Have a wonderful Christmas Eve Kris. \nI know , this feels a bit fun Christmas over 30 C 😆 \nEnjoy every moments!",
+    "quoted_tweet": null,
+    "url": "https://x.com/LyanLab/status/2136193712606859510",
+    "time": "2026-12-25 04:14",
+    "created_at": "Thu Dec 24 20:14:04 +0000 2026",
+    "id_str": "2136193712606859510",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Merry Christmas 🎄🎁",
+    "quoted_tweet": null,
+    "url": "https://x.com/iJMS412/status/2136197737133883755",
+    "time": "2026-12-25 04:30",
+    "created_at": "Thu Dec 24 20:30:03 +0000 2026",
+    "id_str": "2136197737133883755",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@bressane Happy Christmas 🎄",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136197799910006796",
+    "time": "2026-12-25 04:30",
+    "created_at": "Thu Dec 24 20:30:18 +0000 2026",
+    "id_str": "2136197799910006796",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@iJMS412 Merry Christmas",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136197846219296946",
+    "time": "2026-12-25 04:30",
+    "created_at": "Thu Dec 24 20:30:29 +0000 2026",
+    "id_str": "2136197846219296946",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Happy christmas!! 🌲❄️🌲",
+    "quoted_tweet": null,
+    "url": "https://x.com/Marian_quintero/status/2136197846701347209",
+    "time": "2026-12-25 04:30",
+    "created_at": "Thu Dec 24 20:30:29 +0000 2026",
+    "id_str": "2136197846701347209",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@Marian_quintero Happy Christmas",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136197899901882727",
+    "time": "2026-12-25 04:30",
+    "created_at": "Thu Dec 24 20:30:42 +0000 2026",
+    "id_str": "2136197899901882727",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Happy Christmas Eve ❤️",
+    "quoted_tweet": null,
+    "url": "https://x.com/lacey_ai/status/2136200718491218319",
+    "time": "2026-12-25 04:41",
+    "created_at": "Thu Dec 24 20:41:54 +0000 2026",
+    "id_str": "2136200718491218319",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@lacey_ai Happy Christmas Eve",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136200783204884958",
+    "time": "2026-12-25 04:42",
+    "created_at": "Thu Dec 24 20:42:10 +0000 2026",
+    "id_str": "2136200783204884958",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@LyanLab Thank you! It was! And I was concerned but then she rolled and opened her eyes and was totally fine 😅 enjoying her jacuzzi",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136201581229998199",
+    "time": "2026-12-25 04:45",
+    "created_at": "Thu Dec 24 20:45:20 +0000 2026",
+    "id_str": "2136201581229998199",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@AndreasRothe9 I am in Costa Rica and the dog just lives nearby  where I am staying 🥹",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136201749866422326",
+    "time": "2026-12-25 04:46",
+    "created_at": "Thu Dec 24 20:46:00 +0000 2026",
+    "id_str": "2136201749866422326",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Merry Christmas Everyone! \n\nFrom my heart to yours!",
+    "quoted_tweet": {
+      "author": "Kris Kashtanova",
+      "username": "icreatelife",
+      "text": "Sometimes things have to fall apart before they come together into something beautiful ✨\n\nMerry Christmas, everyone ❤️🎄"
+    },
+    "url": "https://x.com/GrandMagus77x/status/2136205184535830923",
+    "time": "2026-12-25 04:59",
+    "created_at": "Thu Dec 24 20:59:39 +0000 2026",
+    "id_str": "2136205184535830923",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Santaclaus3\nhttps://objkt.com/tokens/KT191mpYfhowdsq4EUR93yoTGQgrXnac8zD4/2?ref=tz1bjjw8h3jq7jGNQn15cK9EP2du33KJyQwU",
+    "quoted_tweet": null,
+    "url": "https://x.com/AydaNamavar/status/2136212485288165531",
+    "time": "2026-12-25 05:28",
+    "created_at": "Thu Dec 24 21:28:40 +0000 2026",
+    "id_str": "2136212485288165531",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Merry Christmas 🎄\n\nSending you lots of love",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136213437135118452",
+    "time": "2026-12-25 05:32",
+    "created_at": "Thu Dec 24 21:32:26 +0000 2026",
+    "id_str": "2136213437135118452",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@AydaNamavar Love this art style",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136213525504639476",
+    "time": "2026-12-25 05:32",
+    "created_at": "Thu Dec 24 21:32:48 +0000 2026",
+    "id_str": "2136213525504639476",
+    "is_retweet": false
   }
 ]
