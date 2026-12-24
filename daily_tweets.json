@@ -794,5 +794,20 @@
     "created_at": "Wed Dec 23 23:31:21 +0000 2026",
     "id_str": "2135880973057396906",
     "is_retweet": false
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "Cool work that finetunes Atlas for 3D scene generation! \n\nHere is a video explainer that walks through the key ideas behind Martel.\n\nIt explains how it relates blocks and images, infers geometry & appearance, and adds control.\n\nCheck it out 👉 https://youtu.be/Ruu78_XjEm4",
+    "quoted_tweet": {
+      "author": "World Labs",
+      "username": "theworldlabs",
+      "text": "Today we’re sharing the research behind Martel, a model that generates persistent 3D worlds from a single image.\n\nMartel extends Atlas to generate explicit 3D scenes, from a single 10-meter block to an entire city. Every view is rendered from the same underlying scene."
+    },
+    "url": "https://x.com/jbhuang0604/status/2135861859253178625",
+    "time": "2026-12-24 06:15",
+    "created_at": "Wed Dec 23 22:15:24 +0000 2026",
+    "id_str": "2135861859253178625",
+    "is_retweet": true
   }
 ]
