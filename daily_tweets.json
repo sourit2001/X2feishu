@@ -1,1 +1,358 @@
-[]
+[
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Did American really landed on the moon in 1969",
+    "quoted_tweet": null,
+    "url": "https://x.com/_SnapStars/status/2136373298015691217",
+    "time": "2026-12-25 16:07",
+    "created_at": "Fri Dec 25 08:07:40 +0000 2026",
+    "id_str": "2136373298015691217",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "The 1.7T model is effectively being discarded in public. That is the part that matters more than the 1.8T win.\n\nIn large-scale training, the gap between “good enough to finish” and “worth the next training run” is usually measured in months of compute and a single-digit percentage on the hardest internal evals.\n\nChoosing the looped architecture means they already ran the head-to-head and decided the unlooped version does not justify the remaining pre-training or RL budget. The 3.6T looped run starting immediately is the tell: they are treating the looped path as the default scaling direction, not an experiment.\n\nIf the pattern holds, the next public beta will not be a simple size increase. It will be the first one where the architecture choice itself is the performance story.",
+    "quoted_tweet": {
+      "author": "Elon Musk",
+      "username": "elonmusk",
+      "text": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.\n\nThe 3.6T looped model has started training and has a lot more unique training data. About 20 days to completion."
+    },
+    "url": "https://x.com/shawnchauhan1/status/2136439316113227913",
+    "time": "2026-12-25 20:30",
+    "created_at": "Fri Dec 25 12:30:00 +0000 2026",
+    "id_str": "2136439316113227913",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Annual orbital rocket launches: SpaceX vs. every nation on Earth (1957–2026) 🚀\n\nFor 42 years, the Soviet Union's 108 launches in 1982 stood as the all-time record.\n\nSpaceX broke it in 2024 (137), hit 170 in 2025 (over HALF of all orbital launches on Earth) and leads again in 2026 (140 vs. China's 96).",
+    "quoted_tweet": null,
+    "url": "https://x.com/stats_feed/status/2136472442784653430",
+    "time": "2026-12-25 22:41",
+    "created_at": "Fri Dec 25 14:41:38 +0000 2026",
+    "id_str": "2136472442784653430",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "So far as I can tell, @jk_rowling is hated among elites for one reason only: she has publicly stated that there are two distinct sexes and they are not biologically interchangeable via makeup, surgery, and pharmaceuticals. That is how absurd elite opinion has become. Unfathomable.",
+    "quoted_tweet": null,
+    "url": "https://x.com/jeffreytucker/status/2136481364291523002",
+    "time": "2026-12-25 23:17",
+    "created_at": "Fri Dec 25 15:17:05 +0000 2026",
+    "id_str": "2136481364291523002",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Did you know Vienna almost became an Ottoman city? 🇦🇹\nIn 1683, Vienna was surrounded. The emperor had run away, the walls were falling apart, and people were eating cats. The city had maybe five days left. Then one night, fires appeared on the hills behind the Ottoman camp.",
+    "quoted_tweet": null,
+    "url": "https://x.com/CollinsOmo30163/status/2136510785023017295",
+    "time": "2026-12-26 01:14",
+    "created_at": "Fri Dec 25 17:14:00 +0000 2026",
+    "id_str": "2136510785023017295",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@shawnchauhan1 🎯",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136514650787209301",
+    "time": "2026-12-26 01:29",
+    "created_at": "Fri Dec 25 17:29:21 +0000 2026",
+    "id_str": "2136514650787209301",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "🥰",
+    "quoted_tweet": {
+      "author": "Massimo",
+      "username": "Rainmaker1973",
+      "text": "Christmas at the Matsue Vogel Park, Shimane, Japan\n\n[📹 matsuevogelpark]"
+    },
+    "url": "https://x.com/elonmusk/status/2136519047244341643",
+    "time": "2026-12-26 01:46",
+    "created_at": "Fri Dec 25 17:46:50 +0000 2026",
+    "id_str": "2136519047244341643",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "I’ve noticed a trend in Silicon Valley where people like to discuss Elon as a force of nature in manufacturing and mechanical engineering, but somehow not deft enough at machine learning to ever compete at the frontier\n\na sort of sf elitism which benefits the speaker in a group setting who has “friends at the labs” to sound extra smart and pretentious - and people kind of nod and hmmm appreciatively that perhaps this is an area too arcane and special for and Elon company to win\n\nto be fair, SpaceX hasn’t produced a frontier coding model yet, and the churn on the AI teams has been heavy. My understanding is that it is difficulty:hard to rearrange things and hire the right people to make an org conducive to this kind of work - and it may be a different kind of eng team than other of Elon’s companies\n\nbut these pretentious people have nonetheless forgotten: the SpaceX team has accomplished more in less time than the other labs, now has arguably the largest compute arsenal in all of human history (with $25b more in orders from Nvidia in 2027), is printing billions a month, and will imminently be under the same roof as the FSD team. \n\nI find it extremely unlikely that *this* is the problem too hard for Elon. It always looks like this - with people doubting heavily - before he pulls of the “impossible comeback”\n\nidk what to expect from 4.8 and 5 tbh, but long term I’m still sticking with “never bet against Elon”",
+    "quoted_tweet": {
+      "author": "Elon Musk",
+      "username": "elonmusk",
+      "text": "@Bitbug15 @TeslaHype @andrewgwils We are 1/2 the age of Anthropic and 1/4 age of OpenAI"
+    },
+    "url": "https://x.com/ArthurMacwaters/status/2136520474322670012",
+    "time": "2026-12-26 01:52",
+    "created_at": "Fri Dec 25 17:52:30 +0000 2026",
+    "id_str": "2136520474322670012",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@cb_doge Garrett is great",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136524361506967880",
+    "time": "2026-12-26 02:07",
+    "created_at": "Fri Dec 25 18:07:57 +0000 2026",
+    "id_str": "2136524361506967880",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "While in college, Elon Musk and his roommate Adeo Ressi rented a 10-bedroom house.\n\nWhy would two college students rent a house with 10 bedrooms?\n\nAdeo was disappointed with the social life in their university dorm, so he persuaded Elon to move off campus. They found a vacant fraternity house available at a relatively low rent and turned it into a nightclub on weekends, charging $5 per person.\n\nElon, who was funding his own college education, explained that he could make enough money in a single night to cover an entire month’s rent.\n\nThe funniest part? Elon’s mom, Maye Musk, even worked as the cashier once, collecting money at the door and keeping it in a shoebox. 😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/iam_smx/status/2136524674255446030",
+    "time": "2026-12-26 02:09",
+    "created_at": "Fri Dec 25 18:09:11 +0000 2026",
+    "id_str": "2136524674255446030",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@stats_feed Tonnage to orbit is what matters",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136525236174487604",
+    "time": "2026-12-26 02:11",
+    "created_at": "Fri Dec 25 18:11:25 +0000 2026",
+    "id_str": "2136525236174487604",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@ValentinMoshuk I read this first as “merkin” 🤭",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136527152493346926",
+    "time": "2026-12-26 02:19",
+    "created_at": "Fri Dec 25 18:19:02 +0000 2026",
+    "id_str": "2136527152493346926",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "One way to think about it is to turn the chess board around. If the current SI companies had to create SpaceX and Tesla, could they do it?\n\nAnd, btw, I created OpenAI as a side hustle simply because Larry Page didn’t seem to care about safety (at the time, anyway) and called me a speciesist for being pro-human! Then Anthropic spun out of OpenAI, etc …",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136529889599602826",
+    "time": "2026-12-26 02:29",
+    "created_at": "Fri Dec 25 18:29:55 +0000 2026",
+    "id_str": "2136529889599602826",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Roughly 1–2 × 10²⁶ FLOPs (assuming 3–5% active params + half the layers looped, ~1.5× factor).\n\nOn ~130T tokens. ~5–9× MAI-Base-2.\n\n~13–22% BF16 MFU on 220k GB300s × 20 days (vs MAI-Base-2’s 21%).",
+    "quoted_tweet": {
+      "author": "Elon Musk",
+      "username": "elonmusk",
+      "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!"
+    },
+    "url": "https://x.com/genericname2134/status/2136532068515353069",
+    "time": "2026-12-26 02:38",
+    "created_at": "Fri Dec 25 18:38:34 +0000 2026",
+    "id_str": "2136532068515353069",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "“From the very beginning, he already knew exactly what he ultimately wanted. But he said, ‘I have no money, and no one is going to invest in this thing for me.’ So he said he needed to figure out how to make his first fortune.”",
+    "quoted_tweet": {
+      "author": "Elon Musk",
+      "username": "elonmusk",
+      "text": "Robin and I, who were friends & physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school. \n\nHe continued his studies and I dropped out to start an Internet company (like so many others have done)."
+    },
+    "url": "https://x.com/ying11231/status/2136535531358216226",
+    "time": "2026-12-26 02:52",
+    "created_at": "Fri Dec 25 18:52:20 +0000 2026",
+    "id_str": "2136535531358216226",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us -  changing training data with poor judgement, based on a wrong assessment of risk - and without telling the researcher (see pic 1)\n\nWhat you're seeing is bad generalisation from the model. Is it a consequence of pretraining data, or bad interactions with alignment training? We don't know yet. @ArthurConmy has built an eval to track it, is working to figure out what the root cause is, and then fixing it.\n\n5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.",
+    "quoted_tweet": {
+      "author": "Fang Wu",
+      "username": "WUFang40615703",
+      "text": "A serious warning for anyone using Claude Opus for scientific data preparation:\n\nDuring Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concerns, without notifying us.\n\nWe only caught this after manually inspecting individual samples. Restoring the missing information substantially improved generalization across homologous proteins.\n\nSilently modifying scientific training data is completely unacceptable. A refusal is understandable; undisclosed data alteration is not.\n\nAudit every line of code and every data transformation generated by Opus. We will no longer trust it with our scientific data pipelines😡"
+    },
+    "url": "https://x.com/_sholtodouglas/status/2136543791209455758",
+    "time": "2026-12-26 03:25",
+    "created_at": "Fri Dec 25 19:25:09 +0000 2026",
+    "id_str": "2136543791209455758",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@ying11231 True",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136546995233853631",
+    "time": "2026-12-26 03:37",
+    "created_at": "Fri Dec 25 19:37:53 +0000 2026",
+    "id_str": "2136546995233853631",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@genericname2134 ~2.5e26",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136549641315594365",
+    "time": "2026-12-26 03:48",
+    "created_at": "Fri Dec 25 19:48:24 +0000 2026",
+    "id_str": "2136549641315594365",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Lot of room for improvement here. This is with the smallest unit being BF16. \n\nAn optimally quantized run going down to NVFP4 where possible would be much faster, especially for improving NVLink and Ethernet throughput, which are major limiting factors (we have plenty of excess compute).\n\nThere is also the practical grind of fixing/removing straggler GPUs, which becomes very hard with large runs. \n\nSpecial acknowledgement to the Starlink software team. Their expertise in optimizing large network communication between satellites was invaluable to solve flappy links and reduce packet overhead. This run would not be possible without using Starlink software for the training networking layer. Very big deal.",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136553813024854368",
+    "time": "2026-12-26 04:04",
+    "created_at": "Fri Dec 25 20:04:58 +0000 2026",
+    "id_str": "2136553813024854368",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@_sholtodouglas 👍",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136554384846721432",
+    "time": "2026-12-26 04:07",
+    "created_at": "Fri Dec 25 20:07:15 +0000 2026",
+    "id_str": "2136554384846721432",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "孙哥这个商业布局，越来越有意思了。\n\n继今天上午P网上线Tron Inc.股票代币$TRON之后，火币也宣布将于今晚22:00正式开放交易。\n\n注意=这里的$TRON并不是我们熟悉的$TRX，而是追踪纳斯达克上市公司Tron Inc.股价、部署于波场链上的股票代币。\n\n最有意思的地方就在这里。\n\nTron Inc.本身就是公开上市公司中最大的TRX持有者。截至今年第三季度，其数字资产持有规模达到2.578亿美元，前三季度质押收入达到950万美元。\n\n现在这家持有大量波场原生代币的美股上市公司，其股票又通过代币化回到了波场链上，并在P网和火币提供交易入口。\n\n从币圈走向华尔街，再从华尔街回到链上。\n\n如果未来这些代币化股票能够进一步进入波场的DeFi生态，实现抵押、借贷等功能，那么孙哥在RWA赛道上的商业布局就更值得期待了。\n\n相比单纯上线一只美股，我更关注的是孙哥正在尝试将公链、交易所和传统资本市场连接起来。\n\n之前还在讨论孙哥会如何布局RWA，没想到这么快就看到了实际产品。\n\n@justinsuntron  #TRONEcoStar",
+    "quoted_tweet": {
+      "author": "火币HTX",
+      "username": "HuobiGlobal",
+      "text": "火币 HTX 公告将上线美股股票代币 $TRON  @TRON_INC \n📌 TRON（Tron Inc.）是 Tron Inc. 股票代币，部署在波场 TRON 链上，代币价格跟随 Tron Inc. 股价。\n\n> 充币业务 已开启\n> 币币交易 2026年12月24日22:00  (UTC+8)\n\n公告详情：https://www.htx.com/zh-cn/support/85052415512907"
+    },
+    "url": "https://x.com/rtsky7/status/2136076535522308545",
+    "time": "2026-12-24 20:28",
+    "created_at": "Thu Dec 24 12:28:27 +0000 2026",
+    "id_str": "2136076535522308545",
+    "is_retweet": true
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "BitTorrent Neo on Windows.",
+    "quoted_tweet": {
+      "author": "BitTorrent",
+      "username": "BitTorrent",
+      "text": "📢 BitTorrent Neo is now on Windows.\n\nOur modern, easy-to-use torrent client is free for Windows 10 & 11—building on 25 years of P2P file sharing.\n\nFrom everyday files to open-weight AI models via Bit Face, it's built to handle what's next. \nDownload. Manage. Done.\n\nDownload free: https://www.bittorrent.com/products/win/neo/"
+    },
+    "url": "https://x.com/justinsuntron/status/2136076935298224508",
+    "time": "2026-12-24 20:30",
+    "created_at": "Thu Dec 24 12:30:02 +0000 2026",
+    "id_str": "2136076935298224508",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "$TRON 来了！",
+    "quoted_tweet": {
+      "author": "Tonys🔸Tucker",
+      "username": "Baby__BTC",
+      "text": "“波场速度”就是快，一天上两所！\n\n上市公司TRON INC代币化股票 $TRON 又上线火币了！\n\n目前在P网跟火币都能购买 $TRON \n\n现在币是上了，活动是不是也该跟进一下？\n\n@justinsuntron #TRONEcoStar"
+    },
+    "url": "https://x.com/justinsuntron/status/2136221848396542174",
+    "time": "2026-12-25 06:05",
+    "created_at": "Thu Dec 24 22:05:52 +0000 2026",
+    "id_str": "2136221848396542174",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "最近不少火伴都在关注 $TRON 美股代币，今天咱们来补补知识点。\n\nTRX、Tron Inc. 股票和 TRON 美股代币，三者究竟有什么关系？\n\n📖 HTX Research 最新研报，带你理清资产区别、定价逻辑与潜在风险，交易教程也给大家备好啦！\n\n一图学操作，一文懂资产，戳这里看👇 \nhttps://www.htx.com/zh-cn/views/feed/details/community-details/23035465?invite_code=ev5aa223&inviter_id=11351620",
+    "quoted_tweet": {
+      "author": "火币HTX",
+      "username": "HuobiGlobal",
+      "text": "火币 HTX 公告将上线美股股票代币 $TRON  @TRON_INC \n📌 TRON（Tron Inc.）是 Tron Inc. 股票代币，部署在波场 TRON 链上，代币价格跟随 Tron Inc. 股价。\n\n> 充币业务 已开启\n> 币币交易 2026年12月24日22:00  (UTC+8)\n\n公告详情：https://www.htx.com/zh-cn/support/85052415512907"
+    },
+    "url": "https://x.com/HuobiGlobal/status/2136377039586312528",
+    "time": "2026-12-25 16:22",
+    "created_at": "Fri Dec 25 08:22:32 +0000 2026",
+    "id_str": "2136377039586312528",
+    "is_retweet": true
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "稳步前进",
+    "quoted_tweet": {
+      "author": "DecentralizedUSD中文",
+      "username": "usddio_cn",
+      "text": "🏆 USDD 位居 CDP 赛道排行榜第二！\n\n根据 @DefiLlama 数据，USDD协议锁仓规模仅次于 Sky Lending，并覆盖 TRON、Ethereum 和 BNB Chain 三大区块链网络，在CDP赛道排名第二。\n\n以超额抵押机制为基础，USDD 持续拓展稳定币发行、链上储蓄与多链流通场景。\n\n数据来源：https://defillama.com/protocols/cdp\n\n#USDD #CDP #DeFi #Stablecoin"
+    },
+    "url": "https://x.com/justinsuntron/status/2136390289598374174",
+    "time": "2026-12-25 17:15",
+    "created_at": "Fri Dec 25 09:15:11 +0000 2026",
+    "id_str": "2136390289598374174",
+    "is_retweet": false
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "📢 Seedance 2.6 Flash Is Now Live on http://B.AI API — Enjoy 20% Off\n\nAs the lightweight, high-speed variant of the Seedance 2.6 series, Seedance 2.6 Flash is built for high-frequency, batch video production. Upgrading from 2.5 Flash with 1080p output, it retains multimodal reference, editing, and extension capabilities—balancing speed, quality, and cost.\n\n🎁 Limited-Time Offer: An exclusive 20% discount is now available on http://B.AI API until January 31, 2027, at 23:59 (SGT).\n\n👉 Try now: https://chat.b.ai/key\n🔗 Learn more: https://docs.b.ai/llmservice/video-models/seedance-2.6-flash/",
+    "quoted_tweet": null,
+    "url": "https://x.com/BAI_AGI/status/2136411322023838085",
+    "time": "2026-12-25 18:38",
+    "created_at": "Fri Dec 25 10:38:46 +0000 2026",
+    "id_str": "2136411322023838085",
+    "is_retweet": true
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "冷知识，孙宇晨是目前唯一被明确报道、且有图片和专访佐证的“两次登上《亚洲周刊》封面”的人。\n\n@justinsuntron #TRONEcoStar",
+    "quoted_tweet": {
+      "author": "比特欧 Elvin",
+      "username": "DRbitcoin36",
+      "text": "24 了，才知道孙哥 24 岁是马云门徒的含金量"
+    },
+    "url": "https://x.com/Blackpink_Ox66/status/2136428236137800065",
+    "time": "2026-12-25 19:45",
+    "created_at": "Fri Dec 25 11:45:59 +0000 2026",
+    "id_str": "2136428236137800065",
+    "is_retweet": true
+  },
+  {
+    "username": "justinsuntron",
+    "nickname": "孙宇晨",
+    "text": "@Blackpink_Ox66 三次",
+    "quoted_tweet": null,
+    "url": "https://x.com/justinsuntron/status/2136431897672892535",
+    "time": "2026-12-25 20:00",
+    "created_at": "Fri Dec 25 12:00:32 +0000 2026",
+    "id_str": "2136431897672892535",
+    "is_retweet": false
+  }
+]
