@@ -515,5 +515,27 @@
     "created_at": "Fri Dec 25 12:25:43 +0000 2026",
     "id_str": "2136438235089997827",
     "is_retweet": true
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Alex Albert just CRASHED Claude's explainer videos with 1 PROMPT.\n\nOpus 5.6 can make you a short explainer video on anything. Your codebase, a contract, the topic you're cramming tonight. Boris Cherny (built Claude Code) learns new codebases this way.\n\nOut of the box they're mid tho. Way too many ideas in 60 seconds and every line trying to be a mic drop.\n\nAlex works at Anthropic. His fix is one paragraph at the end of your prompt:\n\n\"Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you're talking to a friend. Save any punchy lines for a few big moments.\"\n\nMy read on why it works: Claude writes for some imaginary expert who'll rewatch 5 times. This tells it who's actually watching. Alex calls it \"theory of mind of the viewer.\"\n\nPro move: swap \"viewer\" for \"reader\" and paste it under every email, deck and doc you make with AI. Fluff gone.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2136477354688208905",
+    "time": "2026-12-25 23:01",
+    "created_at": "Fri Dec 25 15:01:09 +0000 2026",
+    "id_str": "2136477354688208905",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@Lumixlvow @niodev_ Yes",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2136217819234935272",
+    "time": "2026-12-25 05:49",
+    "created_at": "Thu Dec 24 21:49:51 +0000 2026",
+    "id_str": "2136217819234935272",
+    "is_retweet": false
   }
 ]
