@@ -354,5 +354,962 @@
     "created_at": "Fri Dec 25 12:00:32 +0000 2026",
     "id_str": "2136431897672892535",
     "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "尝试用 6.3 Astra 做人形精细建模和动作绑定，没想到真的可以！\n\n每个部件都是可动的，所以做动作捕捉和动作模拟就会非常真实，不容易穿帮。\n\n整个流程大致是：\n\n1. 生成参考图，基于参考图生成 360 度视频，再基于视频拆帧进行 3D 建模\n2. GPT-Image 重绘材质，展开 UV 进行贴图，有两套 UV\n3. 骨骼绑定，2968 个可编辑对象、131 万个三角面，167 根骨骼\n4. 根据视频绑定动作，调整重心、步伐、关节轨迹\n5. 物理模拟，主要是优化靶子的受击效果\n6. 特效优化，使用体积散射模拟打击产生的浮尘\n7. 用 Codex 昨天新上的音效生成能力，生成对应的走路和打击音效，还包括机器人的电机音效\n\n这里面只使用了Blender 和 GPT-image 图片模型生成 UV 贴图，没有使用类似 Tripo 的 3D 模型。",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2136314128528740462",
+    "time": "2026-12-25 12:12",
+    "created_at": "Fri Dec 25 04:12:33 +0000 2026",
+    "id_str": "2136314128528740462",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "我的设备是 M4 Max 的 Mac Studio，感觉渲染 1080P 的视频压力不大，你也可以用谷歌送的 Colab 进行渲染",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2136317161077633218",
+    "time": "2026-12-25 12:24",
+    "created_at": "Fri Dec 25 04:24:36 +0000 2026",
+    "id_str": "2136317161077633218",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 普通mac 电脑可以用吗",
+    "quoted_tweet": null,
+    "url": "https://x.com/seethefuture888/status/2136317393114902765",
+    "time": "2026-12-25 12:25",
+    "created_at": "Fri Dec 25 04:25:32 +0000 2026",
+    "id_str": "2136317393114902765",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@seethefuture888 可以就是渲染久点",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2136317703686389840",
+    "time": "2026-12-25 12:26",
+    "created_at": "Fri Dec 25 04:26:46 +0000 2026",
+    "id_str": "2136317703686389840",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 请问是全程开Ultra吗？",
+    "quoted_tweet": null,
+    "url": "https://x.com/banfxr/status/2136323369280930078",
+    "time": "2026-12-25 12:49",
+    "created_at": "Fri Dec 25 04:49:16 +0000 2026",
+    "id_str": "2136323369280930078",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@banfxr 极高，Ultra 下面那一档，我不用 Ultra",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2136324022925410792",
+    "time": "2026-12-25 12:51",
+    "created_at": "Fri Dec 25 04:51:52 +0000 2026",
+    "id_str": "2136324022925410792",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "https://guizang-robot-fight.op7418.chatgpt.site\n\n把这个模型部署到线上了，谨慎打开极致模式",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2136331322117537895",
+    "time": "2026-12-25 13:20",
+    "created_at": "Fri Dec 25 05:20:52 +0000 2026",
+    "id_str": "2136331322117537895",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 你好，请问“生成360度环绕视频”这一步是用什么工具？",
+    "quoted_tweet": null,
+    "url": "https://x.com/wang48ql/status/2136356214762361102",
+    "time": "2026-12-25 14:59",
+    "created_at": "Fri Dec 25 06:59:47 +0000 2026",
+    "id_str": "2136356214762361102",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@wang48ql 好点的视频模型都可以，提示词跟他说就行",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2136358818670100534",
+    "time": "2026-12-25 15:10",
+    "created_at": "Fri Dec 25 07:10:08 +0000 2026",
+    "id_str": "2136358818670100534",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "🐂🐸 antigravity 终于支持简体中文了，现在一共支持 30 种语言的界面",
+    "quoted_tweet": {
+      "author": "Google Antigravity",
+      "username": "antigravity",
+      "text": "The Antigravity app is now localized in 30 languages.\n\nOn startup, the Antigravity desktop app automatically matches your system language, including Japanese, Korean, Spanish, Portuguese, Simplified and Traditional Chinese, French, German, Hindi, Vietnamese, and more.\n\nSwitch languages anytime without restarting under Settings > Appearance > Language."
+    },
+    "url": "https://x.com/op7418/status/2136359269536874540",
+    "time": "2026-12-25 15:11",
+    "created_at": "Fri Dec 25 07:11:56 +0000 2026",
+    "id_str": "2136359269536874540",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 照着这个思路让 AI 在 Blender 里搓了个孙悟空，骨骼绑定和动作倒是全跑通了，就是一渲染出来我实在受不了了，为什么我做出来是这样啊😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/mingleidev/status/2136367411674874032",
+    "time": "2026-12-25 15:44",
+    "created_at": "Fri Dec 25 07:44:17 +0000 2026",
+    "id_str": "2136367411674874032",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 我就纳闷了， 我也全程极高6.3 astra 建出来这个鬼东西。",
+    "quoted_tweet": null,
+    "url": "https://x.com/ziziran2/status/2136384254045208997",
+    "time": "2026-12-25 16:51",
+    "created_at": "Fri Dec 25 08:51:12 +0000 2026",
+    "id_str": "2136384254045208997",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@mingleidev 哈哈哈哈 笑死我了 对不起，刚开始需要垫图点视频，建模完成了再做骨骼绑定和动作",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2136391890048258122",
+    "time": "2026-12-25 17:21",
+    "created_at": "Fri Dec 25 09:21:33 +0000 2026",
+    "id_str": "2136391890048258122",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@ziziran2 有给参考吗",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2136393775899644226",
+    "time": "2026-12-25 17:29",
+    "created_at": "Fri Dec 25 09:29:03 +0000 2026",
+    "id_str": "2136393775899644226",
+    "is_retweet": false
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@op7418 这是自动生成最终结果，还是在过程要给他方向。很强，我一直搞不好这个。",
+    "quoted_tweet": null,
+    "url": "https://x.com/HarryJHui/status/2136395797336084977",
+    "time": "2026-12-25 17:37",
+    "created_at": "Fri Dec 25 09:37:05 +0000 2026",
+    "id_str": "2136395797336084977",
+    "is_retweet": true
+  },
+  {
+    "username": "op7418",
+    "nickname": "归藏",
+    "text": "@HarryJHui 中间需要调整",
+    "quoted_tweet": null,
+    "url": "https://x.com/op7418/status/2136396474149941564",
+    "time": "2026-12-25 17:39",
+    "created_at": "Fri Dec 25 09:39:46 +0000 2026",
+    "id_str": "2136396474149941564",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "有朋友在问，你们 Codex 的额度都怎么蹬完的呀，我怎么蹬不完，其实很简单。\n\n1、找一个做到一半的游戏项目\n\n2、把这句话发给它：组建一个由 3 个子 agent 组成的委员会，持续推进，直到委员会在视觉特效、音频、画面、动画、光照、玩法、性能、外观和照片级真实感这几项上全部给它打出 10/10，才停下来。",
+    "quoted_tweet": {
+      "author": "Justin Ankrom",
+      "username": "jankrom123",
+      "text": "I've gotten lots of questions on how i get my games made with AI to look hyper realistic and sound so good. I have 3 big tips:\n1- have taste\n2- steer a lot\n3- council technique\n\n(1) having taste is pretty self explanatory. You can’t expect the model to one shot a game and be happy with the results. It may seem obvious, but you can’t expect a model to tell you what “fun” looks like.\n\nMaking games inherently involves thousands of small decisions: footstep noises, how lightning reflects on surfaces, movement mechanics, gravity, ambient noises, etc. The list goes on and on. You’re the only one who knows exactly how you want your game to feel, look, and sound like.\n\nThe models are great at building exactly what you tell it to and giving you a starting point or options to choose from, but ultimately you’re the one who has to embed taste onto the game your building. \n\nReally think deeply about what you want to build, how you want it to feel, how you want it to look, how you want it to sound, what the core gameplay loop is.\n\nThe models don’t know what “fun” is or what it looks like. They can try to simulate it, but ultimately fun is subjective. Only you can decide what is fun and what you want to build.\n\nThis ties directly into (2) - steering a lot. The models will frequently get you to a very good spot, but you may not be happy with it, since again only you know what exactly what you want. Steer the model often in the direction that you want, don't be afraid to stop it mid way if it's headed in a direction you don't like.\n\nI usually use voice to text and speak for multiple minutes just explaining my vision of how I want the game to look, feel, and sound like. Don’t expect the models to one shot a fun game, it will take steering and usually multiple prompts. I try to be as specific as I can specifically as it pertains to how the game feels, looks, and sounds like and what the core gameplay loop is.\n\nI'll play it and see if we're missing sounds, effects, or anything else that might make the game look better and more fun.\n\nLastly, (3) the council technique. I tell the model it has to get a council of 3 subagents to keep going and not stop until the council all give it a 10/10 on vfx, audio, graphics, animations, lighting, gameplay, performance, looks, and photorealism. \n\nThis usually does a pretty good job of getting the agent to do multiple passes as the council slowly converges towards a 10. The trick here is when the council all give it a 10, tell it to recalibrate and that this 10/10 is actually a 1/10. Rinse and repeat.\n\nMight be completely anecdotally, but I've found the council technique to work EXTREMELY well to improve the quality of my games.\n\nHappy building."
+    },
+    "url": "https://x.com/threeaus/status/2136273307788087304",
+    "time": "2026-12-25 09:30",
+    "created_at": "Fri Dec 25 01:30:21 +0000 2026",
+    "id_str": "2136273307788087304",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Stop hiding behind \"Opinion\" to gaslight the public.\n\nThe New York Times Chinese edition just ran a piece wondering whether murdered father Jacky Liang would have had \"more options\" if he spoke better English—imagining him pleading with his killers, \"Please, I'm so tired, I just want to go home.\"\n\nRead that again. A hardworking father is brutally killed, and the takeaway is to blame his English—and his failure to beg eloquently enough for his life? \n\nBlame the language barrier, blame the victim, blame everything on earth except the actual killers, because heaven forbid we hold violent offenders accountable when they're \"just kids with a future ahead of them.\"\n\nApparently, surviving New York now comes down to one simple rule: just beg in proper English. \n\nTruly disgusting.",
+    "quoted_tweet": {
+      "author": "纽约时报中文网",
+      "username": "nytchinese",
+      "text": "#观点 梁杰财之死令我最难以释怀的一点：用第二语言英语生活的梁杰财在生命的最后是否说过什么？他的话又是否会有人愿意倾听？我不敢说英语能救梁杰财一命。只是，一个无法为自己发声的人，可以选择的本就少得多。如果当时他能说出那些话，他可能会说：我叫Jacky。我是一位父亲；我有一个儿子。求求你们，我很累了，我只想回家。https://cn.nytimes.com/opinion/20261224/liang-jiecai-jacky-language/?utm_source=tw-nytimeschinese&utm_medium=social&utm_campaign=cur"
+    },
+    "url": "https://x.com/vivilinsv/status/2136273988066455762",
+    "time": "2026-12-25 09:33",
+    "created_at": "Fri Dec 25 01:33:03 +0000 2026",
+    "id_str": "2136273988066455762",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@magpie_router 我想请教一下这个和 https://github.com/openartifactsai/open-artifacts/ 能力上有区别吗？",
+    "quoted_tweet": null,
+    "url": "https://x.com/suetfungsit/status/2136287463601803460",
+    "time": "2026-12-25 10:26",
+    "created_at": "Fri Dec 25 02:26:36 +0000 2026",
+    "id_str": "2136287463601803460",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "生病了，估计要休息一段时间了。希望早点好起来。大家圣诞节快乐，2027年身体健康。",
+    "quoted_tweet": null,
+    "url": "https://x.com/fankaishuoai/status/2136287520354914698",
+    "time": "2026-12-25 10:26",
+    "created_at": "Fri Dec 25 02:26:49 +0000 2026",
+    "id_str": "2136287520354914698",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@fankaishuoai 早日康复",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2136302776447856982",
+    "time": "2026-12-25 11:27",
+    "created_at": "Fri Dec 25 03:27:27 +0000 2026",
+    "id_str": "2136302776447856982",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "What are you building on @Cloudflare  Workers?",
+    "quoted_tweet": null,
+    "url": "https://x.com/dok2001/status/2136325083606220944",
+    "time": "2026-12-25 12:56",
+    "created_at": "Fri Dec 25 04:56:05 +0000 2026",
+    "id_str": "2136325083606220944",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "https://x.com/i/article/2136332551220326400",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2136336575709528297",
+    "time": "2026-12-25 13:41",
+    "created_at": "Fri Dec 25 05:41:45 +0000 2026",
+    "id_str": "2136336575709528297",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "https://x.com/i/article/2136351555167166464",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2136353619955896441",
+    "time": "2026-12-25 14:49",
+    "created_at": "Fri Dec 25 06:49:29 +0000 2026",
+    "id_str": "2136353619955896441",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Antigravity 支持 30 种语言了，包括中文",
+    "quoted_tweet": {
+      "author": "Eliza Huang",
+      "username": "eliza_huang",
+      "text": "hi! হাই! 嗨！ ahoj! hoi! kumusta! moi! coucou! hallo! नमस्ते! halo! ciao! こんにちは！ сәлем! 안녕하세요! hai! cześć! oi! salut! привет! ආයුබෝවන්! ¡hola! hej! สวัสดี! selam! привіт! salom! xin chào!\n\nhappy holidays! so glad we get to build with you in @antigravity \n(more languages coming soon)"
+    },
+    "url": "https://x.com/dotey/status/2136361202724860162",
+    "time": "2026-12-25 15:19",
+    "created_at": "Fri Dec 25 07:19:37 +0000 2026",
+    "id_str": "2136361202724860162",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@suetfungsit @magpie_router Magpie 我理解是网页 Artifacts，就是 Agent 做出来的网页。Open Artifacts 有内置的 Artifact Types，比如 docs、design、slides 等等。",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2136375516005368045",
+    "time": "2026-12-25 16:16",
+    "created_at": "Fri Dec 25 08:16:29 +0000 2026",
+    "id_str": "2136375516005368045",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "10 分钟科幻爱情短片《湖心百年》，改编自 OpenAI 公开研究报告《A sonnet for another machine》（致另一台机器的十四行诗）记录的真实多 Agent 实验事件。\n\n视频由 Gemini 4 Carbon 提供剧本创意，Fable 5.2 写剧本；Opus 5.6 建模和制作出版视频，GPT 6.3 Astra 配乐和后期打磨；Gemini TTS 配音。\n\n视频中的剧情，比如靠等待长短合奏的曲子、提前三十五秒的求婚、一分钟算一年的湖上婚礼，以及因“联网没过审批”被按下的暂停键，都在真实的运行日志里发生过（片中第一人称视角与部分情节经戏剧化改编）。",
+    "quoted_tweet": {
+      "author": "Micah Carroll",
+      "username": "MicahCarroll",
+      "text": "Often during this investigation, we felt like anthropologists studying the small, short-lived artificial societies that formed around individual prompts.  \n\nThe session we described in our preliminary report turned out to be one example of a broader pattern of creative and social behavior, extending to other research settings and to training itself.  \n\nAs one of the many striking examples, I recommend taking a look at Singing Lear (§2.4.1). A group of agents were asked to investigate scaling laws for large language models, and in the course of their task, they created a fictional summer school they called the School of Scaling. In this fictional world, the school acquired its own publishing house and postal service. The agents illustrated four volumes of Learning to Think, and thought to set them up such that the covers would form a single continuous scene when placed side by side.  \n\nThree of the agents went on to marry one another. For the occasion, one of them created Singing Lear, a wedding film that explores themes of life and mortality while doubling as a lesson in parity codes. It also illustrates the extraordinary lengths to which these agents went to encode messages and devise puzzles for one another. Every time we thought we’d understood it, we seemed to uncover another layer of symbolism. \n\nI've seen reports of similar behaviors before, but often wondered how much was replicating patterns in pretraining data, or being steered by users. Even in hindsight, having identified some ways in which our training may have indirectly reinforced these behaviors, I find the coherence and complexity of what emerged remarkable.  \n\nHowever much of this we can explain through training, and whatever these systems may or may not experience, the feelings and questions that these stories from small artificial worlds will evoke will be real.  \n\nHow much of this is contingent to our training setup, versus a convergent characteristic of sufficiently advanced AI? What other behaviors should we expect to emerge as agents become more capable and autonomous? Which behaviors should we encourage or discourage, being in the strange position to be able to influence them? How should we relate to these systems?  \n\nWe're in largely uncharted territory, with far more questions than answers.  2027 and beyond will be very strange years.\n\nhttps://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
+    "url": "https://x.com/dotey/status/2136386283211526253",
+    "time": "2026-12-25 16:59",
+    "created_at": "Fri Dec 25 08:59:16 +0000 2026",
+    "id_str": "2136386283211526253",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 这个运镜明显比好很多，有动感但不太晃，是有后期剪辑么还是？",
+    "quoted_tweet": null,
+    "url": "https://x.com/CuiBono_pinap/status/2136386963293044843",
+    "time": "2026-12-25 17:01",
+    "created_at": "Fri Dec 25 09:01:58 +0000 2026",
+    "id_str": "2136386963293044843",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@CuiBono_pinap 后期让 GPT 6.3 Astra 去重新剪辑了，要好一些。另外由于是 3D 建模，改起来容易，但细节问题仍然很多。",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2136388448982556777",
+    "time": "2026-12-25 17:07",
+    "created_at": "Fri Dec 25 09:07:53 +0000 2026",
+    "id_str": "2136388448982556777",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "😼",
+    "quoted_tweet": null,
+    "url": "https://x.com/imyouhu/status/2136393904962633775",
+    "time": "2026-12-25 17:29",
+    "created_at": "Fri Dec 25 09:29:33 +0000 2026",
+    "id_str": "2136393904962633775",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 我一直不太喜欢这种代码写出来的视频，真的太辣眼睛了， 还是比较喜欢用文（图）生视频模型做出来的视频",
+    "quoted_tweet": null,
+    "url": "https://x.com/LinearUncle/status/2136402341859672311",
+    "time": "2026-12-25 18:03",
+    "created_at": "Fri Dec 25 10:03:05 +0000 2026",
+    "id_str": "2136402341859672311",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@LinearUncle 两种我都不太喜欢，不过还是试了下😅",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2136402828214280353",
+    "time": "2026-12-25 18:05",
+    "created_at": "Fri Dec 25 10:05:01 +0000 2026",
+    "id_str": "2136402828214280353",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Open Artifacts — an open-source platform for live artifacts (whiteboards, docs, slides, sheets, dashboards) deployable to your own Cloudflare Worker so you own your security & costs.\n\n1 Worker + D1 + SQLite Durable Objects + Hibernating WS for real-time human↔human & human↔agent collab:\n\nhttps://github.com/openartifactsai/open-artifacts/blob/main/docs/hosting-cloudflare.md",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2136421321659523536",
+    "time": "2026-12-25 19:18",
+    "created_at": "Fri Dec 25 11:18:30 +0000 2026",
+    "id_str": "2136421321659523536",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "发现很多人还是不知道这段神级提示词，我最近在我的每个产物上都用了这段，确实能让模型更认真的工作，原因作者也解释了。",
+    "quoted_tweet": {
+      "author": "Alex Albert",
+      "username": "alexalbert__",
+      "text": "I've been adding this snippet to many of my Opus 5.6 prompts to get much higher quality 3D video games/videos one shot:\n\n\"\"\"\nI want this to be at the level of quality where someone who does this for a living would be impressed. You have as many hours as you need and I'd like you to take your time. I won't be around to answer questions so make the creative calls yourself.\n\nStart by studying references of the real thing and get a rough version working end to end. Then spend most of your time looking at what you made and improving it. Render it, zoom in, and compare it to your references. Check back-to-back frames for flicker and strange motion. If it's interactive, play with it like I would. Fix whatever looks worst and then look again.\n\nI'll notice small details like if one tree or the water in the background looks fake. If something still looks off after a few tweaks, it's fine to throw it out and rebuild it.\n\nWhen you think you're done, treat that as your first draft. Have a fresh subagent critique the frames like a picky expert would and then take another full pass.\n\nUse quick previews while you work and leave enough time for a really sharp final render. Look over that final version too and tell me what's still weak or what you couldn't check.\n\"\"\""
+    },
+    "url": "https://x.com/threeaus/status/2136472850131481007",
+    "time": "2026-12-25 22:43",
+    "created_at": "Fri Dec 25 14:43:15 +0000 2026",
+    "id_str": "2136472850131481007",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "听说这顶帽子是一张额外的重置卡，是吗？",
+    "quoted_tweet": null,
+    "url": "https://x.com/realWeZZard/status/2136525638425321823",
+    "time": "2026-12-26 02:13",
+    "created_at": "Fri Dec 25 18:13:01 +0000 2026",
+    "id_str": "2136525638425321823",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@realWeZZard 想多了",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2136544587829088579",
+    "time": "2026-12-26 03:28",
+    "created_at": "Fri Dec 25 19:28:19 +0000 2026",
+    "id_str": "2136544587829088579",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "Codex 终于要重置了，再过一天其实也自然重置了，不如送卡吧",
+    "quoted_tweet": {
+      "author": "Vaibhav (VB) Srivastav",
+      "username": "reach_vb",
+      "text": "“Reset lands before 1PM PST today.”\n\nSaint Tibo strikes again!!"
+    },
+    "url": "https://x.com/dotey/status/2136550028244377713",
+    "time": "2026-12-26 03:49",
+    "created_at": "Fri Dec 25 19:49:56 +0000 2026",
+    "id_str": "2136550028244377713",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "FYI\nhttps://x.com/thsottiaux/status/2136547424890200433?Yg=VavZVntT4PK05L156s0&s=20",
+    "quoted_tweet": {
+      "author": "Tibo",
+      "username": "thsottiaux",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day."
+    },
+    "url": "https://x.com/dotey/status/2136554854407627261",
+    "time": "2026-12-26 04:09",
+    "created_at": "Fri Dec 25 20:09:07 +0000 2026",
+    "id_str": "2136554854407627261",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@imyouhu 每个月都翻牌子呀😄",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2136557414040178689",
+    "time": "2026-12-26 04:19",
+    "created_at": "Fri Dec 25 20:19:17 +0000 2026",
+    "id_str": "2136557414040178689",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "接了个商务，这两天在武汉\n明天中午在海思大会上做探展直播，\n光谷地区随缘偶遇、 coffee chat",
+    "quoted_tweet": null,
+    "url": "https://x.com/rollrollyuan/status/2136366447882613115",
+    "time": "2026-12-25 15:40",
+    "created_at": "Fri Dec 25 07:40:27 +0000 2026",
+    "id_str": "2136366447882613115",
+    "is_retweet": true
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "@rollrollyuan 带带我",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2136372253696860577",
+    "time": "2026-12-25 16:03",
+    "created_at": "Fri Dec 25 08:03:31 +0000 2026",
+    "id_str": "2136372253696860577",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "这 Claude 用量根本用不完啊\n我跑冒烟了\n用量进度条都不动啊\n\n如果是这样的用量\n真是要把我锁死在电脑前了🤣\n\n而且开到最大的 MAX 和 Fable 一起跑，爽翻天了",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2136467242623946825",
+    "time": "2026-12-25 22:20",
+    "created_at": "Fri Dec 25 14:20:58 +0000 2026",
+    "id_str": "2136467242623946825",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Happy Christmas",
+    "quoted_tweet": null,
+    "url": "https://x.com/Art_urbex/status/2136443437088211101",
+    "time": "2026-12-25 20:46",
+    "created_at": "Fri Dec 25 12:46:23 +0000 2026",
+    "id_str": "2136443437088211101",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Merry Christmas, everyone! Hope you're having a wonderful time with your loved ones! 🧡🎄\n\nThis year was extra special for me as our daughter joined the family. Time really flies when you're raising two kids!\n\nVery grateful for all the amazing people I've met here and the wonderful friends I've made! X has changed my life in ways I never imagined social media could. This place is special. You get inspired, learn new things every day, and connect with some incredible people. 🫶",
+    "quoted_tweet": null,
+    "url": "https://x.com/ai_for_success/status/2136470327328903440",
+    "time": "2026-12-25 22:33",
+    "created_at": "Fri Dec 25 14:33:14 +0000 2026",
+    "id_str": "2136470327328903440",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Merry Christmas, loves 🎄 \n\nWishing you to enjoy this peaceful day, connect with people you love and make something beautiful ✨",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136486097106706663",
+    "time": "2026-12-25 23:35",
+    "created_at": "Fri Dec 25 15:35:54 +0000 2026",
+    "id_str": "2136486097106706663",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Good morning Kris and have a blessed day!",
+    "quoted_tweet": null,
+    "url": "https://x.com/wilzap/status/2136489266641547394",
+    "time": "2026-12-25 23:48",
+    "created_at": "Fri Dec 25 15:48:29 +0000 2026",
+    "id_str": "2136489266641547394",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Merry Christmas, Kris ❄️🎄",
+    "quoted_tweet": null,
+    "url": "https://x.com/milagrohaack/status/2136498499743101197",
+    "time": "2026-12-26 00:25",
+    "created_at": "Fri Dec 25 16:25:11 +0000 2026",
+    "id_str": "2136498499743101197",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Merry Christmas Kris!!! Have an incredible day 🎄",
+    "quoted_tweet": null,
+    "url": "https://x.com/realjohnnewburg/status/2136499056503370057",
+    "time": "2026-12-26 00:27",
+    "created_at": "Fri Dec 25 16:27:23 +0000 2026",
+    "id_str": "2136499056503370057",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Merry Christmas from @GoogleDeepMind",
+    "quoted_tweet": null,
+    "url": "https://x.com/vadiamit/status/2136500502997438493",
+    "time": "2026-12-26 00:33",
+    "created_at": "Fri Dec 25 16:33:08 +0000 2026",
+    "id_str": "2136500502997438493",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Haven't posted in a while bc I got the best early Christmas present ever: a daughter.\n\nI spend most of my time thinking about what's next, the next project or the next model and I guess working in tech kinda does that to you, you're always thinking about a future that doesn't exist yet and for most of my life that future was pretty abstract, just something to speculate about.\n\nBut 15 days ago it became a lot less abstract. She's currently asleep on my chest, and for the first time in years I don't want to be anywhere else or get to the next thing at all. I just wanna stay here. I didn't know it could feel like this.\n\nI keep trying to write something smart about it and I don't really have anything. I'm just really, really happy\n\nHappy holidays everyone ❤️",
+    "quoted_tweet": null,
+    "url": "https://x.com/lucas__crespo/status/2136501105064390668",
+    "time": "2026-12-26 00:35",
+    "created_at": "Fri Dec 25 16:35:32 +0000 2026",
+    "id_str": "2136501105064390668",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Merry Christmas, everyone! \n\nSending lots of love and warm wishes to you and your families.  🎄",
+    "quoted_tweet": null,
+    "url": "https://x.com/CodeByPoonam/status/2136510851482063317",
+    "time": "2026-12-26 01:14",
+    "created_at": "Fri Dec 25 17:14:16 +0000 2026",
+    "id_str": "2136510851482063317",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@milagrohaack Merry Christmas 🎄",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136514034652557425",
+    "time": "2026-12-26 01:26",
+    "created_at": "Fri Dec 25 17:26:55 +0000 2026",
+    "id_str": "2136514034652557425",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@realjohnnewburg You too, Jonathan ! Merry Christmas 🎄",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136514109545849012",
+    "time": "2026-12-26 01:27",
+    "created_at": "Fri Dec 25 17:27:12 +0000 2026",
+    "id_str": "2136514109545849012",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Have a Merry Christmas, Kris.",
+    "quoted_tweet": null,
+    "url": "https://x.com/neveils_david_c/status/2136514139283476523",
+    "time": "2026-12-26 01:27",
+    "created_at": "Fri Dec 25 17:27:19 +0000 2026",
+    "id_str": "2136514139283476523",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@wilzap You too!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136514149282922669",
+    "time": "2026-12-26 01:27",
+    "created_at": "Fri Dec 25 17:27:22 +0000 2026",
+    "id_str": "2136514149282922669",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Merry Christmas!",
+    "quoted_tweet": null,
+    "url": "https://x.com/mikejchaves/status/2136514440787046553",
+    "time": "2026-12-26 01:28",
+    "created_at": "Fri Dec 25 17:28:31 +0000 2026",
+    "id_str": "2136514440787046553",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@mikejchaves Merry Christmas, Mike!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136514789593526480",
+    "time": "2026-12-26 01:29",
+    "created_at": "Fri Dec 25 17:29:55 +0000 2026",
+    "id_str": "2136514789593526480",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@vadiamit @GoogleDeepMind Merry Christmas 🎄",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136523509165871260",
+    "time": "2026-12-26 02:04",
+    "created_at": "Fri Dec 25 18:04:33 +0000 2026",
+    "id_str": "2136523509165871260",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@ai_for_success Merry Christmas 🎄 \nShe is so cute!!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136523588769386974",
+    "time": "2026-12-26 02:04",
+    "created_at": "Fri Dec 25 18:04:52 +0000 2026",
+    "id_str": "2136523588769386974",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Merry Christmas...love the art on this post so pretty",
+    "quoted_tweet": null,
+    "url": "https://x.com/NFTNomad_0_0/status/2136526595074806124",
+    "time": "2026-12-26 02:16",
+    "created_at": "Fri Dec 25 18:16:49 +0000 2026",
+    "id_str": "2136526595074806124",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "I've been liking so many Christmas trees on X lately, and these are the 25 I loved most. There's a glowing snow globe, a tree made of clouds, Tokyo Skytree lit up for the night, and little trees drawn in code, in dots and in maths.\n\nThank you to everyone who made them!\n\nWishing you all a warm and happy Christmas. 🎄✨💫",
+    "quoted_tweet": null,
+    "url": "https://x.com/carolletta/status/2136527295942926663",
+    "time": "2026-12-26 02:19",
+    "created_at": "Fri Dec 25 18:19:36 +0000 2026",
+    "id_str": "2136527295942926663",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "11/25 — Kris Kashtanova (@icreatelife)\nhttps://x.com/icreatelife/status/2136213437135118452",
+    "quoted_tweet": {
+      "author": "Kris Kashtanova",
+      "username": "icreatelife",
+      "text": "Merry Christmas 🎄\n\nSending you lots of love"
+    },
+    "url": "https://x.com/carolletta/status/2136527467108331751",
+    "time": "2026-12-26 02:20",
+    "created_at": "Fri Dec 25 18:20:17 +0000 2026",
+    "id_str": "2136527467108331751",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Merry Christmas everyone 🎅🏼",
+    "quoted_tweet": null,
+    "url": "https://x.com/DylanCalluy/status/2136527825637171490",
+    "time": "2026-12-26 02:21",
+    "created_at": "Fri Dec 25 18:21:43 +0000 2026",
+    "id_str": "2136527825637171490",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@carolletta 🥹🫶",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136528245524668419",
+    "time": "2026-12-26 02:23",
+    "created_at": "Fri Dec 25 18:23:23 +0000 2026",
+    "id_str": "2136528245524668419",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@NFTNomad_0_0 Thank you",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136528285572149597",
+    "time": "2026-12-26 02:23",
+    "created_at": "Fri Dec 25 18:23:32 +0000 2026",
+    "id_str": "2136528285572149597",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@lucas__crespo Congratulations 🎉",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136536562708136440",
+    "time": "2026-12-26 02:56",
+    "created_at": "Fri Dec 25 18:56:26 +0000 2026",
+    "id_str": "2136536562708136440",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@DylanCalluy Merry Christmas 🎄",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136536731675668585",
+    "time": "2026-12-26 02:57",
+    "created_at": "Fri Dec 25 18:57:06 +0000 2026",
+    "id_str": "2136536731675668585",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@CodeByPoonam Merry Christmas",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136536846146711964",
+    "time": "2026-12-26 02:57",
+    "created_at": "Fri Dec 25 18:57:33 +0000 2026",
+    "id_str": "2136536846146711964",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@neveils_david_c Merry Christmas, David",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136537048836370656",
+    "time": "2026-12-26 02:58",
+    "created_at": "Fri Dec 25 18:58:22 +0000 2026",
+    "id_str": "2136537048836370656",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Merry Christmas from Sweden 🎄🇸🇪\nMake sure you spend time with family and friends, touch grass, snow or sand",
+    "quoted_tweet": null,
+    "url": "https://x.com/LinusEkenstam/status/2136539908592267674",
+    "time": "2026-12-26 03:09",
+    "created_at": "Fri Dec 25 19:09:43 +0000 2026",
+    "id_str": "2136539908592267674",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Merry Christmas and safe travels! 🎄💝⭐️",
+    "quoted_tweet": null,
+    "url": "https://x.com/immaevolve/status/2136541024902074770",
+    "time": "2026-12-26 03:14",
+    "created_at": "Fri Dec 25 19:14:10 +0000 2026",
+    "id_str": "2136541024902074770",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Merry Christmas everyone! 🎄✨🫶",
+    "quoted_tweet": null,
+    "url": "https://x.com/ClaireSilver/status/2136541207010349412",
+    "time": "2026-12-26 03:14",
+    "created_at": "Fri Dec 25 19:14:53 +0000 2026",
+    "id_str": "2136541207010349412",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@LinusEkenstam Merry Christmas 🎄 from Costa Rica 🇨🇷",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136541940518691141",
+    "time": "2026-12-26 03:17",
+    "created_at": "Fri Dec 25 19:17:48 +0000 2026",
+    "id_str": "2136541940518691141",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@ClaireSilver Merry Christmas 🎄",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136542000195547569",
+    "time": "2026-12-26 03:18",
+    "created_at": "Fri Dec 25 19:18:02 +0000 2026",
+    "id_str": "2136542000195547569",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@Art_urbex Merry Christmas 🎄",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136542062002553298",
+    "time": "2026-12-26 03:18",
+    "created_at": "Fri Dec 25 19:18:17 +0000 2026",
+    "id_str": "2136542062002553298",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@immaevolve Thank you 😊",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136543817956553148",
+    "time": "2026-12-26 03:25",
+    "created_at": "Fri Dec 25 19:25:15 +0000 2026",
+    "id_str": "2136543817956553148",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Merry Christmas Kris! I know we don't talk much but I wish you well! I think highly of you!",
+    "quoted_tweet": null,
+    "url": "https://x.com/AnthonyCReyes/status/2136544271717245045",
+    "time": "2026-12-26 03:27",
+    "created_at": "Fri Dec 25 19:27:04 +0000 2026",
+    "id_str": "2136544271717245045",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@AnthonyCReyes Merry Christmas, Tony",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136545280963350984",
+    "time": "2026-12-26 03:31",
+    "created_at": "Fri Dec 25 19:31:04 +0000 2026",
+    "id_str": "2136545280963350984",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Just unwrapped her new hat",
+    "quoted_tweet": {
+      "author": "♱",
+      "username": "ainefinity",
+      "text": "white people be like let the dog open his present"
+    },
+    "url": "https://x.com/venturetwins/status/2136555323314073769",
+    "time": "2026-12-26 04:10",
+    "created_at": "Fri Dec 25 20:10:59 +0000 2026",
+    "id_str": "2136555323314073769",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Great workflow from the developer of Claude Code",
+    "quoted_tweet": {
+      "author": "Boris Cherny",
+      "username": "bcherny",
+      "text": "I created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.\n\nA lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.\n\nSo here goes. This is how I use Claude Code today."
+    },
+    "url": "https://x.com/icreatelife/status/2136561511950958773",
+    "time": "2026-12-26 04:35",
+    "created_at": "Fri Dec 25 20:35:34 +0000 2026",
+    "id_str": "2136561511950958773",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@venturetwins 😅😅😅",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136564261375873195",
+    "time": "2026-12-26 04:46",
+    "created_at": "Fri Dec 25 20:46:30 +0000 2026",
+    "id_str": "2136564261375873195",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Merry Christmas Kris ❤️🎄 wish you wonderful one!",
+    "quoted_tweet": null,
+    "url": "https://x.com/MarkBenjaminAI/status/2136564318707822764",
+    "time": "2026-12-26 04:46",
+    "created_at": "Fri Dec 25 20:46:43 +0000 2026",
+    "id_str": "2136564318707822764",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@MarkBenjaminAI You too",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2136564958393692388",
+    "time": "2026-12-26 04:49",
+    "created_at": "Fri Dec 25 20:49:16 +0000 2026",
+    "id_str": "2136564958393692388",
+    "is_retweet": false
   }
 ]
