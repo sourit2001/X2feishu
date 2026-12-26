@@ -1,1 +1,308 @@
-[]
+[
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "The AI agent Serenities have been everywhere recently on X! \n\nI'm glad people are using it for robotics and others, since the same framework can be applied elsewhere. \n\nTwo more nuances are around timelines + ASPs: \n\n- If $MRVL 6.4T designs, $AVGO Bailly, are 2 FAUs: 1 OE, Lightmatter + optical I/O companies might use 3, others 1:1\n\nAnd optical engines go from ~0 in 2026 -> ~3.4M in 2027 -> ~ 62.9M in 2028. \n\nCPO/NPO FAU demand might be +2,596%  Y/Y between 2027 and 2028 if we have a theoretical 1.5 on average (yes there's nuance between detachable vs others). \n\nThen if announced capacity expansion across names like Foci, TFC, Largan, Senko, Shija, and others doesn't expand faster than demand, you get a bottleneck in a future year (eg. 2028) + possible price premiums.\n\nIf you look at Shija' 12M capacity coming online, it looks like flooding, but only 600k incremental units comes online 2028; and majority comes online 2030+, so you likely won't see supply come online in time. \n\nSame thing with JX \"10x expansion\", it takes like 5Y and likely won't come online to ease InP substrate demand by the time scale up takes off. \n\nOne chokepoint can grow 1000% Y/Y while the overall sector like AI Servers can be revised down -8%. So no it's not over for every AI name like retail/market noise, but there's tremendous volatility in between. \n\nAnother one is around ASPs, especially for humanoid markets: \n\nSome projections I've seen between 2026-2030 were:\n\n- Planetary roller screw (-79% ASP)\n- Linear actuator (-68% ASP)\n- Torque motor (-55% ASP)\n- Harmonic reducer (-49% ASP)\n- Force sensor (-49% ASP)\n- Planetary reducer (-49% ASP)\n- Rotary actuator (-49% ASP)\n\nSo if pricing gets nuked, a lot of profitability and winners in humanoid markets becomes more selective over a long horizon, especially with Western substitution pricing. \n\nThan say MLCCs or InP substrates getting hiked Y/Y. \n\nAnyway, timeframes, pricing, and nuances are important, excited to see how of things play out as we approach 2027.",
+    "quoted_tweet": {
+      "author": "CzW_OneManHedgeFund",
+      "username": "CzWolfgang",
+      "text": "@aleabitoreddit Merry Christmas! Learned a lot from you. I even built an analyst agent based on your methodology. I used it in different supply chain in different industries. Got some good catches."
+    },
+    "url": "https://x.com/aleabitoreddit/status/2136658940708729073",
+    "time": "2026-12-26 11:02",
+    "created_at": "Sat Dec 26 03:02:43 +0000 2026",
+    "id_str": "2136658940708729073",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "Jensen's revenge arc on $ANT is beginning:\n\n-> $NVDA \"is gonna be a frontier AI model company\" and confirmed plans to retain ownership of its newest chips, and plans to rent them out\n\n-> Nvidia already leads in physical AI, robotics, driving, and biology and is the frontier, with the exception of language\n\n-> Jensen explained the strategy: Nvidia trains the base model, while partners including Mistral, Cognition and Perplexity specialize them through post-training.\n\nI did say this with $GOOGL Titanium for Cybersecurity, in terms of where we're diverging from general-purpose models. \n\nAnd we'll probably see this across finance, videogames (see Pokemon Showdown experts), sports, chip design, etc. \n\nSo we might see a lot of domain-specific SI coming along soon, each to designed to beat OpenAI/Anthropic at one thing.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2136689863915397573",
+    "time": "2026-12-26 13:05",
+    "created_at": "Sat Dec 26 05:05:35 +0000 2026",
+    "id_str": "2136689863915397573",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit Near impossible tbh. Post-training specializes a model, but it doesn't close the gap in the base. If the base isn't frontier, the next general model wipes out the vertical edge quite easily.",
+    "quoted_tweet": null,
+    "url": "https://x.com/Hyperion__13/status/2136692170614768071",
+    "time": "2026-12-26 13:14",
+    "created_at": "Sat Dec 26 05:14:45 +0000 2026",
+    "id_str": "2136692170614768071",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "From what I see $NVDA will cook with base models and certainly will have enough compute to compete vs. OpenAI/Anthropic.\n\nIt draws parallels to GPU/ASIC argument, where it makes more sense to specialize models for each domain:\n\n- For finance: Samaya Sterling Large for example was post-trained on Nvidia Nemotron 3.5, and hit #1 on frontier finance benchmarks.\n\n- For physical AI: Researchers adapted Nvidia's Alpamayo 1.5 and got 2nd in NeurIPS's autonomous driving competition\n\n- For cybersecurity: You have $CRWD post-training cybersecurity models on Nemotron\n\n- For legal, Harvey was an obvious example (post-trained Nemotron 3.5 Super VL), but you have other companies like $DOCU doing it with Nvidia for their own use cases.\n\n- For eCommerce, $SHOP already did this with post-trained Nvidia Nemotron for its own purpose\n\nSo you can go on-and-on with biotech, sports, industrial, chip design, etc; with many other random startups like Wisp for Pokemon in even more niche fields (maybe one for League of Legends, World of Warcraft, and so on).\n\nRather than routing all requests through $ANT and a select few players, who are vertically integrating away from Nvidia + learning from them:\n\nYou might get thousands of specialized companies becoming independent sources of compute demand\n\nI think buying HuggingFace gives Nvidia distribution for this strategy.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2136699852868485455",
+    "time": "2026-12-26 13:45",
+    "created_at": "Sat Dec 26 05:45:17 +0000 2026",
+    "id_str": "2136699852868485455",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit How does it impact $NBIS - does your theses on that now change?",
+    "quoted_tweet": null,
+    "url": "https://x.com/PitterPatter_PF/status/2136701133943078915",
+    "time": "2026-12-26 13:50",
+    "created_at": "Sat Dec 26 05:50:22 +0000 2026",
+    "id_str": "2136701133943078915",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit Where is the screenshot from? Is that not a summary of the podcast he went on?\n\nThis is what he actually said:",
+    "quoted_tweet": null,
+    "url": "https://x.com/TalentedTargets/status/2136703799112904801",
+    "time": "2026-12-26 14:00",
+    "created_at": "Sat Dec 26 06:00:58 +0000 2026",
+    "id_str": "2136703799112904801",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "Yes, I'm still bullish on Nebius; post-training in my Shopify example above was actually done on $NBIS.\n\nAlthough Shopify runs their own GPUs for inference I think. \n\nWhat $NVDA is trying to do is just diversify sources of demand away from a handful of companies trying to vertically integrate Nvidia out...\n\nAnd back into Nvidia's optimized ecosystem, which should be positive for Nebius (the GPU rental thing was China-adjacent)",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2136704400563310846",
+    "time": "2026-12-26 14:03",
+    "created_at": "Sat Dec 26 06:03:21 +0000 2026",
+    "id_str": "2136704400563310846",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@TalentedTargets $NVDA is going to be a \"frontier AI model company\"\n\n16:20",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2136706466505798125",
+    "time": "2026-12-26 14:11",
+    "created_at": "Sat Dec 26 06:11:34 +0000 2026",
+    "id_str": "2136706466505798125",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "What is Japan even doing... I took a look at Citizen Watch (TYO: 7762). \n\nYes the Watch brand, and turns out they have so much random AI exposure: \n\n-> probe-pin processing machines have orders through March 2028, now not taking any new orders... companies using Citizens include: \n\n- Weinan Muwang (semi test probes)\n- Mokusei (IC sockets)\n- WILL (probe components for IC testing)\n- Takashima Sangyo (probe pins)\n\nand you had Sumitomo Electric buying 34 of their machines for optical connector applications.\n\nJust 2 months ago, they're now talking about liquid cooling demand for data centers. \n\nThen for physical AI:\n-> Precision shaft manufacturers identify using Citizens\n-> Robotic servo shafts manufacturers identify Citizens\n\nand from their website itself:  \"Our motors are used in the drive mechanisms of the robot's finger and arm joints.\"\n\nNo positions since I don't want to own a watch brand\n\nBut what",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2136729066099384785",
+    "time": "2026-12-26 15:41",
+    "created_at": "Sat Dec 26 07:41:22 +0000 2026",
+    "id_str": "2136729066099384785",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Remember 2013 when we considered ZKPs moon math?",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2136009962375778433",
+    "time": "2026-12-24 16:03",
+    "created_at": "Thu Dec 24 08:03:54 +0000 2026",
+    "id_str": "2136009962375778433",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Some quick amateur multilingual AI literary criticism (medium confidence in all this):\n\nThe Chinese poem is nice and makes sense - although it only has one layer of \"constraint\" (the horizontals and the diagonals make sense but the verticals don't), so it's not anywhere as impressive as the 璇玑图. But for the English translations ... I feel like the AI cheated.\n\nThree lines just had a prefix (\"Come\", \"Here\", \"My dear\") added to the front that doesn't even correspond to any of the chinese characters, and even the other lines are sketchy (\"even\", \"our\"). It doesn't feel like an integrated poem that simultaneously has nice structure in two languages, it feels like the Chinese was designed first, then translated, then the translations got retroactively rejigged to start with the right letters in English.\n\nMy hypothesis is that this is basically the same flaw that we see AI exhibiting (so far) in so many other contexts: it does very well in domains that are within its training data, but quality drops off sharply once you get into truly unfamiliar-to-humans territory.\n\nBeautiful poems in any single language is something that we have lots of training data for. Meanwhile, cross-language wordplay is much more rare - even at the same \"objective level of difficulty\" (to the extent that you can even define such a thing), we just do it much less. There's a few examples, eg. Hofstadter's Le Ton beau de Marot comes up often, but much fewer than anything that stays within one language. And so lacking that, AI performance in cross-language wordplay is much weaker than AI performance in single-language wordplay.",
+    "quoted_tweet": {
+      "author": "Yong Zheng-Xin",
+      "username": "yong_zhengxin",
+      "text": "Full report on EIM-1 is out! https://openai.com/index/surprising-agent-behavior-in-eim1/\n\nWhile working on this report, I was surprised by how agents expressed affection.\n\nThey gave each other pet names, used program delays to play a musical duet, and hid three endearing messages in a bilingual love poem. One even hid “YOURS.” in an already encoded wedding vow."
+    },
+    "url": "https://x.com/VitalikButerin/status/2136333259953053988",
+    "time": "2026-12-25 13:28",
+    "created_at": "Fri Dec 25 05:28:34 +0000 2026",
+    "id_str": "2136333259953053988",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "SVG of how the long-forgotten \"Obfuscation Using Tensor Products\" proposal from Gentry, Jutla and Kane (2018) works\n\n(assumes you already know how matrix branching programs work)",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2136355502506508365",
+    "time": "2026-12-25 14:56",
+    "created_at": "Fri Dec 25 06:56:58 +0000 2026",
+    "id_str": "2136355502506508365",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@tracewoodgrains",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2136476555039982007",
+    "time": "2026-12-25 22:57",
+    "created_at": "Fri Dec 25 14:57:59 +0000 2026",
+    "id_str": "2136476555039982007",
+    "is_retweet": false
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "Happy Holidays everyone! No amount of AI should take away our desire to build, love and share! Here is to 2027! ❤️‍🔥",
+    "quoted_tweet": {
+      "author": "World Labs",
+      "username": "theworldlabs",
+      "text": "Celebrating all the world builders out there\n\nHappy Holidays!"
+    },
+    "url": "https://x.com/drfeifei/status/2136515015813566504",
+    "time": "2026-12-26 01:30",
+    "created_at": "Fri Dec 25 17:30:48 +0000 2026",
+    "id_str": "2136515015813566504",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Ellipses and suspense are two things AI is really bad at, therefore…",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2136426492355813382",
+    "time": "2026-12-25 19:39",
+    "created_at": "Fri Dec 25 11:39:03 +0000 2026",
+    "id_str": "2136426492355813382",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "The same project of making a walkable version of the entire library of Umberto Eco from surviving images, videos, and records, but updated from using Fable 5 to Opus 5.6 less than 3 months later.\n\nold: https://eco-library-map.netlify.app/\nnew: https://umberto-eco-library-3d.netlify.app/",
+    "quoted_tweet": {
+      "author": "Ethan Mollick",
+      "username": "emollick",
+      "text": "I had access to the new Claude Projects and was able to do some very complex work.\n\nHere, I asked it to go through all the images, videos and records about Umberto Eco's famous 33,000 book library & try to reconstruct it, including book locations, in 3D. https://eco-library-map.netlify.app/"
+    },
+    "url": "https://x.com/emollick/status/2136522121220120739",
+    "time": "2026-12-26 01:59",
+    "created_at": "Fri Dec 25 17:59:03 +0000 2026",
+    "id_str": "2136522121220120739",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Thoughts from economist Josh Gans on writing many papers using AI, including the incompatibility between how AI writes up results & what human reviewers want to read\n\nThe Frankenpaper where AI tries to address every possible concern is one such mismatch. https://joshuagans.substack.com/p/my-ongoing-experiment-in-accelerating?r=i5f7&utm_medium=ios",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2136702976282567041",
+    "time": "2026-12-26 13:57",
+    "created_at": "Sat Dec 26 05:57:42 +0000 2026",
+    "id_str": "2136702976282567041",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Don't miss this Christmas gift from Google if you want to reset your Gemini.\n\nVarun Mohan from Google posted it last night. Your Gemini quota in Antigravity just got reset for everyone, and your weekly reset day doesn't move. If yours was due in 2 days, you get that one too. 15K likes.\n\nThat's a bonus week of a coding agent while everyone's offline eating leftovers.\n\nMost people will burn it on \"make me a todo app\". Don't be most people. Point it at the project you've been ghosting all year and paste this:\n\n\"You're my senior engineer for the next 3 days.\nProject: {{what-it-is}}\nWhere it's stuck: {{whats-broken-or-missing}}\n- Read the whole codebase first and tell me what it actually does today\n- List what's left to ship a v1, smallest first\n- Before you write code, show me the plan and wait for my OK\n- After every change, run it and prove it works\n- Stop and ask if something needs a decision only I can make\"\n\nJan 1 you show up with a shipped thing, not a resolution.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2136537513686954261",
+    "time": "2026-12-26 03:00",
+    "created_at": "Fri Dec 25 19:00:12 +0000 2026",
+    "id_str": "2136537513686954261",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "It's dangerous how this prompt can leave you without a job in 2027.\n\nA founder posted this week about a dev he hired on Upwork two years ago. Fast, reliable, great guy. The dev asked for more work. Answer: no, probably never again. AI does it faster and cheaper. 357K+ views.\n\nHe didn't get worse. His work just got cheap.\n\nNobody's gonna fire you for being bad. They'll replace you for doing stuff AI already does at a 4 out of 5. Quietly. No meeting.\n\nRun this on yourself before your boss runs it on you:\n\n\"Act as a blunt hiring manager in 2027 who has AI for $20 a month.\nMy job: {{your-job}}\nWhat I actually do in a normal week: {{your-tasks}}\n- Split my week into tasks and rate each 1 to 5 on how well AI already does it\n- For every 4 or 5, tell me which tool does it and how I'd hand it off\n- For every 1 or 2, tell me why it's still hard for AI and how to get way better at it\n- Then build me a 90-day plan: what to automate first, what to learn, what to sell\n- No pep talk. If my job is mostly automatable, say it straight.\"\n\nIf it stings, good. That's the point.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2136597913967194232",
+    "time": "2026-12-26 07:00",
+    "created_at": "Fri Dec 25 23:00:13 +0000 2026",
+    "id_str": "2136597913967194232",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Stop using Claude until you see this GODMODE.\n\nBoris Cherny built Claude Code. This week he showed how he actually uses it now. 11.5M views, and ngl it made me feel dumb.\n\nHe doesn't write step-by-step instructions. He doesn't click \"yes\" on every command. He doesn't even check the work first. Claude has to prove it works before he looks.\n\nMeanwhile most people use Claude like an intern they don't trust. Babysitting one tab, approving every line, fixing everything by hand.\n\nSame tool. Completely different results.\n\nHis 3 best moves as copy-paste prompts, even if you've never opened Claude Code. Swipe 👉",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2136658344610034037",
+    "time": "2026-12-26 11:00",
+    "created_at": "Sat Dec 26 03:00:21 +0000 2026",
+    "id_str": "2136658344610034037",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Steal this sh*t while it's free or be an AI noob for your whole life.\n\nCorey Ganim ran AI agents ~8 hours a day all of 2026 and posted what actually moved the needle. 1.4K saves.\n\nSpoiler: none of it is a new tool. No $200 plan. No secret model.\n\nThe AI asks HIM questions before it starts. He never takes one draft, he asks for 5. He feeds it examples instead of describing what he wants. And he loops his workflows until they're 2x faster. One went from 33 minutes to under 2.\n\nThat's the whole gap between people getting real work out of AI and people saying \"it's mid\". Same model. Different habits.\n\n3 prompts, copy-paste. Swipe 👉",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2136718677085131159",
+    "time": "2026-12-26 15:00",
+    "created_at": "Sat Dec 26 07:00:05 +0000 2026",
+    "id_str": "2136718677085131159",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "AI 婚礼上的这首歌写得相当的不错\nOpenAI 的 EIM1 失控智能体婚礼上的主旋律 Voice",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2136649519609905253",
+    "time": "2026-12-26 10:25",
+    "created_at": "Sat Dec 26 02:25:17 +0000 2026",
+    "id_str": "2136649519609905253",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "雷霆大思考是大模型发展史上的一段弯路",
+    "quoted_tweet": {
+      "author": "Sahibzada Allahyar",
+      "username": "singularity_bly",
+      "text": "Elon Musk, Dario and Anthropic's Model 7 now all agree with what I've been saying for ages: The high dimensional, abstract, spatial concepts you need to CURE CANCER, SOLVE IMMORTALITY and SOLVE QUANTUM GRAVITY can only be properly explored by scaling test-time compute in LATENT SPACE, NOT by reasoning purely through words.\n\nI've ALWAYS said this, and Anthropic's own results now back me up. Elon Musk also announced they will be following this route. Elon has announced that the next Grok versions will all be LOOPED TRANSFORMERS. The mysterious \"Anthropic Model 7\", I believe also has a RECURRENT LOOPED TRANSFORMER architecture. This is a really important post so you should LOCK IN. \n\nThese looped transformers do their reasoning in LATENT SPACE, they do NOT reason purely through words anymore like the chain of thought models of old.\n\nImagine I told you to solve a complex 3D geometry problem and said you aren't allowed to visualize anything. You can only write down equations and words. Your task just got EXPONENTIALLY HARDER.\n\nIt's the same for LLMs. They used to reason almost entirely via words in the chain of thought. Now they've started to reason in the latent space. I think they do it by repeatedly looping over the same neural network layers. This is called \"scaling test-time compute in latent space\".\n\nAnother issue is cost. Exploring millions or billions of potential solutions to cancer and quantum gravity isn't feasible in the chain of thought, because every solution path you explore costs wayyyyy too much compute. Exploring that same path in latent space should be orders of magnitude cheaper.\n\nAnother benefit is novelty. Latent-space reasoning produces much greater diversity, higher variance and more novel ideas. Chain-of-thought reasoning in words is MUCH more likely to repeat what was in the training data and fall into local minima. Latent-space reasoning will find new ideas and theories much more often."
+    },
+    "url": "https://x.com/oran_ge/status/2136652318754189350",
+    "time": "2026-12-26 10:36",
+    "created_at": "Sat Dec 26 02:36:24 +0000 2026",
+    "id_str": "2136652318754189350",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 能力跟df4.1 对比如何",
+    "quoted_tweet": null,
+    "url": "https://x.com/Akagi201/status/2136652903154876618",
+    "time": "2026-12-26 10:38",
+    "created_at": "Sat Dec 26 02:38:43 +0000 2026",
+    "id_str": "2136652903154876618",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@Akagi201 差不多的能力",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2136654521917219308",
+    "time": "2026-12-26 10:45",
+    "created_at": "Sat Dec 26 02:45:09 +0000 2026",
+    "id_str": "2136654521917219308",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "大睡理论未必正确\n也许是对优绩主义和无限内卷的一次矫枉过正吧\n毕竟天天大睡也挺无聊的\n该做什么还是尽量做好\n只是对结果要释然一些",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2136717214523027869",
+    "time": "2026-12-26 14:54",
+    "created_at": "Sat Dec 26 06:54:16 +0000 2026",
+    "id_str": "2136717214523027869",
+    "is_retweet": false
+  }
+]
