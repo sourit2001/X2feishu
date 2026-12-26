@@ -698,5 +698,218 @@
     "created_at": "Sat Dec 26 20:23:03 +0000 2026",
     "id_str": "2136920751597048270",
     "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "Cambridge filing on CW lasers this week, for merchant CW laser read through ( $SIVE, Furukawa, and co.): \n\n- \"CW laser chips are currently in short supply, with overall demand exceeding supply.\" \n\n- \"Given the current shortage of laser chips, commercial procurement agreements alone make it difficult to secure stable production capacity over the long term\"\n\n- 3 of its 4 CW laser suppliers had supply limitations.\n\n- Insufficient laser availability could delay deliveries of over 10 million optical module\n\nFor their 4 suppliers: \n\n1. Supplier A: Overseas supplier expanding too slowly, losing share \n2. Supplier B: Deliveries declining since Q3 2026, no guaranteed 2027 supply\n3. Supplier C: Insufficient allocation to cover its entire 2027 requirements\n4. Suzhou Dingxin: Largest supplier, receiving strategic investment to secure priority allocation\n\nI'm guessing Landmark for A, Yuanjie for B, Nanjing Casela for C (this is speculation). Since unofficial investor meeting notes said: \"Our two primary suppliers are Yuanjie Technology and Taiwan's LandMark Optoelectronics.\"\n\nOrders primarily focused on 70mW and 100mW lasers.\n\nIn regards to Chinese laser landscape: \"Only a limited number of domestic manufacturers are capable of consistently delivering CW laser chips in large volumes, and even fewer have passed qualification.\"\n\nAnother disclosure showed CW DFB gross margins reaching around 62% (Suzhou Dingxin's Jan-August margins).\n\nCIG also disclosed: North American cloud customers evaluate module manufacturers based on whether they have secured sufficient laser supply.\n\nHeavily bullish read through on merchant CW laser players, especially if sufficient laser capacity is required to win hyperscalers... \n\nand finding availability is difficult (explaining why they proposed a 20% stake in Suzhou Dingxin to secure allocations). \n\nThere's additional incentives to accelerate the qualification + supply procurement from more merchant laser players. \n\nSource: CIG Shanghai disclosure, Shanghai Stock Exchange",
+    "quoted_tweet": {
+      "author": "Serenity",
+      "username": "aleabitoreddit",
+      "text": "It's actually unholy: CW lasers in photonics has by far one of the most insane demand growth curves I've ever seen.\n\nNot only do you go from 133M lasers -> 4.071B CW laser demand in the span of just 6 years from Trendforce projections..\n\nThe more interesting nuance behind this parabolic growth is:\n\n1. Increasing blended ASPs ($3 -> $5 -> $25 -> $50+), as you go from 70mW -> 100mW -> 200mW -> 400mW+. \n\n2. TAM expansion everywhere you go (ELS = 2.5x revenue content), (EML = more revenue opportunity), (Pluggables = more revenue opportunity). \n\n3. Margin expansion everywhere you go (each time you vertically integrate, whether it's epiwafers, substrates, assembly, components, etc) or improving yields/utilization. \n\nWhile in other industries, like actuators for robotics (very compelling): you might get a similar growth curve, but rapidly declining selling prices in aggregate to get a $5K-$15K mass production humanoid.   \n\nLot of people move to other industries like biotech or cybersecurity when prices drop; but if you look at the series of acquisitions + TAM expansion from $MRVL, $STM, $COHR. \n\nAnd all the new hyperscaler LTAs getting signed left and right just this month alone. \n\nLaser companies become the most absurdly interesting pocket in AI that markets don't fully understand yet."
+    },
+    "url": "https://x.com/aleabitoreddit/status/2136921672200679919",
+    "time": "2026-12-27 04:26",
+    "created_at": "Sat Dec 26 20:26:43 +0000 2026",
+    "id_str": "2136921672200679919",
+    "is_retweet": false
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "@aleabitoreddit Hey Seren :)\n\nI was just doing my own research and was wondering, is Sivers at risk of running a bit late to the party?\n\nMostly considering the 100W lasers, lesser risk for NPOs but still a worry?\n\nThanks if you do reply!",
+    "quoted_tweet": null,
+    "url": "https://x.com/baseBullBear/status/2136922902670762459",
+    "time": "2026-12-27 04:31",
+    "created_at": "Sat Dec 26 20:31:36 +0000 2026",
+    "id_str": "2136922902670762459",
+    "is_retweet": true
+  },
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "This was from the president of $STM on Chinese laser competition:\n\n\"When it comes to optical connectivity, I think to be able to secure Western sources is priority one, two, and three combined.\" for Western hyperscalers. \n\n$SIVE is probably one of the most valuable sources for Western laser sourcing (given limited options), and has capacity now (and is in discussions with a hyperscaler for 100mW supply)\n\nAs you mentioned they're focusing on 70mW, 100mW (mirroring the laser demand range above).\n\nBut also have 200mW (sampling), 8/16/32 wavelength laser arrays, likely DFB + SOA for 400mW+ + other ranges, so blended ASPs go up if they do higher ranges. \n\n$COHR in their call said they expect laser constraints to through 2028, despite capacity expansions. \n\n$SIVE also said \"Supply is tight well into 2028 or even beyond.\"\n\nIf I remember some other Chinese laser filings they expected 100mW was going to be tight through 2028 (where they expect prices/supply to ease in 2029 for this specific range)\n\nWhile I'm sure higher ranges might be tight into 2030.   \n\nSo if we look at the overall demand curve, it just goes parabolic into 2030+, so entering volume at H2 2027 is on time still.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2136927111269273901",
+    "time": "2026-12-27 04:48",
+    "created_at": "Sat Dec 26 20:48:20 +0000 2026",
+    "id_str": "2136927111269273901",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@WBMason @udexreal001001 Awesome. Will stop by!",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2136914645973962795",
+    "time": "2026-12-27 03:58",
+    "created_at": "Sat Dec 26 19:58:48 +0000 2026",
+    "id_str": "2136914645973962795",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "If I setup some IRL AI enthusiast  meetups in SoCal in 2027, who’d be interested in joining?  I want to get a feel if there’s demand.",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2136916885602189518",
+    "time": "2026-12-27 04:07",
+    "created_at": "Sat Dec 26 20:07:42 +0000 2026",
+    "id_str": "2136916885602189518",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@mreflow You can also do in CES\n\nWould love to meet",
+    "quoted_tweet": null,
+    "url": "https://x.com/hasantoxr/status/2136918994410217766",
+    "time": "2026-12-27 04:16",
+    "created_at": "Sat Dec 26 20:16:04 +0000 2026",
+    "id_str": "2136918994410217766",
+    "is_retweet": true
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@hasantoxr I would love to but my CES trip is always so jam packed. I have no down time.",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2136927234200150192",
+    "time": "2026-12-27 04:48",
+    "created_at": "Sat Dec 26 20:48:49 +0000 2026",
+    "id_str": "2136927234200150192",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@mreflow In",
+    "quoted_tweet": null,
+    "url": "https://x.com/BradCostanzo/status/2136927280152846665",
+    "time": "2026-12-27 04:49",
+    "created_at": "Sat Dec 26 20:49:00 +0000 2026",
+    "id_str": "2136927280152846665",
+    "is_retweet": true
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@BradCostanzo Cool. You can help me plan it! ;)",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2136927530812915712",
+    "time": "2026-12-27 04:50",
+    "created_at": "Sat Dec 26 20:50:00 +0000 2026",
+    "id_str": "2136927530812915712",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "I’m thinking maybe a middle ground between SD and LA… maybe Irvine?",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2136927680704753961",
+    "time": "2026-12-27 04:50",
+    "created_at": "Sat Dec 26 20:50:35 +0000 2026",
+    "id_str": "2136927680704753961",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@joelcomm Compuserve followed by Juno.",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2136934669484728673",
+    "time": "2026-12-27 05:18",
+    "created_at": "Sat Dec 26 21:18:22 +0000 2026",
+    "id_str": "2136934669484728673",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "Who’s going to CES and interested in robotics / physical AI? 👀",
+    "quoted_tweet": null,
+    "url": "https://x.com/nonmayorpete/status/2136935129511825544",
+    "time": "2026-12-27 05:20",
+    "created_at": "Sat Dec 26 21:20:11 +0000 2026",
+    "id_str": "2136935129511825544",
+    "is_retweet": true
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@mreflow you live in SoCal?",
+    "quoted_tweet": null,
+    "url": "https://x.com/FamousAlan/status/2136950610645950803",
+    "time": "2026-12-27 06:21",
+    "created_at": "Sat Dec 26 22:21:42 +0000 2026",
+    "id_str": "2136950610645950803",
+    "is_retweet": true
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@FamousAlan San Diego",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2136955392622244289",
+    "time": "2026-12-27 06:40",
+    "created_at": "Sat Dec 26 22:40:42 +0000 2026",
+    "id_str": "2136955392622244289",
+    "is_retweet": false
+  },
+  {
+    "username": "mreflow",
+    "nickname": "mreflow",
+    "text": "@nonmayorpete I’ll be there. It’s been forever man. Would love to catch up.",
+    "quoted_tweet": null,
+    "url": "https://x.com/mreflow/status/2136955692036886624",
+    "time": "2026-12-27 06:41",
+    "created_at": "Sat Dec 26 22:41:54 +0000 2026",
+    "id_str": "2136955692036886624",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "It is time",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2136950463580999714",
+    "time": "2026-12-27 06:21",
+    "created_at": "Sat Dec 26 22:21:07 +0000 2026",
+    "id_str": "2136950463580999714",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Give it 15 mins, should be all set",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2136950577896870018",
+    "time": "2026-12-27 06:21",
+    "created_at": "Sat Dec 26 22:21:35 +0000 2026",
+    "id_str": "2136950577896870018",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@thsottiaux Wait bro ,  I still have 27%.",
+    "quoted_tweet": null,
+    "url": "https://x.com/javpixel_art/status/2136950726089949499",
+    "time": "2026-12-27 06:22",
+    "created_at": "Sat Dec 26 22:22:10 +0000 2026",
+    "id_str": "2136950726089949499",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@javpixel_art You have 10 mins",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2136951193494839677",
+    "time": "2026-12-27 06:24",
+    "created_at": "Sat Dec 26 22:24:01 +0000 2026",
+    "id_str": "2136951193494839677",
+    "is_retweet": false
   }
 ]
