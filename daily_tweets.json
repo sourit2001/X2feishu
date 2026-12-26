@@ -1,1 +1,235 @@
-[]
+[
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Here is rockets by tonnage since the start of rocketry. Falcon’s rise was truly ascendant.",
+    "quoted_tweet": {
+      "author": "Elon Musk",
+      "username": "elonmusk",
+      "text": "@stats_feed Tonnage to orbit is what matters"
+    },
+    "url": "https://x.com/Big_Picture_89/status/2136563301261983989",
+    "time": "2026-12-26 04:42",
+    "created_at": "Fri Dec 25 20:42:41 +0000 2026",
+    "id_str": "2136563301261983989",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@genericname2134 (Important to note that the lowest precision FLOP here is BF16, which requires far more power than 8 or 4 bit)",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136573034790088772",
+    "time": "2026-12-26 05:21",
+    "created_at": "Fri Dec 25 21:21:21 +0000 2026",
+    "id_str": "2136573034790088772",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "True :)",
+    "quoted_tweet": {
+      "author": "Christoffer Bjelke",
+      "username": "chribjel",
+      "text": "The reason he is posting this is to attract talent\n\nThere is probably nowhere else you can work on this type of setup"
+    },
+    "url": "https://x.com/elonmusk/status/2136573696277975253",
+    "time": "2026-12-26 05:23",
+    "created_at": "Fri Dec 25 21:23:59 +0000 2026",
+    "id_str": "2136573696277975253",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@Cernovich Indeed",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136575769057079323",
+    "time": "2026-12-26 05:32",
+    "created_at": "Fri Dec 25 21:32:13 +0000 2026",
+    "id_str": "2136575769057079323",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Merry Christmas! Just watched the HBO Harry Potter with the family (I’d already seen it, they hadn’t). I got 4 10/10 and one 12/10. ❤️⚡️🎄",
+    "quoted_tweet": null,
+    "url": "https://x.com/jk_rowling/status/2136576027996364870",
+    "time": "2026-12-26 05:33",
+    "created_at": "Fri Dec 25 21:33:15 +0000 2026",
+    "id_str": "2136576027996364870",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@jk_rowling How dare you support J.K. Rowling!",
+    "quoted_tweet": null,
+    "url": "https://x.com/AutismCapital/status/2136578703262146772",
+    "time": "2026-12-26 05:43",
+    "created_at": "Fri Dec 25 21:43:53 +0000 2026",
+    "id_str": "2136578703262146772",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Appreciate the trust. We’re just getting started.",
+    "quoted_tweet": {
+      "author": "Elon Musk",
+      "username": "elonmusk",
+      "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!"
+    },
+    "url": "https://x.com/maciekmikula/status/2136580903367586296",
+    "time": "2026-12-26 05:52",
+    "created_at": "Fri Dec 25 21:52:37 +0000 2026",
+    "id_str": "2136580903367586296",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "The Starlink software team solving flappy satellite links in orbit ended up unlocking the networking layer for a ~2.5e26 FLOP Grok training run on the ground.\n\nCross-company engineering compounding in real time.",
+    "quoted_tweet": {
+      "author": "Elon Musk",
+      "username": "elonmusk",
+      "text": "Lot of room for improvement here. This is with the smallest unit being BF16. \n\nAn optimally quantized run going down to NVFP4 where possible would be much faster, especially for improving NVLink and Ethernet throughput, which are major limiting factors (we have plenty of excess compute).\n\nThere is also the practical grind of fixing/removing straggler GPUs, which becomes very hard with large runs. \n\nSpecial acknowledgement to the Starlink software team. Their expertise in optimizing large network communication between satellites was invaluable to solve flappy links and reduce packet overhead. This run would not be possible without using Starlink software for the training networking layer. Very big deal."
+    },
+    "url": "https://x.com/teslaownersSV/status/2136587547828494599",
+    "time": "2026-12-26 06:19",
+    "created_at": "Fri Dec 25 22:19:01 +0000 2026",
+    "id_str": "2136587547828494599",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "\"Elon v China\" visualized:",
+    "quoted_tweet": null,
+    "url": "https://x.com/beffjezos/status/2136610479980126418",
+    "time": "2026-12-26 07:50",
+    "created_at": "Fri Dec 25 23:50:09 +0000 2026",
+    "id_str": "2136610479980126418",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "SpaceX team has significantly improved power usage of training compute for each successive training run",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136610716605878511",
+    "time": "2026-12-26 07:51",
+    "created_at": "Fri Dec 25 23:51:05 +0000 2026",
+    "id_str": "2136610716605878511",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@maciekmikula The team vibe and execution has become excellent and you are one of the key reasons why. Much appreciated!\n\nTalent density of the core training team is great. We are locked in.",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136611598852845871",
+    "time": "2026-12-26 07:54",
+    "created_at": "Fri Dec 25 23:54:36 +0000 2026",
+    "id_str": "2136611598852845871",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@AutismCapital @jk_rowling 😂",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136612740097859628",
+    "time": "2026-12-26 07:59",
+    "created_at": "Fri Dec 25 23:59:08 +0000 2026",
+    "id_str": "2136612740097859628",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@Stellarixorine Accurate",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136614548203503850",
+    "time": "2026-12-26 08:06",
+    "created_at": "Sat Dec 26 00:06:19 +0000 2026",
+    "id_str": "2136614548203503850",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "They have improved a lot in just 2 months",
+    "quoted_tweet": {
+      "author": "Elon Musk",
+      "username": "elonmusk",
+      "text": "SpaceX team has significantly improved power usage of training compute for each successive training run"
+    },
+    "url": "https://x.com/zephyr_z9/status/2136618124460134514",
+    "time": "2026-12-26 08:20",
+    "created_at": "Sat Dec 26 00:20:31 +0000 2026",
+    "id_str": "2136618124460134514",
+    "is_retweet": true
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@Big_Picture_89 Starship will be absurdly off-scale",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136618129723654397",
+    "time": "2026-12-26 08:20",
+    "created_at": "Sat Dec 26 00:20:33 +0000 2026",
+    "id_str": "2136618129723654397",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "Give Grok @Bot your hardest problems and think of your Bots like you just hired super smart, dedicated employees, not chatbots",
+    "quoted_tweet": {
+      "author": "Jack Raines",
+      "username": "Jack_Raines",
+      "text": "FWIW: I just had GrokBot log into my Amex cards and auto-enroll in all of the temporary rewards offered by different retailers, + send me a list of highest-value rewards I should cash in one each month.\n\nSuper useful."
+    },
+    "url": "https://x.com/elonmusk/status/2136618679265804741",
+    "time": "2026-12-26 08:22",
+    "created_at": "Sat Dec 26 00:22:44 +0000 2026",
+    "id_str": "2136618679265804741",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@zephyr_z9 CE, where C means calendar, improvement in training time has improved by ~50X since June, albeit from a weak base. \n\nWe are also achieving loss (negative log likelihood) numbers that we could achieve with any amount of compute before.",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136619853720994249",
+    "time": "2026-12-26 08:27",
+    "created_at": "Sat Dec 26 00:27:24 +0000 2026",
+    "id_str": "2136619853720994249",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "@junyuan_shang ❤️",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136620424402509860",
+    "time": "2026-12-26 08:29",
+    "created_at": "Sat Dec 26 00:29:40 +0000 2026",
+    "id_str": "2136620424402509860",
+    "is_retweet": false
+  },
+  {
+    "username": "elonmusk",
+    "nickname": "马斯克",
+    "text": "The 1.8T, currently in RL, will hopefully be around those numbers. \n\nThe 3.6T, in addition to being double size, has a significantly improved data distribution. 60+ here will be tough, but not impossible.\n\nOur focus has been on training (includes base training, supplemental training & SFT), so still much work ahead to get RL stack as good as training. \n\nWe just call the two phases training and reinforcement. It’s cleaner.",
+    "quoted_tweet": null,
+    "url": "https://x.com/elonmusk/status/2136622744225657059",
+    "time": "2026-12-26 08:38",
+    "created_at": "Sat Dec 26 00:38:53 +0000 2026",
+    "id_str": "2136622744225657059",
+    "is_retweet": false
+  }
+]
