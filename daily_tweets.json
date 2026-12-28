@@ -1,1 +1,344 @@
-[]
+[
+  {
+    "username": "aleabitoreddit",
+    "nickname": "Serenity",
+    "text": "Soo, while Trump is busy airstriking Cuba... optical demand from $COHR to $LITE continues to look like the early midst of a supercycle, with:\n\n- 800G optical transceiver ASPs hiked: +10%\n- 1.6T ASPs hiked: +25% to 30%\n\nfrom some module manufactures (source: Shanghai Securities News). \n\nThose hikes are pretty big... especially when everyone's modeling in transceiver prices dropping over time. \n\n$MRVL and $AVGO DSPs were cited a current bottlenecks (Marvell 60–70% share, Broadcom 20-30% for high-end DSP markets). \n\nFor DSP shortages, $AAOI  gave some clarity and that DSP bottlenecks would resolve dramatically Q1-Q2 next year. \n\nStating \"customer willingness to qualify additional suppliers\" + that there would be more DSPs suppliers outside of the 2 currently.  \n\nUpstream laser shortages like Furukawa, $SIVE appear to be the most structurally durable multi-year bottleneck here; Cambridge this week cited 3/4 laser vendors insufficient laser availability.\n\nAnd then the urgent need to take equity state in new laser companies to prevent optical module delivery delays for 2027, 2028, 2029, etc. \n\nJust educational for 6 major components:\n- DSP\n- Driver\n- TIA \n- PD (Photodetector)\n- Lasers/modulators (I like lasers the most)\n- MCU/PMIC: Microcontrollers and power management integrated circuits\n\n- \"Due to component shortages, manufacturers have had to prioritize deliveries to major customers. This has affected distribution channels, driving up prices for urgent orders.\n\nAdditional empahsis on this statement:\n\n\"Despite some cloud service providers revising their capital expenditure forecasts downward, demand for optical transceivers continues to grow\"\n\nI'm sure EOY tax harvesting dynamics + indiscriminate thematic selloff influences things a bit more \n\nBut I wonder when markets will realize optical demand looks parabolic in the face of overall AI capex projections moderating.",
+    "quoted_tweet": null,
+    "url": "https://x.com/aleabitoreddit/status/2137587009795621143",
+    "time": "2026-12-29 00:30",
+    "created_at": "Mon Dec 28 16:30:32 +0000 2026",
+    "id_str": "2137587009795621143",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "As someone who likes clothes, I prefer a world with less social judgment and more freedom in how people dress. Most people don't have much time for or interest in dress, so they don't get far in terms of style. If wearing an ugly suit were all it took to look good, then Washington, DC would be considered stylish.\n\nI prefer a freer world where people who are interested in dress can wear whatever they want. Many of the aesthetics I enjoy don't look \"proper,\" \"respectable,\" or \"clean,\" and thus might invite moral judgment in a more socially conservative world. Personally, I'm fine with people wearing sweatpants in public, because their freedom grants others more freedom.\n\nI would go as far as to argue that respectability is one of the things holding us back from a visually more interesting world. This sentiment keeps men chained to cripplingly boring clothes — chinos, polos, dress sneakers, etc.\n\nI think people are more likely to develop an interest in dress if they're shown how much pleasure there is to be derived from clothing, rather than being made to feel that dressing well is a social obligation. I'd rather people develop a genuine enthusiasm for clothes than begrudgingly adhere to some narrow standard of respectability.\n\nPhotos below via The Sartorialist's Instagram (IG thesartorialist)",
+    "quoted_tweet": {
+      "author": "Allie ✞",
+      "username": "allie__voss",
+      "text": "Proper clothing is a form of politeness to those who see you; it's how you smile at someone you might not have even noticed\n\nEverything you wear either contributes to or detracts from the beauty of the world around you, it affects others greatly"
+    },
+    "url": "https://x.com/dieworkwear/status/2137434383531245687",
+    "time": "2026-12-28 14:24",
+    "created_at": "Mon Dec 28 06:24:03 +0000 2026",
+    "id_str": "2137434383531245687",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@KimDotcom What have you learned from being correct on 0/8 of these, and how will your worldview change going forward?",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2137480216474005694",
+    "time": "2026-12-28 17:26",
+    "created_at": "Mon Dec 28 09:26:10 +0000 2026",
+    "id_str": "2137480216474005694",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "ethereum post-quantum update 🫡\n\norb-devnet-1 is live!\n8 consensus clients\n51 nodes\n45,216 validators\n22.8M ETH staked (simulated)\n\nthe focus this round is collecting performance data across clients to help fine-tune PQ Orbit ahead of Izar",
+    "quoted_tweet": null,
+    "url": "https://x.com/terencechain/status/2137572795114799353",
+    "time": "2026-12-28 23:34",
+    "created_at": "Mon Dec 28 15:34:03 +0000 2026",
+    "id_str": "2137572795114799353",
+    "is_retweet": true
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Solving small historical mysteries with AI: did Napoleon see the Prussians coming before they defeated him at Waterloo? Historians disagree.\n\nI had Astra rebuild his view. Napoleon couldn’t see them before the attack, but might have spotted them earlier. https://waterloo-sightlines.netlify.app/",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2136975538455531859",
+    "time": "2026-12-27 08:00",
+    "created_at": "Sun Dec 27 00:00:46 +0000 2026",
+    "id_str": "2136975538455531859",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "So what is the term for the moment where, due to some combination of context windows, local attractors, & AI ability you end up looping infinitely where asking the model to fix A breaks B and asking the model to fix B breaks A? (It is rarer than it used to be, but still happens)",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2137344989386379377",
+    "time": "2026-12-28 08:28",
+    "created_at": "Mon Dec 28 00:28:50 +0000 2026",
+    "id_str": "2137344989386379377",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "I asked Claude to find and execute an idea for a new game/toy, and after a little back and forth it came up with \"Worlds inside things,\" which is adorable and a fun way to spend four or five minutes (though it may slow your computer to a crawl) https://play-worlds-inside-things.netlify.app/",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2137347908483883359",
+    "time": "2026-12-28 08:40",
+    "created_at": "Mon Dec 28 00:40:26 +0000 2026",
+    "id_str": "2137347908483883359",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "At some point the legal duties of Boards of Directors & independent auditors will require them to have their own AI agents with wide access to all of their company’s data. Though right now there is a legal advantage to Boards not knowing everything & relying on management reports.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2137462722614776066",
+    "time": "2026-12-28 16:16",
+    "created_at": "Mon Dec 28 08:16:39 +0000 2026",
+    "id_str": "2137462722614776066",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Gartner put out this very weird Hype Cycle for AI.\n\nSo I asked Astra to see if the Hype Cycle is real. It dug up 32 Gartner charts (1,061 dots!) & compared them to Hacker News coverage & UK job ads. Little pattern.\n\nAnd in 32 Hype Cycles, it couldn’t find a single complete cycle",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2137568257704165653",
+    "time": "2026-12-28 23:16",
+    "created_at": "Mon Dec 28 15:16:01 +0000 2026",
+    "id_str": "2137568257704165653",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Oh and there is also this post, which does not seem to be defensible based on any data I have seen.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2137603615279698248",
+    "time": "2026-12-29 01:36",
+    "created_at": "Mon Dec 28 17:36:31 +0000 2026",
+    "id_str": "2137603615279698248",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "周末两天做了个年度大项目，通过卫星地图建模西藏神山南迦巴瓦。\n\n南迦巴瓦常年阴云密布，传说是因为它与对面的加拉白垒是亲兄弟，因为嫉妒犯错被罚面壁思过，之后便常年以浓云密雾遮蔽自己。\n\n所以来到这里的游客，大多乘兴而来，遗憾而去。\n\n南迦巴瓦也是后会友期的终点，许飞在这里和自己的青春告别，一片痴情终究错付不必继续。\n\n看着电视里的雪山，也想起今年去丽江的经历，早晨5点多就起床去看日照金山，我们站在山下，在黑夜的长风里两个小时的等待，却未能看到茫茫云雾背后的玉龙。\n\n阴云之中的人，抱着遗憾的心情，在爬到山顶时，所有云雾全部消散。\n\n记忆里，丽江的每一个地方，只要抬头就能看到雪山。哪怕只是在水库旁边散步，当它映出雪山的倒影，也美好得让人停留驻足。\n\n作为对高反有点恐惧的人来说，南迦巴瓦可能一时还去不了，就先在电脑上在 VR 里观看吧。\n\n我把它做成了一个飞行游戏，可以飞到雪山任意的角落，静静欣赏。\n\n这个视频是游戏中的一些实拍画面，欢迎换看。\n\n你也可以在这里，化身雄鹰，穿越南迦巴瓦:\n\nhttp://orangesai.com/fly",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2137346892359225438",
+    "time": "2026-12-28 08:36",
+    "created_at": "Mon Dec 28 00:36:23 +0000 2026",
+    "id_str": "2137346892359225438",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 这是全 AI 做的，被你震撼到了，太漂亮了",
+    "quoted_tweet": null,
+    "url": "https://x.com/Jason_WealthAI/status/2137348064100974631",
+    "time": "2026-12-28 08:41",
+    "created_at": "Mon Dec 28 00:41:03 +0000 2026",
+    "id_str": "2137348064100974631",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@Jason_WealthAI 嗯 渲染了两天 从0开始搭建起来的",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2137350545098919967",
+    "time": "2026-12-28 08:50",
+    "created_at": "Mon Dec 28 00:50:54 +0000 2026",
+    "id_str": "2137350545098919967",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 这技术可以卖课啊👍",
+    "quoted_tweet": null,
+    "url": "https://x.com/Jason_WealthAI/status/2137350870023258267",
+    "time": "2026-12-28 08:52",
+    "created_at": "Mon Dec 28 00:52:12 +0000 2026",
+    "id_str": "2137350870023258267",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 贴着山脊飞的时候，卫星贴图近看会糊吗",
+    "quoted_tweet": null,
+    "url": "https://x.com/shuicaishen/status/2137351345590108431",
+    "time": "2026-12-28 08:54",
+    "created_at": "Mon Dec 28 00:54:05 +0000 2026",
+    "id_str": "2137351345590108431",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@shuicaishen 完全的建模，并不存在卫星贴图",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2137352347043115178",
+    "time": "2026-12-28 08:58",
+    "created_at": "Mon Dec 28 00:58:04 +0000 2026",
+    "id_str": "2137352347043115178",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@Jason_WealthAI 曾经可以卖课，如今都是许愿式编程了",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2137356911926493557",
+    "time": "2026-12-28 09:16",
+    "created_at": "Mon Dec 28 01:16:12 +0000 2026",
+    "id_str": "2137356911926493557",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "x 的视频会比较糊，可以在油管看 4K 60帧高清版：\n\nhttps://www.youtube.com/watch?v=UCXkw9ePZ98",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2137359896819769833",
+    "time": "2026-12-28 09:28",
+    "created_at": "Mon Dec 28 01:28:04 +0000 2026",
+    "id_str": "2137359896819769833",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 昨天我在博物馆看秘鲁文物展，展览过程中看到秘鲁不同时期不同地点的文明的文物，我当时就在想，能不能用AI做一个软件，通过不同时间和空间的维度来查看整个历史进程。之前全历史（现在改名叫全知识）就有类似历史时间线功能。AI能否以3D动画形式更好展现动态历史演变过程。",
+    "quoted_tweet": null,
+    "url": "https://x.com/yorkc135/status/2137360407719510222",
+    "time": "2026-12-28 09:30",
+    "created_at": "Mon Dec 28 01:30:06 +0000 2026",
+    "id_str": "2137360407719510222",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@yorkc135 应该是可以的",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2137390670956646566",
+    "time": "2026-12-28 11:30",
+    "created_at": "Mon Dec 28 03:30:21 +0000 2026",
+    "id_str": "2137390670956646566",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "这是我们 2026 年的总结\n也希望是你 2027 年的新开始",
+    "quoted_tweet": {
+      "author": "Next Token｜词元之外",
+      "username": "nexttokentv",
+      "text": "2026 年马上就要过去了\n\n我们邀请好朋友们，AJ 、汗青、庄明浩、汤威、阴明\n来到北京，来到线下，一起回顾整个 2026 年\nNEXT TOKEN 年度巨制，6 小时的时长，让你一次听够，听到元旦\n\n我们 2027 再见👋 ！\n\nhttps://www.youtube.com/watch?v=bQD8CGqMg0s"
+    },
+    "url": "https://x.com/oran_ge/status/2137397508850757648",
+    "time": "2026-12-28 11:57",
+    "created_at": "Mon Dec 28 03:57:31 +0000 2026",
+    "id_str": "2137397508850757648",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 你这视频画面进行了重度渲染还是高端显卡游戏实录？",
+    "quoted_tweet": null,
+    "url": "https://x.com/LPXG_/status/2137414736711242232",
+    "time": "2026-12-28 13:05",
+    "created_at": "Mon Dec 28 05:05:59 +0000 2026",
+    "id_str": "2137414736711242232",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@LPXG_ Apple M3",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2137418118586847550",
+    "time": "2026-12-28 13:19",
+    "created_at": "Mon Dec 28 05:19:25 +0000 2026",
+    "id_str": "2137418118586847550",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "上周在中信书店蹲了 7 个多小时 Next Token 年终录制，脑子全程被刷新！感谢四位主理人组局，线下见到这么多厉害的 AI 大佬还蹭到当面请教，太值了～正片刚上，笔记和金句卡整理好了：\n\n@nexttokentv @op7418 @vista8 @ericyangpan @oran_ge @HiTw93 https://x.com/i/article/2137533396880707586",
+    "quoted_tweet": null,
+    "url": "https://x.com/ClareXue/status/2137536919970189709",
+    "time": "2026-12-28 21:11",
+    "created_at": "Mon Dec 28 13:11:29 +0000 2026",
+    "id_str": "2137536919970189709",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@ClareXue @nexttokentv @op7418 @vista8 @ericyangpan @HiTw93 满分",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2137541733412209016",
+    "time": "2026-12-28 21:30",
+    "created_at": "Mon Dec 28 13:30:37 +0000 2026",
+    "id_str": "2137541733412209016",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "https://x.com/i/article/2137536967198064640",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2137541987888681006",
+    "time": "2026-12-28 21:31",
+    "created_at": "Mon Dec 28 13:31:38 +0000 2026",
+    "id_str": "2137541987888681006",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "最近很多人问我用什么软件剪视频\n其实我已经不用剪辑软件了\n都是 Agent 剪\n这篇文章里详细描述了许愿式剪辑的全过程\n如果感兴趣可以收藏鱼肚",
+    "quoted_tweet": {
+      "author": "Orange AI",
+      "username": "oran_ge",
+      "text": "https://x.com/i/article/2137536967198064640"
+    },
+    "url": "https://x.com/oran_ge/status/2137547415318368441",
+    "time": "2026-12-28 21:53",
+    "created_at": "Mon Dec 28 13:53:12 +0000 2026",
+    "id_str": "2137547415318368441",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 啊太快了，我正在做的AI Timeline那种剪辑工具可以停了么。。。。",
+    "quoted_tweet": null,
+    "url": "https://x.com/RoyGameWorks/status/2137548860335816866",
+    "time": "2026-12-28 21:58",
+    "created_at": "Mon Dec 28 13:58:56 +0000 2026",
+    "id_str": "2137548860335816866",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@RoyGameWorks 停了吧",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2137549713104904341",
+    "time": "2026-12-28 22:02",
+    "created_at": "Mon Dec 28 14:02:20 +0000 2026",
+    "id_str": "2137549713104904341",
+    "is_retweet": false
+  },
+  {
+    "username": "lijigang",
+    "nickname": "李继刚",
+    "text": "https://www.codusoperandi.com/posts/increasing-your-luck-surface-area\n\n最近喜欢翻看一些 AI 时代之前的博客文章内容，有种古典美。\n\n比如这篇 2010 年的文章，聊如何增加一个人的「好运气」。",
+    "quoted_tweet": null,
+    "url": "https://x.com/lijigang/status/2137218174395580704",
+    "time": "2026-12-28 00:04",
+    "created_at": "Sun Dec 27 16:04:55 +0000 2026",
+    "id_str": "2137218174395580704",
+    "is_retweet": false
+  }
+]
