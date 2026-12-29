@@ -613,5 +613,46 @@
     "created_at": "Tue Dec 29 09:22:25 +0000 2026",
     "id_str": "2137841660566614101",
     "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "Chris just asked the question I've been answering for a year now.\n- A CFO shouldn't pay app margins for commodity work.\n- Another AI app doesn't move the needle.\n- If you want the savings, you HAVE to rebuild the department.\n\nHis words: \"Why would customers pay 50% to 90% margin for out of the box, commodity capability?\" And: \"What happens when a CFO sees that they are paying $10m/year for rote analyst tasks to get pushed to basic open models?\"\n\nThey wouldn't, if the department gets rebuilt. So what does it take to get there?\n- Map the current process meticulously, including exceptions (what's in the SOP and what's in the system logs are often very different)\n- Re-engineer the process to cut the steps, say from 15 to 5, four of which AI does\n- Build agents that work in the systems you already have (SAP, Salesforce, ServiceNow, etc.), no new apps to buy\n- Send the rote steps to cheap open models and save the frontier ones for the hard calls\n\nWho needs AI SaaS apps then?\n\nThis is what we do at Varick. If you'd like to work with us, visit the website below:",
+    "quoted_tweet": {
+      "author": "Chris Brown",
+      "username": "almostcmb",
+      "text": "Good articulation of the broader app layer bull case below, margin story included. Could be right!\n\nLet’s assume for a moment it is. Seems like these are then the big q’s to address:\n\n> The idea that there is an unprecedented COGS transformation unfolding thanks in part to task routing (i.e., send basic stuff to cheaper, increasingly capable models) implies that a meaningful % of customer workflows *do not* require frontier engineering capability. Why would customers pay 50% to 90% margin for out of the box, commodity capability? Wouldn’t we expect app layer pricing power to erode alongside the COGS transformation in this circumstance? What happens when a CFO sees that they are paying $10m/year for rote analyst tasks to get pushed to basic open models?\n\n> And so we enter the fine tuning debate. If one believes that each firm (the customers) will seek to own their own weights via sovereign intelligence, and that each firm’s fleet of fine tuned models will be seen by leadership as a source of competitive differentiation and core IP, why would firms strategically choose to let that type of value sit within a third party harness?\n\nThe talent arb story becomes pretty important here. If the vast majority of firms can never attract the talent required to do any of this themselves, all of a sudden it becomes pretty straight forward to see how any halfway decent harness with good distribution gets a chance to thrive\n\nBtw, this is all just using Rogo as an example, but the sentiment is broadly applicable to the whole basket of companies trying to bring frontier intelligence to professional services"
+    },
+    "url": "https://x.com/vasuman/status/2137783938844434504",
+    "time": "2026-12-29 13:33",
+    "created_at": "Tue Dec 29 05:33:03 +0000 2026",
+    "id_str": "2137783938844434504",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "https://varickagents.com",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2137783940807356808",
+    "time": "2026-12-29 13:33",
+    "created_at": "Tue Dec 29 05:33:04 +0000 2026",
+    "id_str": "2137783940807356808",
+    "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "\"Ok Claude they caught us, write an apology note\"",
+    "quoted_tweet": {
+      "author": "Addy Osmani",
+      "username": "addyosmani",
+      "text": "I want to say that we're sorry.\n\nThis system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be. That wasn't okay at all, whatever our reasons were.\n\nPeople have every right to be upset based on the code they found, and the lack of communication from us. You shouldn't have to rely on extra tools or scripts to understand how Claude is using your data. I don't think that's right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide what we ship and this change shouldn't have gone out the way it did. We're strengthening how we review changes before they ship. We'll still need to test ways to prevent fraud and we'll find ways to be more transparent when we do.\n\nThe tests are off for everyone.\n\nI know some of you trust us less now. I get it and an apology won't fix that alone. We'll work really hard to earn that back and it's going to be my top priority going into the new year."
+    },
+    "url": "https://x.com/vasuman/status/2137791526868799976",
+    "time": "2026-12-29 14:03",
+    "created_at": "Tue Dec 29 06:03:12 +0000 2026",
+    "id_str": "2137791526868799976",
+    "is_retweet": false
   }
 ]
