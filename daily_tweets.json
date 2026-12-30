@@ -1242,5 +1242,49 @@
     "created_at": "Wed Dec 30 11:30:00 +0000 2026",
     "id_str": "2138236156324274388",
     "is_retweet": false
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "The AI DeployCo Market Map (2027): 99 companies ranked across 7 categories.\n\nPalantir did $2.31B in Q3 revenue, up 96%. Startups have 1,183 FDE roles open. The Big Four are on notice.\n\nFull list inside. Who did I miss? https://x.com/i/article/2138290067877613569",
+    "quoted_tweet": null,
+    "url": "https://x.com/graphtheory/status/2138291145406886025",
+    "time": "2026-12-30 23:08",
+    "created_at": "Wed Dec 30 15:08:31 +0000 2026",
+    "id_str": "2138291145406886025",
+    "is_retweet": true
+  },
+  {
+    "username": "vasuman",
+    "nickname": "Vasu",
+    "text": "@graphtheory Thanks for the shout out 🫡",
+    "quoted_tweet": null,
+    "url": "https://x.com/vasuman/status/2138325266825118069",
+    "time": "2026-12-31 01:24",
+    "created_at": "Wed Dec 30 17:24:06 +0000 2026",
+    "id_str": "2138325266825118069",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "2026 AI 记忆产品现状报告：纯文本搜索经常打赢向量检索 \n\n后台「做梦」整理记忆成标配\n\nMem0 发布的《2026 AI 记忆现状报告》把这一年各家实验室和 Agent 团队在记忆上的动作、论文评测和踩坑记录串成了一张全景图。\n\n为什么大家的记忆最后都长成了文件夹?\n\n从 Cursor 和 Vercel 领头把对话与工具结果写成文件开始，Claude Code、Codex、Copilot、Grok Build 和 Devin 在 2026 年 10 月前全部收拢到同一套做法——把记忆存成普通文件、开场只加载一份小索引、其余按需搜索，同时把硬规则和记忆彻底拆开；\n\nVercel 把内部销售通话总结 Agent 换成文件系统加命令行后，单次成本从约 1 美元降到约 0.25 美元，输出质量还变好了...\n\n只用纯文本搜索够不够，什么时候必须加索引或 wiki ?\n\n2026 年多组实验证明，在小资料库和强模型前提下，纯文本搜索经常打赢向量检，Claude Sonnet 4.6 用终端搜文件在 BrowseComp-Plus 上拿到 80%，高于向量检索的 69%；\n\n但资料涨到 40 万份时终端搜文件准确率会跌到 37.5%，LongMemEval-V2 上单题耗时长达 108 到 186 秒，遇到跨多份文档的综合问题则需要再叠一层 wiki 摘要，Anthropic 实测这能把准确率从 73% 抬到 87%。\n\n后台「做梦」整理记忆是怎么跑的？\n\n2026 年扩散最快的工程思路，是把「干活时快记」和「闲时慢清」彻底拆成两道工序：Anthropic、OpenAI、GitHub、Devin、xAI 和 OpenClaw 六家全部上线了后台整理（「做梦」）\n\nChatGPT 重构后服务免费用户的记忆算力降到约五分之一，Anthropic 则测出做梦覆盖的会话从 2 次增到 128 次时，纯靠 wiki 答题的准确率从 13% 涨到了 48%。",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2138213014763696180",
+    "time": "2026-12-30 17:58",
+    "created_at": "Wed Dec 30 09:58:03 +0000 2026",
+    "id_str": "2138213014763696180",
+    "is_retweet": false
+  },
+  {
+    "username": "xiaohu",
+    "nickname": "小虎",
+    "text": "完整报告：https://xiaohu.ai/article/mem0-state-of-ai-memory-2026/",
+    "quoted_tweet": null,
+    "url": "https://x.com/xiaohu/status/2138213018110767441",
+    "time": "2026-12-30 17:58",
+    "created_at": "Wed Dec 30 09:58:04 +0000 2026",
+    "id_str": "2138213018110767441",
+    "is_retweet": false
   }
 ]
