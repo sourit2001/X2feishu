@@ -908,5 +908,152 @@
     "created_at": "Tue Dec 29 14:57:10 +0000 2026",
     "id_str": "2137925902281609267",
     "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "I guess AI also solved number theory today but the ape thing is still a bigger deal. I have now formalized it in Lean with Claude.\n\nThe full proof is 1,040 lines, so I've pasted the headline theorems below\n\nA real gorilla can't do it (up to 76.8 km tall; beyond that his hand is already in space)\ntheorem real_gorilla_any_size {M m w μ H : ℝ} (hM : 0 < M) (hm : 0 ≤ m) (hμ : 0 < μ)\n    (best_arm : 2 * w / μ ≤ 47.3 ^ 2) (hH : H ≤ 76800) {T : ℝ} (F : Flight T)\n    (budget : (m + μ * M) * F.v 0 ^ 2 / 2 ≤ w * M) (hz : F.z 0 = release H) :\n    ¬ F.Reaches space := ...\n\nAn impossibly strong one needs to be 26 km tall, to the nearest kilometre\ntheorem gorilla_answer {A : Atmosphere} (hA : A.IsUSStandard) {H T : ℝ} (hH : 0 < H)\n    (hT : 1000 ≤ T) (F : Flight T) (hF : F.DragIn A tumbling) (hz : F.z 0 = release H)\n    (hv : F.v 0 = apeSpeed H) :\n    (H ≤ 25500 → ¬ F.Reaches space) ∧ (26500 ≤ H → F.Reaches space) := ...\n\nFrom the ground, even a nose-first car needs over 16.9 km/s\ntheorem sea_level {A : Atmosphere} (hA : A.IsUSStandard) {T : ℝ} (F : Flight T)\n    (hF : F.DragIn A noseFirst) (hz : F.z 0 = 0) (h : F.Reaches space) : 16900 < F.v 0 := ...\nBing's energy figure was 1,000 times too small\ntheorem bing_energy : (1500 * 11000 ^ 2 / 2 : ℝ) = 1000 * (90.75 * 10 ^ 6) := by norm_num",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2138054752143638907",
+    "time": "2026-12-30 07:29",
+    "created_at": "Tue Dec 29 23:29:10 +0000 2026",
+    "id_str": "2138054752143638907",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "It is really interesting to consider the gap between what the rest of Microsoft is publicly saying about the future of AI and these 15 predictions",
+    "quoted_tweet": {
+      "author": "Mustafa Suleyman",
+      "username": "mustafasuleyman",
+      "text": "https://x.com/i/article/2137920270216126464"
+    },
+    "url": "https://x.com/emollick/status/2138056263346880609",
+    "time": "2026-12-30 07:35",
+    "created_at": "Tue Dec 29 23:35:11 +0000 2026",
+    "id_str": "2138056263346880609",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "You can now build and preview iPhone apps from your iPhone 📱\n\nOn desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.\n\nNo Xcode setup required.",
+    "quoted_tweet": null,
+    "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+    "time": "2026-12-29 02:38",
+    "created_at": "Mon Dec 28 18:38:40 +0000 2026",
+    "id_str": "2137619257206976604",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "I don't understand, WTF??\n\nOpus 5.6 costs $4 / $20\nGPT-6.3 Astra costs $8 / $40\n\nLiterally HALF the price.\n\nAnd Sonnet 5.6 is just $2 / $10..\n\nSo why is anyone still paying for Astra for daily coding??",
+    "quoted_tweet": null,
+    "url": "https://x.com/neerajjj6785/status/2137648280146244002",
+    "time": "2026-12-29 04:34",
+    "created_at": "Mon Dec 28 20:34:00 +0000 2026",
+    "id_str": "2137648280146244002",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2137685978311720999",
+    "time": "2026-12-29 07:03",
+    "created_at": "Mon Dec 28 23:03:48 +0000 2026",
+    "id_str": "2137685978311720999",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@thsottiaux that's awesome but why can't you announce earlier??",
+    "quoted_tweet": null,
+    "url": "https://x.com/mgeorgi/status/2137687779848888470",
+    "time": "2026-12-29 07:10",
+    "created_at": "Mon Dec 28 23:10:57 +0000 2026",
+    "id_str": "2137687779848888470",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@mgeorgi We will reset again tomorrow",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2137714741552595054",
+    "time": "2026-12-29 08:58",
+    "created_at": "Tue Dec 29 00:58:05 +0000 2026",
+    "id_str": "2137714741552595054",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how deep the token rabbit hole goes. And teach you a thing or two about task efficiency while we're at it.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2137716780995125550",
+    "time": "2026-12-29 09:06",
+    "created_at": "Tue Dec 29 01:06:12 +0000 2026",
+    "id_str": "2137716780995125550",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2137718503365054966",
+    "time": "2026-12-29 09:13",
+    "created_at": "Tue Dec 29 01:13:02 +0000 2026",
+    "id_str": "2137718503365054966",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2137980066672112019",
+    "time": "2026-12-30 02:32",
+    "created_at": "Tue Dec 29 18:32:24 +0000 2026",
+    "id_str": "2137980066672112019",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "I walked around my house taking a video of our bookshelves, and Astra made a 3D index of every book in our house so I can find exactly where it is on which shelf",
+    "quoted_tweet": null,
+    "url": "https://x.com/AdamHoltererer/status/2137997160126063061",
+    "time": "2026-12-30 03:40",
+    "created_at": "Tue Dec 29 19:40:19 +0000 2026",
+    "id_str": "2137997160126063061",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@AdamHoltererer Need this for groceries",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2138024890246799435",
+    "time": "2026-12-30 05:30",
+    "created_at": "Tue Dec 29 21:30:31 +0000 2026",
+    "id_str": "2138024890246799435",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "When is a good time?",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2138064766333804799",
+    "time": "2026-12-30 08:08",
+    "created_at": "Wed Dec 30 00:08:58 +0000 2026",
+    "id_str": "2138064766333804799",
+    "is_retweet": false
   }
 ]
