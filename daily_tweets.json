@@ -1,1 +1,231 @@
-[]
+[
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "No, this is not good enough. \n\nOne of tech's blind spots is the difference between *empowering people* and *distributing power*. Alex professes wanting to empower people, but Meta's AI efforts are structurally designed to concentrate power into Meta's hands, away from users. \n\nAll tech companies want to \"empower people\", but we can give people enormous new capabilities while making people less sovereign, transferring power over their own lives to the company. This is how the major tech platforms have succeeded over the last decade, and why we have doomscrolling and an attention economy. Meta in particular is extraordinarily good at this. \n\nIf Alex is serious about personal empowerment, I'd expect him to architect Muse in a way that deliberately relinquishes Meta's power over its users, much in the way Bluesky has. People should own what their agents become, and be able to replace the provider without losing what they've built. Meta should be making itself replaceable. \n\nIf a tech executive tells you they want to empower people, ask how they're putting users in a position of power over their company. If they can't tell you, don't take them seriously. We cannot keep accepting this party line; it's bullshit.\n\nWhat's more, Alex recognizes where this concentration of power leads. He's correct: on our default path, tech companies *will* suck the marrow out of the bone of human society. \n\nAlex has chosen to join that sucking of life force out of humanity, rather than doing the hard, uncomfortable, un-status-rewarding work of figuring out how to reverse that, how to build this technology in a way that gives humanity *more* life rather than sucking it dry. To choose the latter, one has to first love humans and our imperfections, and to see our potential in spite of behavior that may look on the surface \"retarded\". We cannot build a good future for humanity from a place of contempt.\n\nThose of us who recognize what's happening and have the power to do something about it have a moral obligation to *change the outcome*, not merely to secure our own position within it.\n\nAlex, I don't think you are trying to be a bad person. But I expect and hope for more bravery, love, and moral fortitude. I hope that you will figure out how to serve *life* over serving Moloch. The stakes are high this time, and history will remember your choices.\n\n--\n\nMore details on the stakes, and a path toward amplifying human sovereignty that, for all my efforts, is still incomplete: https://ideas.imbue.com/p/who-does-your-ai-serve",
+    "quoted_tweet": {
+      "author": "Alexandr Wang",
+      "username": "alexandr_wang",
+      "text": "Hey everyone, I apologize for language I used at a private event last summer. It was totally dumb and wrong and that's on me. I also understand people might see these statements as confirming all of their worst opinions of me and AI. I was specifically asked to explore provocative scenarios about the future of AI in a small private setting and challenge the group’s thinking. The NYTimes used excerpts that are clearly taken out of context. As Meta’s Chief AI Officer, I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated which is the work we're doing every day in our lab. I remain incredibly optimistic about what AI can unlock for people around the world, and have spoken extensively about the positive effects on personal empowerment that products like Muse can have. Our main focus at Meta is about empowering individuals and the people who use our products every day."
+    },
+    "url": "https://x.com/kanjun/status/2138132717229199790",
+    "time": "2026-12-30 12:38",
+    "created_at": "Wed Dec 30 04:38:59 +0000 2026",
+    "id_str": "2138132717229199790",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Ethereum's Hegotá Devnet-1 is live! 🦔\n\nI've been experimenting with Frame Transactions (EIP-8141) and post-quantum accounts for WalletChan since Devnet-0.\n\nSome pretty interesting changes have landed in this iteration.\n\nHere's what's new and why it matters 🧵",
+    "quoted_tweet": null,
+    "url": "https://x.com/apoorveth/status/2138151361464443246",
+    "time": "2026-12-30 13:53",
+    "created_at": "Wed Dec 30 05:53:04 +0000 2026",
+    "id_str": "2138151361464443246",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Unveiling Project ManhattAIn.\nFirst, a clarification. I realized I was somewhat imprecise in my last tweet.\n “A while back, we announced that we had brought together a group of elliptic curve cryptanalysts to experiment with unreleased frontier models, with the goal of sharing both positive and negative results.”\nThis is true. We did bring together a group of academic cryptanalysts. As for the collaboration, the exchange of results was not as originally expected.More on that later.\nAs for the name, it’s a play on the Manhattan Project, with “Man” and “AI” reflecting the collaboration between human and artificial intelligence. We chose it back when we still thought we would all be working together. The name stuck.\nNow, for the technical update.\nIn my last tweet, I mentioned that there might still be considerable room for improvement in the factor hidden in the L-notation. As it turned out, there was.\nSince then, we have managed to bring the constants down substantially. By our current estimates, we now comfortably beat Pollard’s rho for P-521. For P-381, we still beat Pollard’s rho, albeit by a much narrower margin. The memory complexity is lower than the time complexity.\nWe believe that, with a bit more work, we may be able to beat Pollard’s rho for P-256 as well.\nGiven what’s at stake, the details will have to wait.\nWe do, however, owe you an apology. We had hoped to provide a zero-knowledge proof of our result formalized in Lean 4, allowing anyone to verify our claims without us having to disclose the underlying algorithm.\nWe tried. As it turns out, we underestimated the difficulty of the task and overestimated the extent to which we could count on the frontier labs for help.\nIn the meantime, here is the hash of the current PDF version of our note.\n 0cff90eefdc587255f8cdf26c3357ee259facd6c71e11e954a9b05e7c146a4b3",
+    "quoted_tweet": {
+      "author": "asanso",
+      "username": "asanso",
+      "text": "A while back, we announced that we had brought together a group of elliptic curve cryptanalysts to experiment with unreleased frontier models, with the goal of sharing both positive and negative results.\n\nSo, what happened in the meantime?\n\nOn December 16, Kaiyi Zhang published a preprint claiming an L[1/2, √12] attack, developed largely by OpenAI Codex. That bound was quickly improved to L[1/2, √6] for a special class of curves (those with low discriminant).\n\nWhere were we in all of this?\n\nBy the time Zhang’s preprint appeared, we had been working on our own ECDLP algorithm for quite some time, building it from first principles. As it turned out, an idea in Zhang’s paper allowed us to resolve a step we had been struggling with, bringing the complexity of our algorithm down to L[1/2, 2]. The algorithm is still galactic. For a 256-bit curve, we estimate (for now) a computational cost of 2^(304 + 87) = 2^391 and a memory requirement of 2^53.\nThe decomposition is worth emphasizing. The factor of 2^304 is the cost hidden in the L-notation, and there may still be considerable room for improvement.\nOur current estimates put the crossover point with Pollard’s rho at around 2,104 bits, already substantially lower than that of previous algorithms.\nThe same asymptotic bound was obtained independently with extensive use of Astra (Eike Kiltz), albeit with a substantially larger hidden factor.\n\nA formal statement of our result in Lean 4 will follow."
+    },
+    "url": "https://x.com/asanso/status/2138232605560439034",
+    "time": "2026-12-30 19:15",
+    "created_at": "Wed Dec 30 11:15:54 +0000 2026",
+    "id_str": "2138232605560439034",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Let me take this opportunity to share a bit of trivia. The PDF we hashed was written by a human. And yes, it contains typos :)\nAs for your question, we honestly haven’t spent much time optimizing the attack for either P-521 or P-384. We reached the crossover for P-521 on Christmas Day (!) and for P-384 on December 26. In both cases, as soon as we reached the crossover, we moved on to the next target.\nWe now have the Lean proof (obtained just a few hours ago!). We’ll make sure to settle on a meaningful statement to prove in zero knowledge and share the resulting proof by the end of next week at the latest.\nWe do need a break, though! We’ve been working on this nonstop since October 29, as some of my earlier tweets will attest.",
+    "quoted_tweet": null,
+    "url": "https://x.com/asanso/status/2138297764270211267",
+    "time": "2026-12-30 23:34",
+    "created_at": "Wed Dec 30 15:34:49 +0000 2026",
+    "id_str": "2138297764270211267",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "The proposal for upgrading Ethereum's execution layer to native PQAI-safe accounts is based around EIP-8141 (Frames). This proposal has been very significantly updated in response to feedback over the last month! This thread will explain the latest version.\n\nThe core goals of the PQAI account transition are:\n\n1. Continuity: there should be a PQAI-safe standard account that has the same security properties and functionality that we have with present-day ECDSA EOAs\n2. Generality: the design fits in naturally into a framework that enables much more flexibility and power for multisigs, other signature algorithms, privacy protocols, etc - basically, the long-time AA goals\n3. Implementability: it can be rolled out quickly\n\nFinally, we want (1) and (2) to fit together into a coherent schema, and not look like two separate sub-systems that everyone will have to have if statements between (like the status quo EOA vs SCW split)\n\nBasically, do the right thing both for today and for tomorrow.\n\nThe solution:\n\nEIP-8141\n+ an upgrade mechanism\n+ modularity\n+ well-chosen defaults\n\nIn diagram form:",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2138304053960679587",
+    "time": "2026-12-30 23:59",
+    "created_at": "Wed Dec 30 15:59:48 +0000 2026",
+    "id_str": "2138304053960679587",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "What does all of this buy us?\n\n* A high level of continuity for existing users\n* A high level of generality, for both authentication and execution\n* Setup for much more powerful things in the future:\n    + Censorship-resistant PQAI privacy protocols\n    + EIP-8288-based signatures and proofs (very low gas costs!)\n    + Private AA: https://x.com/VitalikButerin/status/2135383223748407527 \n\nAnd all inside of a single framework, that maximizes each user's ability to be default or custom on each axis as their needs require.",
+    "quoted_tweet": {
+      "author": "vitalik.eth",
+      "username": "VitalikButerin",
+      "text": "Private account abstraction will be possible in I* (when EIP-8288 comes).\n\nhttps://ethresear.ch/t/private-account-abstraction/26517\n\nOne policy in one location can control all your Ethereum accounts and (compatible) privacy protocol notes - so you would be able to have eg. your primary multisig control all your Tornado/PP/RG notes (if those protocols become compatible), and you can do one operation to change your keys for all your assets, all without linking your accounts and notes to each other.\n\nStrong privacy, security and UX at the same time - and of course all very low gas cost and PQAI.\n\nDraft WIP ERC:\n\nhttps://github.com/ethereum/ERCs/pull/2413\n\n(work with @ncsgy)"
+    },
+    "url": "https://x.com/VitalikButerin/status/2138304075527819440",
+    "time": "2026-12-30 23:59",
+    "created_at": "Wed Dec 30 15:59:54 +0000 2026",
+    "id_str": "2138304075527819440",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Special thanks to @decentrek @nero_eth @lightclients @ox_shaman @kassandraETH and many others who have been working hard on this.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2138304078568693807",
+    "time": "2026-12-30 23:59",
+    "created_at": "Wed Dec 30 15:59:54 +0000 2026",
+    "id_str": "2138304078568693807",
+    "is_retweet": false
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Alpha EVM implementations of verifiers for major signature algorithms from @ncsgy, usable within EIP-8141:\n\nhttps://github.com/nconsigny/evm-pq-verifiers#on-ethereum-mainnet\n\nVerification still ongoing.\n\nGas costs are in most cases only slightly above the calldata price floor (48 per byte for proof frames). The proposed f1600 opcode ( https://github.com/ethereum/EIPs/pull/12961 ) would push these costs significantly lower in many cases.\n\nNote that even these EVM implementations are ultimately short-term crutches, hopefully within 6 months we'll have EIP-8288 and you'll be able to get 20-40k gas cost (!!) for all signature algorithms by wrapping them with a leanPCS STARK.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2138306835966754872",
+    "time": "2026-12-31 00:10",
+    "created_at": "Wed Dec 30 16:10:52 +0000 2026",
+    "id_str": "2138306835966754872",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "Almost no one alive today in the US or Europe has lived through a major change in the sociotechnical system of the world. People born in a time of horses, before electric light, lived through the atomic bomb and a man on the moon.\n\nThere is no doubt we are going through one now.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2138241201019277808",
+    "time": "2026-12-30 19:50",
+    "created_at": "Wed Dec 30 11:50:03 +0000 2026",
+    "id_str": "2138241201019277808",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "You can see the same change on a single block at my campus of the University of Pennsylvania: a horse and carriage on Walnut Street in 1882, and ENIAC being programmed there 64 years later.\n\nOur world is likely to change just as dramatically, maybe in a shorter timeframe.",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2138242676352798945",
+    "time": "2026-12-30 19:55",
+    "created_at": "Wed Dec 30 11:55:55 +0000 2026",
+    "id_str": "2138242676352798945",
+    "is_retweet": false
+  },
+  {
+    "username": "emollick",
+    "nickname": "Ethan Mollick",
+    "text": "In 1870 US cities: no toilets, no city plumbing, lamp light, no central heating, little public health, horses for local travel, etc. In 50 years, all of this was solved & the nation was electrified.\n\nFrom the book Rise and Fall of American Growth",
+    "quoted_tweet": null,
+    "url": "https://x.com/emollick/status/2138260188998324596",
+    "time": "2026-12-30 21:05",
+    "created_at": "Wed Dec 30 13:05:30 +0000 2026",
+    "id_str": "2138260188998324596",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "So, Anthropic just refused to refund the $100k I paid to use Claude for my AI research. They decided to ban AI prompts *after* I subscribed. All my research prompts are refused now. So I paid $100k for a service they simply stopped providing, and they keep the money. WTF?",
+    "quoted_tweet": null,
+    "url": "https://x.com/VictorTaelin/status/2138069426578805175",
+    "time": "2026-12-30 08:27",
+    "created_at": "Wed Dec 30 00:27:29 +0000 2026",
+    "id_str": "2138069426578805175",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@thsottiaux Press the button pls",
+    "quoted_tweet": null,
+    "url": "https://x.com/Orion_DesignsX/status/2138086322904432917",
+    "time": "2026-12-30 09:34",
+    "created_at": "Wed Dec 30 01:34:37 +0000 2026",
+    "id_str": "2138086322904432917",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
+    "quoted_tweet": {
+      "author": "Tibo",
+      "username": "thsottiaux",
+      "text": "When is a good time?"
+    },
+    "url": "https://x.com/thsottiaux/status/2138086935554113935",
+    "time": "2026-12-30 09:37",
+    "created_at": "Wed Dec 30 01:37:03 +0000 2026",
+    "id_str": "2138086935554113935",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@Orion_DesignsX ok",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2138087855608275015",
+    "time": "2026-12-30 09:40",
+    "created_at": "Wed Dec 30 01:40:43 +0000 2026",
+    "id_str": "2138087855608275015",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "I turned history off (apparently this adds cruft to the context and makes the model dumber), and now it's late night and presumably lower usage, and Astra 6.3 is super smart again.",
+    "quoted_tweet": {
+      "author": "Tim Sweeney",
+      "username": "TimSweeneyEpic",
+      "text": "This highlights: Models should just say when something is degraded. Follow Amazon's lead with AWS: status pages disclose outages & estimated time to fix.\n\nStuff goes wrong sometimes. Everyone understands. Just say so and be specific!\n\nWhat's toxic is leaving people guessing."
+    },
+    "url": "https://x.com/TimSweeneyEpic/status/2138110514895196273",
+    "time": "2026-12-30 11:10",
+    "created_at": "Wed Dec 30 03:10:45 +0000 2026",
+    "id_str": "2138110514895196273",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@VictorTaelin Hey Taelin. Let’s get you set up. See DM",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2138183421675569180",
+    "time": "2026-12-30 16:00",
+    "created_at": "Wed Dec 30 08:00:27 +0000 2026",
+    "id_str": "2138183421675569180",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@norbertbodziony Norbert, what’s going on, why does this have 5 data points, incomplete data and you’re running different tasks for different models. Confused.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2138184585750180332",
+    "time": "2026-12-30 16:05",
+    "created_at": "Wed Dec 30 08:05:05 +0000 2026",
+    "id_str": "2138184585750180332",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedback and trajectories, but what you’re describing sounds more drastic.\n\nIf you want to truly push it, ask to increase the configuration for max subagents to 16 or 32 and use ultra.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2138187410047631381",
+    "time": "2026-12-30 16:16",
+    "created_at": "Wed Dec 30 08:16:18 +0000 2026",
+    "id_str": "2138187410047631381",
+    "is_retweet": false
+  }
+]
