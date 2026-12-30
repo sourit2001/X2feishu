@@ -1,1 +1,257 @@
-[]
+[
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Mark my words: in 2027 nobody prompts. They write these 3 files once.\n\nAn engineer posted the only 3 skills she uses on her new project. 1.4M views and 27K bookmarks in a day.\n\nHer bet: write them once, check them, and your AI starts making decisions the way you would. You stay in the loop at the start, then step back.\n\n1. Design principles: the rules you decide by\n2. Project goals: how you measure if it's working\n3. Empirical research: test every new idea against 1 and 2\n\nShe uses them for code. They work the same for a business, a content plan or a job search. The 3 prompts that write them are in the images.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2138047473423905001",
+    "time": "2026-12-30 07:00",
+    "created_at": "Tue Dec 29 23:00:15 +0000 2026",
+    "id_str": "2138047473423905001",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "If you want to get rich with AI in 2027:\n1. Find your job on this list\n2. Send the image to ChatGPT or Claude\n3. Paste this prompt:\n\n\"I attached a list of jobs and the AI skill that makes each one worth more money.\nMy job: {{your job title}}. What I actually do most weeks: {{3 tasks}}.\n- Pick the 2 skills from the list that fit my job best, or tell me a better one\n- For each, show me one task I do every week that it would cut in half\n- Give me a 30-day plan, 20 minutes a day, using only ChatGPT or Claude\n- Show me 2 ways to get paid more for it: a raise, or clients on the side\n- Be blunt if my job is on the risky side\"\n\nThe people getting rich next year won't be the ones who work more hours.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2138107869295972399",
+    "time": "2026-12-30 11:00",
+    "created_at": "Wed Dec 30 03:00:14 +0000 2026",
+    "id_str": "2138107869295972399",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "I really hate to say this, but if you can't explain what an AI agent is, you're already behind for 2027.\n\nSomeone asked this yesterday: \"I still don't get what agents are and how they're different from regular sessions in Claude. What are subagents then?\" 2.9K likes and almost 2K saves. He's not the only one.\n\nShort version:\nChat answers you once and waits.\nAn agent takes a goal and keeps working until it's done.\nSubagents are helpers the agent sends off to do parts of a big job.\n10 open chat tabs is still just you doing all the managing.\n\nFind out what you should hand to which one:\n\n\"Here's my week: {{paste your to-do list or calendar}}.\n- Sort every task into: chat, agent, or agent with subagents\n- For each agent task, write the one-sentence goal I'd give it and what \"done\" looks like\n- Tell me which tool I already pay for can run it: ChatGPT, Claude or Gemini\n- Flag anything I should still do myself and why\n- Start with the task that saves me the most hours\"\n\nMost people are using a chat for work an agent should be doing.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2138168234646044910",
+    "time": "2026-12-30 15:00",
+    "created_at": "Wed Dec 30 07:00:07 +0000 2026",
+    "id_str": "2138168234646044910",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "You're LIGHTING money on fire every time you set your AI to Max.\n\nHamza tested every effort setting on the 3 big models this week and charted score vs cost per task. One chart alone got 180K views.\n\nClaude Opus 5.6: Medium scores 57.6. Max scores 59.8 and costs 6.7x more.\nGPT-6.3 Astra: High scores 53.6. Max adds 1.7 points for 2.9x the cost.\nGPT-6.2 Sol: Max costs more AND scores lower than Xhigh.\nGemini 4 Neon: High scores 56.8. Xhigh adds 2.6 points for 2.5x the cost.\n\nOn a $20 plan you don't see the bill. You see it as hitting your limit by lunch.\n\nBefore a big task, ask this first:\n\n\"Before you start, tell me what effort level this task actually needs.\n- Rate it simple, medium or hard, and say why in one line\n- Name the lowest setting that would still get it right\n- Tell me what I'd lose by going one level lower\n- If it's hard, split it so only the hard part runs on high\"\n\nSave Max for the one problem that really needs it.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2138289305345007751",
+    "time": "2026-12-30 23:01",
+    "created_at": "Wed Dec 30 15:01:12 +0000 2026",
+    "id_str": "2138289305345007751",
+    "is_retweet": false
+  },
+  {
+    "username": "godofprompt",
+    "nickname": "God of Prompt",
+    "text": "Microsoft's CEO just told you who LOSES in 2027, and you're probably on the list.\n\nSatya Nadella just published an essay on what the Renaissance teaches us about AI. 7M views, 33K bookmarks. One line stuck with me: \"Golden ages feel golden to the people who have agency in them.\"\n\nHis point for regular people: the tech is already here. What decides who wins is \"the skills to use AI well\" and changing how work actually gets done.\n\nI turned his 5 lessons into one prompt. You don't need to read the essay first:\n\n\"Microsoft's CEO says the AI era rewards people who:\n- shorten the gap between a new tool and real results\n- measure progress by outcomes, not hype\n- keep humans in charge of what AI does\n- keep learning and test everything themselves\n- work with others instead of alone\nMy job: {{your job}}. My goal for 2027: {{goal}}.\nScore me 1-10 on each one, with one honest reason.\nThen give me 3 AI skills to build, 2 habits to drop and one move to make this week.\nBe direct. No generic advice.\"\n\nThe essay is about history. The prompt is about your next 12 months.",
+    "quoted_tweet": null,
+    "url": "https://x.com/godofprompt/status/2138349467057467586",
+    "time": "2026-12-31 03:00",
+    "created_at": "Wed Dec 30 19:00:16 +0000 2026",
+    "id_str": "2138349467057467586",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "https://x.com/i/article/2138165389590999041",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2138165937060917353",
+    "time": "2026-12-30 14:50",
+    "created_at": "Wed Dec 30 06:50:59 +0000 2026",
+    "id_str": "2138165937060917353",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@jiayuan_jy 新开发属于product\n维护属于service",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2138214370333315110",
+    "time": "2026-12-30 18:03",
+    "created_at": "Wed Dec 30 10:03:26 +0000 2026",
+    "id_str": "2138214370333315110",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "感觉最近越来越多人开始发现 AI 的新玩法了\njepa不本质，本质是heuristic learning",
+    "quoted_tweet": {
+      "author": "Jiayi Weng",
+      "username": "Trinkle23897",
+      "text": "btw \"solved jepa\"这四个demo+一个扰动demo也可以用heuristic learning + astra 6.3 max做掉，只需要应该5kb左右的代码就能同时解决5个task，成功率都在99%以上，不需要任何demo data。我不是很想抢credit，大家可以一起上，记得发twitter的时候quote我的blog或者at我就行。"
+    },
+    "url": "https://x.com/oran_ge/status/2138217994044289105",
+    "time": "2026-12-30 18:17",
+    "created_at": "Wed Dec 30 10:17:50 +0000 2026",
+    "id_str": "2138217994044289105",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "AI 让软件爆发\n但软件的下载量却在逆势下降\n\n分蛋糕的人多了三倍\n但蛋糕在变小",
+    "quoted_tweet": {
+      "author": "Nick Wingfield",
+      "username": "nickwingfield",
+      "text": "People don't want your AI slop app, plus other insights in @theinformation's Year in Charts by @shqne and crew."
+    },
+    "url": "https://x.com/oran_ge/status/2138221157598044186",
+    "time": "2026-12-30 18:30",
+    "created_at": "Wed Dec 30 10:30:24 +0000 2026",
+    "id_str": "2138221157598044186",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "the clever PR tricks that companies do by rewarding only the biggest influencers with free stuff, even when they financially don't need it.\n\nman i wish i had 100K followers.",
+    "quoted_tweet": {
+      "author": "Tibo",
+      "username": "thsottiaux",
+      "text": "@VictorTaelin Hey Taelin. Let’s get you set up. See DM"
+    },
+    "url": "https://x.com/ishuagra02/status/2138189821986365650",
+    "time": "2026-12-30 16:25",
+    "created_at": "Wed Dec 30 08:25:53 +0000 2026",
+    "id_str": "2138189821986365650",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "🚨 Morning, Tibo. I went through nearly 500 replies to see what ChatGPT and Codex users REALLY want OpenAI to fix in 2027.\n\nHere's what Codex users are asking for:\n\n1. 78 replies: Higher usage limits. Stop making users fight the 5-hour wall.\n2. 50 replies: Better models. Fix instruction following and stop shipping model regressions.\n3. 25 replies: More affordable subscription plans.\n4. 24 replies: Better memory and context retention.\n5. 13 replies: Separate ChatGPT and Codex usage limits.\n\nOther recurring requests include BANKED resets and TRANSPARENT usage tracking.\n\nTibo, here's the reality:Users don't need another flashy model announcement. They need OpenAI to fix the problems they're already paying for.\n\nListen to your users. Fix what they keep complaining about. Then build the next big thing.",
+    "quoted_tweet": {
+      "author": "Tibo",
+      "username": "thsottiaux",
+      "text": "Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?"
+    },
+    "url": "https://x.com/buildwithrajath/status/2138230279018045579",
+    "time": "2026-12-30 19:06",
+    "created_at": "Wed Dec 30 11:06:39 +0000 2026",
+    "id_str": "2138230279018045579",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "I built an entire Space City with one prompt and my agent skill, realistic.\n\nThank you @thsottiaux for all the resets that made this possible!\n\n@ChatGPT @OpenAI @OpenAIDevs\n\nPlay: https://spacecity.world-execute.chatgpt.site/\nSkill: https://github.com/Haoming9527/realistic\nWatch original video: https://youtu.be/tmN8K03-OTw",
+    "quoted_tweet": null,
+    "url": "https://x.com/Economist9527/status/2138268210810290681",
+    "time": "2026-12-30 21:37",
+    "created_at": "Wed Dec 30 13:37:23 +0000 2026",
+    "id_str": "2138268210810290681",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "Not sure it used the codex app lately. But wow, OpenAI is cooking. Everything feels simpler and easier to use. And it's much easier to use Dots as a coordinator over Codex. I've also been using it on my iPhone Duo, and the app feels amazing",
+    "quoted_tweet": {
+      "author": "Riley Brown",
+      "username": "rileybrown",
+      "text": "OpenAI is about to go on a generational run... again.\n\nI made this prediction when Anthropic felt invincible back in Q1. \n\nI'm officially re-predicting this. Watch"
+    },
+    "url": "https://x.com/rileybrown/status/2138320620110905753",
+    "time": "2026-12-31 01:05",
+    "created_at": "Wed Dec 30 17:05:38 +0000 2026",
+    "id_str": "2138320620110905753",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "quick reminder: GPT-6.3 Astra in Codex can see and hear your videos.\n\nattach a clip, type @ and pick Video Understanding. try asking:",
+    "quoted_tweet": null,
+    "url": "https://x.com/jxnlco/status/2138366091823038713",
+    "time": "2026-12-31 04:06",
+    "created_at": "Wed Dec 30 20:06:19 +0000 2026",
+    "id_str": "2138366091823038713",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@Economist9527 @ChatGPT @OpenAI @OpenAIDevs Really stunning. Sad you can't ride the bikes.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2138391202001297668",
+    "time": "2026-12-31 05:46",
+    "created_at": "Wed Dec 30 21:46:06 +0000 2026",
+    "id_str": "2138391202001297668",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@rileybrown Team has been super hard at it. Improved a lot over the last month. Tell us if there is more you think we should push on, there are still two days in 2026.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2138391633905508386",
+    "time": "2026-12-31 05:47",
+    "created_at": "Wed Dec 30 21:47:49 +0000 2026",
+    "id_str": "2138391633905508386",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@jxnlco Do you need to @ tag?",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2138392508099121291",
+    "time": "2026-12-31 05:51",
+    "created_at": "Wed Dec 30 21:51:17 +0000 2026",
+    "id_str": "2138392508099121291",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "How about not screwing us?\n\nI never use Luna, yet, that my top used model?",
+    "quoted_tweet": {
+      "author": "Tibo",
+      "username": "thsottiaux",
+      "text": "@rileybrown Team has been super hard at it. Improved a lot over the last month. Tell us if there is more you think we should push on, there are still two days in 2026."
+    },
+    "url": "https://x.com/RichardAGetz/status/2138396715304779878",
+    "time": "2026-12-31 06:08",
+    "created_at": "Wed Dec 30 22:08:01 +0000 2026",
+    "id_str": "2138396715304779878",
+    "is_retweet": true
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@RichardAGetz We use Luna for generating the titles and other small tasks that are unrelated to your main agent and its functioning.",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2138396989427707926",
+    "time": "2026-12-31 06:09",
+    "created_at": "Wed Dec 30 22:09:06 +0000 2026",
+    "id_str": "2138396989427707926",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@buildwithrajath Thank you codex",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2138400778054504849",
+    "time": "2026-12-31 06:24",
+    "created_at": "Wed Dec 30 22:24:09 +0000 2026",
+    "id_str": "2138400778054504849",
+    "is_retweet": false
+  },
+  {
+    "username": "thsottiaux",
+    "nickname": "Tibo",
+    "text": "@ishuagra02 Just chit chatting with Taelin to see how we can help. But let's get you 100k followers shall we",
+    "quoted_tweet": null,
+    "url": "https://x.com/thsottiaux/status/2138401327361507837",
+    "time": "2026-12-31 06:26",
+    "created_at": "Wed Dec 30 22:26:20 +0000 2026",
+    "id_str": "2138401327361507837",
+    "is_retweet": false
+  }
+]
