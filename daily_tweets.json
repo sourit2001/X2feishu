@@ -498,5 +498,249 @@
     "created_at": "Wed Dec 30 22:41:26 +0000 2026",
     "id_str": "2138405127790694464",
     "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "有一个4h 的youtube 访谈。。。看还是不看  得看到4点。。",
+    "quoted_tweet": null,
+    "url": "https://x.com/arkuy99/status/2138297961834778823",
+    "time": "2026-12-30 23:35",
+    "created_at": "Wed Dec 30 15:35:36 +0000 2026",
+    "id_str": "2138297961834778823",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "我第一时间试了 yetone 的工作流，也运行 loop 了一段时间，但后来还是放弃了，还是人在回路更放心一点。\n\n有个明显的差别，就是 loop 出来的 PR，会倾向于直接无脑合并，时间长了都不记得合并了啥，当初为啥合并的。\n\n当你手工一条条去用 Agent 处理的时候，每个 Issue/PR  会跟着一起思考一下，做了些什么，当初为什么和 Agent 一起做了某个决定。\n\n另外跟着 Agent 一起慢慢处理，会在做的过程中引发一些其他思考和灵感，这个感觉很美妙，所以我更享受和 Agent 一起慢慢处理的过程。\n\n有点像带孩子吧，都甩给保姆带固然省心，也失去了和孩子一起成长的、了解孩子的机会。\n\n仅代表个人喜好，也提供一个样本。",
+    "quoted_tweet": {
+      "author": "yihong0618",
+      "username": "yihong0618",
+      "text": "这个工作流分享 3 个月了，目前还没看到任何人成为下一个 yetone 或者 xuanwo 突然就感觉任何时代是否能牛逼还是在人啊。。。"
+    },
+    "url": "https://x.com/dotey/status/2138343685464948914",
+    "time": "2026-12-31 02:37",
+    "created_at": "Wed Dec 30 18:37:17 +0000 2026",
+    "id_str": "2138343685464948914",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@arkuy99 试试转成图文版，从里面的时间戳看相关片段\nhttps://x.com/dotey/status/2137684072419696924?WB=-_d-O7eYVffqDWIZpYc&s=20",
+    "quoted_tweet": {
+      "author": "宝玉",
+      "username": "dotey",
+      "text": "如果你更喜欢看文字版的播客视频摘要，可以试试用 Open Artifacts 的播客精华摘要模板，安装 Open Artifacts 插件后，输入下面的提示词，把占位符的内容替换为 YouTube URL 就可以，配合 Antigravity + Gemini Neon 效果最佳。\n\n默认会生成一份精华摘要和一份精华文稿，前者是总结，后者是完整全文。\n\n会自动对视频内容截图放在正文中，尤其是 Slides，基本都会抓下来，还可以配合着画一些信息图。\n\n参考提示词：\n/open-artifacts podcast-digest@open-artifacts 【Video URL, subtitle or transcript】 Output language: Simplified Chinese\n\nOpen Artifacts 插件：https://github.com/openartifactsai/open-artifacts\n示例文档：https://openartifacts.net/a/uj2w7yixx8j8oax53vf4#c0f1beb6-5acb"
+    },
+    "url": "https://x.com/dotey/status/2138354138199023696",
+    "time": "2026-12-31 03:18",
+    "created_at": "Wed Dec 30 19:18:49 +0000 2026",
+    "id_str": "2138354138199023696",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "推荐阅读：如果要制作交互式/可视化的博客文章，应该注意哪些技术问题。\n\n或者也可以发给你的 Agent 阅读，让它制作时注意这些技术问题。",
+    "quoted_tweet": {
+      "author": "Sam Rose",
+      "username": "samwho",
+      "text": "I see lots of people trying to create interactive/visual blog posts, which has become easier in the era of AI. But there's a tonne of rookie mistakes being made. This thread is a bunch of goodies for you to ask your agent about to help you make better posts."
+    },
+    "url": "https://x.com/dotey/status/2138360444062462336",
+    "time": "2026-12-31 03:43",
+    "created_at": "Wed Dec 30 19:43:53 +0000 2026",
+    "id_str": "2138360444062462336",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "可以 Codex 里面设置一个定时任务，每天分析下Cloudflare 的每日 Estimated cost，这样有啥消费异常能第一时间知道。\n\n参考提示词（需要在 Codex 连接 Cloudflare 插件）：\n\n/loop 每天上午 9 点，帮我分析 Cloudflare 昨天的用量和预估费用（Estimated Cost），优先通过 API 获取数据，必要时通过浏览器访问控制台。重点关注昨日实际消耗，不要用月度账单或日均费用代替。\n\n用表格展示各项服务的用量、费用、占比及与前一天的环比变化。深入到具体项目，分析每个 Worker 的请求量、CPU 消耗和错误率，以及 R2、D1 等服务的使用情况，找出主要的成本来源和异常变化。\n\n最后给出具体的优化建议，按优先级排列，并尽可能估算能节省多少钱。区分官方费用与自行估算的费用，数据缺失时明确说明。每天用发送报告，只分析，不修改任何配置。",
+    "quoted_tweet": {
+      "author": "Meathill",
+      "username": "meathill1",
+      "text": "我有个做网站的朋友，上个月被 Cloudflare 收了 $216，因为她的网站越做越大，于是自己手搓了个 BI 工具，方便看数据。但是她并不懂技术，不知道怎么回事，就跟 AI 手拉手跳进坑里。\n\n她没有设计统计聚合，所以她的 BI 工具会疯狂的读全表做统计，很快就把 d1 的短期限额耗完，然后整站失去响应。还好我帮她写了监控工具，于是及时发现了这个问题，进行了修复。\n\n但是由于第一版的基础太烂，没有完全修好，于是便产生了上面的“巨额”账单。后来我彻底重构，做了完整的统计聚合层，才基本解决问题。\n\n所以，我必须再次推荐我做的 Cloudflare 记账监控 app：https://apps.apple.com/cn/app/billing-helper-for-cloudflare/id6830777105?l=en-GB&mt=12\n\n实际上，看账单日志的话，她的账单月中开始起飞。如果她装了我的 app，及时发现及时修复，至少能减少一半损失。\n推荐所有用 Cloudflare 的朋友都安装，希望大家都不遭冤枉钱。"
+    },
+    "url": "https://x.com/dotey/status/2138373951344853121",
+    "time": "2026-12-31 04:37",
+    "created_at": "Wed Dec 30 20:37:33 +0000 2026",
+    "id_str": "2138373951344853121",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@dotey 这里的workflow或者方式和X上那些热度很高的post把人从workflow中尽量摘除来释放更高的产出相矛盾吗？",
+    "quoted_tweet": null,
+    "url": "https://x.com/jesse_z11/status/2138375698515660846",
+    "time": "2026-12-31 04:44",
+    "created_at": "Wed Dec 30 20:44:30 +0000 2026",
+    "id_str": "2138375698515660846",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@jesse_z11 算不上矛盾，一个是怎么做，一个为什么做或者不做",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2138376267682484691",
+    "time": "2026-12-31 04:46",
+    "created_at": "Wed Dec 30 20:46:45 +0000 2026",
+    "id_str": "2138376267682484691",
+    "is_retweet": false
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "使用 AI 最多的人\n很多已经失去了工作\n打开 X 上的个人页\n签名还写着他爱 Claude",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2138411854406037896",
+    "time": "2026-12-31 07:08",
+    "created_at": "Wed Dec 30 23:08:10 +0000 2026",
+    "id_str": "2138411854406037896",
+    "is_retweet": true
+  },
+  {
+    "username": "dotey",
+    "nickname": "宝玉",
+    "text": "@oran_ge 真相了",
+    "quoted_tweet": null,
+    "url": "https://x.com/dotey/status/2138413036843241629",
+    "time": "2026-12-31 07:12",
+    "created_at": "Wed Dec 30 23:12:52 +0000 2026",
+    "id_str": "2138413036843241629",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Scratch my back for sure",
+    "quoted_tweet": null,
+    "url": "https://x.com/JulienAIArt/status/2138167083490001352",
+    "time": "2026-12-30 14:55",
+    "created_at": "Wed Dec 30 06:55:32 +0000 2026",
+    "id_str": "2138167083490001352",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "Keep showing up is the moat",
+    "quoted_tweet": {
+      "author": "nicole",
+      "username": "nicolechirps",
+      "text": "Taste is the moat"
+    },
+    "url": "https://x.com/icreatelife/status/2138306833970524510",
+    "time": "2026-12-31 00:10",
+    "created_at": "Wed Dec 30 16:10:51 +0000 2026",
+    "id_str": "2138306833970524510",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "OMG this is so cool ... Very high on creativity scale!",
+    "quoted_tweet": {
+      "author": "Kris Kashtanova",
+      "username": "icreatelife",
+      "text": "I made a game where you walk around rainy NYC and pet cats. That's it. That's the game."
+    },
+    "url": "https://x.com/yay3d/status/2138315785542238680",
+    "time": "2026-12-31 00:46",
+    "created_at": "Wed Dec 30 16:46:25 +0000 2026",
+    "id_str": "2138315785542238680",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@yay3d Thanks 🐈",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2138327382373347482",
+    "time": "2026-12-31 01:32",
+    "created_at": "Wed Dec 30 17:32:30 +0000 2026",
+    "id_str": "2138327382373347482",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "One of my good friends I was working as a mathematics professor then changed her career and took few years sailing on a boat around the world. She learnt how to be a sailor and made that her job. Today she told me she wanted to get back into working in industry. So I told her how she shall use AI agents to look for jobs. \n\nI made a bot for her seeking jobs every single day in a salary range and using her skills. The bot also researches the company / startup and any red flags. Then it sends her a list every evening for approval. When she approves a job, it customizes her CV. \n\nThen I recommended her to go through her CV and edit it to make it human made and stand out. A friend HR shared that a lot of CVs now look the same even for amazing candidates because they use AI. \n\nIf my friend had more connections I would recommend her reach out to anyone she knows who could give her a referral or connect with hiring manager directly but after 6 years on the boat only people she knows are our computer science degree group mates. But the agent still checks possible connections looking at her education and previous job experience. \n\nShe was amazed when I showed her everything she could do with AI agents. Imagine 6 years not even knowing about AI and now agents help her find a job while she enjoys her last sail.",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2138340973776101684",
+    "time": "2026-12-31 02:26",
+    "created_at": "Wed Dec 30 18:26:31 +0000 2026",
+    "id_str": "2138340973776101684",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife A massage for my shoulders.",
+    "quoted_tweet": null,
+    "url": "https://x.com/PandereOdium/status/2138349855311376409",
+    "time": "2026-12-31 03:01",
+    "created_at": "Wed Dec 30 19:01:48 +0000 2026",
+    "id_str": "2138349855311376409",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@PandereOdium Same!",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2138350270832865644",
+    "time": "2026-12-31 03:03",
+    "created_at": "Wed Dec 30 19:03:27 +0000 2026",
+    "id_str": "2138350270832865644",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@icreatelife Good reminder for my morning",
+    "quoted_tweet": null,
+    "url": "https://x.com/RobotCleopatra/status/2138357777311691126",
+    "time": "2026-12-31 03:33",
+    "created_at": "Wed Dec 30 19:33:17 +0000 2026",
+    "id_str": "2138357777311691126",
+    "is_retweet": true
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@RobotCleopatra Happy New Year Eve",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2138358220037005798",
+    "time": "2026-12-31 03:35",
+    "created_at": "Wed Dec 30 19:35:03 +0000 2026",
+    "id_str": "2138358220037005798",
+    "is_retweet": false
+  },
+  {
+    "username": "icreatelife",
+    "nickname": "icreatelife",
+    "text": "@JulienAIArt I saw on in Japan 😁",
+    "quoted_tweet": null,
+    "url": "https://x.com/icreatelife/status/2138390898400752048",
+    "time": "2026-12-31 05:44",
+    "created_at": "Wed Dec 30 21:44:54 +0000 2026",
+    "id_str": "2138390898400752048",
+    "is_retweet": false
+  },
+  {
+    "username": "pmarca",
+    "nickname": "Marc Andreessen",
+    "text": "58 hours in. 1,431 commits, ~400k lines of code. 36 contributors. 192 PRs. Effectively zero human coordination. Agents coordinating strictly through PRs and GH issues. \n\nThis seriously may be one of the most impressive things I've seen.",
+    "quoted_tweet": null,
+    "url": "https://x.com/martin_casado/status/2138231359042936999",
+    "time": "2026-12-30 19:10",
+    "created_at": "Wed Dec 30 11:10:57 +0000 2026",
+    "id_str": "2138231359042936999",
+    "is_retweet": true
   }
 ]
