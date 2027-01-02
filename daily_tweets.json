@@ -1,1 +1,436 @@
-[]
+[
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "As a final tribute to curve BLS12-381, I've published my much delayed, unfinished Deneb edition of The Book.\n\nA completely new chapter on KZG commitments: https://eth2book.info/latest/part2/building_blocks/kzg/\n\nI am particularly pleased with the KZG Ceremony write-up - read it now before it's obsolete!",
+    "quoted_tweet": {
+      "author": "Ben Edgington",
+      "username": "benjaminion_xyz",
+      "text": "I set out to write an homage to curve BLS12-381, but it got a bit out of hand 😅\n\nCurious about field extensions, twists, hashing to curves, cofactor clearing, rogue key attacks? It's all in there, and much more 😄\n\nThanks @ebfull for all the fun!\n\nhttps://hackmd.io/@benjaminion/H1lkISO3JU"
+    },
+    "url": "https://x.com/benjaminion_xyz/status/2138652833893450008",
+    "time": "2026-12-31 23:05",
+    "created_at": "Thu Dec 31 15:05:44 +0000 2026",
+    "id_str": "2138652833893450008",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Rest in peace to the inimitable @stewartbrand, full of life, generosity, and incredible stories to the very end. I’m going to miss him so much. https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html?unlocked_article_code=1.clE.-E5l.DoiiOVDEJwlq&smid=nytcore-ios-share",
+    "quoted_tweet": null,
+    "url": "https://x.com/tamarawinter/status/2139195816677982503",
+    "time": "2027-01-02 11:03",
+    "created_at": "Sat Jan 02 03:03:21 +0000 2027",
+    "id_str": "2139195816677982503",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "Break Ethereum's post-quantum code, earn up to $5M.\n\n5× bug bounty rewards until January 7 for:\n- lean-xmss-specs\n- eth-xmss-vrf\n- EIP-8483 pre-registration contracts (sys-asm)\n\nRules, severity ratings and up to date information on https://ethereum.org/bug-bounty",
+    "quoted_tweet": null,
+    "url": "https://x.com/0xfredrik/status/2139318682979320187",
+    "time": "2027-01-02 19:11",
+    "created_at": "Sat Jan 02 11:11:35 +0000 2027",
+    "id_str": "2139318682979320187",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "I met an 18 year old who stopped carrying a smartphone because phones were so addictive. He had to start using paper maps to find his way around London, but he said the experience had made him a complete master of the Tube.",
+    "quoted_tweet": null,
+    "url": "https://x.com/paulg/status/2139323027632673090",
+    "time": "2027-01-02 19:28",
+    "created_at": "Sat Jan 02 11:28:51 +0000 2027",
+    "id_str": "2139323027632673090",
+    "is_retweet": true
+  },
+  {
+    "username": "vitalikbuterin",
+    "nickname": "V神",
+    "text": "@paulg The middle ground is to keep a phone but dump the phone plan, go wifi-only. Download any of the android openstreetmap apps for offline navigation.\n\nIt's a sacrifice but much less of one than it might seem at first glance! It's also good for privacy. I recommend trying it.",
+    "quoted_tweet": null,
+    "url": "https://x.com/VitalikButerin/status/2139324733288071394",
+    "time": "2027-01-02 19:35",
+    "created_at": "Sat Jan 02 11:35:37 +0000 2027",
+    "id_str": "2139324733288071394",
+    "is_retweet": false
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "Happy New Year!! Let 2027 be a celebration of intelligence and humanity! ❤️‍🔥🎉",
+    "quoted_tweet": null,
+    "url": "https://x.com/drfeifei/status/2139060442282721624",
+    "time": "2027-01-02 02:05",
+    "created_at": "Fri Jan 01 18:05:25 +0000 2027",
+    "id_str": "2139060442282721624",
+    "is_retweet": false
+  },
+  {
+    "username": "drfeifei",
+    "nickname": "李飞飞",
+    "text": "We worked really hard in 2026, had a lot of fun, and now we are ready for 2027! Come and join us! ❤️‍🔥🚀",
+    "quoted_tweet": {
+      "author": "World Labs",
+      "username": "theworldlabs",
+      "text": "What a year it’s been, from hosting our first hackathon to launching Atlas and joining @AMD!\n\nTo our team and everyone who’s been building worlds with us, thank you.\n\nCome join our team in 2027!"
+    },
+    "url": "https://x.com/drfeifei/status/2139079904578998610",
+    "time": "2027-01-02 03:22",
+    "created_at": "Fri Jan 01 19:22:46 +0000 2027",
+    "id_str": "2139079904578998610",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "woc！！！我的西门聪明蛋抖音被永封了！！！",
+    "quoted_tweet": null,
+    "url": "https://x.com/xmmxovo/status/2138895198843510929",
+    "time": "2027-01-01 15:08",
+    "created_at": "Fri Jan 01 07:08:48 +0000 2027",
+    "id_str": "2138895198843510929",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "I genuinely don't understand this.\n\nGrok 5 started training on Dec 12, and three weeks later it's already behind only OpenAI and Anthropic on the Artificial Analysis index.\n\nIf a lab can close that gap in weeks,\n\nwhat exactly is the moat for whoever's on top?\n\nIs it the model, or the distribution?",
+    "quoted_tweet": null,
+    "url": "https://x.com/theyashraj7/status/2138937422218145929",
+    "time": "2027-01-01 17:56",
+    "created_at": "Fri Jan 01 09:56:35 +0000 2027",
+    "id_str": "2138937422218145929",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "配合 PICO Space Pro 的手追，Vibe 了个混合现实手影游戏。直接用自带浏览器打开就能玩！理论上 Quest 3 也支持。新年快乐 🎉\n\nhttps://s.ee/PICO\n\nPS：PICO 的手柄迟迟不发货只能自己给自己整点乐子了\nPPS：Opus 5.6 还是太强了，眩晕瘫坐了\n#PICO #PicoSpacePro #PICOXR",
+    "quoted_tweet": null,
+    "url": "https://x.com/WenzelTian/status/2138941936639873398",
+    "time": "2027-01-01 18:14",
+    "created_at": "Fri Jan 01 10:14:31 +0000 2027",
+    "id_str": "2138941936639873398",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "一人之下画面这么粗糙，梗都比互联网还要老的动画\n我以为已经完结得有 10 年了吧\n竟然在 2026 年还没完结...\n这是怎么做到的？",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139011614502457412",
+    "time": "2027-01-01 22:51",
+    "created_at": "Fri Jan 01 14:51:24 +0000 2027",
+    "id_str": "2139011614502457412",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@pdhaku0 but how?",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139013948179660804",
+    "time": "2027-01-01 23:00",
+    "created_at": "Fri Jan 01 15:00:40 +0000 2027",
+    "id_str": "2139013948179660804",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@PranayAgra waiting for it",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139014279336743368",
+    "time": "2027-01-01 23:01",
+    "created_at": "Fri Jan 01 15:01:59 +0000 2027",
+    "id_str": "2139014279336743368",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@WenzelTian 厉害",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139014614365134941",
+    "time": "2027-01-01 23:03",
+    "created_at": "Fri Jan 01 15:03:19 +0000 2027",
+    "id_str": "2139014614365134941",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "今天看到绿豆会唱歌，所以我让 Mili-TTS 也开口唱了\n0.3.7，中英双语，还是那个 5 MB 的模型\n没有为唱歌重新训练，支持简谱创作\n地址依旧在评论区",
+    "quoted_tweet": null,
+    "url": "https://x.com/kevinzhow/status/2139018656206197103",
+    "time": "2027-01-01 23:19",
+    "created_at": "Fri Jan 01 15:19:23 +0000 2027",
+    "id_str": "2139018656206197103",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "My one prediction for 2027 is that the closest historical analogue to this year is the Scientific Revolution -- when Europeans began replacing all-day beer drinking (including at breakfast) with stimulants like coffee & tea.\n\nTo put it bluntly: before AI, we were all operating with a slight buzz.\n\nFor most of human history, living standards improved at a crawl. But in the two centuries following the Scientific Revolution, global GDP per capita grew at 45x the annual rate of the 1,500 years before it.\n\n2027 will show us what happens when the collective consciousness sobers up for a second time.",
+    "quoted_tweet": null,
+    "url": "https://x.com/nikitabier/status/2139070250507469308",
+    "time": "2027-01-02 02:44",
+    "created_at": "Fri Jan 01 18:44:24 +0000 2027",
+    "id_str": "2139070250507469308",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "watching “economists” & even some of the world’s leading ceo's attempt to understand the economic implications of superintelligence by studying the textile industry in 19th century england or invoking jevons paradox for the 400th time without an ounce of understanding of what it actually implies is genuinely one of my favorite forms of contemporary comedy.\n\ni simply cannot get enough of it. like you can save all of that for your earnings call we don't want to read that here.",
+    "quoted_tweet": null,
+    "url": "https://x.com/signulll/status/2139102163812913391",
+    "time": "2027-01-02 04:51",
+    "created_at": "Fri Jan 01 20:51:13 +0000 2027",
+    "id_str": "2139102163812913391",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@xmmxovo 被恶意举报？",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139184313682084192",
+    "time": "2027-01-02 10:17",
+    "created_at": "Sat Jan 02 02:17:39 +0000 2027",
+    "id_str": "2139184313682084192",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@nikitabier 以前人们是一天到晚喝啤酒的吗？",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139192525852491866",
+    "time": "2027-01-02 10:50",
+    "created_at": "Sat Jan 02 02:50:17 +0000 2027",
+    "id_str": "2139192525852491866",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@kevinzhow 啊 这个真的要试一下了",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139194391713681452",
+    "time": "2027-01-02 10:57",
+    "created_at": "Sat Jan 02 02:57:41 +0000 2027",
+    "id_str": "2139194391713681452",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "大部分有前途的行业都是由 1-10% 顶尖的参与者，50%以上的坑蒙拐骗者和滥竽充数者组成。\n\n这个分布适合于学术界，金融界，企业界等等。\n\n外面宣传的都是那最顶尖的 1%, 0.1% 的人的成就，普通人都是满心带着对那 0.1%的美丽光环的期待而来，但实际体验却是遭遇那 50%以上的坑蒙拐骗和滥竽充数者的无情打击，这非常分裂，也非常魔幻。",
+    "quoted_tweet": null,
+    "url": "https://x.com/Svwang1/status/2139210139496489187",
+    "time": "2027-01-02 12:00",
+    "created_at": "Sat Jan 02 04:00:16 +0000 2027",
+    "id_str": "2139210139496489187",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "现在每个模型的鹈鹕骑车都这么好的吗？\n猜猜是哪个模型",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139214361092899197",
+    "time": "2027-01-02 12:17",
+    "created_at": "Sat Jan 02 04:17:03 +0000 2027",
+    "id_str": "2139214361092899197",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 5.5",
+    "quoted_tweet": null,
+    "url": "https://x.com/CuiMao/status/2139215053232738471",
+    "time": "2027-01-02 12:19",
+    "created_at": "Sat Jan 02 04:19:48 +0000 2027",
+    "id_str": "2139215053232738471",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "AI 从零写了一个 3D 引擎\n用 C++、Objective-C++ 和苹果的 Metal 图形接口，直接调用 Mac 的 M3 Pro GPU。\n自己实现了光照、阴影、景深、运动模糊、环境遮蔽、湿地反射、辉光、镜头光晕、色彩映射，还有体积云生成。\n没用 Unity，没用虚幻，也没用 Blender。",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139219659597746336",
+    "time": "2027-01-02 12:38",
+    "created_at": "Sat Jan 02 04:38:06 +0000 2027",
+    "id_str": "2139219659597746336",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@CuiMao 你说 glm ？",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139220691820134902",
+    "time": "2027-01-02 12:42",
+    "created_at": "Sat Jan 02 04:42:12 +0000 2027",
+    "id_str": "2139220691820134902",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 嗯😭",
+    "quoted_tweet": null,
+    "url": "https://x.com/CuiMao/status/2139220949384024323",
+    "time": "2027-01-02 12:43",
+    "created_at": "Sat Jan 02 04:43:13 +0000 2027",
+    "id_str": "2139220949384024323",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@CuiMao 我先装个 zcode 。。。",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139221333901037927",
+    "time": "2027-01-02 12:44",
+    "created_at": "Sat Jan 02 04:44:45 +0000 2027",
+    "id_str": "2139221333901037927",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@oran_ge 只有GPT Astra才喜欢给角色加围巾",
+    "quoted_tweet": null,
+    "url": "https://x.com/yazure/status/2139238660411449447",
+    "time": "2027-01-02 13:53",
+    "created_at": "Sat Jan 02 05:53:36 +0000 2027",
+    "id_str": "2139238660411449447",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "人的表达有一种微妙的模糊性，但 AI 得表达非常确定\n可能是因为每次表达都没有那么确定受众的上下文是什么，所以这种模糊性为多种解读提供了可能性，也让表达者获得了某种安全感\n说到头还是肉身会死还是要对自己的表达负责\n这种模糊性也让神奇地能被其他肉身能够共鸣\n人们都说社区的本质是评论区，领域知识的精华就是黑话，评论区和黑话正是这种模糊性的体现\nAI 表达的时候，思路确定得让人感觉很硬\nAI 看到模糊的表达的第一反应也不是去共鸣而是试图把它变得更为确定\n所以我有时候会怀疑AI 真的懂人么？\n如果 AI 真的懂人，为什么人还是更喜欢人呢？",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139239191053832696",
+    "time": "2027-01-02 13:55",
+    "created_at": "Sat Jan 02 05:55:42 +0000 2027",
+    "id_str": "2139239191053832696",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@yazure 豆姐不喜欢吗",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139239249342046292",
+    "time": "2027-01-02 13:55",
+    "created_at": "Sat Jan 02 05:55:56 +0000 2027",
+    "id_str": "2139239249342046292",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "现在测试模型的 bar 已经提高到做一个游戏世界了。。\n但也确实很有说服力了。。",
+    "quoted_tweet": {
+      "author": "CuiMao",
+      "username": "CuiMao",
+      "text": "大家好，我用20个小时用尽了Grok5额度，创造了一个完整开放的霍格沃茨魔法世界。由原生WebGPU渲染引擎制作。具有配备独立显卡的Windows电脑可以畅玩，作为一个哈利波特粉丝，这一切实在是太震撼了，希望马斯克多给我点额度让我继续完成这个项目。\n点击链接体验：https://project-hogwarts.apps.grok.bot"
+    },
+    "url": "https://x.com/oran_ge/status/2139248137642647874",
+    "time": "2027-01-02 14:31",
+    "created_at": "Sat Jan 02 06:31:15 +0000 2027",
+    "id_str": "2139248137642647874",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "Which sidebar do you prefer?\n\n1, 2, or 3",
+    "quoted_tweet": null,
+    "url": "https://x.com/jiayuan_jy/status/2139281949185425743",
+    "time": "2027-01-02 16:45",
+    "created_at": "Sat Jan 02 08:45:37 +0000 2027",
+    "id_str": "2139281949185425743",
+    "is_retweet": true
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@jiayuan_jy 1 还好，其他一个比一个复杂 像迷宫",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139290684465279396",
+    "time": "2027-01-02 17:20",
+    "created_at": "Sat Jan 02 09:20:19 +0000 2027",
+    "id_str": "2139290684465279396",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "我好像突然意识到 Grok 5 要多爆炸\n它的定价只有 neon 的一半\n而 beta 期间还有额外五折\n这意味着它将成为海外最便宜同时可能是最好的模型\n这有点疯狂了\n\ncc @elonmusk",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139293056180662569",
+    "time": "2027-01-02 17:29",
+    "created_at": "Sat Jan 02 09:29:45 +0000 2027",
+    "id_str": "2139293056180662569",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@signulll 只发了数次的东西被当成规律 十足的喜剧",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139293455058960581",
+    "time": "2027-01-02 17:31",
+    "created_at": "Sat Jan 02 09:31:20 +0000 2027",
+    "id_str": "2139293455058960581",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@Svwang1 可悲可叹，交易的信任成本如此之高",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139294713689874748",
+    "time": "2027-01-02 17:36",
+    "created_at": "Sat Jan 02 09:36:20 +0000 2027",
+    "id_str": "2139294713689874748",
+    "is_retweet": false
+  },
+  {
+    "username": "oran_ge",
+    "nickname": "oran_ge",
+    "text": "@theyashraj7 哪有什么护城河啊",
+    "quoted_tweet": null,
+    "url": "https://x.com/oran_ge/status/2139294820753723859",
+    "time": "2027-01-02 17:36",
+    "created_at": "Sat Jan 02 09:36:46 +0000 2027",
+    "id_str": "2139294820753723859",
+    "is_retweet": false
+  },
+  {
+    "username": "lijigang",
+    "nickname": "李继刚",
+    "text": "Luck = Doing * Telling\n\n那如何落地 Telling 这件事呢？ 可以读下这篇：\n\nhttps://swyx.io/learn-in-public",
+    "quoted_tweet": {
+      "author": "李继刚",
+      "username": "lijigang",
+      "text": "https://www.codusoperandi.com/posts/increasing-your-luck-surface-area\n\n最近喜欢翻看一些 AI 时代之前的博客文章内容，有种古典美。\n\n比如这篇 2010 年的文章，聊如何增加一个人的「好运气」。"
+    },
+    "url": "https://x.com/lijigang/status/2138461081987145736",
+    "time": "2026-12-31 10:23",
+    "created_at": "Thu Dec 31 02:23:47 +0000 2026",
+    "id_str": "2138461081987145736",
+    "is_retweet": false
+  }
+]
